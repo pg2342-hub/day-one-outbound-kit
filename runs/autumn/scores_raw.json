@@ -1,0 +1,5405 @@
+{
+  "runs": {
+    "1": {
+      "vyra": {
+        "slug": "vyra",
+        "tier": "B",
+        "reason": "Consumer AI content agent for creators; likely self-serve subscriptions, possibly usage-based.",
+        "unsure": true
+      },
+      "wideframe": {
+        "slug": "wideframe",
+        "tier": "B",
+        "reason": "AI-native video editing for teams; AI video tools often meter usage, but B2B team focus.",
+        "unsure": false
+      },
+      "workers-io": {
+        "slug": "workers-io",
+        "tier": "C",
+        "reason": "Simulation environments for mission-critical software; likely enterprise contracts, little metered need.",
+        "unsure": false
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "A",
+        "reason": "AI app generation platform for developers; typical credits-based self-serve dev tool.",
+        "unsure": false
+      },
+      "absurd": {
+        "slug": "absurd",
+        "tier": "A",
+        "reason": "Runs leading AI video/image models in one canvas; generation usage fits credits billing.",
+        "unsure": false
+      },
+      "altur": {
+        "slug": "altur",
+        "tier": "B",
+        "reason": "Voice AI agents for debt collection; per-call usage likely but vertical sales-led.",
+        "unsure": true
+      },
+      "amika": {
+        "slug": "amika",
+        "tier": "B",
+        "reason": "Agent devboxes and CI runners infrastructure; could meter compute but runs on own machines.",
+        "unsure": false
+      },
+      "artil": {
+        "slug": "artil",
+        "tier": "A",
+        "reason": "Developer infrastructure for agent messaging across channels; usage-based API-style product.",
+        "unsure": false
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "C",
+        "reason": "Agentic OS for system integrators; enterprise seat software, less per-use billing need.",
+        "unsure": false
+      },
+      "bluejay": {
+        "slug": "bluejay",
+        "tier": "B",
+        "reason": "Testing/monitoring voice and chat AI agents; plausible usage pricing, sales-led trust layer.",
+        "unsure": false
+      },
+      "bond": {
+        "slug": "bond",
+        "tier": "C",
+        "reason": "AI Chief of Staff for executives; likely seat subscription, little metered complexity.",
+        "unsure": false
+      },
+      "bravi": {
+        "slug": "bravi",
+        "tier": "C",
+        "reason": "AI OS for home improvement manufacturers; vertical enterprise deals, not usage-based.",
+        "unsure": false
+      },
+      "cactus-compute": {
+        "slug": "cactus-compute",
+        "tier": "B",
+        "reason": "On-device AI models for phones and devices; developer SDK but on-device limits metering.",
+        "unsure": false
+      },
+      "caddy": {
+        "slug": "caddy",
+        "tier": "B",
+        "reason": "Consumer personal AI via text; subscription likely, usage limits plausible.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "B",
+        "reason": "Enterprise AI support reps for call centers; per-call usage but enterprise sales-led.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "B",
+        "reason": "Voice AI for restaurant phones; per-location subscriptions, possibly usage minutes.",
+        "unsure": false
+      },
+      "cohesive": {
+        "slug": "cohesive",
+        "tier": "C",
+        "reason": "Agentic CRM for blue-collar services; SMB subscription software, limited usage billing.",
+        "unsure": false
+      },
+      "compyle": {
+        "slug": "compyle",
+        "tier": "A",
+        "reason": "Coding agent like Cursor/Claude Code; classic credits and usage-based pricing need.",
+        "unsure": false
+      },
+      "diligencesquared-inc": {
+        "slug": "diligencesquared-inc",
+        "tier": "C",
+        "reason": "AI market due diligence for PE; per-report enterprise deals, not Stripe self-serve.",
+        "unsure": false
+      },
+      "docket": {
+        "slug": "docket",
+        "tier": "B",
+        "reason": "AI agents for web testing; dev tool with likely usage-based test runs.",
+        "unsure": true
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "A",
+        "reason": "Lovable for mobile apps; chat-based AI app builder typically sells credits.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "A",
+        "reason": "Hosting/backend platform for AI-built apps; infrastructure usage metering is core.",
+        "unsure": false
+      },
+      "flott-hq": {
+        "slug": "flott-hq",
+        "tier": "C",
+        "reason": "Fleet management OS for logistics; vertical SaaS, little usage-based AI billing.",
+        "unsure": false
+      },
+      "g-lnk": {
+        "slug": "g-lnk",
+        "tier": "X",
+        "reason": "Healthcare expert matching for drug development; excluded space, no per-use billing need.",
+        "unsure": false
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "AI-native CRM with agents; seats-plus-usage plausible but CRM seat pricing typical.",
+        "unsure": false
+      },
+      "kapa-ai": {
+        "slug": "kapa-ai",
+        "tier": "B",
+        "reason": "AI assistants with API and enterprise customers; per-use billing need plausible, not stated.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "B",
+        "reason": "Single API developer platform for integrations; usage pricing likely, but not AI-native.",
+        "unsure": false
+      },
+      "reflex": {
+        "slug": "reflex",
+        "tier": "C",
+        "reason": "Works alongside teams to build software: services-heavy model, unlikely metered billing buyer.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "C",
+        "reason": "Open-source Kubernetes interface with MCP server; monetization unclear, tiny team.",
+        "unsure": true
+      },
+      "trigger-dev": {
+        "slug": "trigger-dev",
+        "tier": "A",
+        "reason": "Open-source platform for AI agents with elastic scaling: classic usage-based developer infra.",
+        "unsure": false
+      },
+      "firecrawl": {
+        "slug": "firecrawl",
+        "tier": "A",
+        "reason": "Web data API for AI agents; already a named Autumn reference customer, likely not outbound.",
+        "unsure": true
+      },
+      "karate-labs": {
+        "slug": "karate-labs",
+        "tier": "C",
+        "reason": "Open-source API test automation, local-first, not AI-native or usage-billed.",
+        "unsure": false
+      },
+      "midplane": {
+        "slug": "midplane",
+        "tier": "B",
+        "reason": "Data access layer for AI agents; per-query billing possible but unstated.",
+        "unsure": false
+      },
+      "numind": {
+        "slug": "numind",
+        "tier": "B",
+        "reason": "LLM provider for document extraction; on-prem bank deals lean enterprise over metered.",
+        "unsure": false
+      },
+      "promptloop": {
+        "slug": "promptloop",
+        "tier": "A",
+        "reason": "AI agents for web scraping and enrichment at scale; naturally credit/usage-priced.",
+        "unsure": false
+      },
+      "acyclic": {
+        "slug": "acyclic",
+        "tier": "C",
+        "reason": "Benchmarks, RL envs and research infra; early, unclear self-serve billing.",
+        "unsure": true
+      },
+      "agent-relay": {
+        "slug": "agent-relay",
+        "tier": "B",
+        "reason": "Open-source coding agent coordination with hosted version; pricing model unclear.",
+        "unsure": false
+      },
+      "alkera-ai": {
+        "slug": "alkera-ai",
+        "tier": "C",
+        "reason": "Enterprise data agents for regulated industries; contract sales, little usage billing need.",
+        "unsure": false
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "B",
+        "reason": "AI agent starting with individuals then teams; seats-plus-usage plausible.",
+        "unsure": false
+      },
+      "amorphic-labs": {
+        "slug": "amorphic-labs",
+        "tier": "B",
+        "reason": "Agent tool marketplace with one balance; needs credits billing but may build own payments.",
+        "unsure": true
+      },
+      "axiomat": {
+        "slug": "axiomat",
+        "tier": "C",
+        "reason": "Formal verification for enterprise AI; enterprise sales, unlikely metered self-serve.",
+        "unsure": false
+      },
+      "boat": {
+        "slug": "boat",
+        "tier": "A",
+        "reason": "Cloud VMs for AI agents opened to other builders; compute is usage-based.",
+        "unsure": false
+      },
+      "byteask": {
+        "slug": "byteask",
+        "tier": "B",
+        "reason": "Coding agent software factory selling to large customers; usage billing uncertain.",
+        "unsure": true
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "A",
+        "reason": "Web data API for agents, 800+ customers incl. Mintlify; per-call usage pricing fit.",
+        "unsure": false
+      },
+      "deep-interactions": {
+        "slug": "deep-interactions",
+        "tier": "B",
+        "reason": "Multiplayer AI app builder mentioning tokens; credits plausible, description thin.",
+        "unsure": true
+      },
+      "hue": {
+        "slug": "hue",
+        "tier": "B",
+        "reason": "Agent evaluation environments for AI teams; dev tool, pricing model unclear.",
+        "unsure": false
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "B",
+        "reason": "AI debugging engineer with SDK; dev tool, possibly usage-based, enterprise lean.",
+        "unsure": false
+      },
+      "joinmarble": {
+        "slug": "joinmarble",
+        "tier": "C",
+        "reason": "Restaurant back-of-house OS; vertical SaaS, not per-use AI developer product.",
+        "unsure": false
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "X",
+        "reason": "Forward-deployed engineers rebuilding enterprises: consulting-style delivery, excluded.",
+        "unsure": false
+      },
+      "martini": {
+        "slug": "martini",
+        "tier": "A",
+        "reason": "AI video generation platform integrating generative models; credit-based pricing typical.",
+        "unsure": false
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "AI-powered frontend coding agent; likely usage-priced, small team, early stage.",
+        "unsure": false
+      },
+      "melder": {
+        "slug": "melder",
+        "tier": "B",
+        "reason": "AI Excel add-in with AI functions; per-use AI cost suggests credits, but tiny and early.",
+        "unsure": false
+      },
+      "minusx": {
+        "slug": "minusx",
+        "tier": "B",
+        "reason": "Open source agentic BI with MCP; AI agent usage could need metered billing.",
+        "unsure": false
+      },
+      "odo": {
+        "slug": "odo",
+        "tier": "C",
+        "reason": "Consumer-ish email assistant; likely simple subscription, thin description.",
+        "unsure": true
+      },
+      "open": {
+        "slug": "open",
+        "tier": "B",
+        "reason": "Enterprise AI customer support; enterprise contracts plus usage, but sales-led already.",
+        "unsure": false
+      },
+      "palmier": {
+        "slug": "palmier",
+        "tier": "C",
+        "reason": "Open-source free AI video editor; no clear monetization or usage billing yet.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "B",
+        "reason": "AI debugging notebooks for engineers; dev tool with possible usage pricing.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source AI gateway processing 10T tokens monthly; usage-heavy developer infra with enterprise.",
+        "unsure": false
+      },
+      "scape": {
+        "slug": "scape",
+        "tier": "C",
+        "reason": "Intelligent email inbox for professionals; likely flat subscription pricing.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "A",
+        "reason": "Telephony APIs for developers; metered usage billing core to business.",
+        "unsure": false
+      },
+      "vespper": {
+        "slug": "vespper",
+        "tier": "A",
+        "reason": "DOCX MCP for agent builders; developer API product suited to metered usage.",
+        "unsure": false
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "C",
+        "reason": "Research on scaling evals/environments for post-training; unclear self-serve pricing.",
+        "unsure": true
+      },
+      "automorphic": {
+        "slug": "automorphic",
+        "tier": "B",
+        "reason": "LLM fine-tuning for developers; compute-based usage possible, older and thin.",
+        "unsure": true
+      },
+      "baserun": {
+        "slug": "baserun",
+        "tier": "B",
+        "reason": "LLM observability platform for AI teams; usage pricing plausible, tiny team.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "C",
+        "reason": "AI agents for CFO office AP; enterprise sales-led, less usage billing need.",
+        "unsure": false
+      },
+      "cedana": {
+        "slug": "cedana",
+        "tier": "C",
+        "reason": "GPU live migration infra for large training jobs; enterprise infra sale.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "C",
+        "reason": "Gen AI customization layer for large companies; enterprise-focused, vague.",
+        "unsure": true
+      },
+      "co-dev": {
+        "slug": "co-dev",
+        "tier": "A",
+        "reason": "AI full-stack app builder from natural language; credit-based usage typical.",
+        "unsure": false
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "C",
+        "reason": "AI sales intent signals; sales tool, likely seat or flat pricing.",
+        "unsure": false
+      },
+      "double-coding-copilot": {
+        "slug": "double-coding-copilot",
+        "tier": "B",
+        "reason": "AI coding copilot in VS Code; self-serve plans, possible usage tiers.",
+        "unsure": false
+      },
+      "floworks": {
+        "slug": "floworks",
+        "tier": "B",
+        "reason": "AI SDR employees; agent usage could be metered, sales-oriented buyer.",
+        "unsure": false
+      },
+      "frigade": {
+        "slug": "frigade",
+        "tier": "B",
+        "reason": "AI in-app assistant agent for software teams; usage-based plausible.",
+        "unsure": false
+      },
+      "inconvo": {
+        "slug": "inconvo",
+        "tier": "A",
+        "reason": "Open-source platform for building data agents called from apps; developer usage billing fit.",
+        "unsure": false
+      },
+      "inkeep": {
+        "slug": "inkeep",
+        "tier": "A",
+        "reason": "Agent platform used by Anthropic, PostHog; self-serve plus enterprise, usage-heavy.",
+        "unsure": false
+      },
+      "outset": {
+        "slug": "outset",
+        "tier": "B",
+        "reason": "AI-powered LLM-led user interviews; per-interview usage possible, larger company.",
+        "unsure": false
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "B",
+        "reason": "AI agent optimization engine for engineers; dev tool likely usage-priced but pricing unclear.",
+        "unsure": false
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "B",
+        "reason": "Open-source coding agent desktop app with cloud workspaces; plausible usage/seat billing, but BYO subscriptions.",
+        "unsure": false
+      },
+      "plek-ai": {
+        "slug": "plek-ai",
+        "tier": "C",
+        "reason": "AI for PE value creation; enterprise deal-based sales, unlikely per-use billing.",
+        "unsure": false
+      },
+      "plover-labs": {
+        "slug": "plover-labs",
+        "tier": "C",
+        "reason": "Enterprise-focused coding agent trust layer; likely custom contracts, not self-serve metered billing.",
+        "unsure": false
+      },
+      "poth-labs": {
+        "slug": "poth-labs",
+        "tier": "C",
+        "reason": "Agentic customer research platform; thin description, no usage-based pricing signal.",
+        "unsure": true
+      },
+      "proto": {
+        "slug": "proto",
+        "tier": "A",
+        "reason": "Coding agent for design with Claude Code-like capabilities; heavy LLM usage suits credits billing.",
+        "unsure": false
+      },
+      "quivly-ai": {
+        "slug": "quivly-ai",
+        "tier": "C",
+        "reason": "Post-sale customer success agents; B2B SaaS sold sales-led, weak usage-billing need.",
+        "unsure": false
+      },
+      "quotient-labs": {
+        "slug": "quotient-labs",
+        "tier": "A",
+        "reason": "Token-cost reduction layer for Claude Code; savings-based, usage-tied pricing to developers.",
+        "unsure": false
+      },
+      "riften": {
+        "slug": "riften",
+        "tier": "X",
+        "reason": "Independent research lab studying language models; no product billing need evident.",
+        "unsure": false
+      },
+      "roma": {
+        "slug": "roma",
+        "tier": "B",
+        "reason": "Task list for teams of AI agents; productivity app, seat-plus-usage plausible.",
+        "unsure": false
+      },
+      "screenpipe": {
+        "slug": "screenpipe",
+        "tier": "B",
+        "reason": "Turns computer work into AI agents, source available; on-device data lowers metered usage.",
+        "unsure": false
+      },
+      "sentient-os": {
+        "slug": "sentient-os",
+        "tier": "C",
+        "reason": "On-device personal agent with zero inference cost; little need for usage metering.",
+        "unsure": false
+      },
+      "sherpa": {
+        "slug": "sherpa",
+        "tier": "B",
+        "reason": "Agent-run marketing websites with 200+ tools; AI usage plausible but CMS-style plans likely.",
+        "unsure": false
+      },
+      "simantic": {
+        "slug": "simantic",
+        "tier": "B",
+        "reason": "Firmware simulation for coding agents with public pricing page; embedded niche, CI usage plausible.",
+        "unsure": false
+      },
+      "simulithic": {
+        "slug": "simulithic",
+        "tier": "A",
+        "reason": "AI simulated users testing every code change; compute-heavy runs fit metered usage billing.",
+        "unsure": false
+      },
+      "spacesheep": {
+        "slug": "spacesheep",
+        "tier": "B",
+        "reason": "Workspace for agents and teams with built-in agent; seats-plus-usage plausible.",
+        "unsure": false
+      },
+      "speko": {
+        "slug": "speko",
+        "tier": "A",
+        "reason": "Voice AI phone agent platform with free signup credit, self-serve; classic usage-based billing.",
+        "unsure": false
+      },
+      "stacktrace": {
+        "slug": "stacktrace",
+        "tier": "B",
+        "reason": "Control layer for AI agents; infrastructure that could meter actions, pricing unclear.",
+        "unsure": false
+      },
+      "superlog": {
+        "slug": "superlog",
+        "tier": "A",
+        "reason": "Reads every log line with AI, can store logs; dev tool fit for usage-based pricing.",
+        "unsure": false
+      },
+      "tasklet-2": {
+        "slug": "tasklet-2",
+        "tier": "A",
+        "reason": "AI agent doing work via integrations, MCP; larger team, self-serve agent usage needs credits.",
+        "unsure": false
+      },
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "C",
+        "reason": "Applied AI research lab on RL evals; research/services-style, unlikely metered billing.",
+        "unsure": false
+      },
+      "touchmark": {
+        "slug": "touchmark",
+        "tier": "C",
+        "reason": "Marketplace for future inference capacity; transaction-based, not credit/usage subscription billing.",
+        "unsure": false
+      },
+      "trope": {
+        "slug": "trope",
+        "tier": "C",
+        "reason": "Custom ERP agents for mid-market with FDE model; services-like enterprise deals.",
+        "unsure": false
+      },
+      "userlens": {
+        "slug": "userlens",
+        "tier": "B",
+        "reason": "AI product adoption agent for AI-native companies; B2B SaaS, usage billing uncertain.",
+        "unsure": false
+      },
+      "useterse": {
+        "slug": "useterse",
+        "tier": "B",
+        "reason": "Open-source infrastructure for multiplayer agents; dev infra, thin on monetization.",
+        "unsure": true
+      },
+      "mireye": {
+        "slug": "mireye",
+        "tier": "A",
+        "reason": "One API and MCP for agents; per-call data enrichment suits metered pricing.",
+        "unsure": false
+      },
+      "o11": {
+        "slug": "o11",
+        "tier": "B",
+        "reason": "Agent wallet for paid APIs touches payments; its own pricing model is unclear.",
+        "unsure": true
+      },
+      "onetriangle": {
+        "slug": "onetriangle",
+        "tier": "B",
+        "reason": "Inference speedup via dedicated endpoints or GPUs; likely sold through custom deals.",
+        "unsure": true
+      },
+      "rightnow": {
+        "slug": "rightnow",
+        "tier": "B",
+        "reason": "Model hosting on private GPUs; pay-after-testing suggests usage billing, but sales-led.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "B",
+        "reason": "Inference marketplace; workload billing is complex but mostly negotiated with providers.",
+        "unsure": false
+      },
+      "sensordev": {
+        "slug": "sensordev",
+        "tier": "B",
+        "reason": "AI code review for PRs; seats plus usage is plausible but unstated.",
+        "unsure": true
+      },
+      "wakeshift": {
+        "slug": "wakeshift",
+        "tier": "B",
+        "reason": "SDK delivering real-time events to MCP agents; event-metered pricing plausible.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "C",
+        "reason": "Forward-deployed agents for financial services; services-heavy enterprise deals.",
+        "unsure": false
+      },
+      "agentmail": {
+        "slug": "agentmail",
+        "tier": "A",
+        "reason": "Inbox API for AI agents; developer API priced on usage, growing team.",
+        "unsure": false
+      },
+      "aircaps-ai": {
+        "slug": "aircaps-ai",
+        "tier": "A",
+        "reason": "Speech-to-text and voice AI models; classic metered API product.",
+        "unsure": false
+      },
+      "assistant-ui": {
+        "slug": "assistant-ui",
+        "tier": "B",
+        "reason": "Open-source React library plus a backend service; monetization needs are less certain.",
+        "unsure": false
+      },
+      "asteroid": {
+        "slug": "asteroid",
+        "tier": "C",
+        "reason": "Healthcare EHR integration layer; vertical enterprise sales, not per-use AI pricing.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "B",
+        "reason": "AI testing agents running per code diff; usage pricing plausible for a dev tool.",
+        "unsure": false
+      },
+      "carecycle": {
+        "slug": "carecycle",
+        "tier": "C",
+        "reason": "Voice AI workforce for Medicare agencies; vertical enterprise contracts.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "C",
+        "reason": "Open-source decision-modeling platform; not clearly AI per-use billing.",
+        "unsure": false
+      },
+      "corsair": {
+        "slug": "corsair",
+        "tier": "B",
+        "reason": "Developer API for integrations; usage pricing likely but unstated.",
+        "unsure": true
+      },
+      "dedalus-labs": {
+        "slug": "dedalus-labs",
+        "tier": "A",
+        "reason": "Persistent compute for agents via APIs; metered compute billing fits well.",
+        "unsure": false
+      },
+      "dotwave": {
+        "slug": "dotwave",
+        "tier": "A",
+        "reason": "Serverless streaming inference plus reserved capacity lanes; complex usage and contract billing.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Browser infra for agents with 1000+ customers; metered sessions plus enterprise deals.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "B",
+        "reason": "Voice agents for mid-market and enterprise; per-call usage, but sales-led.",
+        "unsure": false
+      },
+      "mlop": {
+        "slug": "mlop",
+        "tier": "C",
+        "reason": "Open-source ML experiment tracking; weak per-use monetization signal.",
+        "unsure": true
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "B",
+        "reason": "Semantic search runtime for voice AI; usage pricing plausible.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "C",
+        "reason": "Already bills MSP clients per token with markup; overlaps billing functionality.",
+        "unsure": true
+      },
+      "nessie": {
+        "slug": "nessie",
+        "tier": "B",
+        "reason": "Prosumer AI context-sync tool; likely subscriptions, maybe usage tiers.",
+        "unsure": false
+      },
+      "okibi": {
+        "slug": "okibi",
+        "tier": "B",
+        "reason": "Generates agent CLIs for products; dev tool with an unclear pricing model.",
+        "unsure": true
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "Open-source LLM gateway with SDK and enterprise customers; mixes self-serve and enterprise deals.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "A",
+        "reason": "Serves models via OpenAI-compatible API; inference is naturally metered usage billing.",
+        "unsure": false
+      },
+      "char": {
+        "slug": "char",
+        "tier": "B",
+        "reason": "Consumer-ish AI notepad app for Mac; subscriptions possible but usage pricing unclear.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "A",
+        "reason": "Open-source MCP SDK plus cloud platform; developer infra likely billed by usage.",
+        "unsure": false
+      },
+      "captain": {
+        "slug": "captain",
+        "tier": "A",
+        "reason": "Developer API for agent file search, starts at $0/mo with usage-based indexing billing.",
+        "unsure": false
+      },
+      "dexto": {
+        "slug": "dexto",
+        "tier": "B",
+        "reason": "Exposes agents as APIs for developers; likely usage pricing but early and thin.",
+        "unsure": true
+      },
+      "quantstruct": {
+        "slug": "quantstruct",
+        "tier": "B",
+        "reason": "AI documentation agents sold as cloud service; pricing model unclear, likely enterprise.",
+        "unsure": false
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "B",
+        "reason": "Open-source agent observability platform; trace-based usage pricing plausible.",
+        "unsure": true
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "B",
+        "reason": "Open-source fine-tuning; monetization path likely enterprise/cloud, need less certain.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "C",
+        "reason": "BAML programming language for AI agents; open-source tool with unclear metered billing.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "A",
+        "reason": "Open-source browser automation agent sold via API; fits usage-based plus enterprise model.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "B",
+        "reason": "Embeddable AI-powered content builder APIs; larger established SaaS, AI usage may need metering.",
+        "unsure": false
+      },
+      "pomerado": {
+        "slug": "pomerado",
+        "tier": "A",
+        "reason": "Turns websites into APIs/MCP for agents; per-call API pricing fits metered billing.",
+        "unsure": false
+      },
+      "rindler": {
+        "slug": "rindler",
+        "tier": "X",
+        "reason": "Free desktop app; users pay model providers directly, no billing need.",
+        "unsure": false
+      },
+      "tilo": {
+        "slug": "tilo",
+        "tier": "C",
+        "reason": "Agent operating system at very early stage; monetization unclear.",
+        "unsure": true
+      },
+      "trylatent": {
+        "slug": "trylatent",
+        "tier": "B",
+        "reason": "Post-training LLM platform labeling production traffic; per-volume pricing plausible.",
+        "unsure": false
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "B",
+        "reason": "Evaluates and serves AI models for enterprises; serving implies usage billing but enterprise-led.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "AI agent evals and monitoring with self-serve and enterprise tiers; usage-driven trace pricing.",
+        "unsure": false
+      },
+      "cyberdesk": {
+        "slug": "cyberdesk",
+        "tier": "A",
+        "reason": "Computer use agent for developers running production workflows; metered agent usage fits.",
+        "unsure": false
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "B",
+        "reason": "Open-source library plus no-code app running LLM surveys; credits plausible.",
+        "unsure": false
+      },
+      "helixdb": {
+        "slug": "helixdb",
+        "tier": "B",
+        "reason": "Graph-vector database for agents; likely cloud usage pricing but description thin.",
+        "unsure": true
+      },
+      "metorial": {
+        "slug": "metorial",
+        "tier": "A",
+        "reason": "Open-source MCP gateway with SDK, self-serve and enterprise SSO; seats-plus-usage fit.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "A",
+        "reason": "Cloud browser infra for agents via one API; sessions and proxies billed per use.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "A",
+        "reason": "Developer API platform for video understanding plus agent; metered video processing.",
+        "unsure": false
+      },
+      "laminar": {
+        "slug": "laminar",
+        "tier": "B",
+        "reason": "Open-source agent observability; trace volume pricing plausible, need less certain.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "A",
+        "reason": "AI image animation via creators platform, apps and API; at-scale usage suits metered/credits billing.",
+        "unsure": false
+      },
+      "luminary": {
+        "slug": "luminary",
+        "tier": "C",
+        "reason": "Managed AI-native company OS; likely seat/service pricing, usage billing need unclear.",
+        "unsure": true
+      },
+      "akon-labs": {
+        "slug": "akon-labs",
+        "tier": "B",
+        "reason": "'Databricks for enterprise codebases' implies compute-style usage pricing, but no description.",
+        "unsure": true
+      },
+      "ample-computer": {
+        "slug": "ample-computer",
+        "tier": "A",
+        "reason": "Cloud for agents provisioning compute, database, storage; inherently usage-metered self-serve infrastructure.",
+        "unsure": false
+      },
+      "carrot-labs": {
+        "slug": "carrot-labs",
+        "tier": "B",
+        "reason": "AI cost optimization tool for AI products; dev-tool shape, pricing model unclear.",
+        "unsure": false
+      },
+      "carsignal": {
+        "slug": "carsignal",
+        "tier": "C",
+        "reason": "AI OS for independent auto repair shops; vertical SMB SaaS, likely flat subscription.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "C",
+        "reason": "Enterprise investor relations agents sold via five-figure contracts; little self-serve usage billing.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "C",
+        "reason": "AI sales agent for CPG brands; sales-led vertical seats, usage billing unlikely.",
+        "unsure": false
+      },
+      "decawork": {
+        "slug": "decawork",
+        "tier": "B",
+        "reason": "Real-time AI action approval models; per-decision infra could be metered, early stage.",
+        "unsure": false
+      },
+      "egoist-machines": {
+        "slug": "egoist-machines",
+        "tier": "B",
+        "reason": "Consumer AI writing app Ink with proprietary model; credits/subscriptions plausible like T3.chat.",
+        "unsure": false
+      },
+      "gbrain": {
+        "slug": "gbrain",
+        "tier": "A",
+        "reason": "Cloud AI assistant running jobs overnight for individuals/teams; ideal for credits plus seat plans.",
+        "unsure": false
+      },
+      "graypass": {
+        "slug": "graypass",
+        "tier": "B",
+        "reason": "API returning per-action authorization decisions; per-call pricing plausible, need less certain.",
+        "unsure": false
+      },
+      "hopper": {
+        "slug": "hopper",
+        "tier": "A",
+        "reason": "Inference cloud for voice; inference is billed per usage, like Fal.",
+        "unsure": false
+      },
+      "humwork": {
+        "slug": "humwork",
+        "tier": "A",
+        "reason": "Human experts as API via MCP for agents; per-request usage billing fits credits.",
+        "unsure": false
+      },
+      "inkbox": {
+        "slug": "inkbox",
+        "tier": "A",
+        "reason": "Agent computers with email/phone, sleeping when idle so customers don't pay downtime; metered usage.",
+        "unsure": false
+      },
+      "instabox": {
+        "slug": "instabox",
+        "tier": "A",
+        "reason": "Cloud Linux VMs for long-running agents; compute usage-based billing.",
+        "unsure": false
+      },
+      "inth": {
+        "slug": "inth",
+        "tier": "B",
+        "reason": "Open-source privacy/consent infra for developers; PLG to enterprise, less clearly usage-priced.",
+        "unsure": false
+      },
+      "letter-dev": {
+        "slug": "letter-dev",
+        "tier": "B",
+        "reason": "Coding agent for websites with 100+ customers; agent usage could be metered, model unclear.",
+        "unsure": false
+      },
+      "limnion": {
+        "slug": "limnion",
+        "tier": "B",
+        "reason": "Open-source telemetry storage for agentic observability; storage volume pricing plausible.",
+        "unsure": false
+      },
+      "linzumi": {
+        "slug": "linzumi",
+        "tier": "B",
+        "reason": "Team chat directing coding agents; seats-plus-usage plausible but unstated.",
+        "unsure": false
+      },
+      "maritime": {
+        "slug": "maritime",
+        "tier": "A",
+        "reason": "Managed cloud VMs for thousands of AI agents; compute metering plus enterprise deals.",
+        "unsure": false
+      },
+      "minicor": {
+        "slug": "minicor",
+        "tier": "A",
+        "reason": "API endpoints triggering desktop automations per call for AI startups; usage-based API product.",
+        "unsure": false
+      },
+      "opencrawl": {
+        "slug": "opencrawl",
+        "tier": "A",
+        "reason": "Open-source agent tool with free 100M token tier, no credit card; usage-metered self-serve.",
+        "unsure": false
+      },
+      "openlake-technologies": {
+        "slug": "openlake-technologies",
+        "tier": "A",
+        "reason": "Serves 100B tokens/day on model platform; token-based inference billing plus custom deals.",
+        "unsure": false
+      },
+      "palette-2": {
+        "slug": "palette-2",
+        "tier": "B",
+        "reason": "Generative media models for marketing/film; likely usage pricing, but go-to-market unclear.",
+        "unsure": true
+      },
+      "poplarml": {
+        "slug": "poplarml",
+        "tier": "B",
+        "reason": "Deploys ML models to GPUs as API endpoints; GPU usage billing plausible, but tiny team.",
+        "unsure": true
+      },
+      "recipeui": {
+        "slug": "recipeui",
+        "tier": "C",
+        "reason": "Open-source Postman alternative; API dev tool but no AI or usage-based pricing evident.",
+        "unsure": false
+      },
+      "refine": {
+        "slug": "refine",
+        "tier": "C",
+        "reason": "Open-source React framework for enterprise apps; not AI-native, likely seat/enterprise licensing.",
+        "unsure": false
+      },
+      "repaint": {
+        "slug": "repaint",
+        "tier": "B",
+        "reason": "AI platform building websites via chat; AI app likely selling credits or plans.",
+        "unsure": false
+      },
+      "rivet": {
+        "slug": "rivet",
+        "tier": "A",
+        "reason": "Open-source orchestrator for agentic workloads; infra with metered cloud usage plus self-host enterprise.",
+        "unsure": false
+      },
+      "sage-ai": {
+        "slug": "sage-ai",
+        "tier": "C",
+        "reason": "Code knowledge base with chat aimed at enterprise; pricing likely seat/enterprise contracts.",
+        "unsure": true
+      },
+      "sola": {
+        "slug": "sola",
+        "tier": "B",
+        "reason": "LLM-powered RPA agents for workflow automation; usage-based bot runs possible.",
+        "unsure": false
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "A",
+        "reason": "Swarm of AI agents connecting to leading models; AI app with heavy usage costs, credits likely.",
+        "unsure": false
+      },
+      "sudocode": {
+        "slug": "sudocode",
+        "tier": "C",
+        "reason": "Fully open-source coding agent orchestrator; monetization unclear, tiny team.",
+        "unsure": true
+      },
+      "terracotta-ai": {
+        "slug": "terracotta-ai",
+        "tier": "B",
+        "reason": "AI-powered IaC PR reviewer; developer tool with possible per-review usage pricing.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "B",
+        "reason": "Generative AI root cause analysis; AI dev tool, pricing model uncertain.",
+        "unsure": false
+      },
+      "activepieces": {
+        "slug": "activepieces",
+        "tier": "A",
+        "reason": "Open-source AI-first automation; self-serve plans plus task-based usage and enterprise deals.",
+        "unsure": false
+      },
+      "andi": {
+        "slug": "andi",
+        "tier": "C",
+        "reason": "Ad-free consumer AI search chatbot; monetization unclear, small team.",
+        "unsure": true
+      },
+      "artemis-search": {
+        "slug": "artemis-search",
+        "tier": "B",
+        "reason": "Deep-learning vector search tech; likely API usage billing but thin description.",
+        "unsure": true
+      },
+      "beam": {
+        "slug": "beam",
+        "tier": "A",
+        "reason": "Cloud platform for AI inference, sandboxes and agents; inherently usage-based compute billing.",
+        "unsure": false
+      },
+      "botcity": {
+        "slug": "botcity",
+        "tier": "C",
+        "reason": "Governance platform for Python scripts; enterprise-focused, less usage-based AI billing.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "B",
+        "reason": "Work and agent management platform, 100k teams; seats-plus-AI-usage mix plausible.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "A",
+        "reason": "AI-built scrapers and browser automation for developers; metered runs like Firecrawl reference.",
+        "unsure": false
+      },
+      "lancedb": {
+        "slug": "lancedb",
+        "tier": "A",
+        "reason": "Open-source serverless vectordb for generative AI; cloud usage billing plus enterprise contracts.",
+        "unsure": false
+      },
+      "openscale": {
+        "slug": "openscale",
+        "tier": "B",
+        "reason": "Running open models and agent sandboxes implies usage billing; description conflicts with one-liner.",
+        "unsure": true
+      },
+      "refinetrain-ai": {
+        "slug": "refinetrain-ai",
+        "tier": "C",
+        "reason": "Rewrites internal documentation for LLMs; service-like enterprise offering, not metered.",
+        "unsure": false
+      },
+      "stably-ai-orca": {
+        "slug": "stably-ai-orca",
+        "tier": "C",
+        "reason": "MIT open-source agent orchestrator, bring-your-own subscription; little metered billing need.",
+        "unsure": false
+      },
+      "theneo": {
+        "slug": "theneo",
+        "tier": "B",
+        "reason": "AI-generated API docs tool; self-serve plans plus enterprise, like Mintlify reference.",
+        "unsure": false
+      },
+      "typewise": {
+        "slug": "typewise",
+        "tier": "B",
+        "reason": "Customer service AI resolving requests end-to-end; per-resolution pricing plausible, moving downmarket.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "B",
+        "reason": "SDK for agent and human review layer; developer SDK likely usage or MAU priced.",
+        "unsure": false
+      },
+      "browser-use": {
+        "slug": "browser-use",
+        "tier": "A",
+        "reason": "Open-source web agent project with huge developer adoption; cloud agent usage naturally metered.",
+        "unsure": false
+      },
+      "codevisor": {
+        "slug": "codevisor",
+        "tier": "C",
+        "reason": "Open-source native macOS app running users' own coding agents; little metered usage to bill.",
+        "unsure": false
+      },
+      "doe": {
+        "slug": "doe",
+        "tier": "B",
+        "reason": "AI agents doing work across tools; agent usage likely credit-based, but pricing model unclear.",
+        "unsure": true
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "B",
+        "reason": "Context graph infrastructure for agents; usage-based API possible but enterprise-leaning.",
+        "unsure": false
+      },
+      "kashikoi": {
+        "slug": "kashikoi",
+        "tier": "C",
+        "reason": "Simulation engine benchmarking AI agents for enterprises; likely sales-led contracts, not metered.",
+        "unsure": false
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "A",
+        "reason": "Open-source TypeScript AI agent framework, 30 people; likely cloud usage plus enterprise deals.",
+        "unsure": false
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "A",
+        "reason": "Managed agents platform with one API and managed cloud; usage-based compute billing.",
+        "unsure": false
+      },
+      "parsewise": {
+        "slug": "parsewise",
+        "tier": "B",
+        "reason": "Document processing API and MCP; usage metering plausible but risk-team enterprise focus.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "A",
+        "reason": "API for durable streams, a usage-metered infrastructure API marketed to agent builders.",
+        "unsure": false
+      },
+      "slashy": {
+        "slug": "slashy",
+        "tier": "B",
+        "reason": "AI-native email client with MCP server; likely seat subscriptions with possible AI usage limits.",
+        "unsure": false
+      },
+      "sourcebot": {
+        "slug": "sourcebot",
+        "tier": "B",
+        "reason": "Open-source code understanding platform for large companies; seat/enterprise pricing more than usage.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "A",
+        "reason": "Document parsing APIs processing hundreds of thousands of docs; classic per-page usage billing.",
+        "unsure": false
+      },
+      "ellipsis": {
+        "slug": "ellipsis",
+        "tier": "A",
+        "reason": "Managed agent platform with Agents API and budgets; metered agent compute billing.",
+        "unsure": false
+      },
+      "heroui": {
+        "slug": "heroui",
+        "tier": "C",
+        "reason": "UI component framework; open-source library with limited usage-based monetization.",
+        "unsure": false
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "A",
+        "reason": "Generates APIs handling 1M+ requests/month; request-metered API product.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "B",
+        "reason": "Internal agents and workflows platform; agent runs could be metered, pricing unclear.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "A",
+        "reason": "LLM translation APIs at inference time; usage-based localization with self-serve and teams.",
+        "unsure": false
+      },
+      "magic-hour": {
+        "slug": "magic-hour",
+        "tier": "A",
+        "reason": "AI media platform with API, SDKs, MCP; credit-based video/image generation.",
+        "unsure": false
+      },
+      "ncompass-technologies": {
+        "slug": "ncompass-technologies",
+        "tier": "B",
+        "reason": "GPU performance optimization agent; developer tool but pricing likely seats or contracts.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "A",
+        "reason": "GPU cloud and sandboxes for agents; heavily usage-metered compute billing.",
+        "unsure": false
+      },
+      "videogen": {
+        "slug": "videogen",
+        "tier": "A",
+        "reason": "AI video generator with API and 5M users; credit-based self-serve plus teams.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "B",
+        "reason": "Agent analytics SDK; event-based pricing possible but need less certain.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "A",
+        "reason": "Agent memory/context layer, open source plus cloud; usage-based with enterprise deals.",
+        "unsure": false
+      },
+      "cosine": {
+        "slug": "cosine",
+        "tier": "A",
+        "reason": "Agentic SWE working tickets asynchronously; coding agent usage typically credit-billed.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "C",
+        "reason": "RFP response automation for sales teams; enterprise SaaS seats, not usage billing.",
+        "unsure": false
+      },
+      "onlook": {
+        "slug": "onlook",
+        "tier": "B",
+        "reason": "Open-source AI visual code editor; likely sells AI credits/plans, though monetization unstated.",
+        "unsure": false
+      },
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "B",
+        "reason": "CLI-based RL fine-tuning platform with compute orchestration; usage billing plausible but likely enterprise deals.",
+        "unsure": false
+      },
+      "paper-instruments": {
+        "slug": "paper-instruments",
+        "tier": "C",
+        "reason": "Post-trains open-source LLMs; description too thin to see a metered product.",
+        "unsure": true
+      },
+      "plexe": {
+        "slug": "plexe",
+        "tier": "B",
+        "reason": "Open-source agents deploying ML models to API endpoints; usage pricing plausible.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "B",
+        "reason": "AI docs teammate sold to startups and Fortune 500; mixes self-serve and enterprise deals.",
+        "unsure": false
+      },
+      "radiusbrowser": {
+        "slug": "radiusbrowser",
+        "tier": "C",
+        "reason": "macOS super-app wrapping coding agents; likely simple subscription, weak usage-billing need.",
+        "unsure": false
+      },
+      "rejot": {
+        "slug": "rejot",
+        "tier": "C",
+        "reason": "Open-source framework for API integrations; dev tooling but unclear per-use monetization.",
+        "unsure": false
+      },
+      "the-context-company": {
+        "slug": "the-context-company",
+        "tier": "B",
+        "reason": "Analyzes AI agent conversations with MCP access; per-conversation usage pricing plausible.",
+        "unsure": false
+      },
+      "uselemma": {
+        "slug": "uselemma",
+        "tier": "B",
+        "reason": "Production monitoring for AI agents; observability often metered, but pricing unclear.",
+        "unsure": false
+      },
+      "usenarrative": {
+        "slug": "usenarrative",
+        "tier": "A",
+        "reason": "AI-powered video editor; consumer AI video apps typically sell credits for generation.",
+        "unsure": false
+      },
+      "velvet": {
+        "slug": "velvet",
+        "tier": "B",
+        "reason": "Expressive conversational AI, likely voice API; description too thin to confirm.",
+        "unsure": true
+      },
+      "wafer": {
+        "slug": "wafer",
+        "tier": "A",
+        "reason": "Serverless inference for open-source LLMs; classic metered token billing need.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "B",
+        "reason": "S3-backed file system for AI; infra with usage-based storage pricing plausible.",
+        "unsure": false
+      },
+      "basepilot": {
+        "slug": "basepilot",
+        "tier": "C",
+        "reason": "AI agents for insurance claims sold to enterprise insurers; contract sales, not per-use.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "C",
+        "reason": "Enterprise internal agent infrastructure, often on-premise; sales-led contracts, weak billing need.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "A",
+        "reason": "Coding agent swarm platform, inference and cloud VMs; Firecrawl customer, usage-heavy billing.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "B",
+        "reason": "Voice/chat agent testing with 75+ customers; simulation usage could be metered.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "B",
+        "reason": "Simulation/evaluation platform for voice agents; simulation runs plausibly usage-priced.",
+        "unsure": false
+      },
+      "decisional-ai": {
+        "slug": "decisional-ai",
+        "tier": "X",
+        "reason": "Custom AI agents for commercial contractors; construction-adjacent services, no per-use billing.",
+        "unsure": false
+      },
+      "dynamite": {
+        "slug": "dynamite",
+        "tier": "C",
+        "reason": "Website personalization JavaScript for e-commerce; martech, not an AI usage-billed product.",
+        "unsure": false
+      },
+      "endstack": {
+        "slug": "endstack",
+        "tier": "B",
+        "reason": "Cloud workspace with 24/7 agents and Linux desktops; compute usage pricing plausible.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "B",
+        "reason": "Open-source orchestration for AI agents and tasks; cloud likely usage-metered.",
+        "unsure": false
+      },
+      "ideate-xyz": {
+        "slug": "ideate-xyz",
+        "tier": "A",
+        "reason": "AI-powered text-to-3D generation suite on the web; generation typically sold via credits.",
+        "unsure": false
+      },
+      "kenley": {
+        "slug": "kenley",
+        "tier": "C",
+        "reason": "AI agents for advisory/financial services; no description, likely enterprise seats.",
+        "unsure": true
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "A",
+        "reason": "Real-time interactive avatar video models for voice agents; per-minute AI video usage billing.",
+        "unsure": false
+      },
+      "kestrel-ai": {
+        "slug": "kestrel-ai",
+        "tier": "B",
+        "reason": "Developer-first AI agents with CLI, SDK, MCP server; pricing model unclear but dev-tool shape fits.",
+        "unsure": false
+      },
+      "koyal": {
+        "slug": "koyal",
+        "tier": "A",
+        "reason": "Agentic AI video generation platform; consumer genAI video typically sold via credits.",
+        "unsure": false
+      },
+      "lanesurf": {
+        "slug": "lanesurf",
+        "tier": "C",
+        "reason": "Voice AI agents for freight booking; vertical logistics service, likely custom contracts not metered billing.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "B",
+        "reason": "AI E2E testing for dashboards, APIs, SDKs; continuous runs suggest usage pricing.",
+        "unsure": false
+      },
+      "leadbay": {
+        "slug": "leadbay",
+        "tier": "A",
+        "reason": "MCP/API for company and people data; API product with free tier likely metered/credits.",
+        "unsure": false
+      },
+      "lilac": {
+        "slug": "lilac",
+        "tier": "C",
+        "reason": "GPU operations for neoclouds with usage records; infrastructure ops, possibly overlapping metering.",
+        "unsure": false
+      },
+      "llm-stats": {
+        "slug": "llm-stats",
+        "tier": "C",
+        "reason": "LLM leaderboard and evaluations lab; community/benchmark focus, unclear per-use monetization.",
+        "unsure": false
+      },
+      "logical": {
+        "slug": "logical",
+        "tier": "B",
+        "reason": "Desktop AI copilot app; consumer-style AI app likely subscription plans, possibly usage limits.",
+        "unsure": false
+      },
+      "mesmer": {
+        "slug": "mesmer",
+        "tier": "C",
+        "reason": "Builds software factories for engineering teams; service-like engagement, not per-use billing.",
+        "unsure": false
+      },
+      "modelence": {
+        "slug": "modelence",
+        "tier": "B",
+        "reason": "Production infrastructure for developers; cloud hosting usually usage-based but not AI-native.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "C",
+        "reason": "Frontier AI research for game development evaluations; research company, unclear product billing.",
+        "unsure": true
+      },
+      "openroll": {
+        "slug": "openroll",
+        "tier": "C",
+        "reason": "AI workspace for people and finance teams; seat-based B2B SaaS, less usage billing need.",
+        "unsure": false
+      },
+      "overstand-labs": {
+        "slug": "overstand-labs",
+        "tier": "C",
+        "reason": "Data lab for enterprises and legal firms; enterprise/legal deals, not self-serve metered.",
+        "unsure": false
+      },
+      "pally": {
+        "slug": "pally",
+        "tier": "B",
+        "reason": "Personal AI assistant via text; consumer AI app may need subscriptions/credits.",
+        "unsure": true
+      },
+      "pangolin": {
+        "slug": "pangolin",
+        "tier": "B",
+        "reason": "Open-source networking/security platform; PLG-to-enterprise shape, less usage-driven.",
+        "unsure": false
+      },
+      "parse-bot": {
+        "slug": "parse-bot",
+        "tier": "A",
+        "reason": "Developer API for any website, scraping alternative; per-call API billing like Firecrawl.",
+        "unsure": false
+      },
+      "pixley-ai": {
+        "slug": "pixley-ai",
+        "tier": "B",
+        "reason": "Consumer AI cartoon generation for families; generation costs suit credits, though subscription-led.",
+        "unsure": false
+      },
+      "playgent": {
+        "slug": "playgent",
+        "tier": "B",
+        "reason": "Sandbox infrastructure for AI agents via MCP url; dev infra likely usage-priced.",
+        "unsure": false
+      },
+      "riviera": {
+        "slug": "riviera",
+        "tier": "C",
+        "reason": "Voice AI receptionist for hotels; vertical SMB sales, likely flat contracts.",
+        "unsure": false
+      },
+      "roark": {
+        "slug": "roark",
+        "tier": "A",
+        "reason": "Voice agent testing/monitoring processing 10M minutes; usage-metered dev platform.",
+        "unsure": false
+      },
+      "sennu-ai": {
+        "slug": "sennu-ai",
+        "tier": "X",
+        "reason": "Transforms traditional companies into AI companies; consulting-style services.",
+        "unsure": true
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "A",
+        "reason": "AI agents for people/entity intelligence infrastructure; API data lookups suit usage billing.",
+        "unsure": false
+      },
+      "specific": {
+        "slug": "specific",
+        "tier": "A",
+        "reason": "Cloud platform for coding agents with CLI deploy; usage-based cloud for developers.",
+        "unsure": false
+      },
+      "stagewise": {
+        "slug": "stagewise",
+        "tier": "B",
+        "reason": "Klex Bots autonomous AI coworkers on Klex Cloud; agent compute suits usage pricing.",
+        "unsure": false
+      },
+      "starsling": {
+        "slug": "starsling",
+        "tier": "A",
+        "reason": "CI runners plus AI agents, priced on cheaper compute; metered runner usage.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Memory layer API for AI agents; developer infra with likely usage-based pricing.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "B",
+        "reason": "Enterprise AI email agents; sales-led enterprise focus makes metered billing need less certain.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "A",
+        "reason": "Data APIs sold on per-lookup pricing versus Clay/Apollo; classic usage-based API product.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "A",
+        "reason": "One API for agent harnesses with serverless sandboxes; usage-metered developer infra.",
+        "unsure": false
+      },
+      "morph": {
+        "slug": "morph",
+        "tier": "A",
+        "reason": "Inference for coding agents at 200+ tps; per-token usage billing fits ICP.",
+        "unsure": false
+      },
+      "tiptap": {
+        "slug": "tiptap",
+        "tier": "B",
+        "reason": "Open-source editor for developers; mix of plans and enterprise, usage need less clear.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "B",
+        "reason": "Voice AI agents for call centers; per-call usage likely but non-technical operator buyers.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "Conversation data system of record; AI product but likely seat-based pricing.",
+        "unsure": false
+      },
+      "windmill": {
+        "slug": "windmill",
+        "tier": "B",
+        "reason": "Open-source developer platform with self-serve and enterprise; less AI-native, usage uncertain.",
+        "unsure": false
+      },
+      "agentweb": {
+        "slug": "agentweb",
+        "tier": "A",
+        "reason": "Callable web actions for AI agents, priced per action; usage-based infrastructure.",
+        "unsure": false
+      },
+      "agnost-ai": {
+        "slug": "agnost-ai",
+        "tier": "B",
+        "reason": "Agent monitoring and MCP analytics; volume-based pricing plausible but early.",
+        "unsure": false
+      },
+      "armature": {
+        "slug": "armature",
+        "tier": "B",
+        "reason": "Agent-led growth service plus self-serve MCP analytics; partly service-led, billing need unclear.",
+        "unsure": false
+      },
+      "ashr": {
+        "slug": "ashr",
+        "tier": "B",
+        "reason": "Coding agent that trains and hosts models; hosting implies usage, description thin.",
+        "unsure": true
+      },
+      "aucert": {
+        "slug": "aucert",
+        "tier": "B",
+        "reason": "AI agents verifying mobile apps per build; usage pricing possible but unclear.",
+        "unsure": false
+      },
+      "caveman": {
+        "slug": "caveman",
+        "tier": "B",
+        "reason": "Infrastructure to run AI agents cheaply; likely metered but description thin.",
+        "unsure": true
+      },
+      "didit": {
+        "slug": "didit",
+        "tier": "A",
+        "reason": "Identity API with public per-check pricing ($0.33/ID), SDKs and MCP server.",
+        "unsure": false
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "B",
+        "reason": "Post-trains models to replace frontier APIs; may be custom contracts more than metered.",
+        "unsure": false
+      },
+      "flashdrive": {
+        "slug": "flashdrive",
+        "tier": "B",
+        "reason": "Shared drive for teams and AI agents via MCP; seat/storage pricing likely.",
+        "unsure": false
+      },
+      "keyframe-labs": {
+        "slug": "keyframe-labs",
+        "tier": "A",
+        "reason": "Real-time avatar models via a few lines of code; usage-metered AI API.",
+        "unsure": false
+      },
+      "mirrors": {
+        "slug": "mirrors",
+        "tier": "B",
+        "reason": "Developer infra steering production agents; pricing model unclear.",
+        "unsure": false
+      },
+      "orchestra": {
+        "slug": "orchestra",
+        "tier": "A",
+        "reason": "Inference cloud cutting LLM costs; per-token usage billing core to model.",
+        "unsure": false
+      },
+      "ploid": {
+        "slug": "ploid",
+        "tier": "A",
+        "reason": "People data API for developers and agents; per-lookup usage pricing.",
+        "unsure": false
+      },
+      "salus": {
+        "slug": "salus",
+        "tier": "A",
+        "reason": "API wrapping agents to check actions at runtime; per-call usage developer product.",
+        "unsure": false
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "A",
+        "reason": "VMs for AI agents that sleep between turns; compute usage metering core.",
+        "unsure": false
+      },
+      "bolna-ai": {
+        "slug": "bolna-ai",
+        "tier": "A",
+        "reason": "Voice AI orchestration platform with per-call usage at scale for enterprises.",
+        "unsure": false
+      }
+    },
+    "2": {
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "Open-source LLM gateway with SDK and enterprise customers; mixes self-serve and enterprise deals.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "A",
+        "reason": "Serves models via OpenAI-compatible API; inference sold per use, plugs into coding agents.",
+        "unsure": false
+      },
+      "char": {
+        "slug": "char",
+        "tier": "B",
+        "reason": "Consumer-ish AI notepad app; likely subscriptions, usage-based billing need less certain.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "A",
+        "reason": "MCP cloud platform plus open-source SDK; developer infra likely metered with enterprise tiers.",
+        "unsure": false
+      },
+      "captain": {
+        "slug": "captain",
+        "tier": "A",
+        "reason": "Developer API for agent file search, $0/mo start with metered indexing workloads.",
+        "unsure": false
+      },
+      "dexto": {
+        "slug": "dexto",
+        "tier": "A",
+        "reason": "Exposes agents as APIs for developers; natural usage-based pricing.",
+        "unsure": false
+      },
+      "quantstruct": {
+        "slug": "quantstruct",
+        "tier": "B",
+        "reason": "AI docs agent cloud service; pricing likely seat or contract, usage less clear.",
+        "unsure": false
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "B",
+        "reason": "Open-source agent improvement platform; observability often usage-priced but need uncertain.",
+        "unsure": true
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "B",
+        "reason": "Open-source fine-tuning library; monetization path toward enterprise unclear.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "C",
+        "reason": "BAML programming language for agents; open-source tool with unclear metered monetization.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "A",
+        "reason": "Open-source browser automation agent sold via API; usage-based self-serve plus enterprise.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "B",
+        "reason": "Embeddable AI content builders with APIs; larger, likely established plan-based billing.",
+        "unsure": false
+      },
+      "pomerado": {
+        "slug": "pomerado",
+        "tier": "A",
+        "reason": "Turns websites into APIs/MCP for agents; per-call pricing natural fit.",
+        "unsure": false
+      },
+      "rindler": {
+        "slug": "rindler",
+        "tier": "X",
+        "reason": "Free desktop app, users pay model provider directly; no billing need.",
+        "unsure": false
+      },
+      "tilo": {
+        "slug": "tilo",
+        "tier": "C",
+        "reason": "Early agent operating system; monetization and billing model undefined.",
+        "unsure": true
+      },
+      "trylatent": {
+        "slug": "trylatent",
+        "tier": "B",
+        "reason": "Post-training and real-time output checks for LLMs; could meter per answer, early.",
+        "unsure": false
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "B",
+        "reason": "Model evaluation and serving for agents; enterprise-focused, possibly usage on inference.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "Agent evals platform with self-serve and enterprise tiers; trace-based usage pricing.",
+        "unsure": false
+      },
+      "cyberdesk": {
+        "slug": "cyberdesk",
+        "tier": "A",
+        "reason": "Computer use agent for developers; per-task usage billing likely.",
+        "unsure": false
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "B",
+        "reason": "Open-source library plus web app running LLM surveys; credits plausible.",
+        "unsure": false
+      },
+      "helixdb": {
+        "slug": "helixdb",
+        "tier": "B",
+        "reason": "Graph-vector database for agents; cloud usage pricing possible, need unclear.",
+        "unsure": true
+      },
+      "metorial": {
+        "slug": "metorial",
+        "tier": "A",
+        "reason": "Open-source MCP gateway with SDK and enterprise SSO; PLG-to-enterprise motion.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "A",
+        "reason": "Browser infra for agents through one API; sessions and proxies metered.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "A",
+        "reason": "Developer API platform for video understanding plus agent; usage-based fit.",
+        "unsure": false
+      },
+      "laminar": {
+        "slug": "laminar",
+        "tier": "B",
+        "reason": "Open-source agent observability; trace volume pricing plausible.",
+        "unsure": false
+      },
+      "kestrel-ai": {
+        "slug": "kestrel-ai",
+        "tier": "B",
+        "reason": "Developer-first AI agents with CLI, SDK, MCP server; pricing model unclear but dev-tool shape fits.",
+        "unsure": false
+      },
+      "koyal": {
+        "slug": "koyal",
+        "tier": "A",
+        "reason": "Agentic AI video generation platform; generative video typically sold via credits/usage.",
+        "unsure": false
+      },
+      "lanesurf": {
+        "slug": "lanesurf",
+        "tier": "C",
+        "reason": "Voice AI agents for trucking load booking; vertical logistics sale, likely custom contracts.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "B",
+        "reason": "AI E2E testing for dev teams running continuously in CI; usage pricing plausible.",
+        "unsure": false
+      },
+      "leadbay": {
+        "slug": "leadbay",
+        "tier": "A",
+        "reason": "MCP/API for company and people data, self-serve accounts; classic metered API product.",
+        "unsure": false
+      },
+      "lilac": {
+        "slug": "lilac",
+        "tier": "C",
+        "reason": "GPU operations for neoclouds; provides usage records itself, infra ops buyer not usage-billed app.",
+        "unsure": false
+      },
+      "llm-stats": {
+        "slug": "llm-stats",
+        "tier": "C",
+        "reason": "LLM leaderboard and evaluations lab; community focus, monetization unclear.",
+        "unsure": true
+      },
+      "logical": {
+        "slug": "logical",
+        "tier": "B",
+        "reason": "Desktop AI copilot for consumers/prosumers; likely subscription plans, usage need uncertain.",
+        "unsure": false
+      },
+      "mesmer": {
+        "slug": "mesmer",
+        "tier": "X",
+        "reason": "Builds software factories for engineering teams as a service; consulting-like, no metered product.",
+        "unsure": false
+      },
+      "modelence": {
+        "slug": "modelence",
+        "tier": "B",
+        "reason": "Production infrastructure platform for developers; usage-based infra billing plausible but not AI-native.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "C",
+        "reason": "Frontier AI research and evaluation for game development; no clear self-serve product.",
+        "unsure": true
+      },
+      "openroll": {
+        "slug": "openroll",
+        "tier": "C",
+        "reason": "AI workspace for people and finance teams; likely seat-based B2B SaaS.",
+        "unsure": false
+      },
+      "overstand-labs": {
+        "slug": "overstand-labs",
+        "tier": "C",
+        "reason": "Data lab for enterprises and legal discovery; sales-led contracts, little usage billing need.",
+        "unsure": false
+      },
+      "pally": {
+        "slug": "pally",
+        "tier": "B",
+        "reason": "Consumer personal AI assistant via text; AI app with possible credits, details thin.",
+        "unsure": true
+      },
+      "pangolin": {
+        "slug": "pangolin",
+        "tier": "C",
+        "reason": "Open-source networking and security for IT teams; not usage-billed AI product.",
+        "unsure": false
+      },
+      "parse-bot": {
+        "slug": "parse-bot",
+        "tier": "A",
+        "reason": "Developer API generation for any website, web scraping alternative; metered API like Firecrawl.",
+        "unsure": false
+      },
+      "pixley-ai": {
+        "slug": "pixley-ai",
+        "tier": "A",
+        "reason": "Consumer AI cartoon generation for families; AI video apps commonly sell credits.",
+        "unsure": false
+      },
+      "playgent": {
+        "slug": "playgent",
+        "tier": "B",
+        "reason": "Sandbox infrastructure for AI agents via MCP url; dev infra, pricing model unclear.",
+        "unsure": false
+      },
+      "riviera": {
+        "slug": "riviera",
+        "tier": "C",
+        "reason": "Voice AI receptionist for hotels; vertical sale to hotels, likely flat contracts.",
+        "unsure": false
+      },
+      "roark": {
+        "slug": "roark",
+        "tier": "A",
+        "reason": "Voice agent testing/monitoring processing 10M+ call minutes; per-minute usage billing likely.",
+        "unsure": false
+      },
+      "sennu-ai": {
+        "slug": "sennu-ai",
+        "tier": "X",
+        "reason": "Builds AI systems to transform traditional companies; consulting/agency model.",
+        "unsure": true
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "A",
+        "reason": "AI agents for people/entity intelligence infrastructure; API-style lookups suit metered billing.",
+        "unsure": false
+      },
+      "specific": {
+        "slug": "specific",
+        "tier": "A",
+        "reason": "Cloud platform for coding agents with deploy CLI; usage-based cloud billing core.",
+        "unsure": false
+      },
+      "stagewise": {
+        "slug": "stagewise",
+        "tier": "B",
+        "reason": "Klex Cloud deploys autonomous AI coworkers; compute-heavy agents suggest usage pricing.",
+        "unsure": false
+      },
+      "starsling": {
+        "slug": "starsling",
+        "tier": "A",
+        "reason": "CI runners plus AI agents, sold on cost per run; metered compute billing.",
+        "unsure": false
+      },
+      "onlook": {
+        "slug": "onlook",
+        "tier": "A",
+        "reason": "Open-source AI visual code editor with self-serve users; AI app likely selling credits/plans.",
+        "unsure": false
+      },
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "B",
+        "reason": "RL post-training platform with compute orchestration; usage-based compute billing plausible but likely enterprise deals.",
+        "unsure": false
+      },
+      "paper-instruments": {
+        "slug": "paper-instruments",
+        "tier": "C",
+        "reason": "Post-trains open-source LLMs; thin description, unclear per-use monetization.",
+        "unsure": true
+      },
+      "plexe": {
+        "slug": "plexe",
+        "tier": "B",
+        "reason": "Open-source agents deploying ML models to API endpoints; usage pricing plausible, very early.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "B",
+        "reason": "AI teammate for docs sold to startups and Fortune 500; likely seat/enterprise pricing, metering less certain.",
+        "unsure": false
+      },
+      "radiusbrowser": {
+        "slug": "radiusbrowser",
+        "tier": "B",
+        "reason": "macOS super-app with AI agents; consumer-style subscriptions possible, usage need unclear.",
+        "unsure": false
+      },
+      "rejot": {
+        "slug": "rejot",
+        "tier": "C",
+        "reason": "Open-source framework for API integrations; dev tool but not clearly a per-use AI product.",
+        "unsure": false
+      },
+      "the-context-company": {
+        "slug": "the-context-company",
+        "tier": "B",
+        "reason": "Analyzes AI agent conversations with MCP; volume-based pricing plausible for dev-facing tool.",
+        "unsure": false
+      },
+      "uselemma": {
+        "slug": "uselemma",
+        "tier": "B",
+        "reason": "Production monitoring for AI agents; observability tools often meter usage, need less certain.",
+        "unsure": false
+      },
+      "usenarrative": {
+        "slug": "usenarrative",
+        "tier": "A",
+        "reason": "AI-powered video editor; AI video apps typically sell credits and self-serve plans.",
+        "unsure": false
+      },
+      "velvet": {
+        "slug": "velvet",
+        "tier": "B",
+        "reason": "Expressive conversational AI suggests voice AI API usage, but description is minimal.",
+        "unsure": true
+      },
+      "wafer": {
+        "slug": "wafer",
+        "tier": "A",
+        "reason": "Serverless inference for open-source LLMs; per-token usage billing is core.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "B",
+        "reason": "S3-backed file system for AI with unlimited capacity; usage-based storage billing plausible.",
+        "unsure": false
+      },
+      "basepilot": {
+        "slug": "basepilot",
+        "tier": "C",
+        "reason": "AI agents for insurance claims sold to insurers; enterprise contracts, not per-use self-serve.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "C",
+        "reason": "Internal agent infrastructure for enterprise, on-prem; sales-led contracts, little metered billing need.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "A",
+        "reason": "Coding agent swarm platform with cloud VMs, inference, Firecrawl as customer; usage plus enterprise mix.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "B",
+        "reason": "Voice/chat agent testing with simulations and call monitoring; usage-metered plausible, enterprise-heavy.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "B",
+        "reason": "Simulation and evaluation platform for voice agents; simulation volume could be metered.",
+        "unsure": false
+      },
+      "decisional-ai": {
+        "slug": "decisional-ai",
+        "tier": "X",
+        "reason": "Custom AI agents for commercial contractors; construction-focused, services-like.",
+        "unsure": false
+      },
+      "dynamite": {
+        "slug": "dynamite",
+        "tier": "C",
+        "reason": "Website personalization JS snippet; marketing SaaS, AI usage billing need unclear.",
+        "unsure": false
+      },
+      "endstack": {
+        "slug": "endstack",
+        "tier": "B",
+        "reason": "Cloud workspace with 24/7 agents and desktops; compute/agent usage pricing plausible.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "A",
+        "reason": "Open-source orchestration platform for AI agents and tasks for developers; cloud usage billing fits.",
+        "unsure": false
+      },
+      "ideate-xyz": {
+        "slug": "ideate-xyz",
+        "tier": "A",
+        "reason": "AI 3D art generation suite on web; generation pipelines typically sold via credits.",
+        "unsure": false
+      },
+      "kenley": {
+        "slug": "kenley",
+        "tier": "C",
+        "reason": "AI agents for advisory/financial services; no description, likely enterprise vertical sales.",
+        "unsure": true
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "A",
+        "reason": "Real-time interactive avatar models for voice agents; per-minute usage API pricing likely.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Memory layer API for AI agents; developer infra product likely metered per use.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "B",
+        "reason": "Enterprise AI email agents; enterprise-focused, usage billing less certain.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "A",
+        "reason": "Data APIs priced per lookup, verified emails cheaper than Clay; clear usage-based API.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "A",
+        "reason": "One API for agent harnesses with managed serverless cloud; metered compute usage.",
+        "unsure": false
+      },
+      "morph": {
+        "slug": "morph",
+        "tier": "A",
+        "reason": "Specialized inference for coding agents at 200+ tps; per-token usage billing.",
+        "unsure": false
+      },
+      "tiptap": {
+        "slug": "tiptap",
+        "tier": "B",
+        "reason": "Open-source editor for developers and AI agents; mostly seat/plan pricing, usage less clear.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "B",
+        "reason": "Voice AI agents for call centers; per-minute usage likely but non-technical buyers.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "Conversation data system for teams and AI agents; likely seat-based SaaS.",
+        "unsure": false
+      },
+      "windmill": {
+        "slug": "windmill",
+        "tier": "B",
+        "reason": "Open-source developer platform for workflows; self-serve plus enterprise, not AI-native usage.",
+        "unsure": false
+      },
+      "agentweb": {
+        "slug": "agentweb",
+        "tier": "A",
+        "reason": "Callable web actions for AI agents, priced vs computer use; usage-metered infra.",
+        "unsure": false
+      },
+      "agnost-ai": {
+        "slug": "agnost-ai",
+        "tier": "B",
+        "reason": "Monitoring for AI agents and MCP servers; per-conversation pricing plausible.",
+        "unsure": false
+      },
+      "armature": {
+        "slug": "armature",
+        "tier": "C",
+        "reason": "Agent-led growth service working with teams on docs; more service-like, weak billing need.",
+        "unsure": false
+      },
+      "ashr": {
+        "slug": "ashr",
+        "tier": "B",
+        "reason": "Coding agent that trains and hosts ML models; hosting implies usage billing.",
+        "unsure": true
+      },
+      "caveman": {
+        "slug": "caveman",
+        "tier": "B",
+        "reason": "Infrastructure to run AI agents cheaply; usage pricing likely but description thin.",
+        "unsure": true
+      },
+      "didit": {
+        "slug": "didit",
+        "tier": "A",
+        "reason": "One API for identity, public per-check pricing ($0.33), SDKs and MCP server.",
+        "unsure": false
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "B",
+        "reason": "Post-trains models to replace frontier APIs; may bill inference usage or contracts.",
+        "unsure": false
+      },
+      "flashdrive": {
+        "slug": "flashdrive",
+        "tier": "B",
+        "reason": "Shared drive for teams and AI agents via MCP; storage/seat billing plausible.",
+        "unsure": false
+      },
+      "keyframe-labs": {
+        "slug": "keyframe-labs",
+        "tier": "A",
+        "reason": "Real-time avatar models for AI apps via a few lines of code; usage-metered API.",
+        "unsure": false
+      },
+      "mirrors": {
+        "slug": "mirrors",
+        "tier": "B",
+        "reason": "Developer infra for steering AI agents; pricing model unclear.",
+        "unsure": false
+      },
+      "orchestra": {
+        "slug": "orchestra",
+        "tier": "A",
+        "reason": "Inference cloud cutting LLM costs; inherently usage-based billing.",
+        "unsure": false
+      },
+      "ploid": {
+        "slug": "ploid",
+        "tier": "A",
+        "reason": "People data API for developers and agents; enrichment lookups metered per use.",
+        "unsure": false
+      },
+      "salus": {
+        "slug": "salus",
+        "tier": "A",
+        "reason": "API wrapping agents to check actions at runtime; per-call usage fit.",
+        "unsure": false
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "A",
+        "reason": "VMs for AI agents that sleep between turns; metered compute billing.",
+        "unsure": false
+      },
+      "bolna-ai": {
+        "slug": "bolna-ai",
+        "tier": "A",
+        "reason": "Voice AI orchestration platform with per-call usage at scale; self-serve to enterprise.",
+        "unsure": false
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "B",
+        "reason": "AI agent optimization engine for engineers; dev tool, pricing model unclear but likely usage-linked.",
+        "unsure": false
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "B",
+        "reason": "Open-source coding agent desktop app with cloud workspaces; plausible self-serve plus usage billing.",
+        "unsure": false
+      },
+      "plek-ai": {
+        "slug": "plek-ai",
+        "tier": "C",
+        "reason": "AI workforce analytics for private equity; enterprise sales, unlikely per-use billing.",
+        "unsure": false
+      },
+      "plover-labs": {
+        "slug": "plover-labs",
+        "tier": "C",
+        "reason": "Enterprise-focused coding agent trust layer; likely custom contracts, little metered billing need.",
+        "unsure": false
+      },
+      "poth-labs": {
+        "slug": "poth-labs",
+        "tier": "C",
+        "reason": "Agentic customer research platform; description thin on pricing or usage model.",
+        "unsure": true
+      },
+      "proto": {
+        "slug": "proto",
+        "tier": "A",
+        "reason": "Coding agent for design, Claude Code-like; prosumer AI app likely selling credits/usage.",
+        "unsure": false
+      },
+      "quivly-ai": {
+        "slug": "quivly-ai",
+        "tier": "C",
+        "reason": "Post-sale CS agents for B2B; likely seat/contract pricing, weaker metered need.",
+        "unsure": false
+      },
+      "quotient-labs": {
+        "slug": "quotient-labs",
+        "tier": "B",
+        "reason": "Claude Code token-cost reduction tool; dev tool possibly priced on savings/usage.",
+        "unsure": false
+      },
+      "riften": {
+        "slug": "riften",
+        "tier": "C",
+        "reason": "Independent research lab on language models; no clear product to bill.",
+        "unsure": false
+      },
+      "roma": {
+        "slug": "roma",
+        "tier": "B",
+        "reason": "Task list for AI agents; productivity AI app, self-serve likely, usage pricing uncertain.",
+        "unsure": false
+      },
+      "screenpipe": {
+        "slug": "screenpipe",
+        "tier": "B",
+        "reason": "Source-available AI agent memory tool; self-serve plus enterprise mix plausible.",
+        "unsure": false
+      },
+      "sentient-os": {
+        "slug": "sentient-os",
+        "tier": "C",
+        "reason": "On-device personal agent with zero inference cost; little metered usage to bill.",
+        "unsure": false
+      },
+      "sherpa": {
+        "slug": "sherpa",
+        "tier": "B",
+        "reason": "Agent-run marketing website with 200+ tools; AI product, pricing model unclear.",
+        "unsure": false
+      },
+      "simantic": {
+        "slug": "simantic",
+        "tier": "B",
+        "reason": "Firmware simulation for coding agents with public plans; CI usage billing plausible.",
+        "unsure": false
+      },
+      "simulithic": {
+        "slug": "simulithic",
+        "tier": "A",
+        "reason": "AI simulated users testing every code change; per-run usage pricing natural fit.",
+        "unsure": false
+      },
+      "spacesheep": {
+        "slug": "spacesheep",
+        "tier": "B",
+        "reason": "Agent workspace with built-in agent; seats-plus-usage plausible.",
+        "unsure": false
+      },
+      "speko": {
+        "slug": "speko",
+        "tier": "A",
+        "reason": "Voice AI phone agent platform with free signup credits, self-serve; classic usage billing.",
+        "unsure": false
+      },
+      "stacktrace": {
+        "slug": "stacktrace",
+        "tier": "B",
+        "reason": "Control layer for AI agents; infra that could meter actions, pricing unclear.",
+        "unsure": false
+      },
+      "superlog": {
+        "slug": "superlog",
+        "tier": "A",
+        "reason": "AI log investigation and storage dev tool; log-volume usage pricing fits.",
+        "unsure": false
+      },
+      "tasklet-2": {
+        "slug": "tasklet-2",
+        "tier": "A",
+        "reason": "AI agent doing work via APIs/MCP, 8 people, self-serve; usage/credits pricing likely.",
+        "unsure": false
+      },
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "C",
+        "reason": "Applied AI research lab on RL evals; services-like, unlikely metered billing.",
+        "unsure": false
+      },
+      "touchmark": {
+        "slug": "touchmark",
+        "tier": "C",
+        "reason": "Inference capacity marketplace; financial-style transactions, not usage subscription billing.",
+        "unsure": false
+      },
+      "trope": {
+        "slug": "trope",
+        "tier": "C",
+        "reason": "Custom ERP agent deployment for mid-market; services-like enterprise contracts.",
+        "unsure": false
+      },
+      "userlens": {
+        "slug": "userlens",
+        "tier": "B",
+        "reason": "AI product adoption agent for AI-native companies; pricing model uncertain.",
+        "unsure": false
+      },
+      "useterse": {
+        "slug": "useterse",
+        "tier": "B",
+        "reason": "Open-source multiplayer agent infrastructure; usage-based infra billing plausible, thin detail.",
+        "unsure": true
+      },
+      "mireye": {
+        "slug": "mireye",
+        "tier": "A",
+        "reason": "Single API and MCP selling data to AI agents; metered API product like Firecrawl.",
+        "unsure": false
+      },
+      "o11": {
+        "slug": "o11",
+        "tier": "C",
+        "reason": "Payments wallet for agents with zero markup; buyer-side spend, not a metered product.",
+        "unsure": true
+      },
+      "onetriangle": {
+        "slug": "onetriangle",
+        "tier": "B",
+        "reason": "Inference prefill optimization on dedicated endpoints; likely custom deals, not self-serve credits.",
+        "unsure": true
+      },
+      "rightnow": {
+        "slug": "rightnow",
+        "tier": "B",
+        "reason": "Model hosting on reserved private GPUs; usage pricing possible but contract-heavy.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "B",
+        "reason": "AI inference marketplace; usage-based but brokered pricing per team workload.",
+        "unsure": false
+      },
+      "sensordev": {
+        "slug": "sensordev",
+        "tier": "B",
+        "reason": "AI code review for PRs; likely seats plus usage, pricing model unclear.",
+        "unsure": true
+      },
+      "wakeshift": {
+        "slug": "wakeshift",
+        "tier": "B",
+        "reason": "SDK delivering real-time events to MCP agents; meterable dev tool, very early.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "C",
+        "reason": "Forward-deployed agents for financial services; services-heavy enterprise engagements.",
+        "unsure": false
+      },
+      "agentmail": {
+        "slug": "agentmail",
+        "tier": "A",
+        "reason": "Email inbox API for AI agents; usage-based developer API with growing team.",
+        "unsure": false
+      },
+      "aircaps-ai": {
+        "slug": "aircaps-ai",
+        "tier": "A",
+        "reason": "Speech-to-text and diarization voice AI models; classic per-use API billing.",
+        "unsure": false
+      },
+      "assistant-ui": {
+        "slug": "assistant-ui",
+        "tier": "A",
+        "reason": "Open-source React library plus backend-as-a-service; dev tool moving to paid usage.",
+        "unsure": false
+      },
+      "asteroid": {
+        "slug": "asteroid",
+        "tier": "C",
+        "reason": "Healthcare EHR integration layer; vertical enterprise sales, not per-use pricing.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "A",
+        "reason": "AI agents running E2E tests for coding agents; metered agent runs, dev tool.",
+        "unsure": false
+      },
+      "carecycle": {
+        "slug": "carecycle",
+        "tier": "C",
+        "reason": "Voice AI workforce sold to Medicare agencies; vertical enterprise contracts.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "C",
+        "reason": "Open-source decision/data modeling platform; not clearly usage-billed AI product.",
+        "unsure": false
+      },
+      "corsair": {
+        "slug": "corsair",
+        "tier": "B",
+        "reason": "Integrations API for agents and apps; plausible metered API, thin description.",
+        "unsure": true
+      },
+      "dedalus-labs": {
+        "slug": "dedalus-labs",
+        "tier": "A",
+        "reason": "Persistent compute for AI agents via APIs; usage-based compute billing.",
+        "unsure": false
+      },
+      "dotwave": {
+        "slug": "dotwave",
+        "tier": "A",
+        "reason": "Serverless streaming speech inference plus reserved capacity; usage plus enterprise mix.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Open-source browser infra for agents, 1000+ customers; usage-based plus enterprise deals.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "B",
+        "reason": "Voice and texting agents for mid-market contact centers; per-minute but sales-led.",
+        "unsure": false
+      },
+      "mlop": {
+        "slug": "mlop",
+        "tier": "C",
+        "reason": "Open-source ML experiment tracking; not AI-native usage product.",
+        "unsure": false
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "B",
+        "reason": "Real-time semantic search runtime for voice agents; likely usage-based infra.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "B",
+        "reason": "Bills MSP clients per token with markup; needs metering but overlaps billing.",
+        "unsure": true
+      },
+      "nessie": {
+        "slug": "nessie",
+        "tier": "B",
+        "reason": "Shared context across AI tools; subscription app, usage need uncertain.",
+        "unsure": false
+      },
+      "okibi": {
+        "slug": "okibi",
+        "tier": "B",
+        "reason": "Generates agent CLIs from codebases; dev tool, pricing model unclear.",
+        "unsure": true
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "AI-powered frontend coding agent; likely usage-based pricing, small early team.",
+        "unsure": false
+      },
+      "melder": {
+        "slug": "melder",
+        "tier": "B",
+        "reason": "AI Excel add-in with AI functions; likely credit/usage pricing but business-user tool.",
+        "unsure": false
+      },
+      "minusx": {
+        "slug": "minusx",
+        "tier": "B",
+        "reason": "Open-source agentic BI with MCP; self-serve AI product, pricing model unclear.",
+        "unsure": false
+      },
+      "odo": {
+        "slug": "odo",
+        "tier": "C",
+        "reason": "Email assistant; likely flat consumer subscription, little usage-billing complexity.",
+        "unsure": true
+      },
+      "open": {
+        "slug": "open",
+        "tier": "B",
+        "reason": "Enterprise AI customer support; sales-led contracts, possibly usage-based per case.",
+        "unsure": false
+      },
+      "palmier": {
+        "slug": "palmier",
+        "tier": "C",
+        "reason": "AI video editor now open-source and free; no clear monetization need.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "B",
+        "reason": "AI debugging notebooks for engineers; developer tool, pricing model uncertain.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source AI gateway processing 10T tokens monthly; usage-based billing at scale.",
+        "unsure": false
+      },
+      "scape": {
+        "slug": "scape",
+        "tier": "C",
+        "reason": "Intelligent email inbox for professionals; likely simple seat subscription.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "A",
+        "reason": "Telephony APIs for developers; metered SMS/call usage billing via self-serve.",
+        "unsure": false
+      },
+      "vespper": {
+        "slug": "vespper",
+        "tier": "A",
+        "reason": "DOCX MCP for agent builders; developer API product suited to metered usage.",
+        "unsure": false
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "C",
+        "reason": "Research on scaling eval environments for post-training; unclear product or billing.",
+        "unsure": true
+      },
+      "automorphic": {
+        "slug": "automorphic",
+        "tier": "B",
+        "reason": "LLM fine-tuning for developers; likely usage-based, but direction unclear.",
+        "unsure": true
+      },
+      "baserun": {
+        "slug": "baserun",
+        "tier": "B",
+        "reason": "LLM observability platform; dev tool, possibly usage-based, tiny team.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "C",
+        "reason": "AI agents for AP and procurement; enterprise finance sales, less usage billing.",
+        "unsure": false
+      },
+      "cedana": {
+        "slug": "cedana",
+        "tier": "C",
+        "reason": "GPU live migration infrastructure; enterprise K8s deployments, unlikely Stripe usage billing.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "C",
+        "reason": "Gen AI customization layer for large companies; enterprise-only, thin description.",
+        "unsure": true
+      },
+      "co-dev": {
+        "slug": "co-dev",
+        "tier": "A",
+        "reason": "AI app builder from natural language; typical credit-based usage pricing.",
+        "unsure": false
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "B",
+        "reason": "AI sales agents monitoring signals; could meter leads/credits.",
+        "unsure": false
+      },
+      "double-coding-copilot": {
+        "slug": "double-coding-copilot",
+        "tier": "B",
+        "reason": "AI coding copilot in VS Code; likely flat subscription with model costs.",
+        "unsure": false
+      },
+      "floworks": {
+        "slug": "floworks",
+        "tier": "B",
+        "reason": "AI SDR employees; mix of self-serve and enterprise, pricing likely usage-tied.",
+        "unsure": false
+      },
+      "frigade": {
+        "slug": "frigade",
+        "tier": "B",
+        "reason": "AI in-app assistant for software teams; likely usage plus seats pricing.",
+        "unsure": false
+      },
+      "inconvo": {
+        "slug": "inconvo",
+        "tier": "A",
+        "reason": "Open-source data agent platform for developers; fits usage-based dev tool shape.",
+        "unsure": false
+      },
+      "inkeep": {
+        "slug": "inkeep",
+        "tier": "A",
+        "reason": "AI agent platform with self-serve and enterprise customers; usage plus contracts.",
+        "unsure": false
+      },
+      "outset": {
+        "slug": "outset",
+        "tier": "B",
+        "reason": "LLM-led user interviews; per-interview usage possible, 120 people is larger.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "A",
+        "reason": "AI creators platform, apps and API animating images at scale; usage-priced AI media product.",
+        "unsure": false
+      },
+      "luminary": {
+        "slug": "luminary",
+        "tier": "C",
+        "reason": "Managed AI-native company OS with MCP servers; likely seat/service pricing, usage need unclear.",
+        "unsure": true
+      },
+      "akon-labs": {
+        "slug": "akon-labs",
+        "tier": "B",
+        "reason": "'Databricks for enterprise codebases' suggests compute/usage pricing, but no description.",
+        "unsure": true
+      },
+      "ample-computer": {
+        "slug": "ample-computer",
+        "tier": "A",
+        "reason": "One-stop cloud for agents deploying apps; compute, storage, database implies metered usage billing.",
+        "unsure": false
+      },
+      "carrot-labs": {
+        "slug": "carrot-labs",
+        "tier": "B",
+        "reason": "Cost optimization for AI products; dev tool, but pricing model likely savings/subscription, not metered.",
+        "unsure": false
+      },
+      "carsignal": {
+        "slug": "carsignal",
+        "tier": "C",
+        "reason": "AI OS for independent auto repair shops; vertical SaaS, likely flat subscriptions.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "B",
+        "reason": "Five-figure monthly enterprise contracts; enterprise deal billing relevant but not usage-based self-serve.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "C",
+        "reason": "AI sales agent for CPG brands; few large customers, likely simple contracts.",
+        "unsure": false
+      },
+      "decawork": {
+        "slug": "decawork",
+        "tier": "B",
+        "reason": "Real-time models approving AI actions; per-action infrastructure could be metered.",
+        "unsure": false
+      },
+      "egoist-machines": {
+        "slug": "egoist-machines",
+        "tier": "B",
+        "reason": "Ink consumer AI writing app powered by proprietary model; likely plans plus usage.",
+        "unsure": false
+      },
+      "gbrain": {
+        "slug": "gbrain",
+        "tier": "A",
+        "reason": "Cloud AI assistant like ChatGPT for individuals and teams; credits/seat-plus-usage chat app.",
+        "unsure": false
+      },
+      "graypass": {
+        "slug": "graypass",
+        "tier": "B",
+        "reason": "Authorization decisions API per sensitive action; plausibly metered but security buyer.",
+        "unsure": false
+      },
+      "hopper": {
+        "slug": "hopper",
+        "tier": "A",
+        "reason": "Inference cloud for voice; inference is billed per use.",
+        "unsure": false
+      },
+      "humwork": {
+        "slug": "humwork",
+        "tier": "A",
+        "reason": "Human experts as API via MCP for AI agents; per-session usage billing.",
+        "unsure": false
+      },
+      "inkbox": {
+        "slug": "inkbox",
+        "tier": "A",
+        "reason": "Agent computers with email/phone; 'customers don't pay for downtime' signals usage pricing.",
+        "unsure": false
+      },
+      "instabox": {
+        "slug": "instabox",
+        "tier": "A",
+        "reason": "Cloud Linux VMs for long-running agents; compute billed by usage.",
+        "unsure": false
+      },
+      "inth": {
+        "slug": "inth",
+        "tier": "B",
+        "reason": "Open-source consent infrastructure with commercial product; developer tool, usage need less certain.",
+        "unsure": false
+      },
+      "letter-dev": {
+        "slug": "letter-dev",
+        "tier": "B",
+        "reason": "Coding agent Letterpress-1 with 100+ customers; AI product, pricing model unclear.",
+        "unsure": false
+      },
+      "limnion": {
+        "slug": "limnion",
+        "tier": "B",
+        "reason": "Open-source telemetry storage platform; storage typically metered, but early.",
+        "unsure": false
+      },
+      "linzumi": {
+        "slug": "linzumi",
+        "tier": "B",
+        "reason": "Team chat directing AI coding agents; seats-plus-usage plausible.",
+        "unsure": false
+      },
+      "maritime": {
+        "slug": "maritime",
+        "tier": "A",
+        "reason": "Managed cloud running thousands of agent VMs; infrastructure billed by usage.",
+        "unsure": false
+      },
+      "minicor": {
+        "slug": "minicor",
+        "tier": "A",
+        "reason": "Describe workflow, get API endpoint; per-call desktop automations for AI startups.",
+        "unsure": false
+      },
+      "opencrawl": {
+        "slug": "opencrawl",
+        "tier": "A",
+        "reason": "Open-source, 100M tokens free monthly, no credit card; token-metered self-serve tiers.",
+        "unsure": false
+      },
+      "openlake-technologies": {
+        "slug": "openlake-technologies",
+        "tier": "A",
+        "reason": "Serves 100B tokens/day on model platform; token-metered inference billing.",
+        "unsure": false
+      },
+      "palette-2": {
+        "slug": "palette-2",
+        "tier": "B",
+        "reason": "Generative media models for marketing and film; likely usage-billed, deployment model unclear.",
+        "unsure": true
+      },
+      "vyra": {
+        "slug": "vyra",
+        "tier": "B",
+        "reason": "Consumer AI content agent for creators; likely self-serve subscriptions, possibly usage-based, but very early.",
+        "unsure": true
+      },
+      "wideframe": {
+        "slug": "wideframe",
+        "tier": "B",
+        "reason": "AI-native video editing with agents for teams; likely seats plus AI usage, need uncertain.",
+        "unsure": false
+      },
+      "workers-io": {
+        "slug": "workers-io",
+        "tier": "C",
+        "reason": "Simulation environments for mission-critical software; likely enterprise contracts, not metered self-serve.",
+        "unsure": false
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "A",
+        "reason": "AI app generator for developers; classic credits/usage pricing like Lovable-style builders.",
+        "unsure": false
+      },
+      "absurd": {
+        "slug": "absurd",
+        "tier": "A",
+        "reason": "Runs leading AI video/image models in one canvas; generation credits are a natural fit.",
+        "unsure": false
+      },
+      "altur": {
+        "slug": "altur",
+        "tier": "B",
+        "reason": "Voice AI agents for debt collection; per-minute usage likely but sales-led vertical deals.",
+        "unsure": true
+      },
+      "amika": {
+        "slug": "amika",
+        "tier": "B",
+        "reason": "Agent devboxes and CI runners developer infra; possible usage billing, but runs on customer hardware.",
+        "unsure": false
+      },
+      "artil": {
+        "slug": "artil",
+        "tier": "A",
+        "reason": "Developer infrastructure for agent messaging across channels; per-message usage pricing fits.",
+        "unsure": false
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "C",
+        "reason": "Agentic OS for system integrators; enterprise-sold, 30 people, less per-use billing need.",
+        "unsure": false
+      },
+      "bluejay": {
+        "slug": "bluejay",
+        "tier": "B",
+        "reason": "Testing voice/chat AI agents; simulation runs could be metered, enterprise-leaning.",
+        "unsure": false
+      },
+      "bond": {
+        "slug": "bond",
+        "tier": "C",
+        "reason": "AI Chief of Staff for executives; likely simple seat subscription.",
+        "unsure": false
+      },
+      "bravi": {
+        "slug": "bravi",
+        "tier": "C",
+        "reason": "AI platform for home improvement manufacturers; vertical enterprise sales, not usage-based.",
+        "unsure": false
+      },
+      "cactus-compute": {
+        "slug": "cactus-compute",
+        "tier": "B",
+        "reason": "On-device AI models for phones and robots; developer SDK but on-device limits metered billing.",
+        "unsure": false
+      },
+      "caddy": {
+        "slug": "caddy",
+        "tier": "B",
+        "reason": "Consumer personal AI via text; possible subscription plus usage tiers.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "C",
+        "reason": "Enterprise AI support reps for call centers; sales-led contracts, less self-serve billing.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "B",
+        "reason": "Voice AI agent for restaurants; per-call usage possible but SMB vertical subscriptions likely.",
+        "unsure": false
+      },
+      "cohesive": {
+        "slug": "cohesive",
+        "tier": "C",
+        "reason": "Agentic CRM for blue-collar services; likely flat SMB subscription.",
+        "unsure": false
+      },
+      "compyle": {
+        "slug": "compyle",
+        "tier": "A",
+        "reason": "Coding agent like Cursor/Claude Code; token-heavy usage and credits pricing fit.",
+        "unsure": false
+      },
+      "diligencesquared-inc": {
+        "slug": "diligencesquared-inc",
+        "tier": "C",
+        "reason": "AI due diligence for PE firms; priced per report/engagement, not self-serve metering.",
+        "unsure": false
+      },
+      "docket": {
+        "slug": "docket",
+        "tier": "B",
+        "reason": "AI agents for web testing; test-run usage pricing plausible for dev tool.",
+        "unsure": false
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "A",
+        "reason": "No-code AI mobile app builder, 'Lovable for mobile'; credits-based self-serve pricing fits.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "A",
+        "reason": "Hosting/backend platform for AI-built apps; usage-based infra billing at scale.",
+        "unsure": false
+      },
+      "flott-hq": {
+        "slug": "flott-hq",
+        "tier": "C",
+        "reason": "Fleet management OS for logistics; vertical SaaS subscription, not per-use AI.",
+        "unsure": false
+      },
+      "g-lnk": {
+        "slug": "g-lnk",
+        "tier": "X",
+        "reason": "Healthcare expert matching for drug development; excluded space, no usage billing need.",
+        "unsure": false
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "AI-native CRM with agents; seats plus agent usage plausible.",
+        "unsure": false
+      },
+      "poplarml": {
+        "slug": "poplarml",
+        "tier": "B",
+        "reason": "Deploys ML models to GPUs as API endpoints; usage-based compute fit, but tiny 2023 team.",
+        "unsure": true
+      },
+      "recipeui": {
+        "slug": "recipeui",
+        "tier": "C",
+        "reason": "Open-source Postman alternative; API tooling but not AI-native or usage-priced.",
+        "unsure": false
+      },
+      "refine": {
+        "slug": "refine",
+        "tier": "C",
+        "reason": "Open-source React framework for enterprise apps; not AI-native, no usage billing need.",
+        "unsure": false
+      },
+      "repaint": {
+        "slug": "repaint",
+        "tier": "B",
+        "reason": "AI platform building websites by chat; AI app likely selling plans or credits.",
+        "unsure": false
+      },
+      "rivet": {
+        "slug": "rivet",
+        "tier": "B",
+        "reason": "Open-source orchestrator for agentic workloads; infra with likely metered cloud usage.",
+        "unsure": false
+      },
+      "sage-ai": {
+        "slug": "sage-ai",
+        "tier": "C",
+        "reason": "AI code knowledge base for enterprises; seat-style sales, usage billing need unclear.",
+        "unsure": true
+      },
+      "sola": {
+        "slug": "sola",
+        "tier": "B",
+        "reason": "LLM-powered copilot for RPA agents; AI agent product, pricing model unclear.",
+        "unsure": true
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "A",
+        "reason": "Swarm of AI agents connecting to many models; classic credits/usage AI app.",
+        "unsure": false
+      },
+      "sudocode": {
+        "slug": "sudocode",
+        "tier": "C",
+        "reason": "Fully open-source coding agent orchestrator; tiny team, monetization unclear.",
+        "unsure": true
+      },
+      "terracotta-ai": {
+        "slug": "terracotta-ai",
+        "tier": "C",
+        "reason": "AI-powered IaC PR reviewer; likely seat/repo pricing, small team.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "C",
+        "reason": "Generative AI root-cause analysis; enterprise sales motion, weaker usage billing need.",
+        "unsure": false
+      },
+      "activepieces": {
+        "slug": "activepieces",
+        "tier": "A",
+        "reason": "Open-source AI-first automation tool with self-serve plans plus enterprise; task-usage pricing.",
+        "unsure": false
+      },
+      "andi": {
+        "slug": "andi",
+        "tier": "C",
+        "reason": "Ad-free consumer AI search chatbot; monetization unclear, small team.",
+        "unsure": true
+      },
+      "artemis-search": {
+        "slug": "artemis-search",
+        "tier": "C",
+        "reason": "Deep-learning vector search tech; thin description, pricing model unknown.",
+        "unsure": true
+      },
+      "beam": {
+        "slug": "beam",
+        "tier": "A",
+        "reason": "AI-native cloud for inference, sandboxes, agents; inherently usage-metered billing.",
+        "unsure": false
+      },
+      "botcity": {
+        "slug": "botcity",
+        "tier": "C",
+        "reason": "Governance for AI-generated Python scripts; enterprise platform, not usage-billed.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "B",
+        "reason": "Work and agent management platform for 100k teams; seats plus AI usage possible.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "A",
+        "reason": "Code-first scrapers built by AI agent for developers; usage-based like Firecrawl.",
+        "unsure": false
+      },
+      "lancedb": {
+        "slug": "lancedb",
+        "tier": "A",
+        "reason": "Open-source serverless vectordb for generative AI; cloud usage plus enterprise contracts.",
+        "unsure": false
+      },
+      "openscale": {
+        "slug": "openscale",
+        "tier": "B",
+        "reason": "Cheap open-model inference and agent sandboxes is usage-based, but description conflicts.",
+        "unsure": true
+      },
+      "refinetrain-ai": {
+        "slug": "refinetrain-ai",
+        "tier": "C",
+        "reason": "AI agents rewriting enterprise documentation; service-like enterprise sale.",
+        "unsure": false
+      },
+      "stably-ai-orca": {
+        "slug": "stably-ai-orca",
+        "tier": "C",
+        "reason": "MIT open-source terminal coding agent orchestrator; bring-your-own subscription, monetization unclear.",
+        "unsure": true
+      },
+      "theneo": {
+        "slug": "theneo",
+        "tier": "B",
+        "reason": "AI-generated API docs tool for developers; similar to Mintlify reference customer.",
+        "unsure": false
+      },
+      "typewise": {
+        "slug": "typewise",
+        "tier": "B",
+        "reason": "MCP-native customer service AI resolving requests; likely per-resolution usage pricing.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "B",
+        "reason": "SDK for agent and human governance in products; developer SDK, pricing unclear.",
+        "unsure": false
+      },
+      "browser-use": {
+        "slug": "browser-use",
+        "tier": "A",
+        "reason": "Open-source web agent project, likely monetizing cloud API usage; matches Firecrawl-like dev tool profile.",
+        "unsure": false
+      },
+      "codevisor": {
+        "slug": "codevisor",
+        "tier": "C",
+        "reason": "Native macOS app running users' own coding agents; little metered usage to bill, tiny team.",
+        "unsure": false
+      },
+      "doe": {
+        "slug": "doe",
+        "tier": "B",
+        "reason": "AI agents doing work across connected tools; likely credits-based, but description thin.",
+        "unsure": true
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "B",
+        "reason": "Context graph infrastructure for agents; API usage likely, but enterprise-leaning pricing uncertain.",
+        "unsure": false
+      },
+      "kashikoi": {
+        "slug": "kashikoi",
+        "tier": "C",
+        "reason": "Agent benchmarking simulation engine; likely enterprise contracts, early two-person team.",
+        "unsure": false
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "B",
+        "reason": "Open-source TypeScript agent framework; cloud deployment may need usage billing, monetization unclear.",
+        "unsure": false
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "A",
+        "reason": "Managed agents platform with one API and managed cloud; usage-based billing needed.",
+        "unsure": false
+      },
+      "parsewise": {
+        "slug": "parsewise",
+        "tier": "B",
+        "reason": "Document processing API and MCP; usage-based possible but risk-team enterprise focus.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "A",
+        "reason": "API for durable streams; metered infrastructure usage pricing fits Autumn well.",
+        "unsure": false
+      },
+      "slashy": {
+        "slug": "slashy",
+        "tier": "B",
+        "reason": "AI-native email client with MCP server; subscriptions plus AI usage plausible.",
+        "unsure": false
+      },
+      "sourcebot": {
+        "slug": "sourcebot",
+        "tier": "C",
+        "reason": "Open-source code search sold to large enterprises; seat/self-host licensing, less usage billing.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "A",
+        "reason": "Document parsing APIs at volume for startups and enterprises; per-page usage billing.",
+        "unsure": false
+      },
+      "ellipsis": {
+        "slug": "ellipsis",
+        "tier": "A",
+        "reason": "Managed agent platform with Agents API, VMs and budgets; metered compute usage.",
+        "unsure": false
+      },
+      "heroui": {
+        "slug": "heroui",
+        "tier": "C",
+        "reason": "UI component framework; likely licenses or seats, little usage-based need.",
+        "unsure": false
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "B",
+        "reason": "Generated APIs at 1M+ requests/month; metered possible but likely custom deals.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "B",
+        "reason": "Internal agents and workflows platform; seats-plus-usage plausible.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "A",
+        "reason": "LLM translation APIs with inference-time requests; usage-based plus enterprise mix.",
+        "unsure": false
+      },
+      "magic-hour": {
+        "slug": "magic-hour",
+        "tier": "A",
+        "reason": "AI video/image/audio generation platform with API and SDKs; credits-based model.",
+        "unsure": false
+      },
+      "ncompass-technologies": {
+        "slug": "ncompass-technologies",
+        "tier": "C",
+        "reason": "GPU performance optimization agent; niche buyer, likely seat or enterprise pricing.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "A",
+        "reason": "GPU cloud for agents and developers; metered compute usage billing.",
+        "unsure": false
+      },
+      "videogen": {
+        "slug": "videogen",
+        "tier": "A",
+        "reason": "AI video generator with API and 5M users; credits and self-serve plans.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "B",
+        "reason": "Agent analytics SDK; event-based usage pricing plausible.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "A",
+        "reason": "Agent memory/context API with open-source core; usage plus enterprise contracts.",
+        "unsure": false
+      },
+      "cosine": {
+        "slug": "cosine",
+        "tier": "A",
+        "reason": "Agentic SWE coding agent; usage/credits pricing typical, PLG to enterprise.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "C",
+        "reason": "RFP response SaaS for sales teams; seat-based enterprise pricing likely.",
+        "unsure": false
+      },
+      "kapa-ai": {
+        "slug": "kapa-ai",
+        "tier": "B",
+        "reason": "AI assistant builder with API and enterprise customers; pricing model less clearly usage-based.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "B",
+        "reason": "Single integrations API, likely metered usage, but not AI-native.",
+        "unsure": false
+      },
+      "reflex": {
+        "slug": "reflex",
+        "tier": "C",
+        "reason": "Works alongside teams building custom software; services-like model, weak per-use billing need.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "C",
+        "reason": "Open-source Kubernetes UI with MCP server; monetization unclear, tiny team.",
+        "unsure": true
+      },
+      "trigger-dev": {
+        "slug": "trigger-dev",
+        "tier": "A",
+        "reason": "Open-source platform for AI agents with elastic scaling; compute is naturally usage-billed.",
+        "unsure": false
+      },
+      "firecrawl": {
+        "slug": "firecrawl",
+        "tier": "X",
+        "reason": "Already a named Autumn reference customer; web data API.",
+        "unsure": false
+      },
+      "karate-labs": {
+        "slug": "karate-labs",
+        "tier": "C",
+        "reason": "Open-source API test automation, local-first; not AI-native or usage-priced.",
+        "unsure": false
+      },
+      "midplane": {
+        "slug": "midplane",
+        "tier": "B",
+        "reason": "Data access layer for AI agents; B2B pricing model unclear.",
+        "unsure": true
+      },
+      "numind": {
+        "slug": "numind",
+        "tier": "B",
+        "reason": "LLM provider for document extraction; on-prem bank deals lessen self-serve metering need.",
+        "unsure": false
+      },
+      "promptloop": {
+        "slug": "promptloop",
+        "tier": "A",
+        "reason": "AI agents enriching thousands of accounts; per-record usage pricing fits credits.",
+        "unsure": false
+      },
+      "acyclic": {
+        "slug": "acyclic",
+        "tier": "C",
+        "reason": "Benchmarks and RL environments, research-stage; billing need distant.",
+        "unsure": false
+      },
+      "agent-relay": {
+        "slug": "agent-relay",
+        "tier": "B",
+        "reason": "Open-source coding-agent tool with hosted version; usage pricing plausible but early.",
+        "unsure": false
+      },
+      "alkera-ai": {
+        "slug": "alkera-ai",
+        "tier": "C",
+        "reason": "Governed agents for regulated enterprise data teams; contract sales, little metered billing.",
+        "unsure": false
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "B",
+        "reason": "AI agent productivity suite starting with individuals; likely subscription plus usage.",
+        "unsure": false
+      },
+      "amorphic-labs": {
+        "slug": "amorphic-labs",
+        "tier": "B",
+        "reason": "Agent tool marketplace with one balance; needs credits but may build own payments ledger.",
+        "unsure": true
+      },
+      "axiomat": {
+        "slug": "axiomat",
+        "tier": "C",
+        "reason": "Formal verification for enterprise AI; enterprise sales, little usage billing.",
+        "unsure": false
+      },
+      "boat": {
+        "slug": "boat",
+        "tier": "A",
+        "reason": "Cloud VMs for AI agents; compute sold per use to other builders.",
+        "unsure": false
+      },
+      "byteask": {
+        "slug": "byteask",
+        "tier": "C",
+        "reason": "Software factory for C/CUDA working with large customers; enterprise deals.",
+        "unsure": false
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "A",
+        "reason": "Web data API for agents with 800+ customers; classic metered API.",
+        "unsure": false
+      },
+      "deep-interactions": {
+        "slug": "deep-interactions",
+        "tier": "B",
+        "reason": "Multiplayer AI app builder mentioning tokens; usage pricing likely but positioning thin.",
+        "unsure": true
+      },
+      "hue": {
+        "slug": "hue",
+        "tier": "B",
+        "reason": "Agent evaluation simulated environments; dev tool, pricing unclear.",
+        "unsure": true
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "B",
+        "reason": "AI debugging SDK for production; dev tool with possible usage pricing.",
+        "unsure": false
+      },
+      "joinmarble": {
+        "slug": "joinmarble",
+        "tier": "C",
+        "reason": "Restaurant back-of-house OS; vertical SaaS, not per-use AI billing.",
+        "unsure": false
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "X",
+        "reason": "Forward-deployed engineers rebuilding enterprises; services/consulting model.",
+        "unsure": false
+      },
+      "martini": {
+        "slug": "martini",
+        "tier": "A",
+        "reason": "AI video production platform with generative models; credits-based usage fits.",
+        "unsure": false
+      }
+    },
+    "3": {
+      "poplarml": {
+        "slug": "poplarml",
+        "tier": "B",
+        "reason": "Deploys ML models to GPUs as API endpoints; likely metered usage, but tiny team.",
+        "unsure": false
+      },
+      "recipeui": {
+        "slug": "recipeui",
+        "tier": "C",
+        "reason": "Open-source Postman alternative; API tooling but no clear usage-based AI billing.",
+        "unsure": false
+      },
+      "refine": {
+        "slug": "refine",
+        "tier": "C",
+        "reason": "Open-source React framework for enterprise apps; not AI-native, unlikely metered pricing.",
+        "unsure": false
+      },
+      "repaint": {
+        "slug": "repaint",
+        "tier": "B",
+        "reason": "AI platform building websites by chat; likely credits-based AI app, self-serve.",
+        "unsure": false
+      },
+      "rivet": {
+        "slug": "rivet",
+        "tier": "A",
+        "reason": "Orchestrator for agentic workloads, durable execution; infra with usage-based cloud pricing.",
+        "unsure": false
+      },
+      "sage-ai": {
+        "slug": "sage-ai",
+        "tier": "B",
+        "reason": "AI code knowledge base with chat; developer tool, possible seats-plus-usage.",
+        "unsure": false
+      },
+      "sola": {
+        "slug": "sola",
+        "tier": "B",
+        "reason": "LLM-powered RPA agents copilot; agent runs could be metered, enterprise leaning.",
+        "unsure": false
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "A",
+        "reason": "Swarm of AI agents workspace across models; credit/usage pricing likely.",
+        "unsure": false
+      },
+      "sudocode": {
+        "slug": "sudocode",
+        "tier": "C",
+        "reason": "Fully open-source coding agent orchestrator; monetization unclear, tiny team.",
+        "unsure": true
+      },
+      "terracotta-ai": {
+        "slug": "terracotta-ai",
+        "tier": "B",
+        "reason": "AI-powered IaC PR reviewer; dev tool, probably seat pricing more than usage.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "B",
+        "reason": "Generative AI root-cause analysis; likely enterprise sales, usage need uncertain.",
+        "unsure": false
+      },
+      "activepieces": {
+        "slug": "activepieces",
+        "tier": "A",
+        "reason": "Open-source AI-first automation tool; task-based usage plans plus enterprise deals.",
+        "unsure": false
+      },
+      "andi": {
+        "slug": "andi",
+        "tier": "C",
+        "reason": "Ad-free consumer AI search chatbot; monetization unclear, small team.",
+        "unsure": true
+      },
+      "artemis-search": {
+        "slug": "artemis-search",
+        "tier": "B",
+        "reason": "Deep-learning vector search tech; possibly API-metered, description thin.",
+        "unsure": true
+      },
+      "beam": {
+        "slug": "beam",
+        "tier": "A",
+        "reason": "AI-native cloud for inference, sandboxes, agents; usage-based compute billing.",
+        "unsure": false
+      },
+      "botcity": {
+        "slug": "botcity",
+        "tier": "B",
+        "reason": "Governance platform for AI-generated Python scripts; enterprise-leaning, usage need less clear.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "A",
+        "reason": "Work and agent management platform, 100k teams; seats-plus-agent usage self-serve.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "A",
+        "reason": "AI agent-built scrapers and crawlers for developers; usage-based like Firecrawl.",
+        "unsure": false
+      },
+      "lancedb": {
+        "slug": "lancedb",
+        "tier": "A",
+        "reason": "Open-source serverless vector DB for generative AI; cloud usage plus enterprise.",
+        "unsure": false
+      },
+      "openscale": {
+        "slug": "openscale",
+        "tier": "B",
+        "reason": "One-liner says open-model inference, but description describes consumer/enterprise AI apps in SEA.",
+        "unsure": true
+      },
+      "refinetrain-ai": {
+        "slug": "refinetrain-ai",
+        "tier": "C",
+        "reason": "Rewrites internal documentation for LLMs; service-like enterprise offering, little metered use.",
+        "unsure": false
+      },
+      "stably-ai-orca": {
+        "slug": "stably-ai-orca",
+        "tier": "C",
+        "reason": "MIT open-source terminal agent orchestrator, bring-your-own subscription; little billing need.",
+        "unsure": false
+      },
+      "theneo": {
+        "slug": "theneo",
+        "tier": "B",
+        "reason": "AI-generated API docs, Mintlify-like; plan-based pricing, AI usage possible.",
+        "unsure": false
+      },
+      "typewise": {
+        "slug": "typewise",
+        "tier": "B",
+        "reason": "Customer service AI resolving requests; per-resolution pricing possible, enterprise-heavy.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "B",
+        "reason": "SDK for agent and human governance layer; developer SDK, pricing model unclear.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "A",
+        "reason": "AI creators platform, apps and API animating images at scale; usage-billed image/video generation.",
+        "unsure": false
+      },
+      "luminary": {
+        "slug": "luminary",
+        "tier": "B",
+        "reason": "AI-native OS with MCP servers and agents; pricing model unclear, likely seat-based.",
+        "unsure": false
+      },
+      "akon-labs": {
+        "slug": "akon-labs",
+        "tier": "B",
+        "reason": "'Databricks for Enterprise Codebases' suggests compute/usage pricing, but no description.",
+        "unsure": true
+      },
+      "ample-computer": {
+        "slug": "ample-computer",
+        "tier": "A",
+        "reason": "One-stop cloud for agents deploying apps; compute, storage, database naturally metered usage.",
+        "unsure": false
+      },
+      "carrot-labs": {
+        "slug": "carrot-labs",
+        "tier": "B",
+        "reason": "AI cost optimization tool for coding agents; dev tool, but pricing may be savings-based.",
+        "unsure": false
+      },
+      "carsignal": {
+        "slug": "carsignal",
+        "tier": "C",
+        "reason": "Vertical OS for auto repair shops; likely flat SaaS subscriptions, not usage billing.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "C",
+        "reason": "Sells five-figure enterprise contracts for investor relations; little self-serve usage billing need.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "C",
+        "reason": "AI sales agent for CPG brands; enterprise vertical SaaS, unlikely metered usage.",
+        "unsure": false
+      },
+      "decawork": {
+        "slug": "decawork",
+        "tier": "B",
+        "reason": "Real-time AI action approval models; infra per-call pricing plausible but enterprise-leaning.",
+        "unsure": false
+      },
+      "egoist-machines": {
+        "slug": "egoist-machines",
+        "tier": "A",
+        "reason": "Consumer AI writing app Ink on proprietary model; fits AI app credits/subscription billing.",
+        "unsure": false
+      },
+      "gbrain": {
+        "slug": "gbrain",
+        "tier": "A",
+        "reason": "ChatGPT-like cloud assistant for individuals and teams; AI chat app like T3.chat reference.",
+        "unsure": false
+      },
+      "graypass": {
+        "slug": "graypass",
+        "tier": "B",
+        "reason": "Authorization API returning per-action decisions; usage pricing plausible, security-focused.",
+        "unsure": false
+      },
+      "hopper": {
+        "slug": "hopper",
+        "tier": "A",
+        "reason": "Inference cloud for voice agents; inference is inherently usage-billed.",
+        "unsure": false
+      },
+      "humwork": {
+        "slug": "humwork",
+        "tier": "A",
+        "reason": "Human experts as API via MCP for AI agents; per-use pricing natural.",
+        "unsure": false
+      },
+      "inkbox": {
+        "slug": "inkbox",
+        "tier": "A",
+        "reason": "Agent computers with email/phone that sleep when idle so customers don't pay; metered usage.",
+        "unsure": false
+      },
+      "instabox": {
+        "slug": "instabox",
+        "tier": "A",
+        "reason": "Cloud Linux VMs for long-running agents; compute billed by usage.",
+        "unsure": false
+      },
+      "inth": {
+        "slug": "inth",
+        "tier": "B",
+        "reason": "Open-source consent/privacy infrastructure for developers; pricing likely tiered, not usage-heavy.",
+        "unsure": false
+      },
+      "letter-dev": {
+        "slug": "letter-dev",
+        "tier": "B",
+        "reason": "Coding agent Letterpress-1 for websites for agents; 100+ customers, pricing model unclear.",
+        "unsure": false
+      },
+      "limnion": {
+        "slug": "limnion",
+        "tier": "B",
+        "reason": "Open-source telemetry storage platform; storage usage billing plausible, more infra than AI.",
+        "unsure": false
+      },
+      "linzumi": {
+        "slug": "linzumi",
+        "tier": "B",
+        "reason": "Team chat for coding agents; likely seat pricing, possibly seats-plus-usage.",
+        "unsure": false
+      },
+      "maritime": {
+        "slug": "maritime",
+        "tier": "A",
+        "reason": "Managed cloud for thousands of AI agents on VMs; compute usage billing.",
+        "unsure": false
+      },
+      "minicor": {
+        "slug": "minicor",
+        "tier": "A",
+        "reason": "API endpoints triggering desktop automations on VMs for AI startups; per-call metered usage.",
+        "unsure": false
+      },
+      "opencrawl": {
+        "slug": "opencrawl",
+        "tier": "A",
+        "reason": "Open-source coding agent tool with free 100M tokens/month; token-metered usage pricing.",
+        "unsure": false
+      },
+      "openlake-technologies": {
+        "slug": "openlake-technologies",
+        "tier": "A",
+        "reason": "Serves 100B tokens/day on model platform; token-based usage billing.",
+        "unsure": false
+      },
+      "palette-2": {
+        "slug": "palette-2",
+        "tier": "B",
+        "reason": "Generative models for media and design; likely usage pricing but deployment model unclear.",
+        "unsure": true
+      },
+      "vyra": {
+        "slug": "vyra",
+        "tier": "B",
+        "reason": "Consumer content agent automating creator growth; AI app likely sold via self-serve plans, tiny team.",
+        "unsure": false
+      },
+      "wideframe": {
+        "slug": "wideframe",
+        "tier": "B",
+        "reason": "AI-native video editing for teams; AI video usage plausibly metered, but team-focused sales.",
+        "unsure": false
+      },
+      "workers-io": {
+        "slug": "workers-io",
+        "tier": "B",
+        "reason": "Simulation environments for software verification; compute-heavy dev tool, pricing model unclear.",
+        "unsure": true
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "A",
+        "reason": "AI app generator for mobile developers; developer tool likely selling credits/usage self-serve.",
+        "unsure": false
+      },
+      "absurd": {
+        "slug": "absurd",
+        "tier": "A",
+        "reason": "Runs leading AI video/image models in one canvas; generation naturally billed via credits.",
+        "unsure": false
+      },
+      "altur": {
+        "slug": "altur",
+        "tier": "B",
+        "reason": "Voice AI agents for debt collection; usage-based per call plausible but vertical enterprise sales.",
+        "unsure": true
+      },
+      "amika": {
+        "slug": "amika",
+        "tier": "B",
+        "reason": "Agent devboxes and CI runners infrastructure for developers; usage pricing plausible.",
+        "unsure": false
+      },
+      "artil": {
+        "slug": "artil",
+        "tier": "A",
+        "reason": "Agent messaging infrastructure across channels like SMS/email; developer API with metered usage.",
+        "unsure": false
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "C",
+        "reason": "Agentic OS for system integrators; enterprise implementation software, unlikely metered billing.",
+        "unsure": false
+      },
+      "bluejay": {
+        "slug": "bluejay",
+        "tier": "B",
+        "reason": "Testing and monitoring voice/chat AI agents; dev tool, usage-based possible.",
+        "unsure": true
+      },
+      "bond": {
+        "slug": "bond",
+        "tier": "C",
+        "reason": "AI Chief of Staff for executives; likely seat subscription, little metering need.",
+        "unsure": false
+      },
+      "bravi": {
+        "slug": "bravi",
+        "tier": "C",
+        "reason": "AI OS for home improvement manufacturers; vertical enterprise sales, not usage-based.",
+        "unsure": false
+      },
+      "cactus-compute": {
+        "slug": "cactus-compute",
+        "tier": "C",
+        "reason": "On-device AI models for phones, wearables, robots; hardware-adjacent, unclear Stripe billing.",
+        "unsure": false
+      },
+      "caddy": {
+        "slug": "caddy",
+        "tier": "B",
+        "reason": "Consumer personal AI via text; AI app likely subscriptions with usage limits.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "B",
+        "reason": "Enterprise AI support reps for call centers; per-call usage plausible but enterprise contracts.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "B",
+        "reason": "Voice AI agent for restaurant phone lines; per-location subscriptions with possible usage.",
+        "unsure": false
+      },
+      "cohesive": {
+        "slug": "cohesive",
+        "tier": "C",
+        "reason": "Agentic CRM for blue-collar services; SMB subscription, low metering need.",
+        "unsure": false
+      },
+      "compyle": {
+        "slug": "compyle",
+        "tier": "A",
+        "reason": "Coding agent like Cursor/Claude Code; LLM-heavy dev tool needing credits and usage billing.",
+        "unsure": false
+      },
+      "diligencesquared-inc": {
+        "slug": "diligencesquared-inc",
+        "tier": "C",
+        "reason": "AI market due diligence for PE funds; per-report enterprise deals, not self-serve usage.",
+        "unsure": false
+      },
+      "docket": {
+        "slug": "docket",
+        "tier": "B",
+        "reason": "AI agents for web testing; dev tool, usage pricing plausible but unconfirmed.",
+        "unsure": true
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "A",
+        "reason": "Lovable-style AI mobile app builder; chat-to-app tools typically sell credits self-serve.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "A",
+        "reason": "Hosting/backend platform for vibecoded apps in Claude/ChatGPT; infra with metered usage.",
+        "unsure": false
+      },
+      "flott-hq": {
+        "slug": "flott-hq",
+        "tier": "X",
+        "reason": "Fleet management OS for logistics with invoicing; vertical ops software, no per-use AI billing.",
+        "unsure": false
+      },
+      "g-lnk": {
+        "slug": "g-lnk",
+        "tier": "X",
+        "reason": "Healthcare expert matching for drug development; excluded drug/clinical space.",
+        "unsure": false
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "AI-native CRM with agents; seats-plus-usage plausible for agent runs.",
+        "unsure": false
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "Open-source LLM gateway with SDK and enterprise customers; self-serve to enterprise motion fits.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "A",
+        "reason": "Serves inference through OpenAI-compatible API; usage-metered inference billing is core need.",
+        "unsure": false
+      },
+      "char": {
+        "slug": "char",
+        "tier": "B",
+        "reason": "Consumer-ish AI notepad app for Mac; likely subscriptions, usage need less clear.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "A",
+        "reason": "Open-source MCP SDK plus cloud platform; developer infra likely metered and enterprise-bound.",
+        "unsure": false
+      },
+      "captain": {
+        "slug": "captain",
+        "tier": "A",
+        "reason": "Developer API for agent file search with $0/mo tier and usage-based indexing pricing.",
+        "unsure": false
+      },
+      "dexto": {
+        "slug": "dexto",
+        "tier": "A",
+        "reason": "Exposes AI agents as APIs for developers; per-call usage billing likely.",
+        "unsure": false
+      },
+      "quantstruct": {
+        "slug": "quantstruct",
+        "tier": "B",
+        "reason": "AI docs engineer cloud service; agent-driven but pricing likely seat or contract.",
+        "unsure": false
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "B",
+        "reason": "Open-source agent improvement platform; dev tool, usage pricing plausible but uncertain.",
+        "unsure": true
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "B",
+        "reason": "Open-source fine-tuning library; monetization path toward paid product unclear.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "B",
+        "reason": "BAML programming language for agents; open-source, paid usage product less certain.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "A",
+        "reason": "Open-source AI browser agent via API; per-run usage billing fits well.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "B",
+        "reason": "Embeddable AI content builders with APIs; larger, likely established subscription billing.",
+        "unsure": false
+      },
+      "pomerado": {
+        "slug": "pomerado",
+        "tier": "A",
+        "reason": "Turns websites into APIs/MCP for agents; usage-priced API product.",
+        "unsure": false
+      },
+      "rindler": {
+        "slug": "rindler",
+        "tier": "C",
+        "reason": "Free desktop app; users pay model provider directly, no billing need yet.",
+        "unsure": false
+      },
+      "tilo": {
+        "slug": "tilo",
+        "tier": "B",
+        "reason": "Agent operating system over MCP; very early, pricing model unclear.",
+        "unsure": true
+      },
+      "trylatent": {
+        "slug": "trylatent",
+        "tier": "B",
+        "reason": "Automated LLM post-training and real-time checks; per-trace usage plausible, enterprise-leaning.",
+        "unsure": false
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "B",
+        "reason": "Model optimization and serving for enterprises; serving usage possible but sales-led focus.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "Agent evals and monitoring with self-serve and enterprise tiers; trace-based usage pricing.",
+        "unsure": false
+      },
+      "cyberdesk": {
+        "slug": "cyberdesk",
+        "tier": "A",
+        "reason": "Computer use agent for developers; per-run usage billing via API likely.",
+        "unsure": false
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "B",
+        "reason": "Open-source library plus web app running LLM surveys; credits plausible.",
+        "unsure": false
+      },
+      "helixdb": {
+        "slug": "helixdb",
+        "tier": "B",
+        "reason": "Graph-vector database for agents; cloud usage pricing plausible but details thin.",
+        "unsure": true
+      },
+      "metorial": {
+        "slug": "metorial",
+        "tier": "A",
+        "reason": "Open-source MCP gateway with SDK and enterprise SSO; PLG-to-enterprise motion.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "A",
+        "reason": "Browser infra for agents through one API; session/proxy usage metering needed.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "A",
+        "reason": "Developer API platform for video understanding; metered usage likely.",
+        "unsure": false
+      },
+      "laminar": {
+        "slug": "laminar",
+        "tier": "A",
+        "reason": "Open-source agent observability; trace-volume usage pricing and enterprise upsell fit.",
+        "unsure": false
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "AI-powered frontend coding agent; likely usage-priced dev tool, early with 3 people.",
+        "unsure": false
+      },
+      "melder": {
+        "slug": "melder",
+        "tier": "B",
+        "reason": "Excel add-in with AI functions like =GEN; per-use AI calls plausible, tiny team.",
+        "unsure": false
+      },
+      "minusx": {
+        "slug": "minusx",
+        "tier": "B",
+        "reason": "Open source agentic BI with MCP; AI agent product but pricing model unclear.",
+        "unsure": false
+      },
+      "odo": {
+        "slug": "odo",
+        "tier": "C",
+        "reason": "Consumer-ish email assistant; likely flat subscription, thin description.",
+        "unsure": true
+      },
+      "open": {
+        "slug": "open",
+        "tier": "B",
+        "reason": "Enterprise AI customer support across channels; enterprise contracts, usage billing less certain.",
+        "unsure": false
+      },
+      "palmier": {
+        "slug": "palmier",
+        "tier": "C",
+        "reason": "Open-source free AI video editor; no clear monetization or usage billing.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "B",
+        "reason": "AI debugging notebooks for incident response; dev tool, likely seat-based.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source AI gateway processing 10T tokens monthly; usage-based infra moving to enterprise.",
+        "unsure": false
+      },
+      "scape": {
+        "slug": "scape",
+        "tier": "C",
+        "reason": "Intelligent email inbox for professionals; likely simple seat subscription.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "A",
+        "reason": "Telephony/SMS APIs for developers; inherently metered usage billing.",
+        "unsure": false
+      },
+      "vespper": {
+        "slug": "vespper",
+        "tier": "A",
+        "reason": "DOCX MCP for agent builders; per-use API product for developers.",
+        "unsure": false
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "C",
+        "reason": "Research on scaling evals/environments for post-training; unclear self-serve billing.",
+        "unsure": true
+      },
+      "automorphic": {
+        "slug": "automorphic",
+        "tier": "B",
+        "reason": "LLM fine-tuning for developers; compute-heavy, likely usage pricing.",
+        "unsure": false
+      },
+      "baserun": {
+        "slug": "baserun",
+        "tier": "B",
+        "reason": "LLM observability and evaluation platform; dev tool, usage pricing plausible.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "C",
+        "reason": "AI agents for AP and procurement; enterprise finance sales, less usage billing.",
+        "unsure": false
+      },
+      "cedana": {
+        "slug": "cedana",
+        "tier": "C",
+        "reason": "GPU live migration orchestration for K8s; infra enterprise deals, weaker billing need.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "C",
+        "reason": "Generative AI customization layer for large companies; enterprise-led, vague.",
+        "unsure": true
+      },
+      "co-dev": {
+        "slug": "co-dev",
+        "tier": "A",
+        "reason": "AI app builder from natural language; credit-based usage pricing typical.",
+        "unsure": false
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "B",
+        "reason": "AI sales agents monitoring intent signals; credits-based lead pricing plausible.",
+        "unsure": false
+      },
+      "double-coding-copilot": {
+        "slug": "double-coding-copilot",
+        "tier": "B",
+        "reason": "AI coding copilot in VS Code; self-serve plans, usage limits plausible.",
+        "unsure": false
+      },
+      "floworks": {
+        "slug": "floworks",
+        "tier": "B",
+        "reason": "AI SDR employees suite; mixes usage and enterprise deals, 20-person team.",
+        "unsure": false
+      },
+      "frigade": {
+        "slug": "frigade",
+        "tier": "B",
+        "reason": "AI in-app assistant agent for software teams; usage-based plausibly.",
+        "unsure": false
+      },
+      "inconvo": {
+        "slug": "inconvo",
+        "tier": "A",
+        "reason": "Open-source platform for data agents called from apps; developer, usage-driven.",
+        "unsure": false
+      },
+      "inkeep": {
+        "slug": "inkeep",
+        "tier": "A",
+        "reason": "Agent platform with self-serve and enterprise customers like Anthropic; mixed pricing.",
+        "unsure": false
+      },
+      "outset": {
+        "slug": "outset",
+        "tier": "B",
+        "reason": "LLM-led user interviews; per-interview pricing plausible, but 120 people, enterprise-heavy.",
+        "unsure": false
+      },
+      "onlook": {
+        "slug": "onlook",
+        "tier": "A",
+        "reason": "Open-source AI visual code editor with large self-serve user base; likely credit-based AI usage.",
+        "unsure": false
+      },
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "B",
+        "reason": "Post-training RL platform with compute orchestration; usage-metered but likely contract-led sales.",
+        "unsure": false
+      },
+      "paper-instruments": {
+        "slug": "paper-instruments",
+        "tier": "C",
+        "reason": "Post-trains open-source LLMs; description too thin to see a metered product.",
+        "unsure": true
+      },
+      "plexe": {
+        "slug": "plexe",
+        "tier": "B",
+        "reason": "Open-source agents deploying ML models to API endpoints; plausible usage pricing, early team.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "B",
+        "reason": "AI teammate updating docs for startups and enterprises; mix of self-serve and enterprise possible.",
+        "unsure": false
+      },
+      "radiusbrowser": {
+        "slug": "radiusbrowser",
+        "tier": "C",
+        "reason": "macOS work super-app wrapping coding agents; pricing likely simple subscription.",
+        "unsure": true
+      },
+      "rejot": {
+        "slug": "rejot",
+        "tier": "C",
+        "reason": "Open-source integration framework for API companies; no clear per-use billing need.",
+        "unsure": false
+      },
+      "the-context-company": {
+        "slug": "the-context-company",
+        "tier": "B",
+        "reason": "AI agent conversation analytics with MCP; volume-based pricing plausible, very early.",
+        "unsure": false
+      },
+      "uselemma": {
+        "slug": "uselemma",
+        "tier": "B",
+        "reason": "Production monitoring for AI agents; observability often metered, but early stage.",
+        "unsure": false
+      },
+      "usenarrative": {
+        "slug": "usenarrative",
+        "tier": "A",
+        "reason": "AI-powered video editor for consumers; classic credits/usage AI app pricing.",
+        "unsure": false
+      },
+      "velvet": {
+        "slug": "velvet",
+        "tier": "B",
+        "reason": "Expressive conversational AI suggests voice AI usage billing; description very thin.",
+        "unsure": true
+      },
+      "wafer": {
+        "slug": "wafer",
+        "tier": "A",
+        "reason": "Serverless and dedicated LLM inference; metered usage plus enterprise dedicated contracts.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "B",
+        "reason": "High-performance S3 file system for AI; usage-based infra pricing likely, less AI-native.",
+        "unsure": false
+      },
+      "basepilot": {
+        "slug": "basepilot",
+        "tier": "C",
+        "reason": "AI agents for insurance claims sold to enterprise insurers; contract sales, not metered.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "B",
+        "reason": "Enterprise internal agent infrastructure platform; possible usage pricing but enterprise/on-prem heavy.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "A",
+        "reason": "Coding agent swarm platform with BYO models and inference; usage plus team plans, Firecrawl customer.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "A",
+        "reason": "Voice/chat AI agent testing with 75+ customers; simulation runs naturally metered, PLG to enterprise.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "Simulation and evaluation for voice/chat agents; per-simulation usage pricing and enterprise growth.",
+        "unsure": false
+      },
+      "decisional-ai": {
+        "slug": "decisional-ai",
+        "tier": "C",
+        "reason": "Custom AI agents for commercial contractors; services-like construction vertical.",
+        "unsure": false
+      },
+      "dynamite": {
+        "slug": "dynamite",
+        "tier": "B",
+        "reason": "Website personalization via JS snippet and MCP; traffic-based pricing plausible, less AI-native.",
+        "unsure": false
+      },
+      "endstack": {
+        "slug": "endstack",
+        "tier": "A",
+        "reason": "Cloud desktop workspace with 24/7 agent; compute and agent usage fit credit billing.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "A",
+        "reason": "Developer orchestration platform for AI agents and tasks; open-source with metered cloud usage.",
+        "unsure": false
+      },
+      "ideate-xyz": {
+        "slug": "ideate-xyz",
+        "tier": "A",
+        "reason": "AI 3D art suite with text-to-image-to-3D generation; credit-based generation pricing fits.",
+        "unsure": false
+      },
+      "kenley": {
+        "slug": "kenley",
+        "tier": "C",
+        "reason": "AI agents for advisory and financial services; no description, likely enterprise contracts.",
+        "unsure": true
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "A",
+        "reason": "Real-time interactive avatar models for voice agents; per-minute video usage billing likely.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Memory layer API for AI agents; developer infra product likely metered by usage.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "B",
+        "reason": "Enterprise AI email agents; enterprise-focused, usage billing less certain.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "A",
+        "reason": "Data APIs sold on per-lookup pricing undercutting competitors; classic credits/usage model.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "A",
+        "reason": "Unified API and serverless sandbox cloud for agent harnesses; usage-based infra.",
+        "unsure": false
+      },
+      "morph": {
+        "slug": "morph",
+        "tier": "A",
+        "reason": "Inference for coding agents at high tps; per-token usage billing fits.",
+        "unsure": false
+      },
+      "tiptap": {
+        "slug": "tiptap",
+        "tier": "B",
+        "reason": "Open-source editor for developers; cloud collaboration plans, usage billing less central.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "B",
+        "reason": "Voice AI agents for call centers; per-call usage, but non-technical operator buyers.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "Conversation data system of record for teams and agents; likely seat-based SaaS.",
+        "unsure": false
+      },
+      "windmill": {
+        "slug": "windmill",
+        "tier": "B",
+        "reason": "Open-source developer platform with cloud execution; mix of self-serve and enterprise.",
+        "unsure": false
+      },
+      "agentweb": {
+        "slug": "agentweb",
+        "tier": "A",
+        "reason": "Callable web actions for AI agents, priced vs computer-use agents; usage-based API.",
+        "unsure": false
+      },
+      "agnost-ai": {
+        "slug": "agnost-ai",
+        "tier": "B",
+        "reason": "Monitors production AI agents and fine-tunes models; pricing model unclear.",
+        "unsure": false
+      },
+      "armature": {
+        "slug": "armature",
+        "tier": "C",
+        "reason": "Agent-led growth service working with dev tool teams; more service-like, weak billing need.",
+        "unsure": false
+      },
+      "ashr": {
+        "slug": "ashr",
+        "tier": "A",
+        "reason": "Coding agent that trains and hosts ML models; compute usage billing likely.",
+        "unsure": false
+      },
+      "aucert": {
+        "slug": "aucert",
+        "tier": "B",
+        "reason": "AI agents verifying mobile apps per build; usage plausible but early.",
+        "unsure": false
+      },
+      "caveman": {
+        "slug": "caveman",
+        "tier": "B",
+        "reason": "Infrastructure to run AI agents cheaply; usage pricing likely, description thin.",
+        "unsure": true
+      },
+      "didit": {
+        "slug": "didit",
+        "tier": "A",
+        "reason": "Identity API with public per-check pricing, SDKs, MCP; metered usage billing.",
+        "unsure": false
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "B",
+        "reason": "Post-trains models to replace frontier APIs; enterprise-style deals, possibly inference usage.",
+        "unsure": false
+      },
+      "flashdrive": {
+        "slug": "flashdrive",
+        "tier": "B",
+        "reason": "Shared drive for teams and AI agents via MCP; storage/seat pricing plausible.",
+        "unsure": false
+      },
+      "keyframe-labs": {
+        "slug": "keyframe-labs",
+        "tier": "A",
+        "reason": "Real-time avatar models via a few lines of code; usage-metered developer API.",
+        "unsure": false
+      },
+      "mirrors": {
+        "slug": "mirrors",
+        "tier": "B",
+        "reason": "Developer infra for steering production agents; early, pricing unclear.",
+        "unsure": false
+      },
+      "orchestra": {
+        "slug": "orchestra",
+        "tier": "A",
+        "reason": "Inference cloud cutting LLM costs; token-metered usage billing.",
+        "unsure": false
+      },
+      "ploid": {
+        "slug": "ploid",
+        "tier": "A",
+        "reason": "People data API for developers and agents; per-enrichment credits model.",
+        "unsure": false
+      },
+      "salus": {
+        "slug": "salus",
+        "tier": "A",
+        "reason": "API checking agent actions at runtime; per-call usage pricing fits.",
+        "unsure": false
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "A",
+        "reason": "VMs for AI agents that sleep between turns; compute usage billing.",
+        "unsure": false
+      },
+      "bolna-ai": {
+        "slug": "bolna-ai",
+        "tier": "A",
+        "reason": "Voice AI orchestration platform with per-call scale and enterprise deals.",
+        "unsure": false
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "B",
+        "reason": "AI agent optimization engine for engineers; likely usage-tied pricing but billing model unstated.",
+        "unsure": false
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "B",
+        "reason": "Open-source coding agent desktop app with cloud workspaces; likely self-serve plans, monetization unclear.",
+        "unsure": false
+      },
+      "plek-ai": {
+        "slug": "plek-ai",
+        "tier": "C",
+        "reason": "AI for private equity value creation; likely enterprise contracts, not per-use billing.",
+        "unsure": false
+      },
+      "plover-labs": {
+        "slug": "plover-labs",
+        "tier": "C",
+        "reason": "Enterprise agent code trust platform; sales-led enterprise focus, little usage-billing signal.",
+        "unsure": false
+      },
+      "poth-labs": {
+        "slug": "poth-labs",
+        "tier": "C",
+        "reason": "Agentic customer research platform; thin description, no usage or self-serve signal.",
+        "unsure": true
+      },
+      "proto": {
+        "slug": "proto",
+        "tier": "A",
+        "reason": "Coding agent for design, Claude Code-like; AI app likely selling credits/usage.",
+        "unsure": false
+      },
+      "quivly-ai": {
+        "slug": "quivly-ai",
+        "tier": "C",
+        "reason": "Customer success AI agents for post-sale; B2B SaaS, likely seat or contract pricing.",
+        "unsure": false
+      },
+      "quotient-labs": {
+        "slug": "quotient-labs",
+        "tier": "B",
+        "reason": "Claude Code token cost reducer; dev tool possibly priced on savings or usage.",
+        "unsure": false
+      },
+      "riften": {
+        "slug": "riften",
+        "tier": "X",
+        "reason": "Independent research lab studying language models; no clear product to bill.",
+        "unsure": false
+      },
+      "roma": {
+        "slug": "roma",
+        "tier": "B",
+        "reason": "Task list for teams of AI agents; AI-native productivity app, pricing unclear.",
+        "unsure": false
+      },
+      "screenpipe": {
+        "slug": "screenpipe",
+        "tier": "B",
+        "reason": "Source-available AI agents from work recordings; PLG moving to company plans.",
+        "unsure": false
+      },
+      "sentient-os": {
+        "slug": "sentient-os",
+        "tier": "C",
+        "reason": "On-device personal agent with zero inference cost; little need for metered billing.",
+        "unsure": false
+      },
+      "sherpa": {
+        "slug": "sherpa",
+        "tier": "B",
+        "reason": "Agent-run marketing websites with 200+ tools; AI-native but likely subscription pricing.",
+        "unsure": false
+      },
+      "simantic": {
+        "slug": "simantic",
+        "tier": "B",
+        "reason": "Firmware simulation for coding agents with public pricing page; embedded niche, CI usage possible.",
+        "unsure": false
+      },
+      "simulithic": {
+        "slug": "simulithic",
+        "tier": "A",
+        "reason": "AI simulated users testing every code change; naturally metered usage per run.",
+        "unsure": false
+      },
+      "spacesheep": {
+        "slug": "spacesheep",
+        "tier": "B",
+        "reason": "Agent workspace with built-in agent; AI-native, seats-plus-usage plausible.",
+        "unsure": false
+      },
+      "speko": {
+        "slug": "speko",
+        "tier": "A",
+        "reason": "Voice AI phone agent platform with free signup credit, self-serve; classic usage billing.",
+        "unsure": false
+      },
+      "stacktrace": {
+        "slug": "stacktrace",
+        "tier": "B",
+        "reason": "Control layer for AI agents; infra possibly priced per action, details thin.",
+        "unsure": true
+      },
+      "superlog": {
+        "slug": "superlog",
+        "tier": "B",
+        "reason": "AI log investigation, optionally stores logs; usage-based volume pricing likely.",
+        "unsure": false
+      },
+      "tasklet-2": {
+        "slug": "tasklet-2",
+        "tier": "A",
+        "reason": "AI agent doing real work via integrations/MCP; agent usage billing, larger team.",
+        "unsure": false
+      },
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "C",
+        "reason": "Applied AI research lab for RL envs/evals; likely services-style contracts.",
+        "unsure": false
+      },
+      "touchmark": {
+        "slug": "touchmark",
+        "tier": "C",
+        "reason": "Market for future inference capacity; marketplace transactions, not subscription/credits billing.",
+        "unsure": false
+      },
+      "trope": {
+        "slug": "trope",
+        "tier": "C",
+        "reason": "Custom AI agents deployed into mid-market ERPs; enterprise deployment-led sales.",
+        "unsure": false
+      },
+      "userlens": {
+        "slug": "userlens",
+        "tier": "B",
+        "reason": "AI product adoption agent for AI-native companies; pricing model unclear.",
+        "unsure": false
+      },
+      "useterse": {
+        "slug": "useterse",
+        "tier": "B",
+        "reason": "Open-source multiplayer agent infrastructure; likely usage-based infra, description thin.",
+        "unsure": true
+      },
+      "kapa-ai": {
+        "slug": "kapa-ai",
+        "tier": "B",
+        "reason": "AI assistant builder with API integrations, but sells to enterprises; usage billing need uncertain.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "B",
+        "reason": "Single API for integrations likely metered, but not AI-native.",
+        "unsure": false
+      },
+      "reflex": {
+        "slug": "reflex",
+        "tier": "C",
+        "reason": "Works alongside teams to build software; services-heavy model, not per-use billing.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "C",
+        "reason": "Open-source Kubernetes UI with MCP server; monetization unclear, likely not usage-based.",
+        "unsure": true
+      },
+      "trigger-dev": {
+        "slug": "trigger-dev",
+        "tier": "A",
+        "reason": "Open-source platform for AI agents with elastic scaling; classic usage-based developer product.",
+        "unsure": false
+      },
+      "firecrawl": {
+        "slug": "firecrawl",
+        "tier": "X",
+        "reason": "Firecrawl is already a named Autumn reference customer, not a new prospect.",
+        "unsure": false
+      },
+      "karate-labs": {
+        "slug": "karate-labs",
+        "tier": "C",
+        "reason": "Open-source API test automation, local-first; not AI-native or usage-billed.",
+        "unsure": false
+      },
+      "midplane": {
+        "slug": "midplane",
+        "tier": "B",
+        "reason": "Data access layer for AI agents; pricing model unclear.",
+        "unsure": true
+      },
+      "numind": {
+        "slug": "numind",
+        "tier": "B",
+        "reason": "LLM provider for document extraction could be metered, but sold on-premises to banks.",
+        "unsure": false
+      },
+      "promptloop": {
+        "slug": "promptloop",
+        "tier": "A",
+        "reason": "AI agents enriching thousands of accounts with web scraping; natural credits/usage pricing.",
+        "unsure": false
+      },
+      "acyclic": {
+        "slug": "acyclic",
+        "tier": "C",
+        "reason": "Benchmarks, RL environments and research infra; early and not yet selling per-use.",
+        "unsure": true
+      },
+      "agent-relay": {
+        "slug": "agent-relay",
+        "tier": "B",
+        "reason": "Open-source coding-agent coordination with hosted version; self-serve plans plausible.",
+        "unsure": false
+      },
+      "alkera-ai": {
+        "slug": "alkera-ai",
+        "tier": "C",
+        "reason": "Enterprise data platform for regulated industries; contract sales, not per-use billing.",
+        "unsure": false
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "B",
+        "reason": "AI agent productivity suite starting with individuals; self-serve plans possible, usage unclear.",
+        "unsure": false
+      },
+      "amorphic-labs": {
+        "slug": "amorphic-labs",
+        "tier": "B",
+        "reason": "Agent tool marketplace with one balance via MCP; credits-heavy but may build own payments.",
+        "unsure": false
+      },
+      "axiomat": {
+        "slug": "axiomat",
+        "tier": "C",
+        "reason": "Formal verification layer for enterprise AI; enterprise sales, little usage billing.",
+        "unsure": false
+      },
+      "boat": {
+        "slug": "boat",
+        "tier": "A",
+        "reason": "Cloud VMs for AI agents; compute is inherently usage-based billing.",
+        "unsure": false
+      },
+      "byteask": {
+        "slug": "byteask",
+        "tier": "C",
+        "reason": "Software factory for C/C++/CUDA working with large customers; enterprise deals.",
+        "unsure": false
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "A",
+        "reason": "Web data API for agents with 800+ customers; metered API usage.",
+        "unsure": false
+      },
+      "deep-interactions": {
+        "slug": "deep-interactions",
+        "tier": "B",
+        "reason": "Multiplayer AI app builder mentioning token savings; pricing model unclear.",
+        "unsure": false
+      },
+      "hue": {
+        "slug": "hue",
+        "tier": "B",
+        "reason": "Agent evaluation environments; dev tool that could be usage-based.",
+        "unsure": true
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "B",
+        "reason": "AI debugging SDK for production incidents; dev tool with possible usage pricing.",
+        "unsure": false
+      },
+      "joinmarble": {
+        "slug": "joinmarble",
+        "tier": "C",
+        "reason": "Restaurant back-of-house operating system; vertical SaaS, not per-use AI billing.",
+        "unsure": false
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "X",
+        "reason": "Forward-deployed engineers rebuilding enterprises; consulting-style services.",
+        "unsure": false
+      },
+      "martini": {
+        "slug": "martini",
+        "tier": "A",
+        "reason": "AI video generative platform; generation costs fit credits-based pricing.",
+        "unsure": false
+      },
+      "mireye": {
+        "slug": "mireye",
+        "tier": "A",
+        "reason": "One API and MCP for agents to access physical-world data; likely usage-metered developer product.",
+        "unsure": false
+      },
+      "o11": {
+        "slug": "o11",
+        "tier": "B",
+        "reason": "Agent wallet for paid APIs at zero markup; payments-adjacent, so its own billing need is unclear.",
+        "unsure": true
+      },
+      "onetriangle": {
+        "slug": "onetriangle",
+        "tier": "B",
+        "reason": "Inference prefill optimization on customer endpoints/GPUs; pricing likely custom, so metering need is uncertain.",
+        "unsure": true
+      },
+      "rightnow": {
+        "slug": "rightnow",
+        "tier": "B",
+        "reason": "GPU kernel tuning plus private hosting reserved per company; leans toward enterprise contracts.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "B",
+        "reason": "AI inference marketplace serving teams at scale; usage-driven but brokered, sales-led deals.",
+        "unsure": false
+      },
+      "sensordev": {
+        "slug": "sensordev",
+        "tier": "B",
+        "reason": "AI code review for pull requests; dev tool, but likely seat-priced rather than usage.",
+        "unsure": true
+      },
+      "wakeshift": {
+        "slug": "wakeshift",
+        "tier": "A",
+        "reason": "SDK delivering real-time events to MCP agents; developer infrastructure suited to event-based usage pricing.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "C",
+        "reason": "Forward-deployed engineers implement agents for financial services; services-heavy, not self-serve usage billing.",
+        "unsure": false
+      },
+      "agentmail": {
+        "slug": "agentmail",
+        "tier": "A",
+        "reason": "Email inbox API for AI agents; per-inbox/usage API product at growth-stage team size.",
+        "unsure": false
+      },
+      "aircaps-ai": {
+        "slug": "aircaps-ai",
+        "tier": "A",
+        "reason": "Speech-to-text and diarization voice AI models; classic metered voice AI API.",
+        "unsure": false
+      },
+      "assistant-ui": {
+        "slug": "assistant-ui",
+        "tier": "A",
+        "reason": "Open-source React AI chat library plus backend as a service; PLG-to-paid usage fit.",
+        "unsure": false
+      },
+      "asteroid": {
+        "slug": "asteroid",
+        "tier": "C",
+        "reason": "Healthcare integration layer for EHRs and payer portals; vertical, likely enterprise contracts.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "A",
+        "reason": "AI agents running E2E tests with coding agents; developer tool with usage-heavy agent runs.",
+        "unsure": false
+      },
+      "carecycle": {
+        "slug": "carecycle",
+        "tier": "C",
+        "reason": "Voice AI workforce for Medicare agencies; vertical, sales-led agency deals.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "C",
+        "reason": "Open-source decision platform over org data; not clearly per-use AI billing.",
+        "unsure": true
+      },
+      "corsair": {
+        "slug": "corsair",
+        "tier": "A",
+        "reason": "OpenRouter for integrations, connecting apps to APIs; developer API suited to metered pricing.",
+        "unsure": false
+      },
+      "dedalus-labs": {
+        "slug": "dedalus-labs",
+        "tier": "A",
+        "reason": "Persistent compute for AI agents via APIs and developer tools; inherently usage-based.",
+        "unsure": false
+      },
+      "dotwave": {
+        "slug": "dotwave",
+        "tier": "A",
+        "reason": "Inference capacity windows plus streaming speech APIs; complex reserved-plus-usage pricing.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Open-source browser infra for agents with 1000+ customers; usage-based, moving upmarket.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "B",
+        "reason": "Voice and texting agents for mid-market and enterprise; per-call usage but sales-led.",
+        "unsure": false
+      },
+      "mlop": {
+        "slug": "mlop",
+        "tier": "B",
+        "reason": "Open-source ML experiment tracking platform; monetization model unclear.",
+        "unsure": true
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "B",
+        "reason": "Real-time semantic search runtime for voice agents; infra that could be usage-priced.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "B",
+        "reason": "Lets MSPs bill every AI token with markup; needs metering but may build billing in-house.",
+        "unsure": true
+      },
+      "nessie": {
+        "slug": "nessie",
+        "tier": "B",
+        "reason": "Shared context syncing AI tools; likely subscription plans, possibly with usage tiers.",
+        "unsure": true
+      },
+      "okibi": {
+        "slug": "okibi",
+        "tier": "B",
+        "reason": "Generates agent CLIs from product codebases; dev tool, but pricing model unclear.",
+        "unsure": true
+      },
+      "kestrel-ai": {
+        "slug": "kestrel-ai",
+        "tier": "B",
+        "reason": "Developer-first AI agents with CLI, SDK, MCP server; early, pricing model unclear.",
+        "unsure": false
+      },
+      "koyal": {
+        "slug": "koyal",
+        "tier": "A",
+        "reason": "Agentic AI video generation platform; consumer gen-AI typically sold via credits.",
+        "unsure": false
+      },
+      "lanesurf": {
+        "slug": "lanesurf",
+        "tier": "C",
+        "reason": "Voice AI agents for freight booking; vertical logistics, likely contract or per-load pricing.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "B",
+        "reason": "AI E2E testing for developers; run-based usage plausible but not stated.",
+        "unsure": false
+      },
+      "leadbay": {
+        "slug": "leadbay",
+        "tier": "A",
+        "reason": "MCP/API for company data, self-serve accounts; classic metered API usage.",
+        "unsure": false
+      },
+      "lilac": {
+        "slug": "lilac",
+        "tier": "C",
+        "reason": "GPU ops for neoclouds; produces usage records itself, infra-heavy, unlikely buyer.",
+        "unsure": false
+      },
+      "llm-stats": {
+        "slug": "llm-stats",
+        "tier": "C",
+        "reason": "LLM leaderboard and evaluations lab; monetization model unclear, little usage billing.",
+        "unsure": true
+      },
+      "logical": {
+        "slug": "logical",
+        "tier": "B",
+        "reason": "Desktop AI copilot app; consumer-style subscription plausible, usage pricing uncertain.",
+        "unsure": false
+      },
+      "mesmer": {
+        "slug": "mesmer",
+        "tier": "C",
+        "reason": "Service-like software factories for engineering teams; resembles consulting engagements.",
+        "unsure": false
+      },
+      "modelence": {
+        "slug": "modelence",
+        "tier": "B",
+        "reason": "Developer production infrastructure platform; usage-based infra pricing likely but AI-native unclear.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "C",
+        "reason": "Frontier AI research for game development evaluations; no clear per-use product.",
+        "unsure": true
+      },
+      "openroll": {
+        "slug": "openroll",
+        "tier": "C",
+        "reason": "AI workspace for people and finance teams; seat-based B2B SaaS likely.",
+        "unsure": false
+      },
+      "overstand-labs": {
+        "slug": "overstand-labs",
+        "tier": "C",
+        "reason": "Enterprise and legal data analysis; likely contract sales, not metered self-serve.",
+        "unsure": false
+      },
+      "pally": {
+        "slug": "pally",
+        "tier": "B",
+        "reason": "Personal AI assistant app; consumer AI with plausible credits/usage, thin description.",
+        "unsure": true
+      },
+      "pangolin": {
+        "slug": "pangolin",
+        "tier": "C",
+        "reason": "Open-source networking/security for IT teams; seat or infra licensing, not AI usage.",
+        "unsure": false
+      },
+      "parse-bot": {
+        "slug": "parse-bot",
+        "tier": "A",
+        "reason": "Developer API for websites, scraping alternative; metered API like Firecrawl reference.",
+        "unsure": false
+      },
+      "pixley-ai": {
+        "slug": "pixley-ai",
+        "tier": "B",
+        "reason": "Consumer AI cartoon generation; credits plausible but family subscription likely.",
+        "unsure": false
+      },
+      "playgent": {
+        "slug": "playgent",
+        "tier": "B",
+        "reason": "Sandbox infrastructure for AI agents via MCP url; usage billing plausible.",
+        "unsure": false
+      },
+      "riviera": {
+        "slug": "riviera",
+        "tier": "C",
+        "reason": "Voice AI receptionist for hotels; vertical sales, likely per-property contracts.",
+        "unsure": false
+      },
+      "roark": {
+        "slug": "roark",
+        "tier": "A",
+        "reason": "Voice agent testing/monitoring processing 10M call minutes; natural per-minute usage pricing.",
+        "unsure": false
+      },
+      "sennu-ai": {
+        "slug": "sennu-ai",
+        "tier": "X",
+        "reason": "Builds AI systems for traditional companies; consulting/agency-style services.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "A",
+        "reason": "AI agents investigating people/entities as infrastructure; per-lookup usage billing likely.",
+        "unsure": false
+      },
+      "specific": {
+        "slug": "specific",
+        "tier": "A",
+        "reason": "Cloud platform for coding agents with CLI deploy; metered infra usage.",
+        "unsure": false
+      },
+      "stagewise": {
+        "slug": "stagewise",
+        "tier": "B",
+        "reason": "Klex Bots AI coworkers on cloud platform; usage/seat mix plausible.",
+        "unsure": false
+      },
+      "starsling": {
+        "slug": "starsling",
+        "tier": "A",
+        "reason": "CI runners sold on cost/speed; metered compute minutes, developer tool.",
+        "unsure": false
+      },
+      "browser-use": {
+        "slug": "browser-use",
+        "tier": "A",
+        "reason": "Open-source web agent with cloud API; AI dev tool likely metering usage like Firecrawl.",
+        "unsure": false
+      },
+      "codevisor": {
+        "slug": "codevisor",
+        "tier": "C",
+        "reason": "Native macOS app running others' coding agents; tiny team, usage billing unclear.",
+        "unsure": false
+      },
+      "doe": {
+        "slug": "doe",
+        "tier": "B",
+        "reason": "AI agents doing work for users; AI app likely usage/credit priced, description thin.",
+        "unsure": true
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "B",
+        "reason": "Context graph infrastructure for AI agents; API-style product, pricing model uncertain.",
+        "unsure": false
+      },
+      "kashikoi": {
+        "slug": "kashikoi",
+        "tier": "C",
+        "reason": "Agent benchmarking simulation engine; enterprise-oriented, per-use billing unlikely.",
+        "unsure": true
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "B",
+        "reason": "Open-source AI agent framework; monetization via cloud deployment possible but less certain.",
+        "unsure": false
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "A",
+        "reason": "Managed agents platform with one API and managed cloud; natural usage-based billing.",
+        "unsure": false
+      },
+      "parsewise": {
+        "slug": "parsewise",
+        "tier": "B",
+        "reason": "Document processing API and MCP; usage plausible but risk/enterprise focus.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "A",
+        "reason": "API for durable streams serving agent builders; metered infrastructure usage.",
+        "unsure": false
+      },
+      "slashy": {
+        "slug": "slashy",
+        "tier": "B",
+        "reason": "AI-native email client with MCP; consumer-style AI app, likely subscription plus usage.",
+        "unsure": false
+      },
+      "sourcebot": {
+        "slug": "sourcebot",
+        "tier": "B",
+        "reason": "Open-source code understanding platform; enterprise seat licensing more likely than metering.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "A",
+        "reason": "Document parsing APIs for startups and enterprises; per-page usage billing fit.",
+        "unsure": false
+      },
+      "ellipsis": {
+        "slug": "ellipsis",
+        "tier": "A",
+        "reason": "Managed agent platform with Agents API, budgets; clear usage-based billing need.",
+        "unsure": false
+      },
+      "heroui": {
+        "slug": "heroui",
+        "tier": "C",
+        "reason": "UI framework for developers; component library, little usage-based billing need.",
+        "unsure": false
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "A",
+        "reason": "Generates APIs handling 1M requests/month; per-request metering likely.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "B",
+        "reason": "Internal agents and workflows platform; AI usage pricing plausible, unclear.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "A",
+        "reason": "LLM translation APIs at inference time; usage-based dev platform.",
+        "unsure": false
+      },
+      "magic-hour": {
+        "slug": "magic-hour",
+        "tier": "A",
+        "reason": "AI video/image generation platform with API, SDKs, MCP; classic credits model.",
+        "unsure": false
+      },
+      "ncompass-technologies": {
+        "slug": "ncompass-technologies",
+        "tier": "C",
+        "reason": "GPU performance optimization agent; niche tooling, billing need uncertain.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "B",
+        "reason": "GPU cloud for agents with metered compute; may need custom infra billing.",
+        "unsure": false
+      },
+      "videogen": {
+        "slug": "videogen",
+        "tier": "A",
+        "reason": "AI video generator with API and 5M users; credits and self-serve plans.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "B",
+        "reason": "Agent analytics SDK; event-based pricing plausible but uncertain.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "B",
+        "reason": "Agent memory/context layer, open-source; usage plus enterprise deals plausible.",
+        "unsure": false
+      },
+      "cosine": {
+        "slug": "cosine",
+        "tier": "B",
+        "reason": "Agentic SWE coding agent; likely credits/usage pricing, description thin.",
+        "unsure": true
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "C",
+        "reason": "RFP response SaaS for sales teams; seat-based enterprise, not per-use.",
+        "unsure": false
+      }
+    }
+  },
+  "errored_chunks": 0
+}

@@ -1,0 +1,5411 @@
+{
+  "runs": {
+    "2": {
+      "nyckel": {
+        "slug": "nyckel",
+        "tier": "B",
+        "reason": "B2B ML platform for developers; right shape but tiny 4-person team suggests limited near-term legal work.",
+        "unsure": false
+      },
+      "promptloop": {
+        "slug": "promptloop",
+        "tier": "B",
+        "reason": "B2B AI data enrichment for GTM teams; fits core but only 2 people.",
+        "unsure": false
+      },
+      "provision": {
+        "slug": "provision",
+        "tier": "B",
+        "reason": "'Ironclad for construction' AI contract-risk tool; construction tech not legal services, but legal-adjacent.",
+        "unsure": true
+      },
+      "pump-co": {
+        "slug": "pump-co",
+        "tier": "A",
+        "reason": "Fintech cloud-savings platform with 75-person team; scaling startup with heavy customer and employment contracts.",
+        "unsure": false
+      },
+      "reality-defender": {
+        "slug": "reality-defender",
+        "tier": "A",
+        "reason": "Enterprise and government deepfake detection; 54 staff signing large enterprise contracts.",
+        "unsure": false
+      },
+      "relate": {
+        "slug": "relate",
+        "tier": "B",
+        "reason": "B2B CRM platform; fits core segment but small 7-person team.",
+        "unsure": false
+      },
+      "sero": {
+        "slug": "sero",
+        "tier": "B",
+        "reason": "B2B AI implementation platform; right space but only 2 people.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "A",
+        "reason": "Voice AI platform selling to call centers; B2B AI with growing customer contracts.",
+        "unsure": false
+      },
+      "sota2": {
+        "slug": "sota2",
+        "tier": "B",
+        "reason": "'Yelp for AI products' B2B marketplace; small team, less certain contract volume.",
+        "unsure": false
+      },
+      "spade": {
+        "slug": "spade",
+        "tier": "A",
+        "reason": "Data and AI platform for finance; 30-person fintech with enterprise customers.",
+        "unsure": false
+      },
+      "sphere": {
+        "slug": "sphere",
+        "tier": "A",
+        "reason": "AI tax compliance platform serving Lovable, ElevenLabs, Replit; B2B fintech with enterprise contracts.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "B2B conversation-data platform for teams; fits core but small 6-person team.",
+        "unsure": false
+      },
+      "subscriptionflow": {
+        "slug": "subscriptionflow",
+        "tier": "B",
+        "reason": "SaaS revenue management for SMBs; B2B but smaller-customer focus.",
+        "unsure": false
+      },
+      "theneo": {
+        "slug": "theneo",
+        "tier": "A",
+        "reason": "AI API documentation dev tool with 25 staff; core developer-tools segment.",
+        "unsure": false
+      },
+      "thera": {
+        "slug": "thera",
+        "tier": "A",
+        "reason": "AI-native finance OS, backed by YC and Amino; fintech serving many companies.",
+        "unsure": false
+      },
+      "trellus": {
+        "slug": "trellus",
+        "tier": "B",
+        "reason": "Sales dialer SaaS sold per seat; B2B but small team, mostly self-serve.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "A",
+        "reason": "Embeddable content-creation APIs for apps; 35-person developer-infrastructure company.",
+        "unsure": false
+      },
+      "affogato-ai": {
+        "slug": "affogato-ai",
+        "tier": "B",
+        "reason": "AI creative studio for brands and creators; small team, partly consumer-leaning.",
+        "unsure": false
+      },
+      "anakin": {
+        "slug": "anakin",
+        "tier": "A",
+        "reason": "Web data API for AI agents; 70-person B2B infrastructure startup.",
+        "unsure": false
+      },
+      "authzed": {
+        "slug": "authzed",
+        "tier": "A",
+        "reason": "Authorization infrastructure used by OpenAI and Zoom; enterprise dev-tools company.",
+        "unsure": false
+      },
+      "coast": {
+        "slug": "coast",
+        "tier": "A",
+        "reason": "Demo platform for the world's largest enterprises; 35-person B2B SaaS.",
+        "unsure": false
+      },
+      "contraforce": {
+        "slug": "contraforce",
+        "tier": "A",
+        "reason": "Security delivery platform for service providers; B2B AI security startup.",
+        "unsure": false
+      },
+      "curvenote": {
+        "slug": "curvenote",
+        "tier": "B",
+        "reason": "Scientific content management for R&D teams; B2B SaaS but niche, small team.",
+        "unsure": false
+      },
+      "epsilon3-inc": {
+        "slug": "epsilon3-inc",
+        "tier": "A",
+        "reason": "US-based SaaS ERP/MES for aerospace and defense; enterprise contracts likely.",
+        "unsure": false
+      },
+      "evidence": {
+        "slug": "evidence",
+        "tier": "B",
+        "reason": "Open source BI-as-code dev tool; small team, commercial contract volume uncertain.",
+        "unsure": false
+      },
+      "cyberdesk": {
+        "slug": "cyberdesk",
+        "tier": "A",
+        "reason": "Seed-stage developer computer-use agent already in production with healthcare customers; contracts and hiring ahead.",
+        "unsure": false
+      },
+      "dexto": {
+        "slug": "dexto",
+        "tier": "B",
+        "reason": "Two-person developer API for agents; early, so contract volume is uncertain.",
+        "unsure": false
+      },
+      "embedder": {
+        "slug": "embedder",
+        "tier": "A",
+        "reason": "YC-backed AI firmware platform with customers across three regions; enterprise contracts likely.",
+        "unsure": false
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "A",
+        "reason": "YC-backed B2B sales infrastructure for teams; growing customer contracts and hiring.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "B",
+        "reason": "MCP cloud platform built on an open-source SDK; commercial contracts are still emerging.",
+        "unsure": false
+      },
+      "mindfort": {
+        "slug": "mindfort",
+        "tier": "A",
+        "reason": "Security swarm platform selling continuous testing to teams; involves security-heavy enterprise contracts.",
+        "unsure": false
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "B",
+        "reason": "Open-source managed agents platform with an API; early commercial need.",
+        "unsure": true
+      },
+      "quantstruct": {
+        "slug": "quantstruct",
+        "tier": "B",
+        "reason": "Two-person AI docs tool for enterprise software; small team.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "A",
+        "reason": "12-person AI agents investigating people and entities; data and risk work needs contracts and privacy terms.",
+        "unsure": false
+      },
+      "tinfoil": {
+        "slug": "tinfoil",
+        "tier": "A",
+        "reason": "Confidential AI cloud platform selling to enterprises; security-heavy commercial contracts.",
+        "unsure": false
+      },
+      "uplane": {
+        "slug": "uplane",
+        "tier": "A",
+        "reason": "26-person team replacing marketing agencies for enterprises and SMBs; scaling hiring and contracts.",
+        "unsure": false
+      },
+      "alex-com": {
+        "slug": "alex-com",
+        "tier": "A",
+        "reason": "Well-funded AI recruiter at 30 people focused on enterprise customers; employment-law-adjacent contracts.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "A",
+        "reason": "Relationship intelligence platform for enterprise revenue; B2B contracts.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "B",
+        "reason": "Developer API for video AI at four people; early commercial stage.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "25-person evaluation platform for AI agents; growing B2B contracts and hiring.",
+        "unsure": false
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "Open agentic platform for companies; stage and customer traction unclear.",
+        "unsure": true
+      },
+      "ellipsis": {
+        "slug": "ellipsis",
+        "tier": "B",
+        "reason": "Two-person managed agent platform for developers; small team.",
+        "unsure": false
+      },
+      "endstack": {
+        "slug": "endstack",
+        "tier": "C",
+        "reason": "Two-person collaborative workspace; prosumer feel, so B2B contract need is uncertain.",
+        "unsure": true
+      },
+      "formula-insight": {
+        "slug": "formula-insight",
+        "tier": "B",
+        "reason": "Two-person tool for institutional investors; sells into financial institutions but is a small team.",
+        "unsure": false
+      },
+      "galini": {
+        "slug": "galini",
+        "tier": "B",
+        "reason": "Compliance guardrails for enterprises; two-person team at an early stage.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "B",
+        "reason": "Platform for building internal agents for teams; early stage.",
+        "unsure": false
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "AI frontend engineer for teams; three people, so limited legal volume.",
+        "unsure": false
+      },
+      "merlin-ai": {
+        "slug": "merlin-ai",
+        "tier": "A",
+        "reason": "19-person construction ERP platform selling to companies; contracts and hiring.",
+        "unsure": false
+      },
+      "minusx": {
+        "slug": "minusx",
+        "tier": "C",
+        "reason": "Open-source BI aimed at founders; two people, so a weak buyer.",
+        "unsure": false
+      },
+      "oway": {
+        "slug": "oway",
+        "tier": "A",
+        "reason": "16-person protocol connecting enterprise systems and hardware; complex enterprise contracts.",
+        "unsure": false
+      },
+      "quill": {
+        "slug": "quill",
+        "tier": "B",
+        "reason": "B2B API platform for customer-facing dashboards; small team, but older company with unclear current legal needs.",
+        "unsure": false
+      },
+      "skypher": {
+        "slug": "skypher",
+        "tier": "A",
+        "reason": "Sells to Fortune 500s like Adobe and McKinsey; heavy enterprise contracting with a 12-person team.",
+        "unsure": false
+      },
+      "zuddl": {
+        "slug": "zuddl",
+        "tier": "B",
+        "reason": "B2B event platform with Microsoft and Google customers, but 120 staff may exceed Series B or have counsel.",
+        "unsure": true
+      },
+      "10x-science": {
+        "slug": "10x-science",
+        "tier": "B",
+        "reason": "Early AI platform selling to drug developers; biotech-adjacent buyers and contracts are less core.",
+        "unsure": false
+      },
+      "agnost-ai": {
+        "slug": "agnost-ai",
+        "tier": "A",
+        "reason": "New B2B AI agent monitoring platform for teams; early-stage, likely raising and signing first customers.",
+        "unsure": false
+      },
+      "akon-labs": {
+        "slug": "akon-labs",
+        "tier": "B",
+        "reason": "Only a one-liner, 'Databricks for Enterprise Codebases'; enterprise devtool but no description.",
+        "unsure": true
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "B",
+        "reason": "AI productivity agent that starts with individuals, so B2B contracts come later.",
+        "unsure": false
+      },
+      "ample-computer": {
+        "slug": "ample-computer",
+        "tier": "B",
+        "reason": "Cloud infrastructure for new builders and vibecoders; customers skew small, with fewer enterprise contracts.",
+        "unsure": false
+      },
+      "aucert": {
+        "slug": "aucert",
+        "tier": "B",
+        "reason": "Mobile QA agents for dev teams; early-stage B2B devtool, enterprise motion unclear.",
+        "unsure": false
+      },
+      "click": {
+        "slug": "click",
+        "tier": "B",
+        "reason": "Solo-founder managed agents API; developer tool, formation-stage with uncertain contract volume.",
+        "unsure": false
+      },
+      "conifer": {
+        "slug": "conifer",
+        "tier": "A",
+        "reason": "AI gateway and router with a 99.99% uptime promise; infrastructure that needs commercial contracts and SLAs.",
+        "unsure": false
+      },
+      "corelayer": {
+        "slug": "corelayer",
+        "tier": "A",
+        "reason": "Sells to top 10 US banks and S&P 500 fintechs; heavy enterprise contracting with a 3-person team.",
+        "unsure": false
+      },
+      "decawork": {
+        "slug": "decawork",
+        "tier": "A",
+        "reason": "Trains company-specific models for enterprises' AI actions; B2B infrastructure with enterprise contracts ahead.",
+        "unsure": false
+      },
+      "dualizer": {
+        "slug": "dualizer",
+        "tier": "B",
+        "reason": "Agentic simulation for manufacturing; industrial buyers, early-stage, contract needs less certain.",
+        "unsure": false
+      },
+      "elimentary": {
+        "slug": "elimentary",
+        "tier": "A",
+        "reason": "Fintech agents for private credit funds; early-stage, with institutional customer contracts.",
+        "unsure": false
+      },
+      "flashdrive": {
+        "slug": "flashdrive",
+        "tier": "B",
+        "reason": "Shared drive for teams and agents; early B2B infrastructure, enterprise sales motion unclear.",
+        "unsure": false
+      },
+      "korso": {
+        "slug": "korso",
+        "tier": "B",
+        "reason": "Revenue system for sales teams, still in early access; legal needs not yet pressing.",
+        "unsure": false
+      },
+      "nebusec": {
+        "slug": "nebusec",
+        "tier": "B",
+        "reason": "Security audit company, partly services-like; early-stage, B2B engagements need contracts.",
+        "unsure": false
+      },
+      "opentag": {
+        "slug": "opentag",
+        "tier": "B",
+        "reason": "AI Slack coworker for companies; early B2B, customer contracts likely but not evident.",
+        "unsure": false
+      },
+      "orikata-bio-pbc": {
+        "slug": "orikata-bio-pbc",
+        "tier": "B",
+        "reason": "Solo-founder PBC scientific workspace; formation-stage, research-oriented buyers.",
+        "unsure": false
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "A",
+        "reason": "B2B optimization engine for AI agents; early-stage devtool selling to engineering teams.",
+        "unsure": false
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "B",
+        "reason": "Open-source MIT desktop app for coding agents; monetization and enterprise contracts uncertain.",
+        "unsure": false
+      },
+      "reific": {
+        "slug": "reific",
+        "tier": "B",
+        "reason": "Solo founder selling RL environments to frontier labs; few but large contracts.",
+        "unsure": false
+      },
+      "rightnow": {
+        "slug": "rightnow",
+        "tier": "A",
+        "reason": "Hosts models on private GPUs reserved for each company with zero data retention; enterprise contracts and DPAs needed.",
+        "unsure": false
+      },
+      "rindler": {
+        "slug": "rindler",
+        "tier": "C",
+        "reason": "Free desktop app with no account needed; little commercial contracting.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "A",
+        "reason": "B2B infrastructure for AI agents, 8 people, recent batch; will sign enterprise contracts and hire.",
+        "unsure": false
+      },
+      "kashikoi": {
+        "slug": "kashikoi",
+        "tier": "B",
+        "reason": "Two-person B2B agent benchmarking startup; early, enterprise sales likely but need less immediate.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Backed by Accel, 22 people, 1000+ customers incl. Cash App; heavy contracts and hiring.",
+        "unsure": false
+      },
+      "lapis": {
+        "slug": "lapis",
+        "tier": "B",
+        "reason": "B2B AI ads platform for DTC and SaaS; small team, fewer enterprise contracts.",
+        "unsure": false
+      },
+      "lumari": {
+        "slug": "lumari",
+        "tier": "A",
+        "reason": "Well-funded, YC-backed B2B procurement platform selling to supply chain enterprises.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "B",
+        "reason": "B2B platform for MSPs; reseller and billing agreements likely but very early team.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "C",
+        "reason": "Research company for game development AI; unclear commercial contracts.",
+        "unsure": true
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "A",
+        "reason": "Browser infrastructure API for AI agents; developer tools core ICP, early-stage.",
+        "unsure": false
+      },
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "A",
+        "reason": "Post-training platform working with fast-growing AI companies; B2B contracts with customers.",
+        "unsure": false
+      },
+      "paraquery": {
+        "slug": "paraquery",
+        "tier": "B",
+        "reason": "Managed GPU Spark infra competing with Databricks; solo founder, early.",
+        "unsure": false
+      },
+      "rebolt": {
+        "slug": "rebolt",
+        "tier": "B",
+        "reason": "Agentic AI platform for aircraft maintenance operators; enterprise contracts plausible, small team.",
+        "unsure": false
+      },
+      "riviera": {
+        "slug": "riviera",
+        "tier": "B",
+        "reason": "AI phone receptionist for hotels; B2B but SMB hotel contracts, two-person team.",
+        "unsure": false
+      },
+      "rowflow": {
+        "slug": "rowflow",
+        "tier": "B",
+        "reason": "B2B platform replacing forms; two-person team, need less certain.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "A",
+        "reason": "Developer API for durable streams; infra startup signing customer contracts.",
+        "unsure": false
+      },
+      "sennu-ai": {
+        "slug": "sennu-ai",
+        "tier": "C",
+        "reason": "Vague AI transformation services for traditional companies; consultancy-like, unclear need.",
+        "unsure": true
+      },
+      "the-context-company": {
+        "slug": "the-context-company",
+        "tier": "B",
+        "reason": "B2B analytics for AI agents; two-person team, early contracts.",
+        "unsure": false
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "B",
+        "reason": "Open-source agent improvement platform; dev tools fit, early commercial stage.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "A",
+        "reason": "Enterprise AI agents for back-office ops, 11 people; enterprise contracts and hiring.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "A",
+        "reason": "Parsing API used by NASDAQ-listed enterprises; enterprise contracts now.",
+        "unsure": false
+      },
+      "uselemma": {
+        "slug": "uselemma",
+        "tier": "B",
+        "reason": "Production monitoring for AI agents; dev tool fit but two-person team.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "A",
+        "reason": "Infrastructure file system for AI, 11 people; B2B contracts and equity hiring.",
+        "unsure": false
+      },
+      "capitol-ai": {
+        "slug": "capitol-ai",
+        "tier": "A",
+        "reason": "Sells to regulated institutions and government; complex enterprise contracts, 11 people.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "A",
+        "reason": "Coding agent platform with customers like Exa, Warp; SOC 2, growing team.",
+        "unsure": false
+      },
+      "centauri-ai": {
+        "slug": "centauri-ai",
+        "tier": "B",
+        "reason": "Management layer for AI coding agents; dev tools fit, traction unclear.",
+        "unsure": false
+      },
+      "clarum": {
+        "slug": "clarum",
+        "tier": "B",
+        "reason": "AI diligence for private market investors; fintech-adjacent B2B, two-person team.",
+        "unsure": false
+      },
+      "risotto": {
+        "slug": "risotto",
+        "tier": "A",
+        "reason": "Early B2B AI IT-support SaaS, 3-person W24 team; selling to IT teams means first customer contracts.",
+        "unsure": false
+      },
+      "tamarind-bio": {
+        "slug": "tamarind-bio",
+        "tier": "A",
+        "reason": "API platform selling to top-20 pharma like Eli Lilly; enterprise contracts, 20-person team.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "A",
+        "reason": "Early agent analytics platform with SDK customers like Dutch.com; seed-stage B2B AI.",
+        "unsure": false
+      },
+      "agentcollect": {
+        "slug": "agentcollect",
+        "tier": "A",
+        "reason": "Fintech AI live with Dell, Microsoft, FedEx; heavy enterprise contracting at 42 people.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "B",
+        "reason": "Enterprise generative AI infrastructure, but description is vague on traction or customers.",
+        "unsure": true
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "B",
+        "reason": "Small B2B sales-intelligence SaaS; plausible contract needs, but tiny team and unclear traction.",
+        "unsure": false
+      },
+      "contour": {
+        "slug": "contour",
+        "tier": "B",
+        "reason": "Enterprise healthcare voice AI with HIPAA contracts, but only a 2-person team.",
+        "unsure": false
+      },
+      "corgea": {
+        "slug": "corgea",
+        "tier": "A",
+        "reason": "AppSec platform with production customers like Zapier; B2B security signing enterprise contracts.",
+        "unsure": false
+      },
+      "dataglade": {
+        "slug": "dataglade",
+        "tier": "B",
+        "reason": "Fintech stock research AI, but a 2-person team serving investors, likely smaller contracts.",
+        "unsure": false
+      },
+      "fastgen": {
+        "slug": "fastgen",
+        "tier": "B",
+        "reason": "Low-code API builder dev tool; right shape but no customer traction stated.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "B",
+        "reason": "Early agent-infra API with open-source Apache 2.0 offering; need for customer contracts unclear.",
+        "unsure": false
+      },
+      "infisical": {
+        "slug": "infisical",
+        "tier": "B",
+        "reason": "Security infra platform at 70 people; may be nearing in-house counsel stage.",
+        "unsure": false
+      },
+      "inkeep": {
+        "slug": "inkeep",
+        "tier": "A",
+        "reason": "Agent platform deployed by Anthropic, Clay, PostHog; enterprise contracts at 18 people.",
+        "unsure": false
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "Raised $1.6M seed; LLM gateway used by Adobe, Samsara, so enterprise licensing.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "A",
+        "reason": "Developer API for SaaS integrations; small B2B dev-tool team selling to SaaS companies.",
+        "unsure": false
+      },
+      "nowadays": {
+        "slug": "nowadays",
+        "tier": "A",
+        "reason": "AI events platform with Google, Airbnb, BlackRock customers; enterprise contracts at 12 people.",
+        "unsure": false
+      },
+      "omnistrate": {
+        "slug": "omnistrate",
+        "tier": "A",
+        "reason": "B2B control-plane platform for software companies, 25 people; enterprise and marketplace deals.",
+        "unsure": false
+      },
+      "pier": {
+        "slug": "pier",
+        "tier": "B",
+        "reason": "Fintech credit API with heavy compliance; needs lending regulatory counsel beyond core scope.",
+        "unsure": false
+      },
+      "poplarml": {
+        "slug": "poplarml",
+        "tier": "C",
+        "reason": "Two-person ML deployment tool with no traction mentioned; unlikely near-term legal buyer.",
+        "unsure": true
+      },
+      "refine": {
+        "slug": "refine",
+        "tier": "B",
+        "reason": "Open-source React framework for enterprise; monetization and contract volume unclear.",
+        "unsure": false
+      },
+      "reflex": {
+        "slug": "reflex",
+        "tier": "A",
+        "reason": "AI platform plus services building software for businesses; frequent customer and services contracts.",
+        "unsure": false
+      },
+      "trainy": {
+        "slug": "trainy",
+        "tier": "B",
+        "reason": "Small GPU cluster management platform for AI teams; no customers named.",
+        "unsure": false
+      },
+      "vector": {
+        "slug": "vector",
+        "tier": "A",
+        "reason": "B2B ad-targeting platform, 20 people; contact-level data means customer contracts and privacy terms.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "B",
+        "reason": "Early AI root-cause tool for engineering teams; thin description, no traction cited.",
+        "unsure": true
+      },
+      "agency": {
+        "slug": "agency",
+        "tier": "B",
+        "reason": "AI security and compliance services firm, 50 people; enterprise contracts but compliance-adjacent.",
+        "unsure": false
+      },
+      "punchcard": {
+        "slug": "punchcard",
+        "tier": "A",
+        "reason": "Small B2B AI audit platform selling to auditors and clients; seed-stage contracts and hiring.",
+        "unsure": false
+      },
+      "pylon-2": {
+        "slug": "pylon-2",
+        "tier": "B",
+        "reason": "B2B support platform, 120 people; likely post-Series B and may have in-house counsel.",
+        "unsure": false
+      },
+      "sage-ai": {
+        "slug": "sage-ai",
+        "tier": "B",
+        "reason": "Two-person dev tool targeting enterprise code; early stage, legal need less immediate.",
+        "unsure": false
+      },
+      "salient": {
+        "slug": "salient",
+        "tier": "A",
+        "reason": "AI for largest US auto lenders, hiring at 40; heavy enterprise contracting.",
+        "unsure": false
+      },
+      "shekel-mobility": {
+        "slug": "shekel-mobility",
+        "tier": "B",
+        "reason": "Fintech B2B marketplace but Africa-focused; outside mostly US core.",
+        "unsure": false
+      },
+      "silimate": {
+        "slug": "silimate",
+        "tier": "A",
+        "reason": "Licenses AI chip-design tools to Fortune enterprises; small team signing enterprise licenses.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "A",
+        "reason": "Open source browser-automation API for companies; small B2B dev tool with commercial contracts.",
+        "unsure": false
+      },
+      "syncly": {
+        "slug": "syncly",
+        "tier": "A",
+        "reason": "$2.1M ARR selling to large CPG brands, backed by YC and SoftBank.",
+        "unsure": false
+      },
+      "versive": {
+        "slug": "versive",
+        "tier": "B",
+        "reason": "Three-person AI research platform for teams; early, need less certain.",
+        "unsure": false
+      },
+      "warp": {
+        "slug": "warp",
+        "tier": "B",
+        "reason": "Raised $85M, 80 people; likely beyond Series B or has legal staff.",
+        "unsure": false
+      },
+      "agave": {
+        "slug": "agave",
+        "tier": "B",
+        "reason": "Construction AI with 600+ contractors, 50 people; may be past core stage.",
+        "unsure": false
+      },
+      "artemis-search": {
+        "slug": "artemis-search",
+        "tier": "B",
+        "reason": "Tiny vector search startup; B2B but no customer traction described.",
+        "unsure": true
+      },
+      "aviaryai": {
+        "slug": "aviaryai",
+        "tier": "A",
+        "reason": "AI voice agents for banks and insurers; regulated enterprise contracts at small team.",
+        "unsure": false
+      },
+      "banabo": {
+        "slug": "banabo",
+        "tier": "B",
+        "reason": "Two-person marketing attribution SaaS; early with privacy-compliance angle.",
+        "unsure": false
+      },
+      "bobidi": {
+        "slug": "bobidi",
+        "tier": "C",
+        "reason": "Restaurant loyalty quiz platform serving local restaurants; few enterprise contracts.",
+        "unsure": false
+      },
+      "blitz": {
+        "slug": "blitz",
+        "tier": "B",
+        "reason": "Four-person AI app-building platform; early dev tool, need uncertain.",
+        "unsure": false
+      },
+      "chariot-2": {
+        "slug": "chariot-2",
+        "tier": "A",
+        "reason": "Fintech payments infrastructure for DAFs, 24 people; many partner contracts.",
+        "unsure": false
+      },
+      "cinder-2": {
+        "slug": "cinder-2",
+        "tier": "A",
+        "reason": "AI safety infrastructure for frontier labs and enterprises; 30-person B2B.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "B",
+        "reason": "Work management platform used by 100,000 teams; likely self-serve, fewer negotiated contracts.",
+        "unsure": false
+      },
+      "entvin": {
+        "slug": "entvin",
+        "tier": "A",
+        "reason": "AI agents for life sciences regulatory teams; small B2B with enterprise pharma contracts.",
+        "unsure": false
+      },
+      "flagright": {
+        "slug": "flagright",
+        "tier": "A",
+        "reason": "AML compliance SaaS for fintechs and banks, 58 people, global enterprise contracts.",
+        "unsure": false
+      },
+      "flair-labs": {
+        "slug": "flair-labs",
+        "tier": "A",
+        "reason": "AI communications platform for lending teams; small B2B selling to lenders.",
+        "unsure": false
+      },
+      "layerup": {
+        "slug": "layerup",
+        "tier": "A",
+        "reason": "Agentic AI OS for large financial and insurance enterprises; small team.",
+        "unsure": false
+      },
+      "nullstone": {
+        "slug": "nullstone",
+        "tier": "B",
+        "reason": "Two-person cloud deployment dev tool; early, legal need uncertain.",
+        "unsure": false
+      },
+      "numind": {
+        "slug": "numind",
+        "tier": "A",
+        "reason": "Document extraction LLM used by banks and AXA; enterprise licensing deals.",
+        "unsure": false
+      },
+      "winfunc": {
+        "slug": "winfunc",
+        "tier": "A",
+        "reason": "Two-person B2B security startup with big-name findings; early stage needs contracts, fundraising, first hires.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "A",
+        "reason": "Enterprise context layer with governance features; selling to enterprises means heavy commercial contracting.",
+        "unsure": false
+      },
+      "zeropath": {
+        "slug": "zeropath",
+        "tier": "A",
+        "reason": "B2B developer security tool, 10 people; early-stage startup signing customer contracts and hiring.",
+        "unsure": false
+      },
+      "aisdr": {
+        "slug": "aisdr",
+        "tier": "A",
+        "reason": "B2B AI sales agent at 34 people; scaling customer contracts and equity hiring.",
+        "unsure": false
+      },
+      "artie": {
+        "slug": "artie",
+        "tier": "A",
+        "reason": "B2B data infrastructure streaming production data; enterprise data contracts and DPAs likely.",
+        "unsure": false
+      },
+      "baserun": {
+        "slug": "baserun",
+        "tier": "B",
+        "reason": "LLM observability platform, 2 people; tiny team with less certain near-term legal volume.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "A",
+        "reason": "Developer tools startup building BAML language for AI; core ICP dev tools segment.",
+        "unsure": false
+      },
+      "bretton-ai": {
+        "slug": "bretton-ai",
+        "tier": "A",
+        "reason": "Fintech AI platform selling to regulated banks; complex enterprise contracts at 34 people.",
+        "unsure": false
+      },
+      "bronco-ai": {
+        "slug": "bronco-ai",
+        "tier": "A",
+        "reason": "Backed by tier-1 investors, deployed at chip companies; fundraising and enterprise contracts.",
+        "unsure": false
+      },
+      "casca": {
+        "slug": "casca",
+        "tier": "A",
+        "reason": "Fintech serving top 10 US banks, scaling team quickly; enterprise contracts and equity hiring.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "A",
+        "reason": "B2B AI agent platform for CFO office; early-stage SaaS signing customer contracts.",
+        "unsure": false
+      },
+      "clearest-health": {
+        "slug": "clearest-health",
+        "tier": "B",
+        "reason": "Healthcare IT revenue recovery; outside core software segments though contract needs exist.",
+        "unsure": false
+      },
+      "converge": {
+        "slug": "converge",
+        "tier": "A",
+        "reason": "B2B ad agents for big consumer brands like Hims & Hers; commercial contracts with brands.",
+        "unsure": false
+      },
+      "credal-ai": {
+        "slug": "credal-ai",
+        "tier": "A",
+        "reason": "Enterprise platform for MCP servers and agents; enterprise B2B contracting core to ICP.",
+        "unsure": false
+      },
+      "datashare": {
+        "slug": "datashare",
+        "tier": "B",
+        "reason": "Solo-founder embedded analytics platform; B2B fit but very early, need uncertain.",
+        "unsure": false
+      },
+      "double-coding-copilot": {
+        "slug": "double-coding-copilot",
+        "tier": "B",
+        "reason": "Two-person coding copilot; dev tool but likely prosumer sales, fewer contracts.",
+        "unsure": false
+      },
+      "hindsight": {
+        "slug": "hindsight",
+        "tier": "B",
+        "reason": "Small sales coaching platform used by Ironclad, Klaviyo; B2B fit, 3-person team.",
+        "unsure": false
+      },
+      "hockeystack": {
+        "slug": "hockeystack",
+        "tier": "A",
+        "reason": "B2B revenue platform at 32 people; scaling customer contracts and hiring.",
+        "unsure": false
+      },
+      "icepanel": {
+        "slug": "icepanel",
+        "tier": "A",
+        "reason": "Collaborative architecture tool for engineering teams; B2B SaaS with team contracts.",
+        "unsure": false
+      },
+      "lightski": {
+        "slug": "lightski",
+        "tier": "B",
+        "reason": "Solo-founder AI agents for enterprise document workflows; enterprise deals but tiny team.",
+        "unsure": false
+      },
+      "metal": {
+        "slug": "metal",
+        "tier": "A",
+        "reason": "Context platform for private equity firms; B2B selling to sophisticated buyers needing contracts.",
+        "unsure": false
+      },
+      "morph": {
+        "slug": "morph",
+        "tier": "B",
+        "reason": "Two-person inference infrastructure for coding agents; API startup, early legal need uncertain.",
+        "unsure": false
+      },
+      "outset": {
+        "slug": "outset",
+        "tier": "B",
+        "reason": "AI user interviews at 120 people; may exceed stage or already have in-house counsel.",
+        "unsure": true
+      },
+      "parea": {
+        "slug": "parea",
+        "tier": "B",
+        "reason": "Two-person LLM evaluation platform; dev tool fit but tiny team.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "A",
+        "reason": "Plaid for CRE, API integrations for proptechs; B2B API platform signing customer contracts.",
+        "unsure": false
+      },
+      "redouble-ai": {
+        "slug": "redouble-ai",
+        "tier": "B",
+        "reason": "Tiny YC team selling agentic AI OS to enterprise; contract need likely but early.",
+        "unsure": false
+      },
+      "nessie": {
+        "slug": "nessie",
+        "tier": "B",
+        "reason": "Two-person Fall 2025 AI tool for teams; early, legal need uncertain.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "A",
+        "reason": "Sells to Fortune 500 enterprises and startups; enterprise contracts at small team size.",
+        "unsure": false
+      },
+      "ctgt": {
+        "slug": "ctgt",
+        "tier": "A",
+        "reason": "Enterprise AI for regulated industries and Fortune 500; heavy commercial contract needs.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "B",
+        "reason": "B2B RFP platform with 15 staff; right shape, no explicit funding or contract signal.",
+        "unsure": false
+      },
+      "juicebox": {
+        "slug": "juicebox",
+        "tier": "C",
+        "reason": "130 people nearing $100M ARR; likely past Series B with in-house legal.",
+        "unsure": false
+      },
+      "dailybot": {
+        "slug": "dailybot",
+        "tier": "B",
+        "reason": "B2B platform for software teams since 2021; plausible but no current legal trigger.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "A",
+        "reason": "Five-figure enterprise contracts with Fortune 500 and listed companies; fast growth, 4 people.",
+        "unsure": false
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "B",
+        "reason": "New platform plus FDEs for enterprises; likely contracts but thin description.",
+        "unsure": true
+      },
+      "pomerado": {
+        "slug": "pomerado",
+        "tier": "B",
+        "reason": "Two-person API infrastructure for enterprise agents; early, customer contracts pending.",
+        "unsure": false
+      },
+      "rex-inc": {
+        "slug": "rex-inc",
+        "tier": "A",
+        "reason": "Managed AI service for enterprise order-to-cash, live with customers; needs service contracts.",
+        "unsure": false
+      },
+      "salus": {
+        "slug": "salus",
+        "tier": "B",
+        "reason": "Two-person agent guardrail API; B2B shape, early stage.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "B",
+        "reason": "Enterprise agent infrastructure, on-prem deployments; thin description.",
+        "unsure": true
+      },
+      "downlink": {
+        "slug": "downlink",
+        "tier": "C",
+        "reason": "One-person LLM API platform; little sign of imminent legal work.",
+        "unsure": true
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "B",
+        "reason": "API generation platform with large deployments; B2B fit, need less certain.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "B",
+        "reason": "Localization engineering platform for teams; B2B SaaS, no explicit trigger.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "A",
+        "reason": "Backed AI sales platform serving OpenAI and GTM teams; signing customer contracts.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "B",
+        "reason": "Enterprise AI email agents, 3 people; B2B fit, need uncertain.",
+        "unsure": false
+      },
+      "backdrop": {
+        "slug": "backdrop",
+        "tier": "C",
+        "reason": "Two-person generic AI coworker platform from 2023; weak traction signals.",
+        "unsure": false
+      },
+      "concourse": {
+        "slug": "concourse",
+        "tier": "A",
+        "reason": "Raised $20M, in production at Fortune 500 finance teams; enterprise contracts.",
+        "unsure": false
+      },
+      "conduit": {
+        "slug": "conduit",
+        "tier": "A",
+        "reason": "Recently closed $6M seed, 100+ customers, small team; clear legal needs.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "A",
+        "reason": "Data APIs sold to HubSpot, Docusign, Ramp; enterprise contracts at 8 people.",
+        "unsure": false
+      },
+      "terminal": {
+        "slug": "terminal",
+        "tier": "A",
+        "reason": "Recently raised Series A, enterprise insurer customers; hiring and contracts.",
+        "unsure": false
+      },
+      "truewind": {
+        "slug": "truewind",
+        "tier": "B",
+        "reason": "AI accounting company, 30 staff; B2B fit, no explicit legal trigger.",
+        "unsure": false
+      },
+      "axle": {
+        "slug": "axle",
+        "tier": "A",
+        "reason": "Fintech infrastructure for Fortune 500 like Avis, Experian; backed, enterprise contracts.",
+        "unsure": false
+      },
+      "commodityai": {
+        "slug": "commodityai",
+        "tier": "A",
+        "reason": "B2B AI agents sold to physical commodity traders; enterprise contracts likely.",
+        "unsure": false
+      },
+      "distro": {
+        "slug": "distro",
+        "tier": "A",
+        "reason": "B2B AI sales platform for industrial distributors, 11-person team signing customer contracts.",
+        "unsure": false
+      },
+      "fazeshift": {
+        "slug": "fazeshift",
+        "tier": "A",
+        "reason": "B2B AI agent automating accounts receivable for companies; core SaaS buyer profile.",
+        "unsure": false
+      },
+      "firstwork": {
+        "slug": "firstwork",
+        "tier": "A",
+        "reason": "B2B HR platform sold to businesses; commercial contracts and early hiring needs.",
+        "unsure": false
+      },
+      "gauge": {
+        "slug": "gauge",
+        "tier": "B",
+        "reason": "Small B2B marketing tool for dev companies; legal need less evident.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "A",
+        "reason": "Developer orchestration platform for teams; core dev-tools B2B profile.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Memory layer infrastructure for AI agents; developer/B2B AI core segment.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "AI QA used by 1,600+ teams including Notion, Retool; heavy customer contracting.",
+        "unsure": false
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "B",
+        "reason": "Local business data intelligence platform; no description to confirm need.",
+        "unsure": true
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "X",
+        "reason": "AI time platform for law firms; legal tech, excluded as partner/competitor.",
+        "unsure": false
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "B",
+        "reason": "AI property manager for Airbnb hosts; prosumer/SMB buyers, fewer enterprise contracts.",
+        "unsure": false
+      },
+      "prosights": {
+        "slug": "prosights",
+        "tier": "B",
+        "reason": "Data services firm for PE-backed companies; services model, need less certain.",
+        "unsure": false
+      },
+      "reducto": {
+        "slug": "reducto",
+        "tier": "A",
+        "reason": "Agentic document platform for enterprise workloads; enterprise contracts, SOC II, scaling team.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "B",
+        "reason": "AI debugging notebooks for engineers; dev tool but only 3 people.",
+        "unsure": false
+      },
+      "rentflow": {
+        "slug": "rentflow",
+        "tier": "B",
+        "reason": "Fintech rent infrastructure underwriting SMBs; early 3-person team, regulatory needs possible.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source AI gateway serving companies at scale; infrastructure B2B core.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "A",
+        "reason": "Verification infrastructure for cloud agents, 16-person dev infra company.",
+        "unsure": false
+      },
+      "struct-ai": {
+        "slug": "struct-ai",
+        "tier": "B",
+        "reason": "Observability 'Datadog for agentic teams'; dev tool but 3-person team.",
+        "unsure": false
+      },
+      "superunit": {
+        "slug": "superunit",
+        "tier": "A",
+        "reason": "AI agents sold to background screeners and banks; compliance-heavy B2B contracts.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "A",
+        "reason": "Telephony API for startups; regulated developer platform with many customer agreements.",
+        "unsure": false
+      },
+      "titanio": {
+        "slug": "titanio",
+        "tier": "B",
+        "reason": "AI employees for wholesalers; B2B but SMB-focused, 4-person team.",
+        "unsure": false
+      },
+      "tradeflow": {
+        "slug": "tradeflow",
+        "tier": "B",
+        "reason": "AI securities settlement for back offices; fintech fit but 2-person team.",
+        "unsure": false
+      },
+      "trellis-ai": {
+        "slug": "trellis-ai",
+        "tier": "B",
+        "reason": "Medication access AI with 55 staff; healthcare, no description to judge.",
+        "unsure": true
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "B",
+        "reason": "Open-source fine-tuning tool; commercial contracting need less clear.",
+        "unsure": false
+      },
+      "vibe": {
+        "slug": "vibe",
+        "tier": "C",
+        "reason": "2-person vibe coding app for everyone; consumer-leaning, unlikely near-term buyer.",
+        "unsure": false
+      },
+      "coris": {
+        "slug": "coris",
+        "tier": "A",
+        "reason": "AI payments risk platform backed by YC and Lux, selling to enterprise customers like GoFundMe.",
+        "unsure": false
+      },
+      "karate-labs": {
+        "slug": "karate-labs",
+        "tier": "B",
+        "reason": "Open-source API testing with Fortune 500 users, but tiny two-person team and older batch.",
+        "unsure": false
+      },
+      "strac": {
+        "slug": "strac",
+        "tier": "A",
+        "reason": "B2B security SaaS selling to enterprises like UiPath and Databricks; heavy customer contracting.",
+        "unsure": false
+      },
+      "confido": {
+        "slug": "confido",
+        "tier": "B",
+        "reason": "Fintech automation platform for CPG brands, 65 people; may be near or past in-house counsel stage.",
+        "unsure": false
+      },
+      "rulebricks": {
+        "slug": "rulebricks",
+        "tier": "B",
+        "reason": "B2B decision-logic API, but two-person team from 2021 with unclear traction.",
+        "unsure": false
+      },
+      "infeedo-ai": {
+        "slug": "infeedo-ai",
+        "tier": "C",
+        "reason": "150-person Asia-based HR platform; likely beyond stage and outside US focus.",
+        "unsure": false
+      },
+      "alkera-ai": {
+        "slug": "alkera-ai",
+        "tier": "A",
+        "reason": "Early AI platform for enterprise data teams in regulated industries; enterprise contracts coming.",
+        "unsure": false
+      },
+      "captain": {
+        "slug": "captain",
+        "tier": "B",
+        "reason": "Developer API for agent file search with self-serve pricing; fewer bespoke contracts.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "A",
+        "reason": "YC W26 AI sales agent with paying CPG brand customers; signing commercial contracts now.",
+        "unsure": false
+      },
+      "databuddy": {
+        "slug": "databuddy",
+        "tier": "B",
+        "reason": "Solo-founder AI data analyst for teams; very early, legal need less immediate.",
+        "unsure": false
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "A",
+        "reason": "B2B model post-training on customers' production traffic; enterprise data and contract needs.",
+        "unsure": false
+      },
+      "keyframe-labs": {
+        "slug": "keyframe-labs",
+        "tier": "B",
+        "reason": "Avatar foundation models API for developers; early, contract volume uncertain.",
+        "unsure": false
+      },
+      "luca-iq": {
+        "slug": "luca-iq",
+        "tier": "A",
+        "reason": "API-first tax engine for CPA firms and fintechs; fintech B2B with commercial contracts.",
+        "unsure": false
+      },
+      "mirrors": {
+        "slug": "mirrors",
+        "tier": "B",
+        "reason": "Developer infrastructure for production AI agents; very early two-person team.",
+        "unsure": false
+      },
+      "o11": {
+        "slug": "o11",
+        "tier": "B",
+        "reason": "Agent payments wallet for teams; fintech-adjacent but early, need uncertain.",
+        "unsure": false
+      },
+      "openlake-technologies": {
+        "slug": "openlake-technologies",
+        "tier": "A",
+        "reason": "AI lab training models on company datasets; enterprise data contracts needed.",
+        "unsure": false
+      },
+      "plover-labs": {
+        "slug": "plover-labs",
+        "tier": "A",
+        "reason": "Enables enterprises to ship agent code; enterprise sales implies commercial contracts soon.",
+        "unsure": false
+      },
+      "poth-labs": {
+        "slug": "poth-labs",
+        "tier": "B",
+        "reason": "Agentic research platform connecting to company data; thin description of customers.",
+        "unsure": true
+      },
+      "screenpipe": {
+        "slug": "screenpipe",
+        "tier": "B",
+        "reason": "Records company computer work into agents; source-available B2B tool, early stage.",
+        "unsure": false
+      },
+      "sensordev": {
+        "slug": "sensordev",
+        "tier": "B",
+        "reason": "AI code and security review for teams; early two-person devtool.",
+        "unsure": false
+      },
+      "zerosettle": {
+        "slug": "zerosettle",
+        "tier": "B",
+        "reason": "iMessage API with $49 self-serve plans; low-touch contracts reduce legal need.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "A",
+        "reason": "AI agents for financial services with forward-deployed engineers; enterprise contracts in regulated industries.",
+        "unsure": false
+      },
+      "adentris": {
+        "slug": "adentris",
+        "tier": "B",
+        "reason": "Healthcare AI revenue integrity for providers; outside core verticals but B2B contracts.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "B",
+        "reason": "Open-source decision platform for teams; B2B but commercial traction unclear.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "AI evals platform with enterprise offering including governance; selling enterprise contracts.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "B",
+        "reason": "Early B2B AI inference marketplace; provider and customer contracts likely, but 3-person team is very early.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "B",
+        "reason": "B2B inference API with open-source SDKs; developer tools fit, but legal need not yet evident.",
+        "unsure": false
+      },
+      "rystic": {
+        "slug": "rystic",
+        "tier": "B",
+        "reason": "Two-person developer testing tool, very early; ICP-shaped but no near-term legal trigger.",
+        "unsure": false
+      },
+      "simulithic": {
+        "slug": "simulithic",
+        "tier": "B",
+        "reason": "Thin description of an AI testing dev tool; two-person team, legal need uncertain.",
+        "unsure": true
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "B",
+        "reason": "Agent VM infrastructure, B2B dev tool; early stage, so the legal need is less certain.",
+        "unsure": false
+      },
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "B",
+        "reason": "Applied AI research lab serving model trainers; B2B services but early with uncertain contract volume.",
+        "unsure": false
+      },
+      "traceforce": {
+        "slug": "traceforce",
+        "tier": "A",
+        "reason": "Sells AI security to startups through Fortune 500s; enterprise security contracts drive legal work.",
+        "unsure": false
+      },
+      "workers-io": {
+        "slug": "workers-io",
+        "tier": "B",
+        "reason": "Simulation testing for mission-critical software; B2B dev tool, but two-person team is early.",
+        "unsure": false
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "B",
+        "reason": "AI mobile-app dev platform for developers; B2B-ish tooling, enterprise contracts unclear.",
+        "unsure": false
+      },
+      "alter": {
+        "slug": "alter",
+        "tier": "A",
+        "reason": "Zero-trust access platform for AI agents; security product sold to enterprises, heavy on contracts.",
+        "unsure": false
+      },
+      "amika": {
+        "slug": "amika",
+        "tier": "B",
+        "reason": "Agent devbox/CI infrastructure for engineering teams; fits ICP but the legal need is less clear.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "A",
+        "reason": "Five-person B2B E2E testing SaaS for mobile and web; customer contracts and hiring likely.",
+        "unsure": false
+      },
+      "blindpay": {
+        "slug": "blindpay",
+        "tier": "A",
+        "reason": "Stablecoin payments API with nine staff; fintech with compliance and commercial contracts needs.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "A",
+        "reason": "Enterprise-grade AI support reps for call centers; 14 staff signing enterprise contracts.",
+        "unsure": false
+      },
+      "capacitive": {
+        "slug": "capacitive",
+        "tier": "B",
+        "reason": "Data gateway for agents with security permissions; B2B dev tool but very early.",
+        "unsure": false
+      },
+      "clerked": {
+        "slug": "clerked",
+        "tier": "B",
+        "reason": "AI accounts-payable platform for businesses; B2B fintech-adjacent SaaS, buyer readiness uncertain.",
+        "unsure": false
+      },
+      "clodo": {
+        "slug": "clodo",
+        "tier": "B",
+        "reason": "People discovery for B2Bs and Fortune 500s; B2B data product, two-person team.",
+        "unsure": true
+      },
+      "cohesive": {
+        "slug": "cohesive",
+        "tier": "C",
+        "reason": "CRM for blue-collar local service businesses; SMB customers mean few complex contracts.",
+        "unsure": false
+      },
+      "contrario": {
+        "slug": "contrario",
+        "tier": "A",
+        "reason": "$6M ARR recruiting platform with 20 staff; scaling hiring, recruiter payouts and customer contracts.",
+        "unsure": false
+      },
+      "corsair": {
+        "slug": "corsair",
+        "tier": "B",
+        "reason": "Integrations API for developers; dev tool fit, but thin and early.",
+        "unsure": true
+      },
+      "docket": {
+        "slug": "docket",
+        "tier": "B",
+        "reason": "AI web testing tool; two-person dev tool with thin description.",
+        "unsure": true
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "C",
+        "reason": "No-code mobile app builder for anyone; prosumer focus means few enterprise contracts.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "B",
+        "reason": "App infrastructure inside Claude/ChatGPT; platform play with uncertain near-term legal need.",
+        "unsure": false
+      },
+      "g-lnk": {
+        "slug": "g-lnk",
+        "tier": "B",
+        "reason": "Healthcare expert-matching platform with compliance focus; B2B but outside the core software verticals.",
+        "unsure": false
+      },
+      "golf": {
+        "slug": "golf",
+        "tier": "B",
+        "reason": "Enterprise AI governance security tool; enterprise contracts likely, but solo founder is very early.",
+        "unsure": false
+      },
+      "aiprise": {
+        "slug": "aiprise",
+        "tier": "A",
+        "reason": "Fintech compliance API, YC/Headline-backed, 150+ companies as customers; heavy contract and regulatory needs.",
+        "unsure": false
+      },
+      "blink-new": {
+        "slug": "blink-new",
+        "tier": "C",
+        "reason": "Single-person no-code app builder; tiny team, limited near-term legal work.",
+        "unsure": true
+      },
+      "bunkyr": {
+        "slug": "bunkyr",
+        "tier": "B",
+        "reason": "Three-person security API for companies; early B2B, but legal need is unclear.",
+        "unsure": true
+      },
+      "growthbook": {
+        "slug": "growthbook",
+        "tier": "A",
+        "reason": "Open source B2B SaaS with 46 staff selling to companies; enterprise contracts and hiring.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "B",
+        "reason": "Developer browser automation platform with 15 staff; scraping raises contract and terms needs.",
+        "unsure": false
+      },
+      "metriport": {
+        "slug": "metriport",
+        "tier": "B",
+        "reason": "Healthcare data infrastructure platform; B2B contracts, but health-data regulatory work may need specialists.",
+        "unsure": false
+      },
+      "propelauth": {
+        "slug": "propelauth",
+        "tier": "B",
+        "reason": "Five-person B2B SaaS auth API; core ICP shape but small and early.",
+        "unsure": false
+      },
+      "snaptrade": {
+        "slug": "snaptrade",
+        "tier": "A",
+        "reason": "Fintech brokerage API with 17 staff; signs many partner and customer contracts.",
+        "unsure": false
+      },
+      "sunlight": {
+        "slug": "sunlight",
+        "tier": "B",
+        "reason": "Six-person B2B payments API using AI agents; early fintech, legal need plausible.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "C",
+        "reason": "AI photo animation for designers and stores; weaker B2B contract volume.",
+        "unsure": true
+      },
+      "workflow86": {
+        "slug": "workflow86",
+        "tier": "B",
+        "reason": "Six-person agentic workflow platform for business operations; B2B but small.",
+        "unsure": false
+      },
+      "expent-inc": {
+        "slug": "expent-inc",
+        "tier": "B",
+        "reason": "Software procurement marketplace for teams; B2B, but description is thin.",
+        "unsure": true
+      },
+      "floweq": {
+        "slug": "floweq",
+        "tier": "B",
+        "reason": "No-code workflow platform for teams; small B2B SaaS with unclear current legal triggers.",
+        "unsure": false
+      },
+      "openlayer": {
+        "slug": "openlayer",
+        "tier": "B",
+        "reason": "AI governance platform with 24 staff; fits B2B AI, but description is thin.",
+        "unsure": true
+      },
+      "resquared": {
+        "slug": "resquared",
+        "tier": "B",
+        "reason": "B2B marketing automation SaaS with 40 staff; plausible need, less core.",
+        "unsure": false
+      },
+      "rootly": {
+        "slug": "rootly",
+        "tier": "A",
+        "reason": "Incident platform used by Dropbox, NVIDIA and others; 75 staff signing enterprise contracts.",
+        "unsure": false
+      },
+      "slope": {
+        "slug": "slope",
+        "tier": "B",
+        "reason": "B2B payments platform with 16 staff; fintech fit, but description is thin.",
+        "unsure": true
+      },
+      "svix": {
+        "slug": "svix",
+        "tier": "A",
+        "reason": "Enterprise webhooks API serving Fortune 500, a16z-backed; heavy enterprise contracting.",
+        "unsure": false
+      },
+      "waterplan": {
+        "slug": "waterplan",
+        "tier": "B",
+        "reason": "Climate water-risk platform for multinationals like Coca-Cola; enterprise contracts, but less core vertical.",
+        "unsure": false
+      },
+      "airbyte": {
+        "slug": "airbyte",
+        "tier": "C",
+        "reason": "90 staff, likely past Series B with in-house legal; serves 40,000 companies.",
+        "unsure": true
+      },
+      "corecare": {
+        "slug": "corecare",
+        "tier": "C",
+        "reason": "Healthcare provider workflow platform; vertical healthcare is outside the core software/fintech segment.",
+        "unsure": false
+      },
+      "datafold": {
+        "slug": "datafold",
+        "tier": "B",
+        "reason": "AI data engineering tool serving Perplexity and Disney; B2B fit, stage uncertain.",
+        "unsure": false
+      },
+      "heron": {
+        "slug": "heron",
+        "tier": "B",
+        "reason": "Underwriting automation for lenders and insurers, 60 staff; fintech fit, may have in-house counsel.",
+        "unsure": false
+      },
+      "hypotenuse-ai": {
+        "slug": "hypotenuse-ai",
+        "tier": "A",
+        "reason": "AI platform sold to Fortune 500 ecommerce brands; enterprise contracts with a 15-person team.",
+        "unsure": false
+      },
+      "luminai": {
+        "slug": "luminai",
+        "tier": "B",
+        "reason": "AI operations for large health systems, heavily VC-backed; enterprise deals, healthcare vertical.",
+        "unsure": false
+      }
+    },
+    "3": {
+      "coris": {
+        "slug": "coris",
+        "tier": "A",
+        "reason": "YC/Lux-backed B2B payments risk platform selling to enterprises like GoFundMe; heavy contract needs.",
+        "unsure": false
+      },
+      "karate-labs": {
+        "slug": "karate-labs",
+        "tier": "B",
+        "reason": "Open-source API testing used by Fortune 500; tiny team, commercial contracting need less certain.",
+        "unsure": false
+      },
+      "strac": {
+        "slug": "strac",
+        "tier": "A",
+        "reason": "B2B security SaaS protecting enterprises like UiPath, Databricks; early-stage team signing enterprise contracts.",
+        "unsure": false
+      },
+      "confido": {
+        "slug": "confido",
+        "tier": "B",
+        "reason": "B2B fintech platform for CPG brands, 65 people; may already have legal support.",
+        "unsure": false
+      },
+      "rulebricks": {
+        "slug": "rulebricks",
+        "tier": "B",
+        "reason": "B2B decision-logic API platform; two-person team, little sign of enterprise deals or raise.",
+        "unsure": false
+      },
+      "infeedo-ai": {
+        "slug": "infeedo-ai",
+        "tier": "C",
+        "reason": "Asia-based HR platform, 150 staff, Tiger Global-backed; likely past ICP stage and non-US.",
+        "unsure": false
+      },
+      "alkera-ai": {
+        "slug": "alkera-ai",
+        "tier": "A",
+        "reason": "New AI platform for enterprise data teams in regulated industries; formation and enterprise contracts ahead.",
+        "unsure": false
+      },
+      "captain": {
+        "slug": "captain",
+        "tier": "A",
+        "reason": "Fresh YC developer infrastructure API startup; formation, seed and customer terms needs.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "A",
+        "reason": "YC W26 B2B AI sales agent with paying CPG customers; seed-stage contracts needed.",
+        "unsure": false
+      },
+      "databuddy": {
+        "slug": "databuddy",
+        "tier": "B",
+        "reason": "Solo-founder AI data analyst for teams; very early, legal need mainly formation.",
+        "unsure": true
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "A",
+        "reason": "B2B AI infra post-training models on customer traffic; data-heavy customer contracts needed.",
+        "unsure": false
+      },
+      "keyframe-labs": {
+        "slug": "keyframe-labs",
+        "tier": "A",
+        "reason": "AI foundation model avatar API for developers; early-stage B2B with fundraising and licensing needs.",
+        "unsure": false
+      },
+      "luca-iq": {
+        "slug": "luca-iq",
+        "tier": "A",
+        "reason": "API-first fintech tax engine for CPA firms; regulated B2B contracts and fundraising.",
+        "unsure": false
+      },
+      "mirrors": {
+        "slug": "mirrors",
+        "tier": "B",
+        "reason": "Developer infrastructure for AI agents; very early, customer contract need not yet evident.",
+        "unsure": false
+      },
+      "o11": {
+        "slug": "o11",
+        "tier": "B",
+        "reason": "AI agent payments wallet for teams; fintech angle but very early two-person team.",
+        "unsure": false
+      },
+      "openlake-technologies": {
+        "slug": "openlake-technologies",
+        "tier": "A",
+        "reason": "AI lab training models on company datasets for enterprises; data licensing contracts needed.",
+        "unsure": false
+      },
+      "plover-labs": {
+        "slug": "plover-labs",
+        "tier": "A",
+        "reason": "Enterprise-focused AI coding agents startup; enterprise contracts and seed fundraising likely.",
+        "unsure": false
+      },
+      "poth-labs": {
+        "slug": "poth-labs",
+        "tier": "B",
+        "reason": "Agentic B2B research platform on company data; thin description, early stage.",
+        "unsure": true
+      },
+      "screenpipe": {
+        "slug": "screenpipe",
+        "tier": "B",
+        "reason": "Company work-recording AI agents; B2B but source-available, need less clear.",
+        "unsure": false
+      },
+      "sensordev": {
+        "slug": "sensordev",
+        "tier": "B",
+        "reason": "AI code review dev tool for teams; early two-person startup, B2B contracts plausible.",
+        "unsure": false
+      },
+      "zerosettle": {
+        "slug": "zerosettle",
+        "tier": "B",
+        "reason": "iMessage API for businesses; self-serve $49 plans suggest fewer bespoke contracts.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "A",
+        "reason": "AI agents for financial services, regulated enterprise deployments; complex customer contracts.",
+        "unsure": false
+      },
+      "adentris": {
+        "slug": "adentris",
+        "tier": "B",
+        "reason": "Healthcare IT AI platform plus billing service; off core segment but B2B contracts.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "B",
+        "reason": "Open-source B2B decision platform; customer and fundraising signals unclear.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "AI eval platform with enterprise offering; developer tool signing enterprise contracts.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "A",
+        "reason": "B2B AI infrastructure startup, 8 people, connects company tools; enterprise contracts likely soon.",
+        "unsure": false
+      },
+      "kashikoi": {
+        "slug": "kashikoi",
+        "tier": "B",
+        "reason": "Two-person B2B AI agent benchmarking; early, enterprise-oriented but need less certain now.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Backed by Accel, 22 people, 1000+ customers incl. Cash App; heavy commercial contracting and hiring.",
+        "unsure": false
+      },
+      "lapis": {
+        "slug": "lapis",
+        "tier": "B",
+        "reason": "Small B2B AI ads platform for DTC and SaaS; plausible customer contracts, early stage.",
+        "unsure": false
+      },
+      "lumari": {
+        "slug": "lumari",
+        "tier": "A",
+        "reason": "Well-funded YC procurement automation platform selling to enterprise supply chain teams.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "B",
+        "reason": "B2B platform for MSPs billing AI usage; reseller contracts likely but very early team.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "C",
+        "reason": "Research company for game dev AI evaluation; few commercial contracts evident.",
+        "unsure": true
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "A",
+        "reason": "API-based browser infra for AI agents; developer tools signing B2B customer contracts.",
+        "unsure": false
+      },
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "A",
+        "reason": "Post-training platform working with fast-growing AI companies; B2B developer contracts.",
+        "unsure": false
+      },
+      "paraquery": {
+        "slug": "paraquery",
+        "tier": "B",
+        "reason": "Solo-founder managed Spark infra; B2B fit but one-person team limits near-term legal need.",
+        "unsure": false
+      },
+      "rebolt": {
+        "slug": "rebolt",
+        "tier": "B",
+        "reason": "Agentic AI platform for aircraft maintenance operators; B2B enterprise contracts but small team.",
+        "unsure": false
+      },
+      "riviera": {
+        "slug": "riviera",
+        "tier": "B",
+        "reason": "AI phone receptionist for hotels; B2B but two-person team, smaller customer contracts.",
+        "unsure": false
+      },
+      "rowflow": {
+        "slug": "rowflow",
+        "tier": "B",
+        "reason": "Two-person B2B platform replacing forms with AI conversations; early but contract-signing.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "A",
+        "reason": "API for durable streams; developer infrastructure startup selling to engineering teams.",
+        "unsure": false
+      },
+      "sennu-ai": {
+        "slug": "sennu-ai",
+        "tier": "C",
+        "reason": "Vague AI services for traditional companies; description too thin to confirm need.",
+        "unsure": true
+      },
+      "the-context-company": {
+        "slug": "the-context-company",
+        "tier": "B",
+        "reason": "Two-person B2B tool analyzing AI agent conversations; early stage customer contracting.",
+        "unsure": false
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "B",
+        "reason": "Open-source agent improvement platform; dev tools fit but early, open-source monetization.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "A",
+        "reason": "11-person enterprise AI agents platform for distributors; enterprise contracts and hiring.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "A",
+        "reason": "Document parsing APIs serving startups and NASDAQ-listed enterprises; enterprise contracts now.",
+        "unsure": false
+      },
+      "uselemma": {
+        "slug": "uselemma",
+        "tier": "B",
+        "reason": "Two-person AI agent monitoring dev tool; right shape but very early.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "A",
+        "reason": "11-person AI infrastructure file system startup; B2B contracts and team growth.",
+        "unsure": false
+      },
+      "capitol-ai": {
+        "slug": "capitol-ai",
+        "tier": "A",
+        "reason": "Enterprise AI OS for regulated institutions; complex enterprise and government contracts.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "A",
+        "reason": "Coding agent platform used by Exa, Warp, Firecrawl; SOC 2, B2B customer contracts.",
+        "unsure": false
+      },
+      "centauri-ai": {
+        "slug": "centauri-ai",
+        "tier": "B",
+        "reason": "Management layer for AI coding agents for teams; dev tool fit, traction unclear.",
+        "unsure": false
+      },
+      "clarum": {
+        "slug": "clarum",
+        "tier": "B",
+        "reason": "AI diligence agents for private market investors; fintech B2B but two-person team.",
+        "unsure": false
+      },
+      "aiprise": {
+        "slug": "aiprise",
+        "tier": "A",
+        "reason": "Fintech compliance API, YC/Headline-backed, 150+ business customers; heavy commercial contracting.",
+        "unsure": false
+      },
+      "blink-new": {
+        "slug": "blink-new",
+        "tier": "C",
+        "reason": "AI no-code app builder with team of 1; little near-term legal work.",
+        "unsure": false
+      },
+      "bunkyr": {
+        "slug": "bunkyr",
+        "tier": "B",
+        "reason": "B2B security API, 3-person team; early, contract need uncertain.",
+        "unsure": false
+      },
+      "growthbook": {
+        "slug": "growthbook",
+        "tier": "A",
+        "reason": "Open-source B2B feature-flag platform, 46 staff, selling to companies; frequent customer contracts.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "B",
+        "reason": "Developer browser-automation platform, 15 staff; fits core but scraping, contract volume unclear.",
+        "unsure": false
+      },
+      "metriport": {
+        "slug": "metriport",
+        "tier": "B",
+        "reason": "Healthcare data infrastructure API; B2B contracts but healthcare-specific regulatory counsel likely needed.",
+        "unsure": false
+      },
+      "propelauth": {
+        "slug": "propelauth",
+        "tier": "B",
+        "reason": "Auth for B2B SaaS, small 5-person team; dev tool fit, need less certain.",
+        "unsure": false
+      },
+      "snaptrade": {
+        "slug": "snaptrade",
+        "tier": "A",
+        "reason": "Brokerage API for fintech apps, 17 staff; partner and customer contracts ongoing.",
+        "unsure": false
+      },
+      "sunlight": {
+        "slug": "sunlight",
+        "tier": "B",
+        "reason": "B2B card payments API, 6 people; fintech fit but early stage.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "C",
+        "reason": "Photo animation platform for designers and stores; fewer enterprise contracts.",
+        "unsure": false
+      },
+      "workflow86": {
+        "slug": "workflow86",
+        "tier": "B",
+        "reason": "Agentic workflow platform for business ops, 6 staff; B2B but small.",
+        "unsure": false
+      },
+      "expent-inc": {
+        "slug": "expent-inc",
+        "tier": "B",
+        "reason": "Software procurement marketplace for teams; B2B fit, thin description.",
+        "unsure": true
+      },
+      "floweq": {
+        "slug": "floweq",
+        "tier": "B",
+        "reason": "No-code workflow tool for teams, 7 staff; B2B SaaS, modest legal need.",
+        "unsure": false
+      },
+      "openlayer": {
+        "slug": "openlayer",
+        "tier": "B",
+        "reason": "AI governance platform, 24 staff; right shape but description very thin.",
+        "unsure": true
+      },
+      "resquared": {
+        "slug": "resquared",
+        "tier": "B",
+        "reason": "B2B SaaS marketing automation for local businesses; smaller-ticket customers, fewer enterprise contracts.",
+        "unsure": false
+      },
+      "rootly": {
+        "slug": "rootly",
+        "tier": "A",
+        "reason": "Incident management platform selling to Dropbox, NVIDIA, LinkedIn; heavy enterprise contracting.",
+        "unsure": false
+      },
+      "slope": {
+        "slug": "slope",
+        "tier": "B",
+        "reason": "B2B payments platform, 16 staff; fintech fit but description thin.",
+        "unsure": true
+      },
+      "svix": {
+        "slug": "svix",
+        "tier": "A",
+        "reason": "Enterprise webhooks API, a16z-backed, Fortune 500 customers; enterprise contracts needed.",
+        "unsure": false
+      },
+      "waterplan": {
+        "slug": "waterplan",
+        "tier": "A",
+        "reason": "Climate water-risk platform with multinational customers like Coca-Cola; enterprise contracts.",
+        "unsure": false
+      },
+      "airbyte": {
+        "slug": "airbyte",
+        "tier": "C",
+        "reason": "90 staff, 20% of Fortune 500; likely past Series B with in-house legal.",
+        "unsure": true
+      },
+      "corecare": {
+        "slug": "corecare",
+        "tier": "B",
+        "reason": "Healthcare AI workflow platform, 1,000+ locations; B2B but healthcare vertical.",
+        "unsure": false
+      },
+      "datafold": {
+        "slug": "datafold",
+        "tier": "A",
+        "reason": "AI data engineering tool used by Perplexity, Disney; enterprise B2B contracts.",
+        "unsure": false
+      },
+      "heron": {
+        "slug": "heron",
+        "tier": "B",
+        "reason": "Underwriting automation for lenders, 60 staff; fintech fit, may have in-house counsel.",
+        "unsure": false
+      },
+      "hypotenuse-ai": {
+        "slug": "hypotenuse-ai",
+        "tier": "A",
+        "reason": "AI platform for Fortune 500 ecommerce brands, 15 staff; enterprise contracts.",
+        "unsure": false
+      },
+      "luminai": {
+        "slug": "luminai",
+        "tier": "B",
+        "reason": "AI ops for large health systems, well-backed; enterprise deals, but 50 staff may have counsel.",
+        "unsure": false
+      },
+      "redouble-ai": {
+        "slug": "redouble-ai",
+        "tier": "A",
+        "reason": "Tiny YC team selling an agentic AI OS to enterprises means enterprise contracts ahead.",
+        "unsure": false
+      },
+      "nessie": {
+        "slug": "nessie",
+        "tier": "B",
+        "reason": "Two-person, very early AI context tool for teams; legal need is likely but not yet visible.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "A",
+        "reason": "Small B2B AI startup already serving Fortune 500 enterprises, so it signs enterprise contracts.",
+        "unsure": false
+      },
+      "ctgt": {
+        "slug": "ctgt",
+        "tier": "A",
+        "reason": "Enterprise AI for regulated industries and the Fortune 500 means heavy commercial contracting.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "B",
+        "reason": "B2B AI RFP platform with a 15-person team; the near-term legal trigger is not stated.",
+        "unsure": false
+      },
+      "juicebox": {
+        "slug": "juicebox",
+        "tier": "C",
+        "reason": "130 people heading toward $100M ARR; likely past Series B with in-house legal.",
+        "unsure": false
+      },
+      "dailybot": {
+        "slug": "dailybot",
+        "tier": "B",
+        "reason": "Established B2B team-coordination SaaS; no fundraising or enterprise-deal signal mentioned.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "A",
+        "reason": "Four-person team with Fortune 500 and NYSE clients on five-figure enterprise contracts.",
+        "unsure": false
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "B",
+        "reason": "Three-person enterprise agent platform with FDEs; description too thin to confirm timing.",
+        "unsure": true
+      },
+      "pomerado": {
+        "slug": "pomerado",
+        "tier": "B",
+        "reason": "Two-person B2B API infrastructure startup targeting enterprises; very early stage.",
+        "unsure": false
+      },
+      "rex-inc": {
+        "slug": "rex-inc",
+        "tier": "A",
+        "reason": "Managed AI service for enterprise order-to-cash; enterprise SLA contracts need legal work.",
+        "unsure": false
+      },
+      "salus": {
+        "slug": "salus",
+        "tier": "B",
+        "reason": "Two-person B2B API guardrails startup; early, with no customer or fundraising signals.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "B",
+        "reason": "Enterprise internal agent infrastructure with an on-prem option; description is very thin.",
+        "unsure": true
+      },
+      "downlink": {
+        "slug": "downlink",
+        "tier": "B",
+        "reason": "One-person LLM API platform; plausible B2B buyer but the description is too thin.",
+        "unsure": true
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "B",
+        "reason": "B2B API generation with enterprise-scale deployments; no clear fundraising or hiring trigger.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "B",
+        "reason": "Developer localization platform for teams fits the core segment; legal need is uncertain.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "A",
+        "reason": "VC-backed B2B AI sales platform serving OpenAI and other GTM teams; customer contracts are active.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "B",
+        "reason": "Early enterprise AI email agent platform; right shape, but traction is not stated.",
+        "unsure": false
+      },
+      "backdrop": {
+        "slug": "backdrop",
+        "tier": "B",
+        "reason": "Two-person AI coworker platform for teams; no enterprise or fundraising signal.",
+        "unsure": false
+      },
+      "concourse": {
+        "slug": "concourse",
+        "tier": "A",
+        "reason": "Raised $20M from a16z with Fortune 500 finance deployments; a prime Series A buyer.",
+        "unsure": false
+      },
+      "conduit": {
+        "slug": "conduit",
+        "tier": "A",
+        "reason": "Recently closed a $6M seed, has 100+ customers and is hiring; legal work is active.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "A",
+        "reason": "Data API selling to enterprises like HubSpot and Docusign; many customer contracts.",
+        "unsure": false
+      },
+      "terminal": {
+        "slug": "terminal",
+        "tier": "B",
+        "reason": "Recently raised a Series A with insurer customers, but based in Toronto rather than the US.",
+        "unsure": false
+      },
+      "truewind": {
+        "slug": "truewind",
+        "tier": "B",
+        "reason": "30-person AI accounting startup; right shape, but no explicit legal trigger.",
+        "unsure": false
+      },
+      "axle": {
+        "slug": "axle",
+        "tier": "A",
+        "reason": "VC-backed insurance fintech with Fortune 500 customers like Avis; enterprise contracts ongoing.",
+        "unsure": false
+      },
+      "cyberdesk": {
+        "slug": "cyberdesk",
+        "tier": "A",
+        "reason": "Seed-stage developer agent with production customers in healthcare/ERP; contracts and early hiring ahead.",
+        "unsure": false
+      },
+      "dexto": {
+        "slug": "dexto",
+        "tier": "B",
+        "reason": "Two-person developer API startup; early, enterprise contract volume uncertain.",
+        "unsure": false
+      },
+      "embedder": {
+        "slug": "embedder",
+        "tier": "A",
+        "reason": "YC-backed AI firmware platform serving customers across three regions; growing team, contracts.",
+        "unsure": false
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "A",
+        "reason": "YC-backed B2B sales SaaS, 9 people, selling to sales teams; customer contracts and hiring.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "A",
+        "reason": "MCP cloud platform with popular open-source SDK; commercializing to enterprises, likely fundraising.",
+        "unsure": false
+      },
+      "mindfort": {
+        "slug": "mindfort",
+        "tier": "A",
+        "reason": "Security swarm platform for teams; security buyers demand heavy commercial contracts and DPAs.",
+        "unsure": false
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "B",
+        "reason": "Open-source managed agents API; early, self-host model makes contract need less certain.",
+        "unsure": false
+      },
+      "quantstruct": {
+        "slug": "quantstruct",
+        "tier": "B",
+        "reason": "Two-person AI docs tool for enterprise software; small team, enterprise sales possible.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "A",
+        "reason": "12-person data intelligence infrastructure; data sourcing and risk use cases need contracts, compliance.",
+        "unsure": false
+      },
+      "tinfoil": {
+        "slug": "tinfoil",
+        "tier": "A",
+        "reason": "Encrypted AI platform for enterprises; privacy-focused B2B infra needs strong commercial contracts.",
+        "unsure": false
+      },
+      "uplane": {
+        "slug": "uplane",
+        "tier": "A",
+        "reason": "26-person B2B marketing AI selling to enterprises and SMBs; hiring and contracts now.",
+        "unsure": false
+      },
+      "alex-com": {
+        "slug": "alex-com",
+        "tier": "A",
+        "reason": "Well-funded AI recruiter selling to large enterprises; 30 people, many enterprise contracts.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "A",
+        "reason": "Enterprise revenue relationship intelligence platform; B2B SaaS signing enterprise deals.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "B",
+        "reason": "Video context developer API platform; early beta, contract volume uncertain.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "25-person AI agent evaluation platform for engineers; scaling B2B SaaS with contracts, equity hiring.",
+        "unsure": false
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "Open agentic platform for companies; B2B but stage and customer traction unclear.",
+        "unsure": false
+      },
+      "ellipsis": {
+        "slug": "ellipsis",
+        "tier": "B",
+        "reason": "Two-person managed agent platform for developers; pivoted, small and early.",
+        "unsure": false
+      },
+      "endstack": {
+        "slug": "endstack",
+        "tier": "B",
+        "reason": "Two-person collaborative agent workspace; early, buyer type unclear.",
+        "unsure": false
+      },
+      "formula-insight": {
+        "slug": "formula-insight",
+        "tier": "B",
+        "reason": "Tool for institutional investors; B2B fintech contracts likely but tiny team.",
+        "unsure": false
+      },
+      "galini": {
+        "slug": "galini",
+        "tier": "B",
+        "reason": "Compliance guardrails for enterprise AI apps; enterprise sales, but two-person team.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "B",
+        "reason": "Internal agents platform for teams; B2B SaaS, small, traction unclear.",
+        "unsure": false
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "AI frontend engineer for teams; early dev tool, contract need uncertain.",
+        "unsure": false
+      },
+      "merlin-ai": {
+        "slug": "merlin-ai",
+        "tier": "A",
+        "reason": "19-person construction ERP replacing many tools; signing customer contracts, hiring.",
+        "unsure": false
+      },
+      "minusx": {
+        "slug": "minusx",
+        "tier": "B",
+        "reason": "Open-source BI for founders; two-person team, SMB buyers, lighter contracts.",
+        "unsure": false
+      },
+      "oway": {
+        "slug": "oway",
+        "tier": "A",
+        "reason": "16-person protocol connecting enterprise systems and hardware; enterprise integrations need contracts.",
+        "unsure": false
+      },
+      "commodityai": {
+        "slug": "commodityai",
+        "tier": "A",
+        "reason": "B2B AI automation sold to complex commodity trading businesses; enterprise contracts likely.",
+        "unsure": false
+      },
+      "distro": {
+        "slug": "distro",
+        "tier": "A",
+        "reason": "B2B AI sales platform for industrial distributors; 11-person team signing commercial customers.",
+        "unsure": false
+      },
+      "fazeshift": {
+        "slug": "fazeshift",
+        "tier": "A",
+        "reason": "B2B AI agent automating accounts receivable for finance teams; core SaaS buyer profile.",
+        "unsure": false
+      },
+      "firstwork": {
+        "slug": "firstwork",
+        "tier": "A",
+        "reason": "B2B HR platform selling to companies with dynamic workforces; commercial contracts ahead.",
+        "unsure": false
+      },
+      "gauge": {
+        "slug": "gauge",
+        "tier": "B",
+        "reason": "Small B2B marketing tool for developer companies; legal need less pressing at 5 people.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "A",
+        "reason": "Developer orchestration platform for teams; dev tools sign many customer contracts.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Memory layer infrastructure for AI agents; developer/AI infra B2B core fit.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "AI QA platform used by Notion, Retool and 1,600+ teams; heavy enterprise contracting.",
+        "unsure": false
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "B",
+        "reason": "Local business data intelligence platform; B2B but no description to judge need.",
+        "unsure": true
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "X",
+        "reason": "AI time platform for law firms; legal tech, excluded as competitor/partner.",
+        "unsure": false
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "B",
+        "reason": "AI property manager for Airbnb hosts; small-host customers mean fewer enterprise contracts.",
+        "unsure": false
+      },
+      "prosights": {
+        "slug": "prosights",
+        "tier": "B",
+        "reason": "Data services firm for PE portfolio companies; services model, but signs enterprise engagements.",
+        "unsure": false
+      },
+      "reducto": {
+        "slug": "reducto",
+        "tier": "A",
+        "reason": "Agentic document platform for enterprise workloads with SOC II, HIPAA; heavy enterprise contracting.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "B",
+        "reason": "3-person AI debugging dev tool; right shape but early for heavy legal work.",
+        "unsure": false
+      },
+      "rentflow": {
+        "slug": "rentflow",
+        "tier": "A",
+        "reason": "Fintech underwriting business rent from transaction data; regulatory and commercial legal needs.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source AI gateway serving companies at scale; 17-person infra startup with enterprise users.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "A",
+        "reason": "Verification infrastructure for cloud agents; 16-person B2B infra team selling to developers.",
+        "unsure": false
+      },
+      "struct-ai": {
+        "slug": "struct-ai",
+        "tier": "B",
+        "reason": "3-person observability tool for agentic teams; dev tool fit but very early.",
+        "unsure": false
+      },
+      "superunit": {
+        "slug": "superunit",
+        "tier": "A",
+        "reason": "AI verification agents for background screeners and banks; compliance-heavy enterprise contracts.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "B",
+        "reason": "Telephony API for startups; dev tool fit, 3-person team and regulated carrier space.",
+        "unsure": false
+      },
+      "titanio": {
+        "slug": "titanio",
+        "tier": "B",
+        "reason": "AI employees for wholesalers; B2B fit but 4-person team selling to SMB distributors.",
+        "unsure": false
+      },
+      "tradeflow": {
+        "slug": "tradeflow",
+        "tier": "B",
+        "reason": "Fintech AI settlement for back offices; 2-person team, need for legal work less certain.",
+        "unsure": false
+      },
+      "trellis-ai": {
+        "slug": "trellis-ai",
+        "tier": "B",
+        "reason": "Medication access AI with 55 staff; healthcare B2B, description too thin to judge.",
+        "unsure": true
+      },
+      "vibe": {
+        "slug": "vibe",
+        "tier": "C",
+        "reason": "2-person vibe coding app for everyone; consumer-leaning, few commercial contracts.",
+        "unsure": false
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "B",
+        "reason": "Open-source fine-tuning tooling with large community; commercial contracting need less clear.",
+        "unsure": false
+      },
+      "nyckel": {
+        "slug": "nyckel",
+        "tier": "B",
+        "reason": "Tiny B2B ML platform for developers; likely needs commercial contracts, but no sign of immediate legal work.",
+        "unsure": false
+      },
+      "promptloop": {
+        "slug": "promptloop",
+        "tier": "B",
+        "reason": "Two-person B2B data enrichment tool for GTM teams; right shape, but legal need is uncertain.",
+        "unsure": false
+      },
+      "provision": {
+        "slug": "provision",
+        "tier": "B",
+        "reason": "AI contract and spec review for construction contractors, not law; YC-backed B2B with 19 staff.",
+        "unsure": false
+      },
+      "pump-co": {
+        "slug": "pump-co",
+        "tier": "B",
+        "reason": "Fintech AWS savings for startups with 75 staff; may be past early stage or have counsel.",
+        "unsure": false
+      },
+      "reality-defender": {
+        "slug": "reality-defender",
+        "tier": "B",
+        "reason": "Enterprise and government deepfake detection; 54 staff and 'market leader' suggest possibly beyond ICP stage.",
+        "unsure": false
+      },
+      "relate": {
+        "slug": "relate",
+        "tier": "B",
+        "reason": "Small B2B CRM SaaS; fits core profile but no signal of current legal events.",
+        "unsure": true
+      },
+      "sero": {
+        "slug": "sero",
+        "tier": "B",
+        "reason": "Two-person B2B implementation platform; early stage with uncertain legal need.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "B",
+        "reason": "B2B voice AI for call centers, 12 staff; signing customer contracts, need moderate.",
+        "unsure": false
+      },
+      "sota2": {
+        "slug": "sota2",
+        "tier": "C",
+        "reason": "Small 'Yelp for AI' directory; light contract volume, unlikely near-term legal buyer.",
+        "unsure": false
+      },
+      "spade": {
+        "slug": "spade",
+        "tier": "A",
+        "reason": "Fintech data and AI platform, 30 staff, serving finance customers; heavy commercial contracting.",
+        "unsure": false
+      },
+      "sphere": {
+        "slug": "sphere",
+        "tier": "A",
+        "reason": "AI tax compliance platform selling to Lovable and ElevenLabs; small team signing enterprise deals.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "B2B conversation-data platform for teams; small team, legal need unclear.",
+        "unsure": false
+      },
+      "subscriptionflow": {
+        "slug": "subscriptionflow",
+        "tier": "B",
+        "reason": "Revenue management SaaS for SMBs; fits B2B software but less contract-heavy.",
+        "unsure": false
+      },
+      "theneo": {
+        "slug": "theneo",
+        "tier": "A",
+        "reason": "Developer API docs tool with 25 staff; core dev-tools profile with customer contracts.",
+        "unsure": false
+      },
+      "thera": {
+        "slug": "thera",
+        "tier": "A",
+        "reason": "YC-backed AI finance OS with global payroll, serving many companies; fintech core with contracting needs.",
+        "unsure": false
+      },
+      "trellus": {
+        "slug": "trellus",
+        "tier": "B",
+        "reason": "Per-seat sales dialer Chrome extension; B2B SaaS but likely lower-touch contracts.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "A",
+        "reason": "Embeddable content infrastructure and APIs for apps, 35 staff; B2B dev tool with many contracts.",
+        "unsure": false
+      },
+      "affogato-ai": {
+        "slug": "affogato-ai",
+        "tier": "C",
+        "reason": "AI creative studio for creators and sellers; mostly prosumer, weak fit.",
+        "unsure": false
+      },
+      "anakin": {
+        "slug": "anakin",
+        "tier": "B",
+        "reason": "Web data API infrastructure with 70 staff; strong legal surface but may be beyond stage.",
+        "unsure": false
+      },
+      "authzed": {
+        "slug": "authzed",
+        "tier": "A",
+        "reason": "Authorization infrastructure securing AI at OpenAI and Zoom; enterprise dev tool with big contracts.",
+        "unsure": false
+      },
+      "coast": {
+        "slug": "coast",
+        "tier": "A",
+        "reason": "Demo platform for the world's largest enterprises; B2B with enterprise contract volume.",
+        "unsure": false
+      },
+      "contraforce": {
+        "slug": "contraforce",
+        "tier": "B",
+        "reason": "Security platform for service providers; B2B with plausible but uncertain legal need.",
+        "unsure": false
+      },
+      "curvenote": {
+        "slug": "curvenote",
+        "tier": "C",
+        "reason": "Scientific content system for R&D teams; healthcare IT niche, weaker fit.",
+        "unsure": false
+      },
+      "epsilon3-inc": {
+        "slug": "epsilon3-inc",
+        "tier": "B",
+        "reason": "US SaaS for aerospace and defense operations; enterprise contracts likely, but niche.",
+        "unsure": false
+      },
+      "evidence": {
+        "slug": "evidence",
+        "tier": "B",
+        "reason": "Open-source BI-as-code tool, small team; dev-tools fit but monetization unclear.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "A",
+        "reason": "B2B AI inference marketplace for teams; early-stage, will sign provider and customer contracts.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "A",
+        "reason": "AI infrastructure with an API and open-source SDKs; early B2B startup needing contracts and IP work.",
+        "unsure": false
+      },
+      "rystic": {
+        "slug": "rystic",
+        "tier": "B",
+        "reason": "Two-person dev tool for simulation testing; very early, so legal need is less certain.",
+        "unsure": false
+      },
+      "simulithic": {
+        "slug": "simulithic",
+        "tier": "B",
+        "reason": "Two-person AI testing dev tool; right shape, but the description is short and early.",
+        "unsure": true
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "A",
+        "reason": "B2B agent VM infrastructure; dev tool startup likely signing customer contracts.",
+        "unsure": false
+      },
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "B",
+        "reason": "Applied AI research lab serving model trainers; buyer of legal work is plausible but uncertain.",
+        "unsure": false
+      },
+      "traceforce": {
+        "slug": "traceforce",
+        "tier": "A",
+        "reason": "AI security selling to security teams at startups through Fortune 500s; enterprise contracts ahead.",
+        "unsure": false
+      },
+      "workers-io": {
+        "slug": "workers-io",
+        "tier": "B",
+        "reason": "Simulation for mission-critical software; B2B dev tool, early with two people.",
+        "unsure": false
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "B",
+        "reason": "Platform for mobile developers; more developer-facing than enterprise contracts.",
+        "unsure": false
+      },
+      "alter": {
+        "slug": "alter",
+        "tier": "A",
+        "reason": "Zero-trust access platform for AI agents; security product that implies enterprise contracts.",
+        "unsure": false
+      },
+      "amika": {
+        "slug": "amika",
+        "tier": "B",
+        "reason": "Infrastructure for agent devboxes and CI; B2B dev tool, but small and early.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "A",
+        "reason": "AI end-to-end testing dev tool with a five-person team; B2B software customer contracts.",
+        "unsure": false
+      },
+      "blindpay": {
+        "slug": "blindpay",
+        "tier": "A",
+        "reason": "Fintech stablecoin API for companies; nine people with compliance-heavy commercial contracts.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "A",
+        "reason": "Enterprise AI support reps for call centers; 14 people signing enterprise contracts.",
+        "unsure": false
+      },
+      "capacitive": {
+        "slug": "capacitive",
+        "tier": "B",
+        "reason": "Data gateway for agents with permissions; B2B dev tool, but early and thinly described.",
+        "unsure": true
+      },
+      "clerked": {
+        "slug": "clerked",
+        "tier": "A",
+        "reason": "AI accounts-payable platform for businesses; B2B fintech SaaS signing customer contracts.",
+        "unsure": false
+      },
+      "clodo": {
+        "slug": "clodo",
+        "tier": "B",
+        "reason": "People discovery for B2Bs and Fortune 500s; the description is very thin.",
+        "unsure": true
+      },
+      "cohesive": {
+        "slug": "cohesive",
+        "tier": "C",
+        "reason": "CRM for blue-collar SMBs; small customers mean few complex contracts.",
+        "unsure": false
+      },
+      "contrario": {
+        "slug": "contrario",
+        "tier": "A",
+        "reason": "$6M ARR AI hiring platform with 20 people; scaling contracts and employees.",
+        "unsure": false
+      },
+      "corsair": {
+        "slug": "corsair",
+        "tier": "B",
+        "reason": "Integrations API for developers; dev tool but thin description and two people.",
+        "unsure": true
+      },
+      "docket": {
+        "slug": "docket",
+        "tier": "B",
+        "reason": "AI web testing dev tool; very thin description and a two-person team.",
+        "unsure": true
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "C",
+        "reason": "No-code app builder for anyone; consumer-leaning, so fewer enterprise contracts.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "B",
+        "reason": "App infrastructure for vibecoded software; platform play, but serves end users more than enterprises.",
+        "unsure": false
+      },
+      "g-lnk": {
+        "slug": "g-lnk",
+        "tier": "B",
+        "reason": "Healthcare B2B matching platform with a compliance focus; outside the core tech-buyer segment.",
+        "unsure": false
+      },
+      "golf": {
+        "slug": "golf",
+        "tier": "A",
+        "reason": "AI security and governance for enterprises; a solo founder will need enterprise contracts.",
+        "unsure": false
+      },
+      "risotto": {
+        "slug": "risotto",
+        "tier": "A",
+        "reason": "Small W24 B2B AI IT-helpdesk SaaS selling to IT teams; early-stage enterprise contracts ahead.",
+        "unsure": false
+      },
+      "tamarind-bio": {
+        "slug": "tamarind-bio",
+        "tier": "A",
+        "reason": "API platform used by top-20 pharma like Eli Lilly; enterprise contracts at 20-person stage.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "B",
+        "reason": "Early agent analytics SDK platform with few named customers; contract volume uncertain.",
+        "unsure": false
+      },
+      "agentcollect": {
+        "slug": "agentcollect",
+        "tier": "A",
+        "reason": "Fintech AI collections live with Dell, Microsoft, FedEx; heavy enterprise contracting at 42 people.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "B",
+        "reason": "B2B gen-AI infra for large companies, but vague description and unclear traction.",
+        "unsure": true
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "B",
+        "reason": "3-person B2B sales intent tool; early, fewer enterprise contracts likely.",
+        "unsure": false
+      },
+      "contour": {
+        "slug": "contour",
+        "tier": "B",
+        "reason": "Enterprise healthcare voice AI, HIPAA contracts needed, but only 2-person team.",
+        "unsure": false
+      },
+      "corgea": {
+        "slug": "corgea",
+        "tier": "A",
+        "reason": "AppSec platform with production customers like Zapier; B2B security contracts at seed stage.",
+        "unsure": false
+      },
+      "dataglade": {
+        "slug": "dataglade",
+        "tier": "C",
+        "reason": "2-person stock research tool aimed at investors; fewer commercial contracts.",
+        "unsure": false
+      },
+      "fastgen": {
+        "slug": "fastgen",
+        "tier": "B",
+        "reason": "Low-code API builder dev tool; no stated traction or enterprise customers.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "B",
+        "reason": "3-person agent harness API dev tool; open source, early, need less certain.",
+        "unsure": false
+      },
+      "infisical": {
+        "slug": "infisical",
+        "tier": "A",
+        "reason": "70-person security infrastructure platform for developers; heavy enterprise contracts and hiring.",
+        "unsure": false
+      },
+      "inkeep": {
+        "slug": "inkeep",
+        "tier": "A",
+        "reason": "Agent platform deployed by Anthropic, Midjourney, Postman; enterprise contracts at 18 people.",
+        "unsure": false
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "Raised $1.6M seed; LLM gateway trusted by Adobe, Samsara; enterprise contracts.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "B",
+        "reason": "Integrations API for SaaS, 6 people; developer tool but no named customers.",
+        "unsure": false
+      },
+      "nowadays": {
+        "slug": "nowadays",
+        "tier": "A",
+        "reason": "Works with Google, Airbnb, BlackRock; Fortune 500 enterprise contracts at 12 people.",
+        "unsure": false
+      },
+      "omnistrate": {
+        "slug": "omnistrate",
+        "tier": "A",
+        "reason": "25-person B2B control plane for software companies; enterprise and marketplace contracts.",
+        "unsure": false
+      },
+      "pier": {
+        "slug": "pier",
+        "tier": "B",
+        "reason": "Credit API fintech with heavy regulatory needs, but 4-person team; compliance partner vs legal.",
+        "unsure": false
+      },
+      "poplarml": {
+        "slug": "poplarml",
+        "tier": "C",
+        "reason": "2-person ML deployment tool with thin description and no traction mentioned.",
+        "unsure": true
+      },
+      "refine": {
+        "slug": "refine",
+        "tier": "B",
+        "reason": "Open-source React framework for enterprise; community-led, commercial contracting less certain.",
+        "unsure": false
+      },
+      "reflex": {
+        "slug": "reflex",
+        "tier": "B",
+        "reason": "15-person AI software platform plus services for businesses; services contracts likely.",
+        "unsure": false
+      },
+      "trainy": {
+        "slug": "trainy",
+        "tier": "B",
+        "reason": "3-person GPU cluster management platform for AI teams; early-stage, need uncertain.",
+        "unsure": false
+      },
+      "vector": {
+        "slug": "vector",
+        "tier": "A",
+        "reason": "20-person B2B advertising platform for marketers; SaaS customer contracts and data privacy needs.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "B",
+        "reason": "3-person AI root-cause dev tool; early, enterprise contracts not yet evident.",
+        "unsure": false
+      },
+      "agency": {
+        "slug": "agency",
+        "tier": "B",
+        "reason": "50-person security/compliance AI services firm; B2B contracts, though adjacent compliance services.",
+        "unsure": false
+      },
+      "quill": {
+        "slug": "quill",
+        "tier": "B",
+        "reason": "B2B API platform for customer-facing dashboards; small team, but 2020 batch makes stage unclear.",
+        "unsure": false
+      },
+      "skypher": {
+        "slug": "skypher",
+        "tier": "A",
+        "reason": "B2B compliance AI selling to Fortune 500 like Adobe, McKinsey; heavy enterprise contracting.",
+        "unsure": false
+      },
+      "zuddl": {
+        "slug": "zuddl",
+        "tier": "B",
+        "reason": "B2B events platform with enterprise customers, but 120 staff may already have in-house counsel.",
+        "unsure": false
+      },
+      "10x-science": {
+        "slug": "10x-science",
+        "tier": "B",
+        "reason": "AI protein-characterization platform for drug developers; early stage but biotech, not core software.",
+        "unsure": false
+      },
+      "agnost-ai": {
+        "slug": "agnost-ai",
+        "tier": "A",
+        "reason": "Early B2B AI agent monitoring tool for teams; fresh batch, likely raising and signing first contracts.",
+        "unsure": false
+      },
+      "akon-labs": {
+        "slug": "akon-labs",
+        "tier": "B",
+        "reason": "'Databricks for Enterprise Codebases' signals enterprise B2B, but the description is empty.",
+        "unsure": true
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "B",
+        "reason": "AI productivity agent that starts with individuals; team/B2B contracts come later.",
+        "unsure": false
+      },
+      "ample-computer": {
+        "slug": "ample-computer",
+        "tier": "B",
+        "reason": "Cloud for vibecoders and new builders; more self-serve than enterprise contracts.",
+        "unsure": false
+      },
+      "aucert": {
+        "slug": "aucert",
+        "tier": "A",
+        "reason": "B2B AI QA agents for mobile teams, with a live product; early-stage dev tool.",
+        "unsure": false
+      },
+      "click": {
+        "slug": "click",
+        "tier": "B",
+        "reason": "Managed Agents API dev tool, but a one-person team at a very early stage.",
+        "unsure": false
+      },
+      "conifer": {
+        "slug": "conifer",
+        "tier": "A",
+        "reason": "AI gateway and router for critical operations; B2B infrastructure at an early stage.",
+        "unsure": false
+      },
+      "corelayer": {
+        "slug": "corelayer",
+        "tier": "A",
+        "reason": "Sells to top 10 US banks and S&P 500 fintechs; complex enterprise contracts.",
+        "unsure": false
+      },
+      "decawork": {
+        "slug": "decawork",
+        "tier": "A",
+        "reason": "Trains company-specific AI approval models; enterprise B2B infrastructure startup.",
+        "unsure": false
+      },
+      "dualizer": {
+        "slug": "dualizer",
+        "tier": "B",
+        "reason": "B2B manufacturing simulation; industrial buyers, which is less core than software.",
+        "unsure": false
+      },
+      "elimentary": {
+        "slug": "elimentary",
+        "tier": "A",
+        "reason": "Fintech agents for private credit fund operations; B2B with institutional customers.",
+        "unsure": false
+      },
+      "flashdrive": {
+        "slug": "flashdrive",
+        "tier": "B",
+        "reason": "Shared drive for teams and AI agents; early dev infrastructure with uncertain contract volume.",
+        "unsure": false
+      },
+      "korso": {
+        "slug": "korso",
+        "tier": "B",
+        "reason": "Go-to-market platform still in early access; customer contracts are not yet clear.",
+        "unsure": false
+      },
+      "nebusec": {
+        "slug": "nebusec",
+        "tier": "A",
+        "reason": "Security audits for companies; B2B services needing customer agreements and liability terms.",
+        "unsure": false
+      },
+      "opentag": {
+        "slug": "opentag",
+        "tier": "B",
+        "reason": "AI coworker in Slack for companies; B2B, but the description is thin on traction.",
+        "unsure": false
+      },
+      "orikata-bio-pbc": {
+        "slug": "orikata-bio-pbc",
+        "tier": "C",
+        "reason": "Solo scientific research workspace structured as a PBC; science-focused with an unclear buyer.",
+        "unsure": false
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "A",
+        "reason": "B2B optimization engine for AI agents, sold to engineering teams; early-stage dev tool.",
+        "unsure": false
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "C",
+        "reason": "Open-source free desktop app for coding agents; few commercial contracts.",
+        "unsure": false
+      },
+      "reific": {
+        "slug": "reific",
+        "tier": "B",
+        "reason": "RL environments sold to frontier labs; data contracts are likely, but it is a one-person team.",
+        "unsure": false
+      },
+      "rightnow": {
+        "slug": "rightnow",
+        "tier": "A",
+        "reason": "GPU hosting with zero data retention for companies; enterprise contracts and DPAs.",
+        "unsure": false
+      },
+      "rindler": {
+        "slug": "rindler",
+        "tier": "C",
+        "reason": "Free desktop app for developers with no account required; little commercial legal need.",
+        "unsure": false
+      },
+      "winfunc": {
+        "slug": "winfunc",
+        "tier": "A",
+        "reason": "Two-person B2B security startup selling to codebases like Google, Supabase; early enterprise contracts and hiring ahead.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "A",
+        "reason": "Enterprise context layer for B2B teams with audit and governance features; small venture-track team signing enterprise contracts.",
+        "unsure": false
+      },
+      "zeropath": {
+        "slug": "zeropath",
+        "tier": "A",
+        "reason": "B2B developer security tool, 10-person team; selling to engineering orgs needs commercial contracts.",
+        "unsure": false
+      },
+      "aisdr": {
+        "slug": "aisdr",
+        "tier": "A",
+        "reason": "34-person B2B sales AI agent startup; scaling headcount and customer contracts.",
+        "unsure": false
+      },
+      "artie": {
+        "slug": "artie",
+        "tier": "A",
+        "reason": "B2B data infrastructure streaming production data to warehouses; 20-person team with enterprise data contracts.",
+        "unsure": false
+      },
+      "baserun": {
+        "slug": "baserun",
+        "tier": "B",
+        "reason": "Two-person LLM observability platform for AI teams; very early, legal need less certain.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "B",
+        "reason": "Developer programming language BAML; dev-tool company but monetization and contracts unclear.",
+        "unsure": false
+      },
+      "bretton-ai": {
+        "slug": "bretton-ai",
+        "tier": "A",
+        "reason": "Fintech platform selling to OCC/Fed-regulated banks; 34 people, heavy enterprise contracting.",
+        "unsure": false
+      },
+      "bronco-ai": {
+        "slug": "bronco-ai",
+        "tier": "A",
+        "reason": "Backed by tier-1 investors, deployed at leading chip companies; enterprise contracts and hiring.",
+        "unsure": false
+      },
+      "casca": {
+        "slug": "casca",
+        "tier": "A",
+        "reason": "AI lending platform serving top 10 US banks, scaling team quickly; fintech enterprise contracts.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "A",
+        "reason": "AI agent platform for Office of the CFO; small B2B team selling to finance organizations.",
+        "unsure": false
+      },
+      "clearest-health": {
+        "slug": "clearest-health",
+        "tier": "B",
+        "reason": "Healthcare IT selling to independent practices; outside core B2B software but still contracts.",
+        "unsure": false
+      },
+      "converge": {
+        "slug": "converge",
+        "tier": "B",
+        "reason": "AI ad agents for DTC brands like Hims & Hers; B2B but customers are consumer brands.",
+        "unsure": false
+      },
+      "credal-ai": {
+        "slug": "credal-ai",
+        "tier": "A",
+        "reason": "Enterprise platform for MCP servers and agents; 14-person B2B team signing enterprise deals.",
+        "unsure": false
+      },
+      "datashare": {
+        "slug": "datashare",
+        "tier": "C",
+        "reason": "Solo founder embedded analytics platform; one-person team unlikely to buy legal services now.",
+        "unsure": true
+      },
+      "double-coding-copilot": {
+        "slug": "double-coding-copilot",
+        "tier": "C",
+        "reason": "Two-person Copilot alternative inside VS Code; individual developer focus, few enterprise contracts.",
+        "unsure": false
+      },
+      "hindsight": {
+        "slug": "hindsight",
+        "tier": "B",
+        "reason": "Deal intelligence platform used by Ironclad, Klaviyo; three-person team, need plausible.",
+        "unsure": false
+      },
+      "hockeystack": {
+        "slug": "hockeystack",
+        "tier": "A",
+        "reason": "32-person B2B revenue platform integrating GTM stack; growing enterprise contracts and hires.",
+        "unsure": false
+      },
+      "icepanel": {
+        "slug": "icepanel",
+        "tier": "B",
+        "reason": "Collaborative diagramming tool for engineering teams; B2B SaaS, legal need less pressing.",
+        "unsure": false
+      },
+      "lightski": {
+        "slug": "lightski",
+        "tier": "C",
+        "reason": "Solo-founder AI agents for document-heavy enterprise workflows; very early, limited buyer.",
+        "unsure": true
+      },
+      "metal": {
+        "slug": "metal",
+        "tier": "A",
+        "reason": "Context platform for private equity and credit firms; 17 people signing institutional contracts.",
+        "unsure": false
+      },
+      "morph": {
+        "slug": "morph",
+        "tier": "B",
+        "reason": "Two-person inference infrastructure for coding agents; dev tool, but tiny team.",
+        "unsure": false
+      },
+      "outset": {
+        "slug": "outset",
+        "tier": "B",
+        "reason": "120-person AI user interview company; likely beyond ICP size, may have in-house counsel.",
+        "unsure": false
+      },
+      "parea": {
+        "slug": "parea",
+        "tier": "B",
+        "reason": "Two-person LLM evaluation developer platform; early dev tool, uncertain near-term legal need.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "B",
+        "reason": "'Plaid for Commercial Real Estate' API; B2B integrations for proptechs, small team.",
+        "unsure": false
+      },
+      "punchcard": {
+        "slug": "punchcard",
+        "tier": "A",
+        "reason": "Small B2B audit AI platform selling to auditors and clients; early-stage, will sign commercial contracts.",
+        "unsure": false
+      },
+      "pylon-2": {
+        "slug": "pylon-2",
+        "tier": "B",
+        "reason": "B2B support platform at 120 people; heavy contracts but likely has in-house legal or past Series B.",
+        "unsure": false
+      },
+      "sage-ai": {
+        "slug": "sage-ai",
+        "tier": "B",
+        "reason": "Two-person dev tool targeting enterprise codebases; early, legal need not yet evident.",
+        "unsure": true
+      },
+      "salient": {
+        "slug": "salient",
+        "tier": "A",
+        "reason": "AI for largest US auto lenders and hiring; enterprise contracts and employee equity now.",
+        "unsure": false
+      },
+      "shekel-mobility": {
+        "slug": "shekel-mobility",
+        "tier": "C",
+        "reason": "Africa-focused auto dealer marketplace; outside mostly-US ICP, though fintech.",
+        "unsure": false
+      },
+      "silimate": {
+        "slug": "silimate",
+        "tier": "A",
+        "reason": "AI chip design tools licensed by Fortune enterprises; small team signing enterprise licenses.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "A",
+        "reason": "Open source browser automation API helping companies; B2B infra startup with customer contracts.",
+        "unsure": false
+      },
+      "syncly": {
+        "slug": "syncly",
+        "tier": "A",
+        "reason": "$2.1M ARR selling to large CPG brands, backed by YC and SoftBank; enterprise contracts.",
+        "unsure": false
+      },
+      "versive": {
+        "slug": "versive",
+        "tier": "B",
+        "reason": "Three-person AI research platform for teams; early B2B SaaS, need less certain.",
+        "unsure": false
+      },
+      "warp": {
+        "slug": "warp",
+        "tier": "B",
+        "reason": "Raised $85M, 80 staff; likely beyond Series B or with in-house counsel.",
+        "unsure": false
+      },
+      "agave": {
+        "slug": "agave",
+        "tier": "B",
+        "reason": "600+ contractors, 50 staff; strong B2B contracts but may be later-stage.",
+        "unsure": false
+      },
+      "artemis-search": {
+        "slug": "artemis-search",
+        "tier": "B",
+        "reason": "Tiny vector search B2B startup; right shape, no sign of customers or raise.",
+        "unsure": true
+      },
+      "aviaryai": {
+        "slug": "aviaryai",
+        "tier": "A",
+        "reason": "AI voice agents for banks and insurers; regulated enterprise contracts, small team.",
+        "unsure": false
+      },
+      "banabo": {
+        "slug": "banabo",
+        "tier": "B",
+        "reason": "Two-person marketing attribution OS; early B2B, legal need uncertain.",
+        "unsure": false
+      },
+      "blitz": {
+        "slug": "blitz",
+        "tier": "B",
+        "reason": "Small app-building platform over MCP; B2B software, limited evidence of enterprise deals.",
+        "unsure": false
+      },
+      "bobidi": {
+        "slug": "bobidi",
+        "tier": "C",
+        "reason": "Restaurant loyalty quiz platform; serves local restaurants, few complex contracts.",
+        "unsure": false
+      },
+      "chariot-2": {
+        "slug": "chariot-2",
+        "tier": "B",
+        "reason": "DAF payments fintech with 100,000 nonprofits; contract-heavy but mid-size.",
+        "unsure": false
+      },
+      "cinder-2": {
+        "slug": "cinder-2",
+        "tier": "A",
+        "reason": "AI safety infrastructure for frontier labs and enterprises; 30-person B2B with enterprise contracts.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "B",
+        "reason": "Work and agent management platform for teams; B2B SaaS, mostly self-serve.",
+        "unsure": false
+      },
+      "entvin": {
+        "slug": "entvin",
+        "tier": "A",
+        "reason": "AI agents for life sciences regulatory teams; small B2B selling enterprise contracts.",
+        "unsure": false
+      },
+      "flagright": {
+        "slug": "flagright",
+        "tier": "B",
+        "reason": "AML compliance for fintechs and banks across 6 continents; 58 staff, may have counsel.",
+        "unsure": false
+      },
+      "flair-labs": {
+        "slug": "flair-labs",
+        "tier": "A",
+        "reason": "Small AI communications platform for lending teams; B2B contracts with lenders.",
+        "unsure": false
+      },
+      "layerup": {
+        "slug": "layerup",
+        "tier": "A",
+        "reason": "Agentic AI OS for largest financial services enterprises; small team signing enterprise deals.",
+        "unsure": false
+      },
+      "nullstone": {
+        "slug": "nullstone",
+        "tier": "B",
+        "reason": "Two-person cloud deploy developer tool; right shape, early and need unclear.",
+        "unsure": false
+      },
+      "numind": {
+        "slug": "numind",
+        "tier": "A",
+        "reason": "Document extraction LLM used by banks and AXA; enterprise contracts, small team.",
+        "unsure": false
+      }
+    },
+    "1": {
+      "punchcard": {
+        "slug": "punchcard",
+        "tier": "A",
+        "reason": "Small B2B audit AI platform selling to auditors and clients; early-stage, will sign commercial contracts.",
+        "unsure": false
+      },
+      "pylon-2": {
+        "slug": "pylon-2",
+        "tier": "B",
+        "reason": "B2B support platform with 120 staff; likely past Series B or may have in-house counsel.",
+        "unsure": false
+      },
+      "sage-ai": {
+        "slug": "sage-ai",
+        "tier": "B",
+        "reason": "Two-person dev tools startup targeting enterprise code; early, legal need less immediate.",
+        "unsure": false
+      },
+      "salient": {
+        "slug": "salient",
+        "tier": "A",
+        "reason": "AI for auto lenders, working with largest US lenders and hiring; heavy enterprise contracts.",
+        "unsure": false
+      },
+      "shekel-mobility": {
+        "slug": "shekel-mobility",
+        "tier": "C",
+        "reason": "African auto dealer marketplace; mostly non-US operations, weaker fit for US firm.",
+        "unsure": false
+      },
+      "silimate": {
+        "slug": "silimate",
+        "tier": "A",
+        "reason": "Small AI chip design tools team licensing to Fortune enterprises; enterprise contract work.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "A",
+        "reason": "Open source browser automation API for companies; small B2B team signing customer deals.",
+        "unsure": false
+      },
+      "syncly": {
+        "slug": "syncly",
+        "tier": "A",
+        "reason": "$2.1M ARR, backed by YC and SoftBank, selling to large CPG brands; likely fundraising.",
+        "unsure": false
+      },
+      "versive": {
+        "slug": "versive",
+        "tier": "B",
+        "reason": "Three-person AI research platform for teams; early, legal need less certain.",
+        "unsure": false
+      },
+      "warp": {
+        "slug": "warp",
+        "tier": "C",
+        "reason": "Raised $85M, 80 staff; likely beyond ICP stage and may have in-house legal.",
+        "unsure": true
+      },
+      "agave": {
+        "slug": "agave",
+        "tier": "B",
+        "reason": "Construction AI with 600+ contractors, 50 staff; possibly late for ICP but contract-heavy.",
+        "unsure": false
+      },
+      "artemis-search": {
+        "slug": "artemis-search",
+        "tier": "B",
+        "reason": "Three-person vector search B2B startup; early, unclear customer traction.",
+        "unsure": true
+      },
+      "aviaryai": {
+        "slug": "aviaryai",
+        "tier": "A",
+        "reason": "AI voice agents for banks and insurers; regulated enterprise contracts at small team size.",
+        "unsure": false
+      },
+      "banabo": {
+        "slug": "banabo",
+        "tier": "B",
+        "reason": "Two-person marketing attribution startup; privacy-focused B2B but very early.",
+        "unsure": false
+      },
+      "blitz": {
+        "slug": "blitz",
+        "tier": "B",
+        "reason": "Small AI app-building platform; developer tool but unclear enterprise contracting.",
+        "unsure": false
+      },
+      "bobidi": {
+        "slug": "bobidi",
+        "tier": "C",
+        "reason": "Restaurant loyalty quiz platform for local restaurants; small deals, low legal spend.",
+        "unsure": false
+      },
+      "chariot-2": {
+        "slug": "chariot-2",
+        "tier": "B",
+        "reason": "DAF payments fintech with 24 staff; contracts with nonprofits, plausible fit.",
+        "unsure": false
+      },
+      "cinder-2": {
+        "slug": "cinder-2",
+        "tier": "A",
+        "reason": "AI safety infrastructure selling to frontier labs and enterprises; 30-person B2B contract-heavy.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "B",
+        "reason": "Work management platform with 100,000 teams; product-led, fewer bespoke contracts.",
+        "unsure": false
+      },
+      "entvin": {
+        "slug": "entvin",
+        "tier": "B",
+        "reason": "Life sciences regulatory AI agents; small B2B team, enterprise pharma contracts likely.",
+        "unsure": false
+      },
+      "flagright": {
+        "slug": "flagright",
+        "tier": "A",
+        "reason": "AML compliance platform for fintechs and banks; 58 staff, global B2B contracts.",
+        "unsure": false
+      },
+      "flair-labs": {
+        "slug": "flair-labs",
+        "tier": "A",
+        "reason": "AI communications platform for mortgage lending; small B2B team selling to lenders.",
+        "unsure": false
+      },
+      "layerup": {
+        "slug": "layerup",
+        "tier": "A",
+        "reason": "Agentic AI OS for largest financial enterprises; small team, heavy enterprise contracting.",
+        "unsure": false
+      },
+      "nullstone": {
+        "slug": "nullstone",
+        "tier": "B",
+        "reason": "Two-person cloud deployment dev tool; early with uncertain customer contracts.",
+        "unsure": false
+      },
+      "numind": {
+        "slug": "numind",
+        "tier": "A",
+        "reason": "Document extraction LLM used by banks and insurers like AXA; enterprise licensing.",
+        "unsure": false
+      },
+      "redouble-ai": {
+        "slug": "redouble-ai",
+        "tier": "A",
+        "reason": "Three-person team selling an agentic AI operating system to enterprises; first enterprise contracts likely.",
+        "unsure": false
+      },
+      "nessie": {
+        "slug": "nessie",
+        "tier": "B",
+        "reason": "Two-person, very early B2B AI tool for teams; the legal need is not yet clear.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "A",
+        "reason": "Five-person team with Fortune 500 enterprises and startups as customers; signs commercial contracts.",
+        "unsure": false
+      },
+      "ctgt": {
+        "slug": "ctgt",
+        "tier": "A",
+        "reason": "Ten-person enterprise AI company targeting Fortune 500 and regulated industries; heavy contracting.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "B",
+        "reason": "Fifteen-person B2B sales SaaS for response teams; plausible but no funding or contract trigger mentioned.",
+        "unsure": false
+      },
+      "juicebox": {
+        "slug": "juicebox",
+        "tier": "C",
+        "reason": "130 people heading to $100M ARR; likely beyond Series B with in-house legal.",
+        "unsure": false
+      },
+      "dailybot": {
+        "slug": "dailybot",
+        "tier": "B",
+        "reason": "Eleven-person team-coordination SaaS from 2021; right shape but no stated legal trigger.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "A",
+        "reason": "Four people, $840K ARR from Fortune 500 and listed-company enterprise contracts; heavy contracting now.",
+        "unsure": false
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "B",
+        "reason": "Three-person enterprise agent platform with forward-deployed engineers; description is very thin.",
+        "unsure": true
+      },
+      "pomerado": {
+        "slug": "pomerado",
+        "tier": "B",
+        "reason": "Two-person API/MCP infrastructure for enterprise workflows; early, with uncertain contract volume.",
+        "unsure": false
+      },
+      "rex-inc": {
+        "slug": "rex-inc",
+        "tier": "B",
+        "reason": "Two-person managed AI service for enterprise order-to-cash, live with customers; early stage.",
+        "unsure": false
+      },
+      "salus": {
+        "slug": "salus",
+        "tier": "B",
+        "reason": "Two-person API for agent guardrails; B2B infrastructure, but still very early.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "B",
+        "reason": "Six-person internal agent infrastructure for enterprise; the description is thin.",
+        "unsure": true
+      },
+      "downlink": {
+        "slug": "downlink",
+        "tier": "C",
+        "reason": "Solo-founder LLM API with a thin description; legal need unlikely soon.",
+        "unsure": true
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "B",
+        "reason": "Five-person API platform with deployments above 1M requests a month; B2B infrastructure.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "B",
+        "reason": "Seven-person localization engineering platform with translation APIs for teams; plausible B2B buyer.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "A",
+        "reason": "Five-person B2B sales platform backed by YC, Link and Cervin, serving OpenAI; active contracting.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "B",
+        "reason": "Three-person enterprise AI agent automation platform; early, with no traction stated.",
+        "unsure": false
+      },
+      "backdrop": {
+        "slug": "backdrop",
+        "tier": "B",
+        "reason": "Two-person AI coworker platform for teams; small, and no clear legal trigger.",
+        "unsure": false
+      },
+      "concourse": {
+        "slug": "concourse",
+        "tier": "A",
+        "reason": "Fifteen people, raised $20M, in production at Fortune 500 finance teams; enterprise contracts.",
+        "unsure": false
+      },
+      "conduit": {
+        "slug": "conduit",
+        "tier": "A",
+        "reason": "Under 20 people, recently closed a $6M Seed, 100+ customers, hiring.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "A",
+        "reason": "Eight-person data API company with enterprise customers like HubSpot and Docusign; data contracts.",
+        "unsure": false
+      },
+      "terminal": {
+        "slug": "terminal",
+        "tier": "B",
+        "reason": "Seventeen people, recently raised Series A; Toronto-based, outside the mostly-US core.",
+        "unsure": false
+      },
+      "truewind": {
+        "slug": "truewind",
+        "tier": "B",
+        "reason": "Thirty-person AI accounting software for accounting teams; B2B, but no funding or contract trigger stated.",
+        "unsure": false
+      },
+      "axle": {
+        "slug": "axle",
+        "tier": "A",
+        "reason": "Twenty-person fintech insurance infrastructure with Fortune 500 clients, VC-backed.",
+        "unsure": false
+      },
+      "nyckel": {
+        "slug": "nyckel",
+        "tier": "B",
+        "reason": "Tiny ML platform for developers; B2B fit but contract volume uncertain at 4 people.",
+        "unsure": false
+      },
+      "promptloop": {
+        "slug": "promptloop",
+        "tier": "B",
+        "reason": "Two-person B2B data enrichment for GTM teams; right shape, early legal need.",
+        "unsure": false
+      },
+      "provision": {
+        "slug": "provision",
+        "tier": "B",
+        "reason": "Construction contract-risk AI, not a legal-services rival; 19-person YC B2B company.",
+        "unsure": true
+      },
+      "pump-co": {
+        "slug": "pump-co",
+        "tier": "A",
+        "reason": "75-person fintech serving startups at scale; growth-stage contracts, hiring, and equity work likely.",
+        "unsure": false
+      },
+      "reality-defender": {
+        "slug": "reality-defender",
+        "tier": "A",
+        "reason": "Enterprise and government deepfake detection; heavy enterprise contracting at 54 people.",
+        "unsure": false
+      },
+      "relate": {
+        "slug": "relate",
+        "tier": "B",
+        "reason": "Small B2B CRM platform; fits core profile but need timing unclear.",
+        "unsure": false
+      },
+      "sero": {
+        "slug": "sero",
+        "tier": "B",
+        "reason": "Two-person B2B implementation platform; very early, legal need uncertain.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "A",
+        "reason": "Voice AI for call centers doing collections and outbound; B2B contracts plus compliance exposure.",
+        "unsure": false
+      },
+      "sota2": {
+        "slug": "sota2",
+        "tier": "B",
+        "reason": "Small AI marketplace for businesses; B2B but light commercial contracting.",
+        "unsure": false
+      },
+      "spade": {
+        "slug": "spade",
+        "tier": "A",
+        "reason": "30-person fintech data platform selling to finance companies; heavy contract needs.",
+        "unsure": false
+      },
+      "sphere": {
+        "slug": "sphere",
+        "tier": "A",
+        "reason": "Tax compliance platform serving Lovable, ElevenLabs, Replit; enterprise contracts, international.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "Six-person B2B conversation-data platform; plausible but early.",
+        "unsure": false
+      },
+      "subscriptionflow": {
+        "slug": "subscriptionflow",
+        "tier": "B",
+        "reason": "SaaS revenue platform for SMBs; smaller contracts, venture stage unclear.",
+        "unsure": false
+      },
+      "theneo": {
+        "slug": "theneo",
+        "tier": "B",
+        "reason": "25-person API docs devtool; B2B fit, legal need less specific.",
+        "unsure": false
+      },
+      "thera": {
+        "slug": "thera",
+        "tier": "A",
+        "reason": "YC-backed finance OS with global payroll, serving hundreds of companies; regulated, contract-heavy.",
+        "unsure": false
+      },
+      "trellus": {
+        "slug": "trellus",
+        "tier": "B",
+        "reason": "Small per-seat sales dialer; B2B SaaS but self-serve contracts.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "A",
+        "reason": "35-person embedded API infrastructure for companies' products; B2B licensing contracts.",
+        "unsure": false
+      },
+      "affogato-ai": {
+        "slug": "affogato-ai",
+        "tier": "C",
+        "reason": "Creator and brand AI studio, credit-wallet model; few enterprise contracts.",
+        "unsure": false
+      },
+      "anakin": {
+        "slug": "anakin",
+        "tier": "A",
+        "reason": "70-person web data API for AI teams; scaling contracts and data-use legal issues.",
+        "unsure": false
+      },
+      "authzed": {
+        "slug": "authzed",
+        "tier": "A",
+        "reason": "Authorization infrastructure at OpenAI and Zoom; enterprise contracting at 31 people.",
+        "unsure": false
+      },
+      "coast": {
+        "slug": "coast",
+        "tier": "A",
+        "reason": "Demo platform for the world's largest enterprises; enterprise contracts at 35 people.",
+        "unsure": false
+      },
+      "contraforce": {
+        "slug": "contraforce",
+        "tier": "B",
+        "reason": "Security platform for service providers; B2B fit, need timing unclear.",
+        "unsure": false
+      },
+      "curvenote": {
+        "slug": "curvenote",
+        "tier": "B",
+        "reason": "Scientific content system for R&D teams; B2B SaaS, smaller, niche.",
+        "unsure": false
+      },
+      "epsilon3-inc": {
+        "slug": "epsilon3-inc",
+        "tier": "B",
+        "reason": "US SaaS for aerospace and defense operations; contracts likely, stage unclear.",
+        "unsure": false
+      },
+      "evidence": {
+        "slug": "evidence",
+        "tier": "B",
+        "reason": "Open-source BI startup, six people; devtool fit but commercial contract volume uncertain.",
+        "unsure": false
+      },
+      "risotto": {
+        "slug": "risotto",
+        "tier": "A",
+        "reason": "Early-stage B2B AI IT helpdesk tool selling to IT teams; small seed-stage team signing customer contracts.",
+        "unsure": false
+      },
+      "tamarind-bio": {
+        "slug": "tamarind-bio",
+        "tier": "A",
+        "reason": "API platform used by top-20 pharma like Eli Lilly; enterprise contracts and growing 20-person team.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "A",
+        "reason": "Early B2B agent analytics SDK platform with first customers like Dutch.com; small seed-stage team.",
+        "unsure": false
+      },
+      "agentcollect": {
+        "slug": "agentcollect",
+        "tier": "A",
+        "reason": "Live with Dell, Microsoft, FedEx, hundreds of enterprises; 42-person fintech with heavy contract needs.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "B",
+        "reason": "B2B gen AI infrastructure for large companies, but vague description and unclear traction.",
+        "unsure": true
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "B",
+        "reason": "Small B2B sales intent tool for sales teams; plausible early contracts but tiny team.",
+        "unsure": false
+      },
+      "contour": {
+        "slug": "contour",
+        "tier": "B",
+        "reason": "Enterprise healthcare voice AI with HIPAA needs, but two-person team suggests early stage.",
+        "unsure": false
+      },
+      "corgea": {
+        "slug": "corgea",
+        "tier": "A",
+        "reason": "B2B AppSec platform with production customers like Zapier; signing enterprise security contracts.",
+        "unsure": false
+      },
+      "dataglade": {
+        "slug": "dataglade",
+        "tier": "C",
+        "reason": "Stock research tool for investors, two-person team; likely prosumer buyers, light contract needs.",
+        "unsure": false
+      },
+      "fastgen": {
+        "slug": "fastgen",
+        "tier": "B",
+        "reason": "Low-code API and workflow builder; B2B dev tool but no customer traction mentioned.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "B",
+        "reason": "Developer API for agent harnesses with open-source licensing; small early team, traction unclear.",
+        "unsure": false
+      },
+      "infisical": {
+        "slug": "infisical",
+        "tier": "A",
+        "reason": "70-person security infrastructure platform for developers; heavy enterprise contracts, likely Series A/B.",
+        "unsure": false
+      },
+      "inkeep": {
+        "slug": "inkeep",
+        "tier": "A",
+        "reason": "Agent platform deployed by Anthropic, Midjourney, PostHog; enterprise contracts at 18-person scale.",
+        "unsure": false
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "Raised $1.6M seed; open-source LLM gateway trusted by Adobe, Samsara, needing enterprise contracts.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "A",
+        "reason": "Single integrations API for SaaS companies; B2B dev tool with customer contracts.",
+        "unsure": false
+      },
+      "nowadays": {
+        "slug": "nowadays",
+        "tier": "A",
+        "reason": "Corporate events platform used by Google, Airbnb, BlackRock; enterprise and vendor contracts.",
+        "unsure": false
+      },
+      "omnistrate": {
+        "slug": "omnistrate",
+        "tier": "A",
+        "reason": "25-person B2B control plane for software companies; enterprise deployments and marketplace contracts.",
+        "unsure": false
+      },
+      "pier": {
+        "slug": "pier",
+        "tier": "B",
+        "reason": "Credit API with compliance and licensing; fintech legal needs but regulatory specialists may be preferred.",
+        "unsure": false
+      },
+      "poplarml": {
+        "slug": "poplarml",
+        "tier": "C",
+        "reason": "Two-person ML deployment tool, no traction mentioned; legal need unlikely near term.",
+        "unsure": true
+      },
+      "refine": {
+        "slug": "refine",
+        "tier": "B",
+        "reason": "Open-source React framework for enterprise apps; strong community but commercial contracts uncertain.",
+        "unsure": false
+      },
+      "reflex": {
+        "slug": "reflex",
+        "tier": "A",
+        "reason": "Platform plus engineering services for businesses; services and customer contracts drive legal work.",
+        "unsure": false
+      },
+      "trainy": {
+        "slug": "trainy",
+        "tier": "B",
+        "reason": "GPU cluster management platform for AI teams; small team, traction unstated.",
+        "unsure": false
+      },
+      "vector": {
+        "slug": "vector",
+        "tier": "B",
+        "reason": "20-person B2B advertising platform; contact-level targeting raises privacy contract work, but the name conflict is unclear.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "B",
+        "reason": "Small B2B AI root-cause analysis tool; early stage, customer traction unclear.",
+        "unsure": true
+      },
+      "agency": {
+        "slug": "agency",
+        "tier": "A",
+        "reason": "50-person AI security and compliance services company signing many customer contracts.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "A",
+        "reason": "B2B AI infrastructure, 8 people, permissioned context graph for companies; enterprise contracts coming.",
+        "unsure": false
+      },
+      "kashikoi": {
+        "slug": "kashikoi",
+        "tier": "B",
+        "reason": "Two-person B2B AI benchmarking tool for enterprise agents; early, need less certain.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Backed by Accel, 22 staff, SOC 2, trusted by Cash App; heavy contracts and hiring.",
+        "unsure": false
+      },
+      "lapis": {
+        "slug": "lapis",
+        "tier": "B",
+        "reason": "AI ad platform for DTC and SaaS businesses; small team, SMB-leaning contracts.",
+        "unsure": false
+      },
+      "lumari": {
+        "slug": "lumari",
+        "tier": "A",
+        "reason": "Well-funded YC procurement platform selling to supply chain teams; enterprise contracts likely.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "B",
+        "reason": "B2B platform for MSPs billing AI agents; reseller contracts plausible but very early.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "C",
+        "reason": "Research company for game development AI; few customer contracts implied.",
+        "unsure": true
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "A",
+        "reason": "Browser infra API for AI agents, developer tools core ICP; customer contracts likely.",
+        "unsure": false
+      },
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "A",
+        "reason": "Post-training platform working with fast-growing AI companies; B2B contracts and hiring.",
+        "unsure": false
+      },
+      "paraquery": {
+        "slug": "paraquery",
+        "tier": "B",
+        "reason": "Managed GPU Spark infra, solo founder; fits ICP but very early to need counsel.",
+        "unsure": false
+      },
+      "rebolt": {
+        "slug": "rebolt",
+        "tier": "B",
+        "reason": "Agentic AI platform for aircraft maintenance operators; enterprise contracts, small team.",
+        "unsure": false
+      },
+      "riviera": {
+        "slug": "riviera",
+        "tier": "B",
+        "reason": "AI phone receptionist for hotels; two-person team, B2B but SMB customers.",
+        "unsure": false
+      },
+      "rowflow": {
+        "slug": "rowflow",
+        "tier": "B",
+        "reason": "AI conversation platform replacing forms; two-person B2B SaaS, need less certain.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "A",
+        "reason": "Streams API, developer infrastructure; core ICP shape with customer contracts ahead.",
+        "unsure": false
+      },
+      "sennu-ai": {
+        "slug": "sennu-ai",
+        "tier": "C",
+        "reason": "Vague AI systems builder for traditional companies; services-like, thin description.",
+        "unsure": true
+      },
+      "the-context-company": {
+        "slug": "the-context-company",
+        "tier": "B",
+        "reason": "Two-person AI agent analytics tool for engineers; B2B fit but very early.",
+        "unsure": false
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "B",
+        "reason": "Open source agent improvement platform; dev tools fit, early commercial stage.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "A",
+        "reason": "AI agents for enterprise teams, 11 staff; enterprise contracts and hiring now.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "A",
+        "reason": "Parsing APIs serving startups and NASDAQ-listed enterprises; enterprise contracts active.",
+        "unsure": false
+      },
+      "uselemma": {
+        "slug": "uselemma",
+        "tier": "B",
+        "reason": "Two-person AI agent monitoring tool; dev tools fit, early stage.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "A",
+        "reason": "High-performance S3 file system infra, 11 staff; enterprise infrastructure contracts.",
+        "unsure": false
+      },
+      "capitol-ai": {
+        "slug": "capitol-ai",
+        "tier": "A",
+        "reason": "Enterprise AI OS for regulated institutions; complex enterprise contracts, 11 staff.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "A",
+        "reason": "Coding agent platform used by Exa, Warp; SOC 2, B2B customer contracts.",
+        "unsure": false
+      },
+      "centauri-ai": {
+        "slug": "centauri-ai",
+        "tier": "B",
+        "reason": "Management layer for AI coding agents for teams; dev tools fit, traction unclear.",
+        "unsure": false
+      },
+      "clarum": {
+        "slug": "clarum",
+        "tier": "B",
+        "reason": "AI diligence agents for private market investors; B2B fintech but two-person team.",
+        "unsure": false
+      },
+      "coris": {
+        "slug": "coris",
+        "tier": "A",
+        "reason": "B2B fintech risk platform, backed by YC and Lux, signing enterprise customers like GoFundMe and Kajabi.",
+        "unsure": false
+      },
+      "karate-labs": {
+        "slug": "karate-labs",
+        "tier": "B",
+        "reason": "Open-source API testing used by Fortune 500, but only a 2-person team; legal need is uncertain.",
+        "unsure": false
+      },
+      "strac": {
+        "slug": "strac",
+        "tier": "A",
+        "reason": "Security SaaS selling to enterprises like UiPath and Databricks; heavy enterprise contracting.",
+        "unsure": false
+      },
+      "confido": {
+        "slug": "confido",
+        "tier": "B",
+        "reason": "Fintech platform for CPG brands, but 65 people from 2021 may already have counsel.",
+        "unsure": false
+      },
+      "rulebricks": {
+        "slug": "rulebricks",
+        "tier": "C",
+        "reason": "Tiny decision-logic API tool from 2021 with no funding or enterprise traction signals.",
+        "unsure": true
+      },
+      "infeedo-ai": {
+        "slug": "infeedo-ai",
+        "tier": "C",
+        "reason": "Asia-based 150-person HR platform, likely past the ICP stage and outside the US.",
+        "unsure": false
+      },
+      "alkera-ai": {
+        "slug": "alkera-ai",
+        "tier": "A",
+        "reason": "New enterprise data AI platform for regulated industries; formation and first contracts are imminent.",
+        "unsure": false
+      },
+      "captain": {
+        "slug": "captain",
+        "tier": "B",
+        "reason": "Early developer API infrastructure with a free tier; fewer enterprise contracts near-term.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "A",
+        "reason": "YC W26 B2B AI sales agent with paying CPG brand customers; signing commercial contracts.",
+        "unsure": false
+      },
+      "databuddy": {
+        "slug": "databuddy",
+        "tier": "B",
+        "reason": "Solo-founder AI analytics tool at a very early stage; legal need is likely formation only.",
+        "unsure": true
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "A",
+        "reason": "Post-trains models on customer production traffic; enterprise data and contract terms are needed.",
+        "unsure": false
+      },
+      "keyframe-labs": {
+        "slug": "keyframe-labs",
+        "tier": "B",
+        "reason": "Early AI avatar model company with developer API; commercial contracts are coming but uncertain.",
+        "unsure": false
+      },
+      "luca-iq": {
+        "slug": "luca-iq",
+        "tier": "A",
+        "reason": "API-first tax engine for fintechs and CPA firms; B2B fintech contracts and seed stage.",
+        "unsure": false
+      },
+      "mirrors": {
+        "slug": "mirrors",
+        "tier": "B",
+        "reason": "Early AI agent infrastructure for developers; legal need is less certain.",
+        "unsure": false
+      },
+      "o11": {
+        "slug": "o11",
+        "tier": "B",
+        "reason": "Fintech-adjacent agent wallet for paid services; early but payments raise contract needs.",
+        "unsure": false
+      },
+      "openlake-technologies": {
+        "slug": "openlake-technologies",
+        "tier": "A",
+        "reason": "Trains models on company datasets for B2B customers; data and commercial agreements are needed.",
+        "unsure": false
+      },
+      "plover-labs": {
+        "slug": "plover-labs",
+        "tier": "A",
+        "reason": "Sells AI coding to enterprises; enterprise contracts with IP and security terms ahead.",
+        "unsure": false
+      },
+      "poth-labs": {
+        "slug": "poth-labs",
+        "tier": "B",
+        "reason": "Early B2B agentic research platform with a thin description and unclear customers.",
+        "unsure": true
+      },
+      "screenpipe": {
+        "slug": "screenpipe",
+        "tier": "B",
+        "reason": "Company workflow recording and AI agents platform; early B2B, with need still forming.",
+        "unsure": false
+      },
+      "sensordev": {
+        "slug": "sensordev",
+        "tier": "B",
+        "reason": "AI code review for teams; early devtool with likely self-serve sales motion.",
+        "unsure": false
+      },
+      "zerosettle": {
+        "slug": "zerosettle",
+        "tier": "B",
+        "reason": "iMessage API at $49/month; self-serve developer product with fewer negotiated contracts.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "A",
+        "reason": "AI agents for financial services with forward-deployed engineers; complex enterprise contracts needed.",
+        "unsure": false
+      },
+      "adentris": {
+        "slug": "adentris",
+        "tier": "B",
+        "reason": "Healthcare IT AI selling to providers; contracts are needed but it is outside the core segments.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "B",
+        "reason": "Open-source decision platform for teams; B2B but no traction or funding signals.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "AI evals platform selling to enterprises, 7-person team; enterprise contracts are underway.",
+        "unsure": false
+      },
+      "winfunc": {
+        "slug": "winfunc",
+        "tier": "A",
+        "reason": "Two-person B2B security startup selling to codebases like Google, Supabase; early-stage, will sign enterprise contracts.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "A",
+        "reason": "Enterprise context layer for agents, 10-person B2B AI startup selling to enterprises; needs commercial contracts.",
+        "unsure": false
+      },
+      "zeropath": {
+        "slug": "zeropath",
+        "tier": "A",
+        "reason": "10-person B2B security developer tool; early-stage, signing engineering-team customer contracts.",
+        "unsure": false
+      },
+      "aisdr": {
+        "slug": "aisdr",
+        "tier": "B",
+        "reason": "34-person B2B AI sales agent; right shape, but likely already has counsel at this size.",
+        "unsure": false
+      },
+      "artie": {
+        "slug": "artie",
+        "tier": "A",
+        "reason": "20-person B2B data infrastructure software selling to companies; enterprise contracts likely.",
+        "unsure": false
+      },
+      "baserun": {
+        "slug": "baserun",
+        "tier": "B",
+        "reason": "Two-person LLM observability platform for AI teams; early, but customer traction unclear.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "B",
+        "reason": "BAML programming language for AI agents; developer tool with less certain commercial contracting.",
+        "unsure": false
+      },
+      "bretton-ai": {
+        "slug": "bretton-ai",
+        "tier": "A",
+        "reason": "Fintech platform selling to regulated banks; 34 people, heavy enterprise contracting needs.",
+        "unsure": false
+      },
+      "bronco-ai": {
+        "slug": "bronco-ai",
+        "tier": "A",
+        "reason": "Well-funded, tier-1 backed, deployed at chip companies; small team signing enterprise deals.",
+        "unsure": false
+      },
+      "casca": {
+        "slug": "casca",
+        "tier": "A",
+        "reason": "Fintech AI platform serving top 10 US banks, scaling team quickly; contracts and hiring.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "A",
+        "reason": "6-person B2B AI agent platform for the Office of the CFO; early enterprise contracts.",
+        "unsure": false
+      },
+      "clearest-health": {
+        "slug": "clearest-health",
+        "tier": "B",
+        "reason": "Healthcare IT for independent practices; venture-track, but outside the core B2B software segment.",
+        "unsure": false
+      },
+      "converge": {
+        "slug": "converge",
+        "tier": "A",
+        "reason": "B2B AI growth platform serving big consumer brands like Hims & Hers; 13-person team.",
+        "unsure": false
+      },
+      "credal-ai": {
+        "slug": "credal-ai",
+        "tier": "A",
+        "reason": "Enterprise platform for MCP servers; 14-person B2B startup selling to enterprises.",
+        "unsure": false
+      },
+      "datashare": {
+        "slug": "datashare",
+        "tier": "B",
+        "reason": "Solo-founder embedded analytics platform; B2B fit, but traction and legal need uncertain.",
+        "unsure": true
+      },
+      "double-coding-copilot": {
+        "slug": "double-coding-copilot",
+        "tier": "C",
+        "reason": "Two-person coding copilot competing with GitHub Copilot; few enterprise contracts likely.",
+        "unsure": false
+      },
+      "hindsight": {
+        "slug": "hindsight",
+        "tier": "A",
+        "reason": "B2B sales platform used by Ironclad, LaunchDarkly, Klaviyo; small team signing enterprise contracts.",
+        "unsure": false
+      },
+      "hockeystack": {
+        "slug": "hockeystack",
+        "tier": "B",
+        "reason": "32-person B2B revenue platform; strong fit shape, but may already have legal support.",
+        "unsure": false
+      },
+      "icepanel": {
+        "slug": "icepanel",
+        "tier": "B",
+        "reason": "Collaborative diagramming tool for engineering teams; B2B SaaS, but enterprise contracting need less clear.",
+        "unsure": false
+      },
+      "lightski": {
+        "slug": "lightski",
+        "tier": "B",
+        "reason": "One-person AI agents for enterprise document workflows; early, with one customer cited.",
+        "unsure": true
+      },
+      "metal": {
+        "slug": "metal",
+        "tier": "A",
+        "reason": "17-person AI context platform selling to private equity firms; enterprise contracts.",
+        "unsure": false
+      },
+      "morph": {
+        "slug": "morph",
+        "tier": "B",
+        "reason": "Two-person inference provider for coding agents; B2B infrastructure, but customer contracts unclear.",
+        "unsure": false
+      },
+      "outset": {
+        "slug": "outset",
+        "tier": "C",
+        "reason": "120-person AI user interview company; too large, likely has in-house counsel.",
+        "unsure": false
+      },
+      "parea": {
+        "slug": "parea",
+        "tier": "B",
+        "reason": "Two-person LLM evaluation developer platform; early, and legal need is uncertain.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "B",
+        "reason": "6-person API, 'Plaid for CRE', for proptechs; B2B, but niche vertical.",
+        "unsure": false
+      },
+      "quill": {
+        "slug": "quill",
+        "tier": "B",
+        "reason": "B2B API platform for customer-facing dashboards; small team, older batch, unclear current legal trigger.",
+        "unsure": false
+      },
+      "skypher": {
+        "slug": "skypher",
+        "tier": "A",
+        "reason": "B2B security platform selling to Fortune 500 customers like Adobe; heavy enterprise contracting, small team.",
+        "unsure": false
+      },
+      "zuddl": {
+        "slug": "zuddl",
+        "tier": "B",
+        "reason": "B2B events platform with enterprise customers, but 120 staff may already have in-house counsel.",
+        "unsure": false
+      },
+      "10x-science": {
+        "slug": "10x-science",
+        "tier": "B",
+        "reason": "New AI platform for drug developers; venture-track, but biotech is outside the core B2B software focus.",
+        "unsure": false
+      },
+      "agnost-ai": {
+        "slug": "agnost-ai",
+        "tier": "A",
+        "reason": "New AI agent monitoring devtool for teams; two-person seed-stage team facing formation and early contracts.",
+        "unsure": false
+      },
+      "akon-labs": {
+        "slug": "akon-labs",
+        "tier": "B",
+        "reason": "Pitches itself as 'Databricks for Enterprise Codebases'; enterprise devtool, but there's no description.",
+        "unsure": true
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "B",
+        "reason": "AI productivity agent that starts with individuals; the team sale, and contracts, come later.",
+        "unsure": false
+      },
+      "ample-computer": {
+        "slug": "ample-computer",
+        "tier": "B",
+        "reason": "Cloud for agents deploying apps; serves new builders rather than enterprise contracts so far.",
+        "unsure": false
+      },
+      "aucert": {
+        "slug": "aucert",
+        "tier": "A",
+        "reason": "AI agents verifying mobile apps for dev teams; early B2B devtool facing first customer contracts.",
+        "unsure": false
+      },
+      "click": {
+        "slug": "click",
+        "tier": "B",
+        "reason": "Managed Agents API run by a solo founder; developer devtool, early, with formation needs likely.",
+        "unsure": false
+      },
+      "conifer": {
+        "slug": "conifer",
+        "tier": "A",
+        "reason": "AI gateway and router for agents with model-provider agreements; early B2B infrastructure startup.",
+        "unsure": false
+      },
+      "corelayer": {
+        "slug": "corelayer",
+        "tier": "A",
+        "reason": "Sells AI production engineering to top-10 US banks and S&P 500 fintechs; heavy enterprise contracts.",
+        "unsure": false
+      },
+      "decawork": {
+        "slug": "decawork",
+        "tier": "B",
+        "reason": "Trains company-specific models approving AI actions; B2B infrastructure, but customer traction is unclear.",
+        "unsure": false
+      },
+      "dualizer": {
+        "slug": "dualizer",
+        "tier": "B",
+        "reason": "Agentic physics simulation for manufacturing; B2B, but an industrial buyer base, early stage.",
+        "unsure": false
+      },
+      "elimentary": {
+        "slug": "elimentary",
+        "tier": "A",
+        "reason": "Fintech agents running private credit fund operations; contracts with funds handling sensitive data.",
+        "unsure": false
+      },
+      "flashdrive": {
+        "slug": "flashdrive",
+        "tier": "B",
+        "reason": "Shared drive for teams and AI agents; early-stage B2B infrastructure, contract need is less clear.",
+        "unsure": false
+      },
+      "korso": {
+        "slug": "korso",
+        "tier": "B",
+        "reason": "Agent-first GTM revenue system in early access; B2B SaaS, but still pre-customer.",
+        "unsure": false
+      },
+      "nebusec": {
+        "slug": "nebusec",
+        "tier": "A",
+        "reason": "AI cyber defense offering security audits to customers; needs services agreements and liability terms.",
+        "unsure": false
+      },
+      "opentag": {
+        "slug": "opentag",
+        "tier": "B",
+        "reason": "AI coworker in Slack for companies; early B2B tool with uncertain near-term legal need.",
+        "unsure": false
+      },
+      "orikata-bio-pbc": {
+        "slug": "orikata-bio-pbc",
+        "tier": "C",
+        "reason": "Solo-founder PBC building a scientist workspace; research users make it an unlikely near-term buyer.",
+        "unsure": false
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "B",
+        "reason": "Agent optimization engine for engineers; early B2B devtool, customer traction unstated.",
+        "unsure": false
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "C",
+        "reason": "Open-source free desktop app for coding agents; little commercial contracting implied.",
+        "unsure": false
+      },
+      "reific": {
+        "slug": "reific",
+        "tier": "B",
+        "reason": "Solo founder selling RL environments to frontier labs; high-stakes data deals, but very early.",
+        "unsure": false
+      },
+      "rightnow": {
+        "slug": "rightnow",
+        "tier": "B",
+        "reason": "GPU tuning and private hosting for companies with zero data retention; B2B infra, early stage.",
+        "unsure": false
+      },
+      "rindler": {
+        "slug": "rindler",
+        "tier": "C",
+        "reason": "Free desktop app for developers, no account needed; few commercial contracts.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "A",
+        "reason": "B2B AI inference marketplace serving production teams; early-stage, needs provider and customer contracts.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "A",
+        "reason": "AI infrastructure with OpenAI-compatible API; open-source SDKs and enterprise serving need commercial contracts.",
+        "unsure": false
+      },
+      "rystic": {
+        "slug": "rystic",
+        "tier": "B",
+        "reason": "Two-person dev tools startup for simulation testing; very early, need less immediate.",
+        "unsure": false
+      },
+      "simulithic": {
+        "slug": "simulithic",
+        "tier": "B",
+        "reason": "Early dev tools startup testing apps with AI users; thin description, likely pre-revenue.",
+        "unsure": true
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "A",
+        "reason": "AI agent VM infrastructure for B2B; cloud infra deals need commercial contracts and terms.",
+        "unsure": false
+      },
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "B",
+        "reason": "Applied AI research lab selling to model trainers; services-style work, uncertain contract volume.",
+        "unsure": false
+      },
+      "traceforce": {
+        "slug": "traceforce",
+        "tier": "A",
+        "reason": "AI security selling to security teams from startups to Fortune 500s; enterprise contracts likely.",
+        "unsure": false
+      },
+      "workers-io": {
+        "slug": "workers-io",
+        "tier": "B",
+        "reason": "Simulation verification for mission-critical software; B2B dev tool, very early two-person team.",
+        "unsure": false
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "B",
+        "reason": "AI mobile app platform for developers; some consumer apps, B2B contract need less clear.",
+        "unsure": false
+      },
+      "alter": {
+        "slug": "alter",
+        "tier": "A",
+        "reason": "Zero-trust access platform for AI agents; security product sells into enterprises with contracts.",
+        "unsure": false
+      },
+      "amika": {
+        "slug": "amika",
+        "tier": "B",
+        "reason": "Agent devboxes and CI runners on own hardware; dev tool, likely self-serve early.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "A",
+        "reason": "AI E2E testing for coding agents; five-person B2B dev tool signing customers.",
+        "unsure": false
+      },
+      "blindpay": {
+        "slug": "blindpay",
+        "tier": "A",
+        "reason": "Stablecoin payments API for companies; fintech with nine staff, heavy contract and compliance needs.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "A",
+        "reason": "Enterprise-grade AI support reps for call centers; 14 staff signing enterprise contracts and hiring.",
+        "unsure": false
+      },
+      "capacitive": {
+        "slug": "capacitive",
+        "tier": "B",
+        "reason": "Data gateway for agents with security filtering; B2B dev tool, early stage.",
+        "unsure": false
+      },
+      "clerked": {
+        "slug": "clerked",
+        "tier": "A",
+        "reason": "AI accounts payable platform for businesses; B2B fintech SaaS needing customer contracts.",
+        "unsure": false
+      },
+      "clodo": {
+        "slug": "clodo",
+        "tier": "B",
+        "reason": "People discovery used by B2Bs and Fortune 500s; data business, thin description.",
+        "unsure": true
+      },
+      "cohesive": {
+        "slug": "cohesive",
+        "tier": "C",
+        "reason": "Agentic CRM for blue-collar local service businesses; SMB customers, fewer complex contracts.",
+        "unsure": false
+      },
+      "contrario": {
+        "slug": "contrario",
+        "tier": "A",
+        "reason": "AI recruiting platform at $6M ARR, 20 staff; many customer and recruiter contracts.",
+        "unsure": false
+      },
+      "corsair": {
+        "slug": "corsair",
+        "tier": "B",
+        "reason": "Integrations API for developers; early two-person dev tool, likely self-serve.",
+        "unsure": false
+      },
+      "docket": {
+        "slug": "docket",
+        "tier": "B",
+        "reason": "AI web testing agents; early B2B dev tool, thin description.",
+        "unsure": true
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "C",
+        "reason": "No-code mobile app builder for anyone; prosumer focus, fewer enterprise contracts.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "B",
+        "reason": "App hosting platform inside Claude and ChatGPT; infra startup, mostly consumer-facing usage.",
+        "unsure": false
+      },
+      "g-lnk": {
+        "slug": "g-lnk",
+        "tier": "B",
+        "reason": "Healthcare expert-matching platform with compliance focus; B2B but outside core software segment.",
+        "unsure": false
+      },
+      "golf": {
+        "slug": "golf",
+        "tier": "A",
+        "reason": "Agentic AI security and governance for enterprises; solo founder needs enterprise contracts and hiring.",
+        "unsure": false
+      },
+      "cyberdesk": {
+        "slug": "cyberdesk",
+        "tier": "A",
+        "reason": "Launched July, production customers in healthcare EHRs; early B2B AI startup signing enterprise contracts.",
+        "unsure": false
+      },
+      "dexto": {
+        "slug": "dexto",
+        "tier": "B",
+        "reason": "Two-person developer API for AI agents; early stage, commercial contract need less certain.",
+        "unsure": false
+      },
+      "embedder": {
+        "slug": "embedder",
+        "tier": "A",
+        "reason": "YC-backed AI firmware platform serving customers across NA, Europe, APAC; enterprise contracts likely.",
+        "unsure": false
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "A",
+        "reason": "YC-backed B2B sales AI replacing Gong for teams; growing team signing customer contracts.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "B",
+        "reason": "MCP cloud platform with open-source traction; commercial contract volume still emerging.",
+        "unsure": false
+      },
+      "mindfort": {
+        "slug": "mindfort",
+        "tier": "A",
+        "reason": "Autonomous security testing platform for teams; security sales mean heavy enterprise contract negotiation.",
+        "unsure": false
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "B",
+        "reason": "Open-source managed agents API, small team; legal need plausible but uncertain.",
+        "unsure": true
+      },
+      "quantstruct": {
+        "slug": "quantstruct",
+        "tier": "B",
+        "reason": "AI docs for enterprise software, two-person team; early commercial contracts likely but uncertain.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "A",
+        "reason": "12-person data infrastructure on people/entities; data privacy and customer contracts drive legal need.",
+        "unsure": false
+      },
+      "tinfoil": {
+        "slug": "tinfoil",
+        "tier": "A",
+        "reason": "Confidential AI platform selling privacy guarantees; enterprise contracts and DPAs needed.",
+        "unsure": false
+      },
+      "uplane": {
+        "slug": "uplane",
+        "tier": "A",
+        "reason": "26-person team replacing agencies for enterprises and SMBs; scaling hiring and contracts.",
+        "unsure": false
+      },
+      "alex-com": {
+        "slug": "alex-com",
+        "tier": "A",
+        "reason": "Well-funded AI recruiter selling to enterprise CHROs/CFOs; heavy enterprise contracts, 30 staff.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "A",
+        "reason": "Enterprise revenue relationship intelligence platform; B2B contracts with enterprise sales teams.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "B",
+        "reason": "Developer API for video AI in beta; early, contract need less certain.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "25-person AI agent evaluation platform for engineers; scaling B2B contracts and hiring.",
+        "unsure": false
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "Open platform for companies building agentic systems; B2B fit, stage unclear.",
+        "unsure": false
+      },
+      "ellipsis": {
+        "slug": "ellipsis",
+        "tier": "B",
+        "reason": "Two-person managed agent platform for developers; dev-tool fit but small, uncertain need.",
+        "unsure": false
+      },
+      "endstack": {
+        "slug": "endstack",
+        "tier": "B",
+        "reason": "Two-person collaborative agent workspace; early, B2B buyer potential uncertain.",
+        "unsure": false
+      },
+      "formula-insight": {
+        "slug": "formula-insight",
+        "tier": "B",
+        "reason": "Serves institutional investors with model repository; enterprise contracts possible, tiny team.",
+        "unsure": false
+      },
+      "galini": {
+        "slug": "galini",
+        "tier": "B",
+        "reason": "Compliance guardrails for enterprises; enterprise contracts likely but two-person team.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "B",
+        "reason": "Platform for internal agents and workflows; B2B dev tool, need less certain.",
+        "unsure": false
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "AI frontend engineer for teams; early dev tool, contract volume uncertain.",
+        "unsure": false
+      },
+      "merlin-ai": {
+        "slug": "merlin-ai",
+        "tier": "A",
+        "reason": "19-person AI ERP for construction companies; scaling customer contracts and hiring.",
+        "unsure": false
+      },
+      "minusx": {
+        "slug": "minusx",
+        "tier": "B",
+        "reason": "Open-source BI agent for founders, two-person team; modest contract need.",
+        "unsure": false
+      },
+      "oway": {
+        "slug": "oway",
+        "tier": "A",
+        "reason": "16-person protocol connecting enterprise systems and hardware; enterprise integration contracts.",
+        "unsure": false
+      },
+      "commodityai": {
+        "slug": "commodityai",
+        "tier": "A",
+        "reason": "B2B AI agents for commodity traders; enterprise contracts likely with early-stage team.",
+        "unsure": false
+      },
+      "distro": {
+        "slug": "distro",
+        "tier": "A",
+        "reason": "B2B AI sales platform for industrial distributors; signing commercial customers.",
+        "unsure": false
+      },
+      "fazeshift": {
+        "slug": "fazeshift",
+        "tier": "A",
+        "reason": "B2B AI agent for accounts receivable; early-stage SaaS selling to companies.",
+        "unsure": false
+      },
+      "firstwork": {
+        "slug": "firstwork",
+        "tier": "A",
+        "reason": "B2B HR platform for businesses; early-stage SaaS with customer contracts.",
+        "unsure": false
+      },
+      "gauge": {
+        "slug": "gauge",
+        "tier": "A",
+        "reason": "B2B tool for dev companies like Supabase, PostHog; early-stage startup.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "A",
+        "reason": "Developer orchestration platform for teams; core dev-tools ICP.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Memory layer infrastructure for AI agents; dev tools selling to companies.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "AI QA used by Notion, Retool and 1,600+ teams; heavy customer contracting.",
+        "unsure": false
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "B",
+        "reason": "B2B data intelligence platform, but no description to confirm needs.",
+        "unsure": true
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "X",
+        "reason": "AI time platform for law firms; legal tech, partner/competitor space.",
+        "unsure": false
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "B",
+        "reason": "AI property manager for Airbnb hosts; SMB customers, fewer enterprise contracts.",
+        "unsure": false
+      },
+      "prosights": {
+        "slug": "prosights",
+        "tier": "B",
+        "reason": "Data services firm for PE portfolio companies; services model, less SaaS-like.",
+        "unsure": false
+      },
+      "reducto": {
+        "slug": "reducto",
+        "tier": "A",
+        "reason": "Enterprise agentic document platform with SOC II; many enterprise contracts.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "A",
+        "reason": "AI debugging notebooks for engineers; early dev-tools startup.",
+        "unsure": false
+      },
+      "rentflow": {
+        "slug": "rentflow",
+        "tier": "A",
+        "reason": "Fintech infrastructure underwriting business rent; early-stage, regulatory and contract needs.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source AI gateway for companies at scale; dev infra selling to teams.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "A",
+        "reason": "Verification infrastructure for cloud agents; dev infra, 16-person team.",
+        "unsure": false
+      },
+      "struct-ai": {
+        "slug": "struct-ai",
+        "tier": "A",
+        "reason": "Observability 'Datadog for agentic teams'; early dev-tools startup.",
+        "unsure": false
+      },
+      "superunit": {
+        "slug": "superunit",
+        "tier": "A",
+        "reason": "AI agents for background screeners and banks; B2B contracts, compliance-heavy.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "A",
+        "reason": "'Stripe for telephony' API for startups; developer platform, regulatory exposure.",
+        "unsure": false
+      },
+      "titanio": {
+        "slug": "titanio",
+        "tier": "A",
+        "reason": "AI employees for wholesalers and distributors; B2B early-stage startup.",
+        "unsure": false
+      },
+      "tradeflow": {
+        "slug": "tradeflow",
+        "tier": "A",
+        "reason": "AI settlement for securities back offices; fintech selling to financial institutions.",
+        "unsure": false
+      },
+      "trellis-ai": {
+        "slug": "trellis-ai",
+        "tier": "B",
+        "reason": "Medication access AI, 55 people; no description, healthcare focus less core.",
+        "unsure": true
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "A",
+        "reason": "Open-source fine-tuning dev tool with large adoption; commercializing to builders.",
+        "unsure": false
+      },
+      "vibe": {
+        "slug": "vibe",
+        "tier": "B",
+        "reason": "Two-person vibe coding app for everyone; consumer-leaning, need less certain.",
+        "unsure": false
+      },
+      "aiprise": {
+        "slug": "aiprise",
+        "tier": "A",
+        "reason": "YC/Headline-backed fintech compliance API with 150+ customers; heavy commercial contracts and regulatory work.",
+        "unsure": false
+      },
+      "blink-new": {
+        "slug": "blink-new",
+        "tier": "C",
+        "reason": "One-person no-code app builder for creators; little near-term legal volume.",
+        "unsure": true
+      },
+      "bunkyr": {
+        "slug": "bunkyr",
+        "tier": "B",
+        "reason": "Tiny B2B security API startup; early stage, needs contracts eventually but less certain now.",
+        "unsure": false
+      },
+      "growthbook": {
+        "slug": "growthbook",
+        "tier": "A",
+        "reason": "46-person open source B2B SaaS selling to companies; enterprise contracts and hiring.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "A",
+        "reason": "15-person developer platform for browser automation; B2B dev tool signing customer contracts.",
+        "unsure": false
+      },
+      "metriport": {
+        "slug": "metriport",
+        "tier": "B",
+        "reason": "Healthcare data infrastructure platform; B2B contracts but healthcare regulatory needs may need specialists.",
+        "unsure": false
+      },
+      "propelauth": {
+        "slug": "propelauth",
+        "tier": "A",
+        "reason": "Small B2B SaaS auth API selling to startups; early-stage dev tool with contract needs.",
+        "unsure": false
+      },
+      "snaptrade": {
+        "slug": "snaptrade",
+        "tier": "A",
+        "reason": "Fintech API connecting brokerages; partner agreements and customer contracts at 17 people.",
+        "unsure": false
+      },
+      "sunlight": {
+        "slug": "sunlight",
+        "tier": "A",
+        "reason": "6-person agentic B2B payments API; early fintech with fundraising and commercial contract needs.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "B",
+        "reason": "AI image animation platform and API for agencies and stores; smaller-deal B2B.",
+        "unsure": false
+      },
+      "workflow86": {
+        "slug": "workflow86",
+        "tier": "B",
+        "reason": "Small agentic workflow platform for business operations; B2B SaaS but stage unclear.",
+        "unsure": false
+      },
+      "expent-inc": {
+        "slug": "expent-inc",
+        "tier": "B",
+        "reason": "Software procurement marketplace for teams; B2B, 10 people, need less certain.",
+        "unsure": true
+      },
+      "floweq": {
+        "slug": "floweq",
+        "tier": "B",
+        "reason": "No-code workflow tool for support and ops teams; small B2B SaaS.",
+        "unsure": false
+      },
+      "openlayer": {
+        "slug": "openlayer",
+        "tier": "B",
+        "reason": "AI governance platform, 24 people; B2B AI fit but description very thin.",
+        "unsure": true
+      },
+      "resquared": {
+        "slug": "resquared",
+        "tier": "B",
+        "reason": "40-person SaaS marketing automation for local business sales; B2B but SMB deals.",
+        "unsure": false
+      },
+      "rootly": {
+        "slug": "rootly",
+        "tier": "A",
+        "reason": "75-person incident platform selling to NVIDIA, LinkedIn; heavy enterprise contracts.",
+        "unsure": false
+      },
+      "slope": {
+        "slug": "slope",
+        "tier": "B",
+        "reason": "B2B payments platform, 16 people; fintech fit but description thin.",
+        "unsure": true
+      },
+      "svix": {
+        "slug": "svix",
+        "tier": "A",
+        "reason": "a16z-backed webhooks API serving Fortune 500; enterprise contracts at 12 people.",
+        "unsure": false
+      },
+      "waterplan": {
+        "slug": "waterplan",
+        "tier": "B",
+        "reason": "Climate water-risk platform selling to multinationals; enterprise contracts but possibly non-US.",
+        "unsure": false
+      },
+      "airbyte": {
+        "slug": "airbyte",
+        "tier": "C",
+        "reason": "90-person, 20% of Fortune 500; likely beyond Series B with in-house legal.",
+        "unsure": false
+      },
+      "corecare": {
+        "slug": "corecare",
+        "tier": "B",
+        "reason": "Small AI workflow platform for post-acute care providers; healthcare B2B, less core.",
+        "unsure": false
+      },
+      "datafold": {
+        "slug": "datafold",
+        "tier": "A",
+        "reason": "AI data engineering tool selling to Perplexity, Disney; B2B enterprise contracts.",
+        "unsure": false
+      },
+      "heron": {
+        "slug": "heron",
+        "tier": "B",
+        "reason": "60-person underwriting automation for lenders; fintech fit but may be later stage.",
+        "unsure": false
+      },
+      "hypotenuse-ai": {
+        "slug": "hypotenuse-ai",
+        "tier": "A",
+        "reason": "15-person AI platform serving Fortune 500 ecommerce brands; enterprise contracts.",
+        "unsure": false
+      },
+      "luminai": {
+        "slug": "luminai",
+        "tier": "B",
+        "reason": "Heavily backed AI ops platform for large health systems; may have counsel at 50 people.",
+        "unsure": false
+      }
+    }
+  },
+  "errored_chunks": 0
+}

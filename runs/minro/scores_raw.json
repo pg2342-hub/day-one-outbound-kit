@@ -1,0 +1,5411 @@
+{
+  "runs": {
+    "1": {
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "C",
+        "reason": "Applied AI research lab selling RL eval tooling to labs; not a self-serve product-led app.",
+        "unsure": false
+      },
+      "trope": {
+        "slug": "trope",
+        "tier": "C",
+        "reason": "Custom AI agents deployed into mid-market ERPs via FDE; services-led, not self-serve.",
+        "unsure": false
+      },
+      "userlens": {
+        "slug": "userlens",
+        "tier": "X",
+        "reason": "AI product-adoption agent that watches usage and reaches out to users; direct competitor.",
+        "unsure": false
+      },
+      "useterse": {
+        "slug": "useterse",
+        "tier": "B",
+        "reason": "Open source infrastructure for agentic systems likely has developer signups, but traction is unclear.",
+        "unsure": true
+      },
+      "wideframe": {
+        "slug": "wideframe",
+        "tier": "C",
+        "reason": "AI video editing for production teams; team sales, not product-led software users.",
+        "unsure": false
+      },
+      "workers-io": {
+        "slug": "workers-io",
+        "tier": "C",
+        "reason": "Simulation verification for mission-critical software; likely an enterprise sales motion.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "C",
+        "reason": "Forward-deployed computer-use agents for financial services; not self-serve.",
+        "unsure": false
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "A",
+        "reason": "AI platform for mobile developers with hundreds of thousands of users; product-led.",
+        "unsure": false
+      },
+      "aircaps-ai": {
+        "slug": "aircaps-ai",
+        "tier": "C",
+        "reason": "Speech-to-text model infrastructure; API buyers, and the self-serve user base is unclear.",
+        "unsure": true
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "B",
+        "reason": "Developer tool with one-line-of-code connection, but it targets enterprises.",
+        "unsure": false
+      },
+      "anana": {
+        "slug": "anana",
+        "tier": "C",
+        "reason": "AI workspace sold to hotel groups; vertical sales motion, not product-led.",
+        "unsure": false
+      },
+      "artil": {
+        "slug": "artil",
+        "tier": "B",
+        "reason": "Agent messaging infrastructure for developers that works on any harness; likely self-serve.",
+        "unsure": true
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "C",
+        "reason": "Agentic OS for system integrators; enterprise implementation buyers.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "A",
+        "reason": "AI E2E testing for coding agents with no setup; product-led developer tool.",
+        "unsure": false
+      },
+      "bravi": {
+        "slug": "bravi",
+        "tier": "C",
+        "reason": "AI platform sold to home improvement manufacturers; vertical enterprise sales.",
+        "unsure": false
+      },
+      "cactus-compute": {
+        "slug": "cactus-compute",
+        "tier": "C",
+        "reason": "On-device AI models for devices and robots; hardware-adjacent and SDK-focused.",
+        "unsure": false
+      },
+      "caddy": {
+        "slug": "caddy",
+        "tier": "B",
+        "reason": "Personal AI in texts with many individual users; churn matters, though it is consumer-leaning.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "C",
+        "reason": "Voice AI for restaurants; SMB vertical, not product-led software users.",
+        "unsure": false
+      },
+      "docket": {
+        "slug": "docket",
+        "tier": "B",
+        "reason": "AI web testing developer tool; likely self-serve, but scale is unknown.",
+        "unsure": true
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "B",
+        "reason": "AI revenue tool for B2B sales teams; seat-based SaaS, partly sales-led.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "A",
+        "reason": "App platform for vibecoded software; self-serve builders with high churn risk.",
+        "unsure": false
+      },
+      "g-lnk": {
+        "slug": "g-lnk",
+        "tier": "X",
+        "reason": "Healthcare expert matching for drug development; excluded vertical.",
+        "unsure": false
+      },
+      "human-behavior": {
+        "slug": "human-behavior",
+        "tier": "C",
+        "reason": "User session analytics tool; adjacent to the customer's analytics stack, likely a partner rather than a buyer.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "B",
+        "reason": "Company Brain context layer for AI agents; developer infrastructure with possible self-serve.",
+        "unsure": true
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "AI-native CRM for teams; likely self-serve SaaS signups.",
+        "unsure": true
+      },
+      "kashikoi": {
+        "slug": "kashikoi",
+        "tier": "C",
+        "reason": "Agent benchmarking engine, 2-person team, likely enterprise-led; few self-serve users yet.",
+        "unsure": true
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Open source agent browser infra with 1000+ customers; self-serve developer product at scale.",
+        "unsure": false
+      },
+      "kestral": {
+        "slug": "kestral",
+        "tier": "C",
+        "reason": "Customer feedback loop tool overlaps adjacent space; early 3-person team, likely few users.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "X",
+        "reason": "Targets mid-market and enterprise contact centers; sales-led, not product-led self-serve.",
+        "unsure": false
+      },
+      "lopus": {
+        "slug": "lopus",
+        "tier": "C",
+        "reason": "AI semantic layer for data; 2-person team, unclear self-serve user base.",
+        "unsure": true
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "A",
+        "reason": "Open-source TypeScript agent framework for product developers; large dev user base, PLG.",
+        "unsure": false
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "B",
+        "reason": "Developer-facing semantic search runtime; early, user volume unclear.",
+        "unsure": true
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "X",
+        "reason": "Frontier AI research company for game dev; no self-serve product.",
+        "unsure": false
+      },
+      "okibi": {
+        "slug": "okibi",
+        "tier": "C",
+        "reason": "Generates CLIs for companies' products; sold to companies, few self-serve users.",
+        "unsure": false
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "A",
+        "reason": "Open-source managed agents platform with self-host and cloud; dev-focused PLG.",
+        "unsure": false
+      },
+      "onlook": {
+        "slug": "onlook",
+        "tier": "A",
+        "reason": "Open-source visual code editor, 26k GitHub stars; many self-serve users, tiny team.",
+        "unsure": false
+      },
+      "pally": {
+        "slug": "pally",
+        "tier": "B",
+        "reason": "Consumer-style personal AI assistant via text; self-serve but more prosumer than B2B.",
+        "unsure": false
+      },
+      "patent-watch": {
+        "slug": "patent-watch",
+        "tier": "X",
+        "reason": "Patent infringement detection for legal teams; sales-led, not product-led.",
+        "unsure": false
+      },
+      "praxim": {
+        "slug": "praxim",
+        "tier": "B",
+        "reason": "Agentic AI Word editor, likely self-serve signups; small team, user scale unknown.",
+        "unsure": true
+      },
+      "radiusbrowser": {
+        "slug": "radiusbrowser",
+        "tier": "B",
+        "reason": "macOS super-app for work with coding agents; self-serve download, early stage.",
+        "unsure": false
+      },
+      "roark": {
+        "slug": "roark",
+        "tier": "A",
+        "reason": "Voice agent testing/monitoring for teams, YC customers; developer self-serve SaaS.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "B",
+        "reason": "Developer streams API, likely self-serve; user count unknown.",
+        "unsure": true
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "C",
+        "reason": "People/entity intelligence infra; overlaps enrichment, risk-focused enterprise buyers.",
+        "unsure": false
+      },
+      "specific": {
+        "slug": "specific",
+        "tier": "B",
+        "reason": "Cloud platform for coding agents with CLI signup; self-serve dev tool, early.",
+        "unsure": false
+      },
+      "specific-labs": {
+        "slug": "specific-labs",
+        "tier": "X",
+        "reason": "Builds datasets and environments for AI labs; no self-serve product users.",
+        "unsure": false
+      },
+      "stagewise": {
+        "slug": "stagewise",
+        "tier": "B",
+        "reason": "Klex Cloud platform for deploying AI coworkers; possibly self-serve, buyer unclear.",
+        "unsure": true
+      },
+      "starsling": {
+        "slug": "starsling",
+        "tier": "B",
+        "reason": "Drop-in CI runners for developers; self-serve dev tool, early user base.",
+        "unsure": false
+      },
+      "stockline": {
+        "slug": "stockline",
+        "tier": "X",
+        "reason": "Vertical ERP for food wholesalers; sales-led, not product-led SaaS.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "X",
+        "reason": "Enterprise back-office agents for distributors; sales-led enterprise focus.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "B",
+        "reason": "Document parsing API for AI teams and startups; developer API, sales mix unclear.",
+        "unsure": false
+      },
+      "char": {
+        "slug": "char",
+        "tier": "B",
+        "reason": "Self-serve Mac AI notepad for power users; product-led but more prosumer than B2B team.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "A",
+        "reason": "Open-source mcp-use SDK with 10M+ downloads; developer platform, tiny team can't know users.",
+        "unsure": false
+      },
+      "quantstruct": {
+        "slug": "quantstruct",
+        "tier": "C",
+        "reason": "Docs automation sold to enterprises and API products; likely sales-led, few self-serve users.",
+        "unsure": false
+      },
+      "party": {
+        "slug": "party",
+        "tier": "A",
+        "reason": "Team workspace for building with agents; serves solo builders too, suggesting self-serve signups.",
+        "unsure": false
+      },
+      "inkeep": {
+        "slug": "inkeep",
+        "tier": "C",
+        "reason": "Agent platform sold to enterprises like Anthropic and Postman; sales-led, less founder-owned retention.",
+        "unsure": false
+      },
+      "linkgrep": {
+        "slug": "linkgrep",
+        "tier": "B",
+        "reason": "AI browser copilot for teams is product-led, but user volume is uncertain.",
+        "unsure": true
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "B",
+        "reason": "Open-source SDK with 50K stars, but a self-hosted gateway limits usable product events.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "B",
+        "reason": "Open-source browser agent API for developers; use cases lean toward enterprise workflows.",
+        "unsure": false
+      },
+      "trigger-dev": {
+        "slug": "trigger-dev",
+        "tier": "A",
+        "reason": "Open-source TypeScript platform for developers with a managed cloud; classic product-led devtool.",
+        "unsure": false
+      },
+      "dailybot": {
+        "slug": "dailybot",
+        "tier": "A",
+        "reason": "Self-serve Slack/Teams standup tool for software teams; large user base, small team.",
+        "unsure": false
+      },
+      "whalesync": {
+        "slug": "whalesync",
+        "tier": "A",
+        "reason": "Self-serve two-way sync SaaS for business teams; churn-prone subscription with many users.",
+        "unsure": false
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "B",
+        "reason": "AI agent starting with individuals, built for teams; very early stage, so user volume is unclear.",
+        "unsure": true
+      },
+      "aucert": {
+        "slug": "aucert",
+        "tier": "C",
+        "reason": "Mobile app QA agents; very early, likely sales-led to mobile teams.",
+        "unsure": true
+      },
+      "deep-interactions": {
+        "slug": "deep-interactions",
+        "tier": "C",
+        "reason": "Collaborative AI builder that ships products for companies; reads service-like, so self-serve is unclear.",
+        "unsure": true
+      },
+      "keyframe-labs": {
+        "slug": "keyframe-labs",
+        "tier": "B",
+        "reason": "Avatar models for developers via a few lines of code; API usage, early stage.",
+        "unsure": true
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "X",
+        "reason": "Forward-deployed engineers rebuilding enterprises; services-led, no self-serve user base.",
+        "unsure": false
+      },
+      "opencrawl": {
+        "slug": "opencrawl",
+        "tier": "A",
+        "reason": "Open-source coding-agent tool with free tier, no credit card required; product-led devtool.",
+        "unsure": false
+      },
+      "pomerado": {
+        "slug": "pomerado",
+        "tier": "C",
+        "reason": "Website-to-API for enterprise back-office and legacy systems; sales-led use cases.",
+        "unsure": false
+      },
+      "spacesheep": {
+        "slug": "spacesheep",
+        "tier": "B",
+        "reason": "Workspace for agents and teams; product-led shape but very early with an unknown user base.",
+        "unsure": true
+      },
+      "assistant-ui": {
+        "slug": "assistant-ui",
+        "tier": "A",
+        "reason": "Open-source React library plus backend-as-a-service for developers; product-led adoption.",
+        "unsure": false
+      },
+      "cyberdesk": {
+        "slug": "cyberdesk",
+        "tier": "C",
+        "reason": "Computer-use agent for healthcare and ERP workflows; few high-touch customers.",
+        "unsure": false
+      },
+      "dexto": {
+        "slug": "dexto",
+        "tier": "B",
+        "reason": "Developer API for embedding agents; product-led shape, but traction is unclear.",
+        "unsure": true
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "A",
+        "reason": "Self-serve no-code AI mobile app builder; many signups, churn-prone.",
+        "unsure": false
+      },
+      "logical": {
+        "slug": "logical",
+        "tier": "B",
+        "reason": "Self-serve desktop AI copilot, but it is consumer-leaning and data stays local.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "C",
+        "reason": "Docs automation sold to startups and Fortune 500; sales-assisted, fewer self-serve users.",
+        "unsure": false
+      },
+      "egoist-machines": {
+        "slug": "egoist-machines",
+        "tier": "B",
+        "reason": "Ink is a self-serve AI writing app, but user scale and B2B usage are unclear.",
+        "unsure": false
+      },
+      "everyapp": {
+        "slug": "everyapp",
+        "tier": "A",
+        "reason": "Open source with 29k GitHub stars and thousands of customers, run by a 2-person team.",
+        "unsure": false
+      },
+      "flashdrive": {
+        "slug": "flashdrive",
+        "tier": "B",
+        "reason": "Shared drive for teams and agents with likely self-serve adoption; user scale unknown.",
+        "unsure": false
+      },
+      "fleety": {
+        "slug": "fleety",
+        "tier": "C",
+        "reason": "Dispatch OS for trades businesses; likely sales-led SMB, not product-led.",
+        "unsure": false
+      },
+      "gatherhq": {
+        "slug": "gatherhq",
+        "tier": "C",
+        "reason": "Enterprise GTM tool sold to 65 marketing teams; sales-led, not self-serve.",
+        "unsure": false
+      },
+      "gbrain": {
+        "slug": "gbrain",
+        "tier": "B",
+        "reason": "Personal or team AI assistant, likely self-serve; traction not stated.",
+        "unsure": true
+      },
+      "gitcafe": {
+        "slug": "gitcafe",
+        "tier": "A",
+        "reason": "GitHub for agents with hundreds of engineers moving over; product-led dev tool.",
+        "unsure": false
+      },
+      "glen": {
+        "slug": "glen",
+        "tier": "B",
+        "reason": "Team agent-context layer for engineering orgs; the self-serve motion is unclear.",
+        "unsure": false
+      },
+      "graphide": {
+        "slug": "graphide",
+        "tier": "A",
+        "reason": "Self-serve CI dev tool with a one-line switch and $9.4k MRR doubling weekly.",
+        "unsure": false
+      },
+      "korso": {
+        "slug": "korso",
+        "tier": "C",
+        "reason": "Sales GTM platform still in early access with no active user base yet.",
+        "unsure": false
+      },
+      "opentag": {
+        "slug": "opentag",
+        "tier": "B",
+        "reason": "AI coworker in Slack, plausibly self-serve installs; traction unknown.",
+        "unsure": true
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "B",
+        "reason": "Dev tool for AI agent engineers; product-led motion uncertain.",
+        "unsure": false
+      },
+      "perceptron-ml": {
+        "slug": "perceptron-ml",
+        "tier": "X",
+        "reason": "Custom AI deployed privately for law firms; services-style, not product-led.",
+        "unsure": false
+      },
+      "petrarch": {
+        "slug": "petrarch",
+        "tier": "X",
+        "reason": "Builds RL data environments from bankruptcy records; no self-serve user base.",
+        "unsure": false
+      },
+      "ploid": {
+        "slug": "ploid",
+        "tier": "B",
+        "reason": "Developer API for people data, likely self-serve; overlaps Minro's enrichment layer.",
+        "unsure": false
+      },
+      "plover-labs": {
+        "slug": "plover-labs",
+        "tier": "C",
+        "reason": "Targets enterprises adopting agent code; enterprise sales, not self-serve.",
+        "unsure": false
+      },
+      "quotient-labs": {
+        "slug": "quotient-labs",
+        "tier": "A",
+        "reason": "One-line install on Claude Code for developers; self-serve dev tool.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "C",
+        "reason": "Inference marketplace with consultative model selection per team; not product-led.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "A",
+        "reason": "Open-source SDKs plus an OpenAI-compatible API and CLI for developers.",
+        "unsure": false
+      },
+      "rystic": {
+        "slug": "rystic",
+        "tier": "B",
+        "reason": "Dev testing harness with simulators; early, user scale unknown.",
+        "unsure": false
+      },
+      "screenpipe": {
+        "slug": "screenpipe",
+        "tier": "A",
+        "reason": "Source-available, model-agnostic tool with self-serve adoption by individuals and teams.",
+        "unsure": false
+      },
+      "studio": {
+        "slug": "studio",
+        "tier": "C",
+        "reason": "Market simulation for consumer enterprises; enterprise sales, not product-led.",
+        "unsure": false
+      },
+      "superlog": {
+        "slug": "superlog",
+        "tier": "B",
+        "reason": "Dev tool that layers on existing monitoring, likely self-serve; traction unknown.",
+        "unsure": false
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "B",
+        "reason": "Cloud VMs for AI agents, developer infrastructure; user scale unknown.",
+        "unsure": false
+      },
+      "tenor": {
+        "slug": "tenor",
+        "tier": "C",
+        "reason": "Vague full-stack AI business infrastructure; no self-serve or user signals.",
+        "unsure": true
+      },
+      "gauge": {
+        "slug": "gauge",
+        "tier": "B",
+        "reason": "B2B marketing tool for devtool companies; self-serve signup model unclear.",
+        "unsure": false
+      },
+      "getcrux": {
+        "slug": "getcrux",
+        "tier": "B",
+        "reason": "AI ad creative analytics SaaS for performance marketers; PLG motion not stated.",
+        "unsure": false
+      },
+      "heroui": {
+        "slug": "heroui",
+        "tier": "A",
+        "reason": "UI framework for developers and AI agents, likely large self-serve user base.",
+        "unsure": false
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "AI frontend agent for dev teams; tiny team, user volume uncertain.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Memory layer for AI agents; developer platform with self-serve usage.",
+        "unsure": false
+      },
+      "minusx": {
+        "slug": "minusx",
+        "tier": "B",
+        "reason": "Open source agentic BI for founders; two-person team, user scale unclear.",
+        "unsure": false
+      },
+      "ncompass-technologies": {
+        "slug": "ncompass-technologies",
+        "tier": "C",
+        "reason": "Niche GPU performance agent; small expert audience, likely sales-led.",
+        "unsure": false
+      },
+      "odo": {
+        "slug": "odo",
+        "tier": "B",
+        "reason": "Email assistant for individuals; self-serve but prosumer, thin description.",
+        "unsure": true
+      },
+      "orgorg": {
+        "slug": "orgorg",
+        "tier": "B",
+        "reason": "Google Workspace productivity suite for teams; likely self-serve adoption.",
+        "unsure": false
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "B",
+        "reason": "AI property manager SaaS for Airbnb hosts; SMB self-serve, less B2B software.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "B",
+        "reason": "AI debugging notebooks for engineers; dev tool, self-serve unclear.",
+        "unsure": false
+      },
+      "scape": {
+        "slug": "scape",
+        "tier": "B",
+        "reason": "Intelligent email inbox for professionals; self-serve product, prosumer-leaning.",
+        "unsure": false
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "B",
+        "reason": "Open-source fine-tuning with huge downloads; tracked signups/monetization unclear.",
+        "unsure": false
+      },
+      "upsolve-ai": {
+        "slug": "upsolve-ai",
+        "tier": "C",
+        "reason": "Governed data agents for enterprise data teams; enterprise sales-led.",
+        "unsure": false
+      },
+      "vespper": {
+        "slug": "vespper",
+        "tier": "B",
+        "reason": "DOCX MCP for agent builders; developer tool, very early two-person team.",
+        "unsure": false
+      },
+      "vibe": {
+        "slug": "vibe",
+        "tier": "B",
+        "reason": "Vibe coding app builder for everyone; description too thin on users.",
+        "unsure": true
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "C",
+        "reason": "Research on scaling evals/environments for post-training; no self-serve product.",
+        "unsure": true
+      },
+      "void": {
+        "slug": "void",
+        "tier": "B",
+        "reason": "Open source Cursor alternative; many developer users but monetization unclear.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "A",
+        "reason": "Agent memory/context platform with open source framework; developer self-serve.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "B",
+        "reason": "BAML programming language for AI agents; open source dev tool, monetization unclear.",
+        "unsure": false
+      },
+      "co-dev": {
+        "slug": "co-dev",
+        "tier": "A",
+        "reason": "AI full-stack app builder via natural language; self-serve signups likely.",
+        "unsure": false
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "C",
+        "reason": "Sales intent-signal tool for sales teams; likely sales-led, few users.",
+        "unsure": false
+      },
+      "double-coding-copilot": {
+        "slug": "double-coding-copilot",
+        "tier": "A",
+        "reason": "VS Code coding copilot subscription; self-serve developer product.",
+        "unsure": false
+      },
+      "fastgen": {
+        "slug": "fastgen",
+        "tier": "A",
+        "reason": "Low-code API and workflow builder; self-serve platform for developers.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "B",
+        "reason": "Data APIs for AI sales/growth products; API customers, mix of enterprise.",
+        "unsure": false
+      },
+      "floworks": {
+        "slug": "floworks",
+        "tier": "C",
+        "reason": "AI SDR suite for businesses; sales-led autonomous outbound, not an obvious self-serve product.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "B",
+        "reason": "Developer API with managed Cloud and open-source self-host; tiny team, user base unclear.",
+        "unsure": false
+      },
+      "honeydew": {
+        "slug": "honeydew",
+        "tier": "C",
+        "reason": "Semantic layer for data teams; reads enterprise data-infra, not self-serve product-led.",
+        "unsure": false
+      },
+      "icepanel": {
+        "slug": "icepanel",
+        "tier": "A",
+        "reason": "Collaborative diagramming tool for engineering/product teams; classic self-serve team SaaS.",
+        "unsure": false
+      },
+      "inconvo": {
+        "slug": "inconvo",
+        "tier": "B",
+        "reason": "Open-source platform for building data agents; developer-focused but two-person team.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "C",
+        "reason": "RFP response automation for sales teams; enterprise sales-led motion.",
+        "unsure": false
+      },
+      "morph": {
+        "slug": "morph",
+        "tier": "B",
+        "reason": "Inference API for coding agents; developer self-serve likely, but very small team.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "A",
+        "reason": "Single integrations API for SaaS developers; open-source, product-led developer tool.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "C",
+        "reason": "CRE integration API for proptechs; niche vertical, likely sales-led.",
+        "unsure": false
+      },
+      "recipeui": {
+        "slug": "recipeui",
+        "tier": "B",
+        "reason": "Open source Postman alternative for engineers; developer tool, but two-person team.",
+        "unsure": false
+      },
+      "sage-ai": {
+        "slug": "sage-ai",
+        "tier": "B",
+        "reason": "Code knowledge base with chat for engineers; developer product, though enterprise-leaning.",
+        "unsure": true
+      },
+      "sameday": {
+        "slug": "sameday",
+        "tier": "C",
+        "reason": "AI workforce for trades businesses; vertical service buyers, not product-led SaaS.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "B",
+        "reason": "Open-source Kubernetes interface for engineers; developer tool, hosted signups unclear.",
+        "unsure": false
+      },
+      "sola": {
+        "slug": "sola",
+        "tier": "C",
+        "reason": "RPA copilot for automation teams; enterprise workflow automation, less self-serve.",
+        "unsure": false
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "A",
+        "reason": "Visual workspace for AI agent swarms; prompt-driven self-serve AI product.",
+        "unsure": false
+      },
+      "tempo-2": {
+        "slug": "tempo-2",
+        "tier": "A",
+        "reason": "Design canvas working with production code; developer/design tool with product-led adoption.",
+        "unsure": false
+      },
+      "twenty": {
+        "slug": "twenty",
+        "tier": "A",
+        "reason": "Open source CRM with cloud offering; product-led, many self-serve users.",
+        "unsure": false
+      },
+      "versive": {
+        "slug": "versive",
+        "tier": "B",
+        "reason": "AI user research platform for teams; SaaS fit, but small and focused on research.",
+        "unsure": false
+      },
+      "ciro": {
+        "slug": "ciro",
+        "tier": "B",
+        "reason": "Slack-based GTM AI agent; likely self-serve SaaS, adjacent outreach-drafting space.",
+        "unsure": false
+      },
+      "dojah-inc": {
+        "slug": "dojah-inc",
+        "tier": "C",
+        "reason": "KYC and anti-fraud APIs for fintechs and banks; compliance sales-led motion.",
+        "unsure": false
+      },
+      "onboard-io": {
+        "slug": "onboard-io",
+        "tier": "C",
+        "reason": "Customer onboarding/implementation SaaS; CS-adjacent tool, sales-led toward large brands.",
+        "unsure": false
+      },
+      "paragon-ai": {
+        "slug": "paragon-ai",
+        "tier": "C",
+        "reason": "Sales call to CRM automation for reps; small, sales-team buyer.",
+        "unsure": true
+      },
+      "popsy": {
+        "slug": "popsy",
+        "tier": "B",
+        "reason": "AI tool finding Reddit leads; likely self-serve, but two-person team.",
+        "unsure": true
+      },
+      "query-vary": {
+        "slug": "query-vary",
+        "tier": "B",
+        "reason": "No-code LLM workflow builder; product-led shape, though 'book a demo' motion.",
+        "unsure": false
+      },
+      "stably-ai-orca": {
+        "slug": "stably-ai-orca",
+        "tier": "B",
+        "reason": "MIT open source agent orchestrator for engineers; large user base possible, monetization unclear.",
+        "unsure": false
+      },
+      "abstra": {
+        "slug": "abstra",
+        "tier": "B",
+        "reason": "Developer-friendly finance workflow platform, but SAP and finance-team focus suggests sales-led motion.",
+        "unsure": false
+      },
+      "authzed": {
+        "slug": "authzed",
+        "tier": "B",
+        "reason": "Developer authorization infrastructure with enterprise logos; self-serve user base is less certain.",
+        "unsure": false
+      },
+      "floweq": {
+        "slug": "floweq",
+        "tier": "B",
+        "reason": "Small no-code workflow tool for teams; product-led signup motion is not stated.",
+        "unsure": false
+      },
+      "formance": {
+        "slug": "formance",
+        "tier": "B",
+        "reason": "Open-source infra for fintech engineers; self-serve usage is plausible but its focus is specialized.",
+        "unsure": false
+      },
+      "getdot": {
+        "slug": "getdot",
+        "tier": "B",
+        "reason": "Small AI data analyst web app for teams; self-serve scale is unclear.",
+        "unsure": false
+      },
+      "kaya": {
+        "slug": "kaya",
+        "tier": "X",
+        "reason": "Marketing agency service, not a product-led software company.",
+        "unsure": false
+      },
+      "svix": {
+        "slug": "svix",
+        "tier": "A",
+        "reason": "Open-source developer webhooks API serving many startups; classic self-serve dev tool.",
+        "unsure": false
+      },
+      "varos": {
+        "slug": "varos",
+        "tier": "C",
+        "reason": "AI business analyst agent for enterprise process discovery; likely sales-led.",
+        "unsure": false
+      },
+      "warpbuild": {
+        "slug": "warpbuild",
+        "tier": "A",
+        "reason": "Self-serve CI for GitHub Actions set up in 30 seconds; developer PLG.",
+        "unsure": false
+      },
+      "writesonic": {
+        "slug": "writesonic",
+        "tier": "A",
+        "reason": "Self-serve GEO platform with 15,000+ reviews, indicating a large product-led user base.",
+        "unsure": false
+      },
+      "acyclic": {
+        "slug": "acyclic",
+        "tier": "C",
+        "reason": "Research-stage agent swarm benchmarks and infra; likely no active user base yet.",
+        "unsure": false
+      },
+      "agnost-ai": {
+        "slug": "agnost-ai",
+        "tier": "B",
+        "reason": "Developer AI agent monitoring tool, but a 2-person team may have few users.",
+        "unsure": false
+      },
+      "ai-coach": {
+        "slug": "ai-coach",
+        "tier": "C",
+        "reason": "AI coaching for in-person sales reps; likely a sales-led buyer motion.",
+        "unsure": false
+      },
+      "alkera-ai": {
+        "slug": "alkera-ai",
+        "tier": "C",
+        "reason": "Enterprise data platform for regulated industries, not self-serve.",
+        "unsure": false
+      },
+      "ashr": {
+        "slug": "ashr",
+        "tier": "B",
+        "reason": "Coding agent for ML; signup model and user volume are unclear.",
+        "unsure": true
+      },
+      "boxesdev": {
+        "slug": "boxesdev",
+        "tier": "A",
+        "reason": "Self-serve cloud dev environments for AI coding agents, bring-your-own subscription.",
+        "unsure": false
+      },
+      "byteask": {
+        "slug": "byteask",
+        "tier": "C",
+        "reason": "Low-level code factory working with large customers; enterprise-led.",
+        "unsure": false
+      },
+      "captain": {
+        "slug": "captain",
+        "tier": "A",
+        "reason": "Developer-first file search infra with a $0/mo free tier.",
+        "unsure": false
+      },
+      "carrot-labs": {
+        "slug": "carrot-labs",
+        "tier": "B",
+        "reason": "AI cost optimization tool with quick setup; user scale is uncertain.",
+        "unsure": false
+      },
+      "carsignal": {
+        "slug": "carsignal",
+        "tier": "C",
+        "reason": "Vertical operating system for auto repair shops, not product-led B2B dev/SaaS.",
+        "unsure": false
+      },
+      "caveman": {
+        "slug": "caveman",
+        "tier": "B",
+        "reason": "Agent infrastructure platform; description too thin on self-serve signups.",
+        "unsure": true
+      },
+      "conifer": {
+        "slug": "conifer",
+        "tier": "A",
+        "reason": "Model gateway with one key for 240+ models; self-serve developer product.",
+        "unsure": false
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "A",
+        "reason": "Developer web data API powering 800+ companies; product-led dev tool.",
+        "unsure": false
+      },
+      "corelayer": {
+        "slug": "corelayer",
+        "tier": "C",
+        "reason": "AI production engineer sold to top banks and the S&P 500; enterprise sales.",
+        "unsure": false
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "C",
+        "reason": "Custom model post-training engagements; service-like, not self-serve.",
+        "unsure": false
+      },
+      "cohesive": {
+        "slug": "cohesive",
+        "tier": "C",
+        "reason": "Agentic CRM sold to blue-collar service businesses; likely sales-led, few self-serve product users.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "Eval/monitoring platform for AI agent teams; developer tool, likely self-serve signups.",
+        "unsure": false
+      },
+      "corsair": {
+        "slug": "corsair",
+        "tier": "B",
+        "reason": "Developer integrations API with quick-start docs; self-serve but tiny team, user volume unclear.",
+        "unsure": false
+      },
+      "doe": {
+        "slug": "doe",
+        "tier": "B",
+        "reason": "AI agents doing work across connected tools; product-led shape, user base unknown.",
+        "unsure": true
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "B",
+        "reason": "Open-source library plus no-code web app; self-serve shape but research-oriented users.",
+        "unsure": false
+      },
+      "helixdb": {
+        "slug": "helixdb",
+        "tier": "B",
+        "reason": "Graph-vector database for AI agents; developer infra, likely open-source adoption funnel.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "B",
+        "reason": "E2E testing tool for dev teams; developer tool, self-serve uncertain.",
+        "unsure": false
+      },
+      "mesmer": {
+        "slug": "mesmer",
+        "tier": "C",
+        "reason": "Services-style 'software factories' done for engineering teams; not self-serve product.",
+        "unsure": false
+      },
+      "metorial": {
+        "slug": "metorial",
+        "tier": "A",
+        "reason": "Open-source MCP gateway with SDK for developers; product-led developer tool.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "C",
+        "reason": "Sells to Managed Service Providers; channel B2B, not broad self-serve user base.",
+        "unsure": false
+      },
+      "nao-labs": {
+        "slug": "nao-labs",
+        "tier": "B",
+        "reason": "Open-source analytics agent framework with CLI; developer adoption, user scale unclear.",
+        "unsure": false
+      },
+      "nessie": {
+        "slug": "nessie",
+        "tier": "A",
+        "reason": "Self-serve shared context tool syncing AI tools for individuals and teams; product-led.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "A",
+        "reason": "Browser infra API for AI agents; developer platform with self-serve usage.",
+        "unsure": false
+      },
+      "openroll": {
+        "slug": "openroll",
+        "tier": "C",
+        "reason": "AI workspace for People and Finance teams; likely sales-led to finance buyers.",
+        "unsure": false
+      },
+      "riviera": {
+        "slug": "riviera",
+        "tier": "X",
+        "reason": "Voice AI receptionists for hotels; sales-led hospitality vertical, no self-serve users.",
+        "unsure": false
+      },
+      "sennu-ai": {
+        "slug": "sennu-ai",
+        "tier": "X",
+        "reason": "Builds custom AI systems for traditional companies; services, no product users.",
+        "unsure": true
+      },
+      "trace-so": {
+        "slug": "trace-so",
+        "tier": "B",
+        "reason": "Workflow orchestration platform for non-technical teams; possible self-serve, uncertain.",
+        "unsure": false
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "A",
+        "reason": "Open-source Braintrust alternative for agent teams; product-led developer tool.",
+        "unsure": false
+      },
+      "uplane": {
+        "slug": "uplane",
+        "tier": "C",
+        "reason": "AI marketing agency replacement targeting enterprises and SMBs; less product-led.",
+        "unsure": false
+      },
+      "vetnio": {
+        "slug": "vetnio",
+        "tier": "C",
+        "reason": "AI copilot for veterinarians; vertical clinical-adjacent, not B2B software buyers.",
+        "unsure": false
+      },
+      "basepilot": {
+        "slug": "basepilot",
+        "tier": "X",
+        "reason": "Claims AI agents sold to large insurers; enterprise sales-led, no self-serve.",
+        "unsure": false
+      },
+      "cmux": {
+        "slug": "cmux",
+        "tier": "B",
+        "reason": "Open-source macOS terminal devtool; many users but monetization and analytics unclear.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "Simulation and eval platform for AI agent engineers; dev tool at scaling team size.",
+        "unsure": false
+      },
+      "decisional-ai": {
+        "slug": "decisional-ai",
+        "tier": "X",
+        "reason": "Custom AI agents built for commercial contractors; construction-adjacent services.",
+        "unsure": false
+      },
+      "ellipsis": {
+        "slug": "ellipsis",
+        "tier": "A",
+        "reason": "Managed agent platform for developers with docs and API; product-led dev tool.",
+        "unsure": false
+      },
+      "kater-ai": {
+        "slug": "kater-ai",
+        "tier": "C",
+        "reason": "Enterprise analytics for business experts; enterprise-sold rather than self-serve product-led.",
+        "unsure": false
+      },
+      "kenley": {
+        "slug": "kenley",
+        "tier": "C",
+        "reason": "AI agents for advisory/financial services; likely sales-led vertical, no description.",
+        "unsure": true
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "B",
+        "reason": "Interactive avatar models for voice agents; developer-facing AI product, self-serve unclear.",
+        "unsure": false
+      },
+      "lighthouz-ai": {
+        "slug": "lighthouz-ai",
+        "tier": "C",
+        "reason": "Back-office AI for freight brokers; sales-led vertical, few self-serve users.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "B",
+        "reason": "Localization engineering platform with translation APIs; developer tool, self-serve not stated.",
+        "unsure": false
+      },
+      "marblism": {
+        "slug": "marblism",
+        "tier": "A",
+        "reason": "AI Employees for small businesses, no complex setup; self-serve product with many users.",
+        "unsure": false
+      },
+      "melder": {
+        "slug": "melder",
+        "tier": "B",
+        "reason": "Excel add-in with AI formulas; self-serve install possible, tiny team.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "C",
+        "reason": "AI outbound for GTM teams; overlaps outreach drafting and serves enterprise teams.",
+        "unsure": false
+      },
+      "metofico": {
+        "slug": "metofico",
+        "tier": "C",
+        "reason": "No-code data analysis for life science research; academic niche, near exclude.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "AI QA used by 1,600+ teams; product-led dev tool too large to know each user.",
+        "unsure": false
+      },
+      "onegrep": {
+        "slug": "onegrep",
+        "tier": "B",
+        "reason": "DevOps agent for engineers; developer tool, user volume and self-serve unclear.",
+        "unsure": false
+      },
+      "openbenchmarks": {
+        "slug": "openbenchmarks",
+        "tier": "C",
+        "reason": "Independent benchmarks and analytics for vendors; unclear self-serve user base.",
+        "unsure": true
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "C",
+        "reason": "Local business data intelligence platform; no description to judge self-serve usage.",
+        "unsure": true
+      },
+      "pinnacle": {
+        "slug": "pinnacle",
+        "tier": "B",
+        "reason": "API and SDK for RCS messaging; developer product, likely self-serve signups.",
+        "unsure": false
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "C",
+        "reason": "AI time platform for law firms; sales-led vertical with 35 staff.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source AI gateway for developers with large usage; product-led dev tool.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "B",
+        "reason": "Verification infrastructure for cloud agents; developer infra, self-serve not stated.",
+        "unsure": false
+      },
+      "sharpe": {
+        "slug": "sharpe",
+        "tier": "B",
+        "reason": "AI agents for traders' quant research; possible self-serve users, thin description.",
+        "unsure": true
+      },
+      "spur": {
+        "slug": "spur",
+        "tier": "C",
+        "reason": "Validation infrastructure for enterprises; enterprise sales motion, not self-serve.",
+        "unsure": false
+      },
+      "struct-ai": {
+        "slug": "struct-ai",
+        "tier": "B",
+        "reason": "Observability 'Datadog for agentic teams'; dev tool, early with unclear user volume.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "A",
+        "reason": "Stripe for telephony, same-day startup onboarding; self-serve developer API.",
+        "unsure": false
+      },
+      "symphony": {
+        "slug": "symphony",
+        "tier": "C",
+        "reason": "Voice AI training sims sold to enterprise insurers; not product-led.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "A",
+        "reason": "GPU cloud for developers and agents; self-serve signups with many users.",
+        "unsure": false
+      },
+      "titanio": {
+        "slug": "titanio",
+        "tier": "C",
+        "reason": "AI employees for wholesalers and distributors; sales-led vertical, non-software buyers.",
+        "unsure": false
+      },
+      "variant": {
+        "slug": "variant",
+        "tier": "B",
+        "reason": "Only 'Creative intelligence' given; too thin to judge.",
+        "unsure": true
+      },
+      "uselemma": {
+        "slug": "uselemma",
+        "tier": "B",
+        "reason": "Developer tool monitoring AI agents; product-led shape but tiny 2-person team, few users yet.",
+        "unsure": false
+      },
+      "velvet": {
+        "slug": "velvet",
+        "tier": "C",
+        "reason": "Only 'expressive conversational AI'; no signal of self-serve users or product analytics.",
+        "unsure": true
+      },
+      "verbiflow": {
+        "slug": "verbiflow",
+        "tier": "C",
+        "reason": "Outbound sequencing for startups; adjacent sales tool, small team, unclear self-serve base.",
+        "unsure": false
+      },
+      "vesence": {
+        "slug": "vesence",
+        "tier": "A",
+        "reason": "Agent-native workspace product for individuals/teams; self-serve user base with retention needs.",
+        "unsure": false
+      },
+      "weave-3": {
+        "slug": "weave-3",
+        "tier": "B",
+        "reason": "Engineering AI analytics used by 1000+ orgs; likely too enterprise-leaning, still product-led.",
+        "unsure": false
+      },
+      "affil-ai": {
+        "slug": "affil-ai",
+        "tier": "X",
+        "reason": "AI compliance for financial creator marketing; services-style, no self-serve product usage.",
+        "unsure": false
+      },
+      "autarc": {
+        "slug": "autarc",
+        "tier": "C",
+        "reason": "Vertical agentic OS for energy installers via WhatsApp; not self-serve product-led software.",
+        "unsure": false
+      },
+      "betterbasket": {
+        "slug": "betterbasket",
+        "tier": "X",
+        "reason": "AI pricing agents sold to grocery retailers; enterprise sales, no self-serve user base.",
+        "unsure": false
+      },
+      "capitol-ai": {
+        "slug": "capitol-ai",
+        "tier": "X",
+        "reason": "On-prem sovereign AI for regulated institutions; enterprise deployment, not product-led.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "B",
+        "reason": "Testing/observability platform for voice agents with 75+ customers; dev tool, partly enterprise.",
+        "unsure": false
+      },
+      "centauri-ai": {
+        "slug": "centauri-ai",
+        "tier": "A",
+        "reason": "Team management layer for AI coding agents; developer self-serve product needing retention.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "C",
+        "reason": "Relationship intelligence for enterprise revenue teams; sales-led, enterprise focus.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "A",
+        "reason": "Developer API platform plus open beta video agent; self-serve developer signups.",
+        "unsure": false
+      },
+      "codeviz": {
+        "slug": "codeviz",
+        "tier": "A",
+        "reason": "Downloadable codebase maps adopted by engineers; self-serve dev tool, two-person team.",
+        "unsure": false
+      },
+      "crustdata": {
+        "slug": "crustdata",
+        "tier": "C",
+        "reason": "B2B data APIs and dataset delivery; sales-led data vendor, less user-level retention need.",
+        "unsure": false
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "Open platform for building agentic systems; product-led possible but company-level sale.",
+        "unsure": false
+      },
+      "diana": {
+        "slug": "diana",
+        "tier": "B",
+        "reason": "Slack-embedded AI assistant platform; likely self-serve installs, thin description.",
+        "unsure": true
+      },
+      "elevate-2": {
+        "slug": "elevate-2",
+        "tier": "X",
+        "reason": "Data integrations for PE roll-ups; services-heavy enterprise, no self-serve users.",
+        "unsure": false
+      },
+      "ficra": {
+        "slug": "ficra",
+        "tier": "C",
+        "reason": "Workflow automation for SMBs; too vague to judge self-serve model.",
+        "unsure": true
+      },
+      "formula-insight": {
+        "slug": "formula-insight",
+        "tier": "X",
+        "reason": "Excel model repository for institutional investors; enterprise finance sale, not PLG.",
+        "unsure": false
+      },
+      "freebuff": {
+        "slug": "freebuff",
+        "tier": "A",
+        "reason": "Free coding agent CLI via npm, ad-funded; large self-serve user base where retention matters.",
+        "unsure": false
+      },
+      "galini": {
+        "slug": "galini",
+        "tier": "C",
+        "reason": "Guardrails-as-a-service for enterprises; enterprise-sold, few self-serve users.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "A",
+        "reason": "Open, developer-focused orchestration platform for agents; self-serve dev signups.",
+        "unsure": false
+      },
+      "henry-2": {
+        "slug": "henry-2",
+        "tier": "C",
+        "reason": "AI copilot for CRE brokerages; vertical sales-led, not self-serve SaaS.",
+        "unsure": false
+      },
+      "ideate-xyz": {
+        "slug": "ideate-xyz",
+        "tier": "B",
+        "reason": "Web-based AI 3D art suite; likely self-serve signups, but prosumer and tiny team.",
+        "unsure": false
+      },
+      "slashy": {
+        "slug": "slashy",
+        "tier": "A",
+        "reason": "Self-serve AI email client for founders across Gmail/Outlook; broad user base needing retention.",
+        "unsure": false
+      },
+      "sourcebot": {
+        "slug": "sourcebot",
+        "tier": "B",
+        "reason": "Open source developer platform, but large-enterprise customers suggest sales-led motion.",
+        "unsure": false
+      },
+      "the-context-company": {
+        "slug": "the-context-company",
+        "tier": "C",
+        "reason": "Analyzes agent conversations for lost customers; overlaps with retention insight, tiny team.",
+        "unsure": true
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "C",
+        "reason": "Internal agent infrastructure for enterprise, on-prem; sales-led, not self-serve.",
+        "unsure": false
+      },
+      "endstack": {
+        "slug": "endstack",
+        "tier": "B",
+        "reason": "Collaborative workspace for humans and agents; likely self-serve, but very early.",
+        "unsure": true
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "C",
+        "reason": "API generation at high volume per platform; enterprise deployments, not self-serve.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "B",
+        "reason": "Developer platform for internal agents and workflows; product-led shape, user volume unclear.",
+        "unsure": true
+      },
+      "kilvin": {
+        "slug": "kilvin",
+        "tier": "X",
+        "reason": "AI-native agency building custom software; services business, no self-serve users.",
+        "unsure": false
+      },
+      "laminar": {
+        "slug": "laminar",
+        "tier": "A",
+        "reason": "Open-source observability for AI agents; developer self-serve signups to retain.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "C",
+        "reason": "Enterprise AI email agent platform; enterprise sales motion, not self-serve.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "B",
+        "reason": "Agent analytics SDK for developers; product-led fit but customer base unclear.",
+        "unsure": false
+      },
+      "zeit-ai": {
+        "slug": "zeit-ai",
+        "tier": "C",
+        "reason": "Autonomous data engineer for mid-market finance teams; sales-led, enterprise systems.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "C",
+        "reason": "Generative AI infrastructure for large companies; enterprise buyer, no self-serve.",
+        "unsure": false
+      },
+      "tiptap": {
+        "slug": "tiptap",
+        "tier": "A",
+        "reason": "Open-source editor used by thousands of businesses; developer self-serve at scale.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "C",
+        "reason": "AI root-cause analysis for incidents; likely enterprise SRE sales motion.",
+        "unsure": true
+      },
+      "activepieces": {
+        "slug": "activepieces",
+        "tier": "A",
+        "reason": "Open-source no-code automation tool; self-serve product-led with many users.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "A",
+        "reason": "Multiplayer workspace used by 100,000+ teams; self-serve, retention-critical.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "B",
+        "reason": "Code-first browser automation platform for developers; product-led likely, need unclear.",
+        "unsure": false
+      },
+      "midplane": {
+        "slug": "midplane",
+        "tier": "B",
+        "reason": "Data access layer for AI agents; developer tool but very early, 2 people.",
+        "unsure": true
+      },
+      "movinglake": {
+        "slug": "movinglake",
+        "tier": "C",
+        "reason": "Realtime data connectors for event-driven architectures; few B2B accounts, sales-led.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "Conversation data system for teams; likely self-serve, description thin.",
+        "unsure": true
+      },
+      "typewise": {
+        "slug": "typewise",
+        "tier": "B",
+        "reason": "Customer service AI moving to self-serve setup via Nova; formerly larger companies.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "B",
+        "reason": "Embeddable builders for developers; product-led, but 35 people may have CS.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "B",
+        "reason": "SDK for agent/human review layer in products; developer tool, user volume unclear.",
+        "unsure": false
+      },
+      "windmill": {
+        "slug": "windmill",
+        "tier": "A",
+        "reason": "Open-source developer platform for scripts and workflows; self-serve, broad user base.",
+        "unsure": false
+      },
+      "evidence": {
+        "slug": "evidence",
+        "tier": "A",
+        "reason": "Open source BI-as-code dev tool, small team, likely self-serve user base worth retaining.",
+        "unsure": false
+      },
+      "mobileboost": {
+        "slug": "mobileboost",
+        "tier": "B",
+        "reason": "AI SDET sold to mobile teams like Duolingo; more enterprise-sales than self-serve.",
+        "unsure": false
+      },
+      "signoz": {
+        "slug": "signoz",
+        "tier": "B",
+        "reason": "Open-source observability with cloud signups; 38 people, may already have CS function.",
+        "unsure": false
+      },
+      "staffbar": {
+        "slug": "staffbar",
+        "tier": "B",
+        "reason": "Free-at-any-scale infra across 10,000+ apps; product-led but likely has CS already.",
+        "unsure": false
+      },
+      "agent-relay": {
+        "slug": "agent-relay",
+        "tier": "B",
+        "reason": "Open source hosted tool for coding agents; very early, user base may be small.",
+        "unsure": false
+      },
+      "akon-labs": {
+        "slug": "akon-labs",
+        "tier": "C",
+        "reason": "Only one-liner 'Databricks for Enterprise Codebases'; enterprise focus, no description.",
+        "unsure": true
+      },
+      "armature": {
+        "slug": "armature",
+        "tier": "C",
+        "reason": "Agent-led growth service with self-serve MCP analytics; partly overlaps analytics space, service-heavy.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "X",
+        "reason": "Enterprise investor relations contracts with Fortune 500; not self-serve product-led.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "X",
+        "reason": "AI sales agent for CPG brands with handful of enterprise customers; no self-serve base.",
+        "unsure": false
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "B",
+        "reason": "Developer SDK for debugging production; dev tool but sales motion unclear.",
+        "unsure": false
+      },
+      "mirrors": {
+        "slug": "mirrors",
+        "tier": "B",
+        "reason": "Developer infrastructure for AI agents; very early, user volume uncertain.",
+        "unsure": false
+      },
+      "o11": {
+        "slug": "o11",
+        "tier": "B",
+        "reason": "Wallet for AI agents used by teams; developer product, signup motion unclear.",
+        "unsure": true
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "A",
+        "reason": "Open-source app with cloud workspaces for running coding agents; self-serve dev users.",
+        "unsure": false
+      },
+      "poth-labs": {
+        "slug": "poth-labs",
+        "tier": "X",
+        "reason": "Customer brain explaining customer behavior; overlaps Minro's retention insight space.",
+        "unsure": false
+      },
+      "rindler": {
+        "slug": "rindler",
+        "tier": "C",
+        "reason": "Free desktop app, no account needed; no signup data or revenue to retain.",
+        "unsure": false
+      },
+      "salus": {
+        "slug": "salus",
+        "tier": "B",
+        "reason": "Guardrails API for agent developers; early, self-serve usage uncertain.",
+        "unsure": false
+      },
+      "sensordev": {
+        "slug": "sensordev",
+        "tier": "B",
+        "reason": "AI code review for fast-shipping teams; typical PLG dev tool but thin description.",
+        "unsure": true
+      },
+      "sherpa": {
+        "slug": "sherpa",
+        "tier": "C",
+        "reason": "Agent-run marketing websites for marketing teams; likely service-led onboarding.",
+        "unsure": false
+      },
+      "tilo": {
+        "slug": "tilo",
+        "tier": "C",
+        "reason": "Operating system for AI agents; too early, no clear user base.",
+        "unsure": false
+      },
+      "asteroid": {
+        "slug": "asteroid",
+        "tier": "C",
+        "reason": "Healthcare integration layer for EHRs; sales-led healthcare buyers, not self-serve.",
+        "unsure": false
+      },
+      "bond": {
+        "slug": "bond",
+        "tier": "B",
+        "reason": "AI chief of staff for executives; B2B SaaS, self-serve motion unclear.",
+        "unsure": true
+      },
+      "browser-use": {
+        "slug": "browser-use",
+        "tier": "A",
+        "reason": "Biggest open-source web agent project, 110k stars; large developer user base, small team.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "X",
+        "reason": "Enterprise-grade AI reps for call centers; enterprise sales, not self-serve.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "B",
+        "reason": "Open-source WhoDB data platform for teams; product-led possible, need less certain.",
+        "unsure": false
+      },
+      "codevisor": {
+        "slug": "codevisor",
+        "tier": "C",
+        "reason": "Open-source native macOS app run locally; little hosted signup data to analyze.",
+        "unsure": false
+      }
+    },
+    "3": {
+      "evidence": {
+        "slug": "evidence",
+        "tier": "A",
+        "reason": "Open source, code-based BI for developers; small team with self-serve users to retain.",
+        "unsure": false
+      },
+      "mobileboost": {
+        "slug": "mobileboost",
+        "tier": "B",
+        "reason": "Dev tool, but named enterprise customers like Duolingo and Lyft suggest a sales-led motion.",
+        "unsure": false
+      },
+      "signoz": {
+        "slug": "signoz",
+        "tier": "B",
+        "reason": "Open-source observability with a large user base; 38-person team may already have CS.",
+        "unsure": false
+      },
+      "staffbar": {
+        "slug": "staffbar",
+        "tier": "A",
+        "reason": "Infrastructure free at any scale across 10,000+ apps; self-serve developer signups make retention key.",
+        "unsure": false
+      },
+      "agent-relay": {
+        "slug": "agent-relay",
+        "tier": "B",
+        "reason": "Open source with a hosted version for coding agents, but a 2-person, very early team.",
+        "unsure": false
+      },
+      "akon-labs": {
+        "slug": "akon-labs",
+        "tier": "C",
+        "reason": "No description; 'enterprise codebases' implies sales-led, not self-serve.",
+        "unsure": true
+      },
+      "armature": {
+        "slug": "armature",
+        "tier": "C",
+        "reason": "Service-heavy agent-led growth work; its self-serve MCP analytics overlaps adjacent space.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "C",
+        "reason": "Enterprise investor-relations contracts with Fortune 500 clients; not product-led self-serve.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "C",
+        "reason": "AI sales agent for CPG brands with few enterprise users; no self-serve user base.",
+        "unsure": false
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "B",
+        "reason": "SDK-based developer tool for AI debugging; user base and self-serve motion unclear.",
+        "unsure": false
+      },
+      "mirrors": {
+        "slug": "mirrors",
+        "tier": "B",
+        "reason": "Developer infrastructure for AI agents, but a 2-person, very early team.",
+        "unsure": false
+      },
+      "o11": {
+        "slug": "o11",
+        "tier": "B",
+        "reason": "Developer wallet for AI agents with team accounts; early, so user scale uncertain.",
+        "unsure": false
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "A",
+        "reason": "Open-source coding-agent app with cloud workspaces and mobile apps; product-led developer signups.",
+        "unsure": false
+      },
+      "poth-labs": {
+        "slug": "poth-labs",
+        "tier": "X",
+        "reason": "Customer brain explaining customer behavior overlaps Minro's retention insight space.",
+        "unsure": true
+      },
+      "rindler": {
+        "slug": "rindler",
+        "tier": "C",
+        "reason": "Free desktop app with no account needed, so no user identities or revenue to retain.",
+        "unsure": false
+      },
+      "salus": {
+        "slug": "salus",
+        "tier": "B",
+        "reason": "API guardrails for agent developers; early, and the self-serve motion is unclear.",
+        "unsure": false
+      },
+      "sensordev": {
+        "slug": "sensordev",
+        "tier": "B",
+        "reason": "AI code review for fast-shipping teams; likely self-serve, but the description is thin.",
+        "unsure": true
+      },
+      "sherpa": {
+        "slug": "sherpa",
+        "tier": "B",
+        "reason": "Agent-run websites for marketing teams; a SaaS product, but very early.",
+        "unsure": false
+      },
+      "tilo": {
+        "slug": "tilo",
+        "tier": "C",
+        "reason": "Operating system for AI agents; deep infrastructure at a very early stage.",
+        "unsure": false
+      },
+      "asteroid": {
+        "slug": "asteroid",
+        "tier": "C",
+        "reason": "Healthcare EHR integration layer; sales-led into a regulated vertical.",
+        "unsure": false
+      },
+      "bond": {
+        "slug": "bond",
+        "tier": "C",
+        "reason": "AI chief of staff for CEOs and executives; likely a sales-led exec tool.",
+        "unsure": false
+      },
+      "browser-use": {
+        "slug": "browser-use",
+        "tier": "A",
+        "reason": "Biggest open-source web agent project with 110k stars; large developer user base to retain.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "C",
+        "reason": "Enterprise-grade AI support reps for call centers; sales-led, not self-serve.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "B",
+        "reason": "Open-source WhoDB data platform for teams; product-led potential, but enterprise-leaning.",
+        "unsure": false
+      },
+      "codevisor": {
+        "slug": "codevisor",
+        "tier": "C",
+        "reason": "Open-source native macOS app running locally; little signup or product telemetry to act on.",
+        "unsure": false
+      },
+      "floworks": {
+        "slug": "floworks",
+        "tier": "B",
+        "reason": "AI SDR SaaS suite for businesses; product-led self-serve signups not evident, retention need plausible.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "A",
+        "reason": "Developer API platform with cloud and open-source self-host; tiny team, self-serve developer users.",
+        "unsure": false
+      },
+      "honeydew": {
+        "slug": "honeydew",
+        "tier": "C",
+        "reason": "Semantic layer for data teams; enterprise data-team sale, not self-serve product-led.",
+        "unsure": false
+      },
+      "icepanel": {
+        "slug": "icepanel",
+        "tier": "A",
+        "reason": "Collaborative diagramming tool for engineering teams; product-led SaaS with team workspaces.",
+        "unsure": false
+      },
+      "inconvo": {
+        "slug": "inconvo",
+        "tier": "A",
+        "reason": "Open-source platform for developers building data agents; self-serve developer adoption.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "C",
+        "reason": "RFP response platform for sales teams; likely sales-led, not self-serve.",
+        "unsure": false
+      },
+      "morph": {
+        "slug": "morph",
+        "tier": "A",
+        "reason": "Inference API for coding agents; developer self-serve usage, two-person team.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "A",
+        "reason": "Developer integrations API with open-source roots; product-led developer signups.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "C",
+        "reason": "CRE integrations API for a niche vertical; likely sales-led to proptechs.",
+        "unsure": false
+      },
+      "recipeui": {
+        "slug": "recipeui",
+        "tier": "A",
+        "reason": "Open-source Postman alternative for engineers; classic product-led developer tool.",
+        "unsure": false
+      },
+      "sage-ai": {
+        "slug": "sage-ai",
+        "tier": "B",
+        "reason": "Code knowledge base for engineers; developer tool, but enterprise-leaning framing.",
+        "unsure": false
+      },
+      "sameday": {
+        "slug": "sameday",
+        "tier": "C",
+        "reason": "AI workforce for trades businesses; vertical, sales-led, not product-led software.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "A",
+        "reason": "Open-source Kubernetes UI for engineers and agents; developer self-serve adoption.",
+        "unsure": false
+      },
+      "sola": {
+        "slug": "sola",
+        "tier": "B",
+        "reason": "Copilot for RPA workflow automation; B2B software, self-serve motion unclear.",
+        "unsure": false
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "A",
+        "reason": "Visual workspace for AI agent swarms; prompt-driven self-serve AI product.",
+        "unsure": false
+      },
+      "tempo-2": {
+        "slug": "tempo-2",
+        "tier": "A",
+        "reason": "Design tool for production code used by dev teams; product-led developer tool.",
+        "unsure": false
+      },
+      "twenty": {
+        "slug": "twenty",
+        "tier": "A",
+        "reason": "Open-source CRM with self-serve users; growing team without an evident retention function.",
+        "unsure": false
+      },
+      "versive": {
+        "slug": "versive",
+        "tier": "B",
+        "reason": "AI user research platform for teams; SaaS, but self-serve signups unclear.",
+        "unsure": false
+      },
+      "ciro": {
+        "slug": "ciro",
+        "tier": "C",
+        "reason": "AI agent drafting personalized outreach overlaps Minro's outreach drafting; adjacent to competitor.",
+        "unsure": false
+      },
+      "dojah-inc": {
+        "slug": "dojah-inc",
+        "tier": "C",
+        "reason": "KYC/fraud APIs sold to fintechs and banks; compliance sale, weak retention fit.",
+        "unsure": false
+      },
+      "onboard-io": {
+        "slug": "onboard-io",
+        "tier": "C",
+        "reason": "Customer onboarding/implementation SaaS; CS-adjacent tooling, sales-led to large brands.",
+        "unsure": false
+      },
+      "paragon-ai": {
+        "slug": "paragon-ai",
+        "tier": "B",
+        "reason": "SaaS turning sales calls into CRM data for reps; small team, self-serve uncertain.",
+        "unsure": false
+      },
+      "popsy": {
+        "slug": "popsy",
+        "tier": "B",
+        "reason": "Self-serve AI lead-finding tool; tiny team, likely many SMB users.",
+        "unsure": true
+      },
+      "query-vary": {
+        "slug": "query-vary",
+        "tier": "B",
+        "reason": "No-code LLM workflow builder fits keywords, but book-a-demo motion suggests sales-led.",
+        "unsure": false
+      },
+      "stably-ai-orca": {
+        "slug": "stably-ai-orca",
+        "tier": "A",
+        "reason": "MIT open-source agent orchestrator for engineers; developer adoption at scale, 25-person team.",
+        "unsure": false
+      },
+      "gauge": {
+        "slug": "gauge",
+        "tier": "B",
+        "reason": "B2B marketing tool for AI recommendation; small team, but self-serve signup motion unclear.",
+        "unsure": false
+      },
+      "getcrux": {
+        "slug": "getcrux",
+        "tier": "B",
+        "reason": "SaaS for performance marketers; product-led self-serve usage not evident.",
+        "unsure": false
+      },
+      "heroui": {
+        "slug": "heroui",
+        "tier": "A",
+        "reason": "UI framework for developers and AI agents; broad dev user base fits product-led ICP.",
+        "unsure": false
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "AI frontend agent for teams; dev tool, but user scale is uncertain at 3 people.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Memory layer for AI agents; developer infrastructure with many self-serve builders.",
+        "unsure": false
+      },
+      "minusx": {
+        "slug": "minusx",
+        "tier": "B",
+        "reason": "Open source agentic BI for founders; plausibly self-serve, but very early with 2 people.",
+        "unsure": false
+      },
+      "ncompass-technologies": {
+        "slug": "ncompass-technologies",
+        "tier": "C",
+        "reason": "Niche GPU performance agent; small expert audience, unlikely many self-serve users.",
+        "unsure": false
+      },
+      "odo": {
+        "slug": "odo",
+        "tier": "B",
+        "reason": "Email assistant app likely self-serve; prosumer focus, so user scale is uncertain.",
+        "unsure": true
+      },
+      "orgorg": {
+        "slug": "orgorg",
+        "tier": "B",
+        "reason": "Google Workspace productivity suite for teams; plausibly self-serve, but adoption unknown.",
+        "unsure": false
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "B",
+        "reason": "Subscription AI property manager for Airbnb hosts; SMB self-serve, not core software buyer.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "B",
+        "reason": "Debugging notebooks for engineers; dev tool, but likely a team-sales motion.",
+        "unsure": false
+      },
+      "scape": {
+        "slug": "scape",
+        "tier": "B",
+        "reason": "Intelligent inbox for professionals; self-serve likely, but more prosumer than B2B.",
+        "unsure": false
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "B",
+        "reason": "Open-source fine-tuning with 10M downloads; usage is downloads, not tracked signups.",
+        "unsure": false
+      },
+      "upsolve-ai": {
+        "slug": "upsolve-ai",
+        "tier": "C",
+        "reason": "Enterprise data agent platform for data teams; sales-led, not product-led.",
+        "unsure": false
+      },
+      "vespper": {
+        "slug": "vespper",
+        "tier": "B",
+        "reason": "DOCX MCP for agent builders; developer tool, but description is thin.",
+        "unsure": true
+      },
+      "vibe": {
+        "slug": "vibe",
+        "tier": "B",
+        "reason": "Vibe-coding app builder for everyone; likely self-serve, but description is very thin.",
+        "unsure": true
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "C",
+        "reason": "Research on scaling eval environments for post-training; no self-serve user base.",
+        "unsure": true
+      },
+      "void": {
+        "slug": "void",
+        "tier": "B",
+        "reason": "Open source Cursor alternative; developer users, but local editor may lack tracked signups.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "B",
+        "reason": "Agent memory and context layer with open source Graphiti; developers, but enterprise-leaning.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "B",
+        "reason": "BAML open-source language for AI agents; developer adoption, monetized usage unclear.",
+        "unsure": false
+      },
+      "co-dev": {
+        "slug": "co-dev",
+        "tier": "A",
+        "reason": "AI full-stack app builder via natural language; self-serve product-led signups.",
+        "unsure": false
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "C",
+        "reason": "Intent signals for sales teams; likely sales-led, weak product-led retention need.",
+        "unsure": false
+      },
+      "double-coding-copilot": {
+        "slug": "double-coding-copilot",
+        "tier": "A",
+        "reason": "VS Code coding copilot for developers; self-serve individual signups where churn matters.",
+        "unsure": false
+      },
+      "fastgen": {
+        "slug": "fastgen",
+        "tier": "A",
+        "reason": "Low-code API and workflow builder platform; self-serve developer signups.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "B",
+        "reason": "Data APIs for growth products; developer-facing, but serves enterprise accounts.",
+        "unsure": false
+      },
+      "cohesive": {
+        "slug": "cohesive",
+        "tier": "C",
+        "reason": "Agentic CRM sold to blue-collar service businesses; likely sales-led, unclear self-serve user base.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "Developer-facing AI evals platform for teams; product-led devtool with many self-serve users.",
+        "unsure": false
+      },
+      "corsair": {
+        "slug": "corsair",
+        "tier": "B",
+        "reason": "Developer integrations API with 'get started' quick-start docs; self-serve but very early, 2-person team.",
+        "unsure": false
+      },
+      "doe": {
+        "slug": "doe",
+        "tier": "B",
+        "reason": "AI agent workspace where users connect tools; likely self-serve, but description is vague.",
+        "unsure": true
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "A",
+        "reason": "Open-source library plus no-code web app; product-led signups whose retention matters.",
+        "unsure": false
+      },
+      "helixdb": {
+        "slug": "helixdb",
+        "tier": "B",
+        "reason": "Graph-vector database for AI agents; developer adoption likely, but infra may be OSS-heavy.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "B",
+        "reason": "Plain-English E2E testing tool for dev teams; devtool shape, self-serve signup not stated.",
+        "unsure": false
+      },
+      "mesmer": {
+        "slug": "mesmer",
+        "tier": "C",
+        "reason": "Builds software factories as a service for engineering teams; not a self-serve product.",
+        "unsure": false
+      },
+      "metorial": {
+        "slug": "metorial",
+        "tier": "A",
+        "reason": "Open-source MCP gateway with an SDK for developers; product-led devtool with growing users.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "C",
+        "reason": "Platform sold to MSPs for deploying agents; channel sales motion, not self-serve.",
+        "unsure": false
+      },
+      "nao-labs": {
+        "slug": "nao-labs",
+        "tier": "B",
+        "reason": "Open-source analytics agent framework with CLI; developer adoption likely, but team is tiny.",
+        "unsure": false
+      },
+      "nessie": {
+        "slug": "nessie",
+        "tier": "A",
+        "reason": "Syncs context across ChatGPT, Claude, Cursor for individuals and teams; self-serve AI product.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "A",
+        "reason": "Browser infra API for AI agents; developer self-serve usage where churn matters.",
+        "unsure": false
+      },
+      "openroll": {
+        "slug": "openroll",
+        "tier": "C",
+        "reason": "AI workspace for people and finance teams; likely sales-led to HR/finance buyers.",
+        "unsure": false
+      },
+      "riviera": {
+        "slug": "riviera",
+        "tier": "X",
+        "reason": "AI phone receptionist sold to hotels; sales-led vertical, no self-serve user base.",
+        "unsure": false
+      },
+      "sennu-ai": {
+        "slug": "sennu-ai",
+        "tier": "X",
+        "reason": "Builds custom AI systems for traditional companies; services model, no product users.",
+        "unsure": false
+      },
+      "trace-so": {
+        "slug": "trace-so",
+        "tier": "B",
+        "reason": "Workflow orchestration platform for non-technical teams; possibly self-serve, motion unclear.",
+        "unsure": false
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "A",
+        "reason": "Open-source Braintrust alternative for AI agent issues; product-led devtool.",
+        "unsure": false
+      },
+      "uplane": {
+        "slug": "uplane",
+        "tier": "C",
+        "reason": "Replaces marketing agencies with AI and sells to enterprises; managed, not product-led.",
+        "unsure": false
+      },
+      "vetnio": {
+        "slug": "vetnio",
+        "tier": "C",
+        "reason": "AI copilot for veterinarians; vertical SMB product, not a B2B software product-led motion.",
+        "unsure": false
+      },
+      "basepilot": {
+        "slug": "basepilot",
+        "tier": "X",
+        "reason": "AI claims agents sold to insurers like Zurich; enterprise sales, no self-serve users.",
+        "unsure": false
+      },
+      "cmux": {
+        "slug": "cmux",
+        "tier": "B",
+        "reason": "Open-source macOS terminal for developers; many users, but monetization and buyer unclear.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "Simulation and eval platform for AI agent engineers; 25-person devtool with growing user base.",
+        "unsure": false
+      },
+      "decisional-ai": {
+        "slug": "decisional-ai",
+        "tier": "X",
+        "reason": "Builds custom AI agents for commercial contractors; services for the construction trade.",
+        "unsure": false
+      },
+      "ellipsis": {
+        "slug": "ellipsis",
+        "tier": "A",
+        "reason": "Managed agent platform for developers with an API and docs; self-serve devtool.",
+        "unsure": false
+      },
+      "kashikoi": {
+        "slug": "kashikoi",
+        "tier": "C",
+        "reason": "Agent benchmarking simulation engine; 2-person team, likely enterprise sales, few self-serve users.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Open source dev infra with 1000+ users, self-serve developer signups; no CS team at this stage.",
+        "unsure": false
+      },
+      "kestral": {
+        "slug": "kestral",
+        "tier": "C",
+        "reason": "Product-feedback/close-the-loop tool, tiny team, adjacent space; unlikely to have large self-serve user base.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "C",
+        "reason": "Voice agents sold to mid-market/enterprise contact centers; sales-led, not self-serve.",
+        "unsure": false
+      },
+      "lopus": {
+        "slug": "lopus",
+        "tier": "C",
+        "reason": "Semantic layer 'headless data team'; 2-person, likely sales-led with few users yet.",
+        "unsure": true
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "A",
+        "reason": "Open-source TypeScript AI agent framework for product developers; large self-serve dev user base.",
+        "unsure": false
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "B",
+        "reason": "Real-time semantic search runtime for developers; dev tool but very early, user volume unclear.",
+        "unsure": true
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "X",
+        "reason": "Frontier AI research company for game development; no self-serve product users.",
+        "unsure": false
+      },
+      "okibi": {
+        "slug": "okibi",
+        "tier": "C",
+        "reason": "Generates CLIs from product codebases; 2-person, likely sold to companies, not self-serve.",
+        "unsure": true
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "B",
+        "reason": "Open-source managed agents platform with cloud option; self-serve dev tool, early stage.",
+        "unsure": false
+      },
+      "onlook": {
+        "slug": "onlook",
+        "tier": "A",
+        "reason": "Open-source visual code editor, 26k GitHub stars, self-serve users; small team owns retention.",
+        "unsure": false
+      },
+      "pally": {
+        "slug": "pally",
+        "tier": "C",
+        "reason": "Personal AI assistant via text; consumer-leaning, not B2B product-led SaaS.",
+        "unsure": true
+      },
+      "patent-watch": {
+        "slug": "patent-watch",
+        "tier": "C",
+        "reason": "Patent infringement detection for legal/IP teams; sales-led, not self-serve.",
+        "unsure": false
+      },
+      "praxim": {
+        "slug": "praxim",
+        "tier": "B",
+        "reason": "Agentic AI Word editor; likely self-serve productivity users, but tiny team and early.",
+        "unsure": true
+      },
+      "radiusbrowser": {
+        "slug": "radiusbrowser",
+        "tier": "B",
+        "reason": "macOS work super-app with coding agents; self-serve app, user volume unclear.",
+        "unsure": true
+      },
+      "roark": {
+        "slug": "roark",
+        "tier": "B",
+        "reason": "Voice agent testing/monitoring platform for teams; dev tool with users, possibly sales-assisted.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "B",
+        "reason": "Streaming API for developers; developer platform, self-serve likely but early user base.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "X",
+        "reason": "People and entity intelligence infrastructure; overlaps Minro's identity enrichment, sold to risk teams.",
+        "unsure": false
+      },
+      "specific": {
+        "slug": "specific",
+        "tier": "B",
+        "reason": "Cloud platform for coding agents with CLI self-serve; fits shape but very early.",
+        "unsure": false
+      },
+      "specific-labs": {
+        "slug": "specific-labs",
+        "tier": "X",
+        "reason": "Builds environments and datasets for AI labs; no self-serve product users.",
+        "unsure": false
+      },
+      "stagewise": {
+        "slug": "stagewise",
+        "tier": "B",
+        "reason": "Klex Cloud platform for AI coworkers; product-led possible but business deployment focus.",
+        "unsure": true
+      },
+      "starsling": {
+        "slug": "starsling",
+        "tier": "B",
+        "reason": "Drop-in CI runners for developers; self-serve dev tool, early stage.",
+        "unsure": false
+      },
+      "stockline": {
+        "slug": "stockline",
+        "tier": "X",
+        "reason": "AI-native ERP for food wholesalers; vertical sales-led, no self-serve users.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "X",
+        "reason": "Enterprise back-office agents for distributors; sales-led, not product-led.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "B",
+        "reason": "Document parsing API for AI teams; developer API with startup users, mixed enterprise motion.",
+        "unsure": false
+      },
+      "char": {
+        "slug": "char",
+        "tier": "B",
+        "reason": "Self-serve Mac AI notepad for productivity users; small team, retention need plausible but leans prosumer.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "A",
+        "reason": "Open-source mcp-use SDK with 10M+ downloads converting to cloud platform; many developer users.",
+        "unsure": false
+      },
+      "quantstruct": {
+        "slug": "quantstruct",
+        "tier": "C",
+        "reason": "AI docs engineer sold to API/enterprise products; likely sales-led, few self-serve users.",
+        "unsure": false
+      },
+      "party": {
+        "slug": "party",
+        "tier": "B",
+        "reason": "Team workspace for building with agents, serves solo builders too; self-serve likely but unconfirmed.",
+        "unsure": false
+      },
+      "inkeep": {
+        "slug": "inkeep",
+        "tier": "B",
+        "reason": "Agent platform with no-code builder, but enterprise-focused customers suggest sales-led motion.",
+        "unsure": false
+      },
+      "linkgrep": {
+        "slug": "linkgrep",
+        "tier": "B",
+        "reason": "AI browser copilot for teams; product-led shape, but scale of user base unclear.",
+        "unsure": true
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "Open-source LLM gateway with 50K stars and SDK; large developer base converting to paid.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "B",
+        "reason": "Open-source browser automation agent via API; developer-led but use cases skew enterprise workflows.",
+        "unsure": false
+      },
+      "trigger-dev": {
+        "slug": "trigger-dev",
+        "tier": "A",
+        "reason": "Open-source developer platform for AI agents/workflows with self-serve, product-led adoption.",
+        "unsure": false
+      },
+      "dailybot": {
+        "slug": "dailybot",
+        "tier": "A",
+        "reason": "Self-serve Slack/Teams standup platform for software teams; many workspaces to retain.",
+        "unsure": false
+      },
+      "whalesync": {
+        "slug": "whalesync",
+        "tier": "A",
+        "reason": "Self-serve two-way sync tool for business teams; product-led SaaS with broad user base.",
+        "unsure": false
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "B",
+        "reason": "AI agent productivity suite starting with individuals; very early, user base uncertain.",
+        "unsure": true
+      },
+      "aucert": {
+        "slug": "aucert",
+        "tier": "C",
+        "reason": "Mobile QA AI agents, very early two-person team; likely too few users yet.",
+        "unsure": true
+      },
+      "deep-interactions": {
+        "slug": "deep-interactions",
+        "tier": "C",
+        "reason": "Collaborative AI builder that ships products for companies; service-like, unclear self-serve.",
+        "unsure": true
+      },
+      "keyframe-labs": {
+        "slug": "keyframe-labs",
+        "tier": "C",
+        "reason": "Avatar foundation models via API; very early, few self-serve users likely.",
+        "unsure": true
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "X",
+        "reason": "Enterprise rebuild delivered by forward-deployed engineers; services-led, no self-serve users.",
+        "unsure": false
+      },
+      "opencrawl": {
+        "slug": "opencrawl",
+        "tier": "B",
+        "reason": "Open-source coding-agent tool with free tier, no credit card; very early stage.",
+        "unsure": false
+      },
+      "pomerado": {
+        "slug": "pomerado",
+        "tier": "C",
+        "reason": "Website-to-API for agents targeting back-office and enterprise deployments; likely sales-led.",
+        "unsure": false
+      },
+      "spacesheep": {
+        "slug": "spacesheep",
+        "tier": "B",
+        "reason": "Workspace for agents and teams; product-led shape, but very early two-person team.",
+        "unsure": true
+      },
+      "assistant-ui": {
+        "slug": "assistant-ui",
+        "tier": "A",
+        "reason": "Open-source React AI chat library plus backend service; developer-led, self-serve adoption.",
+        "unsure": false
+      },
+      "cyberdesk": {
+        "slug": "cyberdesk",
+        "tier": "C",
+        "reason": "Computer-use agent for developers, but production customers in healthcare/ERP suggest high-touch sales.",
+        "unsure": false
+      },
+      "dexto": {
+        "slug": "dexto",
+        "tier": "B",
+        "reason": "Developer API platform for AI agents; product-led shape, small early team.",
+        "unsure": true
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "A",
+        "reason": "No-code AI mobile app builder with self-serve start; many users likely churn.",
+        "unsure": false
+      },
+      "logical": {
+        "slug": "logical",
+        "tier": "C",
+        "reason": "Desktop AI copilot for individuals; consumer-leaning, privacy-first, limited analytics fit.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "B",
+        "reason": "AI docs updater used by startups and Fortune 500s; likely sales-assisted, need uncertain.",
+        "unsure": false
+      },
+      "uselemma": {
+        "slug": "uselemma",
+        "tier": "B",
+        "reason": "AI agent monitoring dev tool, likely self-serve, but tiny 2-person team may have few users.",
+        "unsure": false
+      },
+      "velvet": {
+        "slug": "velvet",
+        "tier": "C",
+        "reason": "Only 'expressive conversational AI'; no signal of self-serve B2B user base.",
+        "unsure": true
+      },
+      "verbiflow": {
+        "slug": "verbiflow",
+        "tier": "B",
+        "reason": "Outbound sequencing SaaS for startups; plausible self-serve users, retention need uncertain.",
+        "unsure": false
+      },
+      "vesence": {
+        "slug": "vesence",
+        "tier": "A",
+        "reason": "Agent-native workspace product for individual users; product-led, user-level retention matters.",
+        "unsure": false
+      },
+      "weave-3": {
+        "slug": "weave-3",
+        "tier": "A",
+        "reason": "Engineering AI analytics used by 1000+ orgs; PLG dev tool at scale, no CS mentioned.",
+        "unsure": false
+      },
+      "affil-ai": {
+        "slug": "affil-ai",
+        "tier": "C",
+        "reason": "AI compliance for financial creator marketing; enterprise-sales motion, not self-serve.",
+        "unsure": false
+      },
+      "autarc": {
+        "slug": "autarc",
+        "tier": "C",
+        "reason": "Vertical OS for energy installers via WhatsApp; SMB sales-led, not product-led SaaS.",
+        "unsure": false
+      },
+      "betterbasket": {
+        "slug": "betterbasket",
+        "tier": "C",
+        "reason": "AI pricing agents for grocery retailers; enterprise sales, few accounts.",
+        "unsure": false
+      },
+      "capitol-ai": {
+        "slug": "capitol-ai",
+        "tier": "X",
+        "reason": "On-prem sovereign AI for regulated institutions and government; no self-serve users.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "B",
+        "reason": "Voice/chat agent QA platform with 75+ customers; B2B dev tool, partly enterprise.",
+        "unsure": false
+      },
+      "centauri-ai": {
+        "slug": "centauri-ai",
+        "tier": "A",
+        "reason": "coSlash management layer for AI coding agents; dev team tool, likely self-serve signups.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "C",
+        "reason": "Relationship intelligence for enterprise revenue teams; sales-led enterprise motion.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "A",
+        "reason": "Developer API platform plus open beta agent; self-serve developer signups.",
+        "unsure": false
+      },
+      "codeviz": {
+        "slug": "codeviz",
+        "tier": "A",
+        "reason": "Downloadable codebase-map tool adopted by individual engineers; product-led user base.",
+        "unsure": false
+      },
+      "crustdata": {
+        "slug": "crustdata",
+        "tier": "B",
+        "reason": "B2B data APIs for builders; developer-facing but largely sales-led data contracts.",
+        "unsure": false
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "Open platform for building agentic systems; plausible PLG, but targets companies broadly.",
+        "unsure": false
+      },
+      "diana": {
+        "slug": "diana",
+        "tier": "B",
+        "reason": "Slack-embedded AI assistant platform; likely self-serve install, user scale unknown.",
+        "unsure": true
+      },
+      "elevate-2": {
+        "slug": "elevate-2",
+        "tier": "X",
+        "reason": "Data integrations for PE roll-ups; services-heavy, no self-serve user base.",
+        "unsure": false
+      },
+      "ficra": {
+        "slug": "ficra",
+        "tier": "C",
+        "reason": "Generic workflow automation for SMBs; too thin to see product-led motion.",
+        "unsure": true
+      },
+      "formula-insight": {
+        "slug": "formula-insight",
+        "tier": "C",
+        "reason": "Excel model repository for institutional investors; enterprise financial sales.",
+        "unsure": false
+      },
+      "freebuff": {
+        "slug": "freebuff",
+        "tier": "B",
+        "reason": "Free ad-funded coding agent CLI; large user base but consumer-oriented, not B2B.",
+        "unsure": false
+      },
+      "galini": {
+        "slug": "galini",
+        "tier": "C",
+        "reason": "Enterprise compliance guardrails-as-a-service; sales-led, not self-serve.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "A",
+        "reason": "Open-source-style orchestration platform for developers; self-serve dev tool with many users.",
+        "unsure": false
+      },
+      "henry-2": {
+        "slug": "henry-2",
+        "tier": "C",
+        "reason": "AI copilot for CRE brokerages; vertical sales-led software.",
+        "unsure": false
+      },
+      "ideate-xyz": {
+        "slug": "ideate-xyz",
+        "tier": "B",
+        "reason": "Web-based AI 3D art suite; self-serve users, but tiny team and creator-leaning.",
+        "unsure": false
+      },
+      "egoist-machines": {
+        "slug": "egoist-machines",
+        "tier": "B",
+        "reason": "Ink is a self-serve writing app with individual users; possibly more consumer than B2B.",
+        "unsure": false
+      },
+      "everyapp": {
+        "slug": "everyapp",
+        "tier": "A",
+        "reason": "Open-source SaaS alternatives; OpenSEO has 29k GitHub stars and thousands of customers.",
+        "unsure": false
+      },
+      "flashdrive": {
+        "slug": "flashdrive",
+        "tier": "B",
+        "reason": "Shared drive for teams and AI agents via MCP; likely self-serve, but user scale unknown.",
+        "unsure": false
+      },
+      "fleety": {
+        "slug": "fleety",
+        "tier": "C",
+        "reason": "Dispatch operating system for trades businesses; a vertical, likely sales-led SMB product.",
+        "unsure": false
+      },
+      "gatherhq": {
+        "slug": "gatherhq",
+        "tier": "C",
+        "reason": "Serves 65 enterprise marketing teams; enterprise sales motion, not product-led.",
+        "unsure": false
+      },
+      "gbrain": {
+        "slug": "gbrain",
+        "tier": "B",
+        "reason": "Cloud AI assistant for individuals or teams; self-serve shape, but usage unclear.",
+        "unsure": false
+      },
+      "gitcafe": {
+        "slug": "gitcafe",
+        "tier": "A",
+        "reason": "Git forge for agents with hundreds of engineers moving over; a developer self-serve tool.",
+        "unsure": false
+      },
+      "glen": {
+        "slug": "glen",
+        "tier": "B",
+        "reason": "Context layer for team coding agents; dev-tool shape, but self-serve is unclear.",
+        "unsure": false
+      },
+      "graphide": {
+        "slug": "graphide",
+        "tier": "A",
+        "reason": "One-line-switch CI for engineering teams; MRR doubling weekly means a fast-growing user base.",
+        "unsure": false
+      },
+      "korso": {
+        "slug": "korso",
+        "tier": "C",
+        "reason": "Sales GTM infrastructure still in early access; few users and an adjacent enrichment space.",
+        "unsure": false
+      },
+      "opentag": {
+        "slug": "opentag",
+        "tier": "B",
+        "reason": "AI coworker in Slack for teams; likely self-serve install, but user scale unknown.",
+        "unsure": false
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "B",
+        "reason": "Agent optimization tool for engineers; right dev-tool shape, but PLG motion unclear.",
+        "unsure": false
+      },
+      "perceptron-ml": {
+        "slug": "perceptron-ml",
+        "tier": "X",
+        "reason": "Custom AI deployed privately for law firms; services-like, not product-led.",
+        "unsure": false
+      },
+      "petrarch": {
+        "slug": "petrarch",
+        "tier": "X",
+        "reason": "Builds RL environments from bankruptcy court data; a data vendor with no self-serve users.",
+        "unsure": false
+      },
+      "ploid": {
+        "slug": "ploid",
+        "tier": "B",
+        "reason": "People data API for developers; self-serve dev product, though it overlaps with enrichment.",
+        "unsure": false
+      },
+      "plover-labs": {
+        "slug": "plover-labs",
+        "tier": "C",
+        "reason": "Targets enterprises shipping agent code; enterprise sales, not self-serve.",
+        "unsure": false
+      },
+      "quotient-labs": {
+        "slug": "quotient-labs",
+        "tier": "A",
+        "reason": "One-line install on Claude Code for developers; a self-serve dev tool.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "C",
+        "reason": "Inference marketplace with consultative model selection; not a product-led signup flow.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "A",
+        "reason": "Open-source SDKs plus an OpenAI-compatible API and CLI for developers; product-led dev tool.",
+        "unsure": false
+      },
+      "rystic": {
+        "slug": "rystic",
+        "tier": "B",
+        "reason": "Simulation testing for developers that already simulates PostHog; dev tool, early user base.",
+        "unsure": false
+      },
+      "screenpipe": {
+        "slug": "screenpipe",
+        "tier": "B",
+        "reason": "Source-available work-recording memory and agents; open-source user base, now pitched to companies.",
+        "unsure": false
+      },
+      "studio": {
+        "slug": "studio",
+        "tier": "C",
+        "reason": "Market simulation for consumer enterprises; enterprise analytics, not product-led.",
+        "unsure": false
+      },
+      "superlog": {
+        "slug": "superlog",
+        "tier": "B",
+        "reason": "Log investigation layer on monitoring tools for dev teams; likely self-serve, scale unknown.",
+        "unsure": false
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "B",
+        "reason": "Cloud VMs for AI agents; developer infrastructure, likely usage-based signups.",
+        "unsure": false
+      },
+      "tenor": {
+        "slug": "tenor",
+        "tier": "C",
+        "reason": "Vague full-stack infrastructure for AI-native businesses; no self-serve signal.",
+        "unsure": true
+      },
+      "kater-ai": {
+        "slug": "kater-ai",
+        "tier": "C",
+        "reason": "Enterprise analytics for business experts; sales-led enterprise motion, not self-serve PLG.",
+        "unsure": false
+      },
+      "kenley": {
+        "slug": "kenley",
+        "tier": "C",
+        "reason": "AI agents for advisory/financial services; vertical sales-led, no description to confirm self-serve.",
+        "unsure": true
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "B",
+        "reason": "Interactive avatar models for voice agents; likely developer-facing product, self-serve unclear.",
+        "unsure": true
+      },
+      "lighthouz-ai": {
+        "slug": "lighthouz-ai",
+        "tier": "X",
+        "reason": "Back-office AI for freight brokers; enterprise vertical sales, no self-serve user base.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "A",
+        "reason": "Localization engineering platform with APIs for teams; developer tool, likely self-serve users.",
+        "unsure": false
+      },
+      "marblism": {
+        "slug": "marblism",
+        "tier": "A",
+        "reason": "AI employees for small businesses, no setup needed; self-serve SaaS with many users.",
+        "unsure": false
+      },
+      "melder": {
+        "slug": "melder",
+        "tier": "B",
+        "reason": "Excel add-in with AI formulas for business users; self-serve likely but tiny team.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "C",
+        "reason": "AI outbound platform serving GTM teams; sales-led, and adjacent outreach overlap.",
+        "unsure": false
+      },
+      "metofico": {
+        "slug": "metofico",
+        "tier": "C",
+        "reason": "No-code analysis for life science researchers; academic/lab audience near excluded biotech space.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "AI QA engineer used by 1,600+ teams; developer tool with large self-serve user base.",
+        "unsure": false
+      },
+      "onegrep": {
+        "slug": "onegrep",
+        "tier": "B",
+        "reason": "DevOps agent for engineers; dev tool, but adoption/self-serve scale unclear.",
+        "unsure": false
+      },
+      "openbenchmarks": {
+        "slug": "openbenchmarks",
+        "tier": "C",
+        "reason": "Independent vendor benchmarks and private analytics; unclear self-serve product usage.",
+        "unsure": true
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "B",
+        "reason": "Local business data intelligence platform; B2B data product, self-serve unknown.",
+        "unsure": true
+      },
+      "pinnacle": {
+        "slug": "pinnacle",
+        "tier": "A",
+        "reason": "API & SDK for RCS messaging; developer platform with self-serve signups likely.",
+        "unsure": false
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "C",
+        "reason": "AI time platform for law firms; enterprise vertical sales, 35-person team.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source AI gateway for developers; large developer user base needing retention.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "B",
+        "reason": "Verification infrastructure for cloud agents; dev infra, self-serve motion uncertain.",
+        "unsure": false
+      },
+      "sharpe": {
+        "slug": "sharpe",
+        "tier": "B",
+        "reason": "AI agents for traders' quant research; self-serve product plausible, niche audience.",
+        "unsure": true
+      },
+      "spur": {
+        "slug": "spur",
+        "tier": "C",
+        "reason": "Validation infrastructure sold to enterprises; sales-led, not product-led self-serve.",
+        "unsure": false
+      },
+      "struct-ai": {
+        "slug": "struct-ai",
+        "tier": "B",
+        "reason": "Datadog-style telemetry for agentic teams; dev tool, early with unclear user volume.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "A",
+        "reason": "Stripe for telephony with same-day onboarding for developers; self-serve dev platform.",
+        "unsure": false
+      },
+      "symphony": {
+        "slug": "symphony",
+        "tier": "C",
+        "reason": "Enterprise voice AI training sold to large insurers; sales-led, not PLG.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "A",
+        "reason": "GPU cloud instances for developers and agents; self-serve signups with many users.",
+        "unsure": false
+      },
+      "titanio": {
+        "slug": "titanio",
+        "tier": "X",
+        "reason": "AI employees for wholesalers/distributors; vertical sales-led, no self-serve user base.",
+        "unsure": false
+      },
+      "variant": {
+        "slug": "variant",
+        "tier": "B",
+        "reason": "'Creative intelligence' only; description too thin to judge product or motion.",
+        "unsure": true
+      },
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "C",
+        "reason": "Research lab selling RL environment/eval tooling to model trainers; not a self-serve product-led app.",
+        "unsure": false
+      },
+      "trope": {
+        "slug": "trope",
+        "tier": "C",
+        "reason": "Custom AI agent deployment into mid-market ERPs is services-heavy, not self-serve.",
+        "unsure": false
+      },
+      "userlens": {
+        "slug": "userlens",
+        "tier": "X",
+        "reason": "AI product adoption expert watching user usage for proactive outreach overlaps Minro.",
+        "unsure": false
+      },
+      "useterse": {
+        "slug": "useterse",
+        "tier": "B",
+        "reason": "Open source infrastructure for agentic systems is developer-tool shaped, but user base is unclear.",
+        "unsure": true
+      },
+      "wideframe": {
+        "slug": "wideframe",
+        "tier": "B",
+        "reason": "B2B AI video editing tool for teams; unclear whether signups are self-serve.",
+        "unsure": true
+      },
+      "workers-io": {
+        "slug": "workers-io",
+        "tier": "C",
+        "reason": "Simulation verification for mission-critical software suggests enterprise sales, not self-serve.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "C",
+        "reason": "Forward-deployed agents for financial services are sales-led, not product-led.",
+        "unsure": false
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "A",
+        "reason": "Self-serve AI platform for mobile developers with broad usage; retention matters.",
+        "unsure": false
+      },
+      "aircaps-ai": {
+        "slug": "aircaps-ai",
+        "tier": "B",
+        "reason": "Voice AI model infrastructure likely has API users; self-serve motion is unconfirmed.",
+        "unsure": true
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "B",
+        "reason": "One-line-of-code dev platform, but its customers are cited as multi-billion dollar enterprises.",
+        "unsure": false
+      },
+      "anana": {
+        "slug": "anana",
+        "tier": "C",
+        "reason": "AI workspace for hotel groups is a vertical, sales-led product.",
+        "unsure": false
+      },
+      "artil": {
+        "slug": "artil",
+        "tier": "B",
+        "reason": "Developer infrastructure for agent messaging across any harness; user volume is uncertain.",
+        "unsure": true
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "C",
+        "reason": "Agentic OS for system integrators is an enterprise-oriented implementation product.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "A",
+        "reason": "No-setup E2E testing for coding agents is a product-led developer tool.",
+        "unsure": false
+      },
+      "bravi": {
+        "slug": "bravi",
+        "tier": "C",
+        "reason": "AI platform for home improvement manufacturers is sales-led and vertical.",
+        "unsure": false
+      },
+      "cactus-compute": {
+        "slug": "cactus-compute",
+        "tier": "B",
+        "reason": "On-device AI for developers, but its hardware/robotics adjacency and thin description cloud fit.",
+        "unsure": true
+      },
+      "caddy": {
+        "slug": "caddy",
+        "tier": "B",
+        "reason": "Personal AI used via texts likely has many self-serve users; more prosumer than B2B.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "C",
+        "reason": "Voice AI for restaurants is a vertical, sales-led product.",
+        "unsure": false
+      },
+      "docket": {
+        "slug": "docket",
+        "tier": "B",
+        "reason": "AI web testing devtool fits shape; 2-person team may have few users.",
+        "unsure": false
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "C",
+        "reason": "Revenue infrastructure for sales teams, partly replacing Vitally; sales-led buyer and adjacent space.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "A",
+        "reason": "Self-serve platform for vibecoded apps with a large user base needing retention.",
+        "unsure": false
+      },
+      "g-lnk": {
+        "slug": "g-lnk",
+        "tier": "X",
+        "reason": "Healthcare expert matching for drug development falls under excluded biotech/clinical.",
+        "unsure": false
+      },
+      "human-behavior": {
+        "slug": "human-behavior",
+        "tier": "C",
+        "reason": "User session analytics tool is adjacent to retention analytics; more partner than buyer.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "B",
+        "reason": "Context layer for AI agents fits devtool shape; self-serve motion is unclear.",
+        "unsure": true
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "AI-native CRM is likely self-serve B2B SaaS, but its customer enrichment partly overlaps Minro.",
+        "unsure": false
+      },
+      "slashy": {
+        "slug": "slashy",
+        "tier": "B",
+        "reason": "AI email client for founders across web/Mac/iOS suggests self-serve users, but prosumer-leaning.",
+        "unsure": false
+      },
+      "sourcebot": {
+        "slug": "sourcebot",
+        "tier": "B",
+        "reason": "Open source platform used by thousands of engineers; enterprise-heavy, self-hosted usage may limit analytics.",
+        "unsure": false
+      },
+      "the-context-company": {
+        "slug": "the-context-company",
+        "tier": "X",
+        "reason": "Finds 'what's losing you customers' in agent conversations; overlaps the retention analytics space.",
+        "unsure": true
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "C",
+        "reason": "Internal agent infrastructure for enterprise, often on-premise; not self-serve product-led.",
+        "unsure": false
+      },
+      "endstack": {
+        "slug": "endstack",
+        "tier": "B",
+        "reason": "Collaborative workspace for humans and agents on web/desktop; likely self-serve, but tiny early team.",
+        "unsure": false
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "C",
+        "reason": "API generation for high-volume deployments; reads as sales-led, few self-serve users.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "B",
+        "reason": "Developer platform for internal agents and workflows deployed to team web apps; self-serve unclear.",
+        "unsure": false
+      },
+      "kilvin": {
+        "slug": "kilvin",
+        "tier": "X",
+        "reason": "AI-native agency building custom software; services firm, not product-led.",
+        "unsure": false
+      },
+      "laminar": {
+        "slug": "laminar",
+        "tier": "A",
+        "reason": "Open-source observability for AI agents; product-led developer tool with self-serve users.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "C",
+        "reason": "Enterprise AI email agent platform; sales-led enterprise focus, not self-serve.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "B",
+        "reason": "Agent analytics SDK for developers; product-led shape, but user base unclear.",
+        "unsure": false
+      },
+      "zeit-ai": {
+        "slug": "zeit-ai",
+        "tier": "C",
+        "reason": "Autonomous data engineer for mid-market finance and ERP teams; sales-led enterprise buyer.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "C",
+        "reason": "Generative AI customization infrastructure for large companies; enterprise-focused.",
+        "unsure": false
+      },
+      "tiptap": {
+        "slug": "tiptap",
+        "tier": "A",
+        "reason": "Open-source editor for developers used by thousands of businesses; product-led devtool.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "C",
+        "reason": "Automated root-cause analysis for incidents; likely sales-led to engineering orgs.",
+        "unsure": false
+      },
+      "activepieces": {
+        "slug": "activepieces",
+        "tier": "A",
+        "reason": "Open-source no-code automation tool; self-serve, product-led, broad user base.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "A",
+        "reason": "Multiplayer workspace used by 100,000+ teams; product-led, too many users to know each one.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "A",
+        "reason": "Code-first browser automation platform for developers; product-led devtool with self-serve signups.",
+        "unsure": false
+      },
+      "midplane": {
+        "slug": "midplane",
+        "tier": "B",
+        "reason": "Data access layer for AI agents; developer product, but tiny team and early stage.",
+        "unsure": false
+      },
+      "movinglake": {
+        "slug": "movinglake",
+        "tier": "C",
+        "reason": "Real-time data connectors for event-driven architectures; likely sales-led to few customers.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "Conversation data system for teams; likely self-serve, but enterprise 'industry leaders' framing.",
+        "unsure": false
+      },
+      "typewise": {
+        "slug": "typewise",
+        "tier": "B",
+        "reason": "Customer service AI; new Nova self-setup suggests a move to self-serve.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "B",
+        "reason": "Embeddable builders for developers; product-led, but 35-person team may already have CS.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "B",
+        "reason": "SDK for an agent and human review layer; developer product, but self-serve need unclear.",
+        "unsure": false
+      },
+      "windmill": {
+        "slug": "windmill",
+        "tier": "A",
+        "reason": "Open-source developer platform for scripts and workflows; product-led with self-serve users.",
+        "unsure": false
+      },
+      "abstra": {
+        "slug": "abstra",
+        "tier": "B",
+        "reason": "Developer-friendly finance workflow platform, but SAP/ERP focus suggests sales-led rather than self-serve.",
+        "unsure": false
+      },
+      "authzed": {
+        "slug": "authzed",
+        "tier": "B",
+        "reason": "Developer authorization infrastructure with enterprise logos; self-serve user base unclear.",
+        "unsure": false
+      },
+      "floweq": {
+        "slug": "floweq",
+        "tier": "B",
+        "reason": "No-code workflow tool for teams fits SaaS shape; self-serve signups not stated.",
+        "unsure": false
+      },
+      "formance": {
+        "slug": "formance",
+        "tier": "B",
+        "reason": "Open-source fintech infrastructure for engineers; likely a dev-led funnel, but sales-heavy buyers.",
+        "unsure": false
+      },
+      "getdot": {
+        "slug": "getdot",
+        "tier": "B",
+        "reason": "AI data analyst web/Slack app for orgs; small team, self-serve motion not explicit.",
+        "unsure": false
+      },
+      "kaya": {
+        "slug": "kaya",
+        "tier": "X",
+        "reason": "Marketing agency service, not a product-led software company with active users.",
+        "unsure": false
+      },
+      "svix": {
+        "slug": "svix",
+        "tier": "A",
+        "reason": "Open-source webhooks API used by many startups; developer self-serve product at early-stage size.",
+        "unsure": false
+      },
+      "varos": {
+        "slug": "varos",
+        "tier": "B",
+        "reason": "AI agent business analyst product; unclear whether self-serve signups drive usage.",
+        "unsure": false
+      },
+      "warpbuild": {
+        "slug": "warpbuild",
+        "tier": "A",
+        "reason": "Self-serve CI for GitHub Actions, set up 'in 30 seconds'; developer tool with many users.",
+        "unsure": false
+      },
+      "writesonic": {
+        "slug": "writesonic",
+        "tier": "A",
+        "reason": "Self-serve GEO SaaS platform with 15,000+ reviews; large user base needing retention.",
+        "unsure": false
+      },
+      "acyclic": {
+        "slug": "acyclic",
+        "tier": "C",
+        "reason": "Research-stage benchmarks and RL environments with a 2-person team; no self-serve user base yet.",
+        "unsure": false
+      },
+      "agnost-ai": {
+        "slug": "agnost-ai",
+        "tier": "B",
+        "reason": "Monitors AI agents for developers, but tiny team; overlaps on user-frustration signals.",
+        "unsure": false
+      },
+      "ai-coach": {
+        "slug": "ai-coach",
+        "tier": "C",
+        "reason": "AI coaching for in-person sales reps; likely sales-led, not product-led self-serve.",
+        "unsure": false
+      },
+      "alkera-ai": {
+        "slug": "alkera-ai",
+        "tier": "C",
+        "reason": "Enterprise data teams in regulated industries; sales-led, not self-serve.",
+        "unsure": false
+      },
+      "ashr": {
+        "slug": "ashr",
+        "tier": "B",
+        "reason": "Coding agent for ML is a developer product, but the 2-person team likely has few users.",
+        "unsure": true
+      },
+      "boxesdev": {
+        "slug": "boxesdev",
+        "tier": "B",
+        "reason": "Self-serve cloud dev environments for AI coding; very early, user volume uncertain.",
+        "unsure": false
+      },
+      "byteask": {
+        "slug": "byteask",
+        "tier": "C",
+        "reason": "Works with large customers on C/C++/CUDA; enterprise motion, not self-serve.",
+        "unsure": false
+      },
+      "captain": {
+        "slug": "captain",
+        "tier": "A",
+        "reason": "Developer-first file search API with a $0/mo free tier; self-serve signups.",
+        "unsure": false
+      },
+      "carrot-labs": {
+        "slug": "carrot-labs",
+        "tier": "B",
+        "reason": "AI cost optimization tool with quick setup; self-serve likely but user scale unclear.",
+        "unsure": false
+      },
+      "carsignal": {
+        "slug": "carsignal",
+        "tier": "C",
+        "reason": "Vertical OS for auto repair shops; not a developer or PLG software buyer.",
+        "unsure": false
+      },
+      "caveman": {
+        "slug": "caveman",
+        "tier": "B",
+        "reason": "AI agent infrastructure for builders; description too thin to judge self-serve scale.",
+        "unsure": true
+      },
+      "conifer": {
+        "slug": "conifer",
+        "tier": "A",
+        "reason": "Model gateway with 240+ models behind one key implies self-serve developer signups.",
+        "unsure": false
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "A",
+        "reason": "Web data API for developers with 800+ companies; self-serve, product-led user base.",
+        "unsure": false
+      },
+      "corelayer": {
+        "slug": "corelayer",
+        "tier": "C",
+        "reason": "Sells AI production engineering to top banks and the S&P 500; enterprise sales-led.",
+        "unsure": false
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "C",
+        "reason": "Custom post-training service per customer; high-touch, not a self-serve product.",
+        "unsure": false
+      }
+    },
+    "2": {
+      "cohesive": {
+        "slug": "cohesive",
+        "tier": "C",
+        "reason": "Agentic CRM sold to blue-collar service businesses; sales-led SMB motion, few self-serve users to retain.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "Evals/monitoring platform for AI agent teams; dev-tool with self-serve users, team of 7.",
+        "unsure": false
+      },
+      "corsair": {
+        "slug": "corsair",
+        "tier": "B",
+        "reason": "Developer integrations API with quick-start docs; self-serve dev tool but very early, 2-person team.",
+        "unsure": false
+      },
+      "doe": {
+        "slug": "doe",
+        "tier": "B",
+        "reason": "AI agent workspace where users connect tools; likely self-serve, but user base unclear.",
+        "unsure": true
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "A",
+        "reason": "Open-source library plus no-code web app; product-led signups fit retention need.",
+        "unsure": false
+      },
+      "helixdb": {
+        "slug": "helixdb",
+        "tier": "B",
+        "reason": "Graph-vector database for AI agents; developer infrastructure, likely open-source adoption funnel.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "B",
+        "reason": "Plain-English E2E testing for teams; dev tool, self-serve motion not stated.",
+        "unsure": false
+      },
+      "mesmer": {
+        "slug": "mesmer",
+        "tier": "C",
+        "reason": "Builds software factories as a service for engineering teams; services-heavy, not self-serve.",
+        "unsure": false
+      },
+      "metorial": {
+        "slug": "metorial",
+        "tier": "A",
+        "reason": "Open-source MCP gateway with SDK for developers; product-led dev tool with users to retain.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "C",
+        "reason": "Sells to Managed Service Providers; channel B2B motion, few self-serve users.",
+        "unsure": false
+      },
+      "nao-labs": {
+        "slug": "nao-labs",
+        "tier": "B",
+        "reason": "Open-source analytics agent framework with CLI; dev-led but tiny 2-person team.",
+        "unsure": false
+      },
+      "nessie": {
+        "slug": "nessie",
+        "tier": "A",
+        "reason": "Shared context syncing AI tools for individuals and teams; self-serve product with many users.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "A",
+        "reason": "Browser infra API for AI agents; developer platform with usage-based self-serve signups.",
+        "unsure": false
+      },
+      "openroll": {
+        "slug": "openroll",
+        "tier": "C",
+        "reason": "AI workspace for people and finance teams; likely sales-led, not product-led.",
+        "unsure": false
+      },
+      "riviera": {
+        "slug": "riviera",
+        "tier": "X",
+        "reason": "AI phone receptionist sold to hotels; vertical sales-led, no self-serve user base.",
+        "unsure": false
+      },
+      "sennu-ai": {
+        "slug": "sennu-ai",
+        "tier": "X",
+        "reason": "Builds AI systems for traditional companies; consultancy-style, no product-led signups.",
+        "unsure": true
+      },
+      "trace-so": {
+        "slug": "trace-so",
+        "tier": "B",
+        "reason": "Workflow orchestration platform for non-technical teams; possibly self-serve, unclear.",
+        "unsure": false
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "A",
+        "reason": "Open-source Braintrust alternative for AI agents; dev tool with open-source user funnel.",
+        "unsure": false
+      },
+      "uplane": {
+        "slug": "uplane",
+        "tier": "C",
+        "reason": "Replaces marketing agencies with AI for enterprises and SMBs; more managed service than PLG.",
+        "unsure": false
+      },
+      "vetnio": {
+        "slug": "vetnio",
+        "tier": "C",
+        "reason": "AI copilot for veterinarians; vertical clinical-adjacent, not B2B software users.",
+        "unsure": false
+      },
+      "basepilot": {
+        "slug": "basepilot",
+        "tier": "X",
+        "reason": "Claims AI agents for insurers like Zurich; enterprise sales, no self-serve retention need.",
+        "unsure": false
+      },
+      "cmux": {
+        "slug": "cmux",
+        "tier": "B",
+        "reason": "Open-source macOS terminal devtool; many users but monetization and B2B accounts unclear.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "Simulation and eval platform for AI agent engineers; 25-person dev tool with growing users.",
+        "unsure": false
+      },
+      "decisional-ai": {
+        "slug": "decisional-ai",
+        "tier": "X",
+        "reason": "Custom AI agents for commercial contractors; construction vertical, services-led.",
+        "unsure": false
+      },
+      "ellipsis": {
+        "slug": "ellipsis",
+        "tier": "A",
+        "reason": "Managed agent platform for developers with docs and API; product-led dev tool.",
+        "unsure": false
+      },
+      "slashy": {
+        "slug": "slashy",
+        "tier": "A",
+        "reason": "AI email client for founders across web, Mac, iOS; self-serve prosumer B2B with many users.",
+        "unsure": false
+      },
+      "sourcebot": {
+        "slug": "sourcebot",
+        "tier": "B",
+        "reason": "Open source platform with thousands of engineers, but customers skew to large enterprises.",
+        "unsure": false
+      },
+      "the-context-company": {
+        "slug": "the-context-company",
+        "tier": "C",
+        "reason": "Analyzes agent conversations to find customer loss; overlaps retention analytics, so an unlikely buyer.",
+        "unsure": true
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "C",
+        "reason": "Internal agent infrastructure for enterprise, often on-premise; not self-serve product-led.",
+        "unsure": false
+      },
+      "endstack": {
+        "slug": "endstack",
+        "tier": "B",
+        "reason": "Collaborative workspace for humans and agents; likely self-serve, but user scale unclear.",
+        "unsure": true
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "C",
+        "reason": "API generation for high-volume deployments; looks like sales-led infrastructure, not self-serve.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "B",
+        "reason": "Developer platform for internal agents and workflows; product-led shape, self-serve uncertain.",
+        "unsure": false
+      },
+      "kilvin": {
+        "slug": "kilvin",
+        "tier": "X",
+        "reason": "AI-native agency building custom software; services firm, not a self-serve product.",
+        "unsure": false
+      },
+      "laminar": {
+        "slug": "laminar",
+        "tier": "A",
+        "reason": "Open-source observability for AI agents; developer tool with a self-serve user base.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "C",
+        "reason": "Enterprise AI email agent automations; sales-led enterprise focus, not product-led self-serve.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "B",
+        "reason": "Agent analytics SDK for developers; product-led fit, but sits near the analytics space.",
+        "unsure": false
+      },
+      "zeit-ai": {
+        "slug": "zeit-ai",
+        "tier": "C",
+        "reason": "Autonomous data engineer for mid-market enterprise teams; sales-led, not product-led self-serve.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "C",
+        "reason": "Infrastructure for large companies customizing AI models; enterprise sales motion.",
+        "unsure": false
+      },
+      "tiptap": {
+        "slug": "tiptap",
+        "tier": "A",
+        "reason": "Open source editor used by thousands of businesses; developer-focused, product-led adoption.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "C",
+        "reason": "AI root-cause analysis for incidents; likely sales-led to engineering orgs.",
+        "unsure": true
+      },
+      "activepieces": {
+        "slug": "activepieces",
+        "tier": "A",
+        "reason": "Open-source no-code automation tool; self-serve product-led with a broad user base.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "A",
+        "reason": "Multiplayer workspace used by 100,000+ teams; too many users for founders to know personally.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "B",
+        "reason": "Code-first browser automation platform for developers; product-led, but self-serve signups unclear.",
+        "unsure": false
+      },
+      "midplane": {
+        "slug": "midplane",
+        "tier": "B",
+        "reason": "Data access layer for AI agents; 2-person dev tool, user scale unknown.",
+        "unsure": true
+      },
+      "movinglake": {
+        "slug": "movinglake",
+        "tier": "C",
+        "reason": "Realtime data connectors, likely sold to specific companies; limited self-serve signal.",
+        "unsure": true
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "Conversation data system of record for teams; possibly self-serve, but positioning is enterprise.",
+        "unsure": true
+      },
+      "typewise": {
+        "slug": "typewise",
+        "tier": "B",
+        "reason": "Customer service AI moving to self-setup via Nova; history skews to larger companies.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "B",
+        "reason": "Embeddable builder SDK for developers; product-led, but 35 people may already have CS.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "B",
+        "reason": "SDK for agent and human review layers in products; developer tool, self-serve unclear.",
+        "unsure": false
+      },
+      "windmill": {
+        "slug": "windmill",
+        "tier": "A",
+        "reason": "Open-source developer platform for scripts and workflows; product-led adoption.",
+        "unsure": false
+      },
+      "kater-ai": {
+        "slug": "kater-ai",
+        "tier": "C",
+        "reason": "Enterprise analytics for business users; enterprise-led rather than self-serve product-led signups.",
+        "unsure": false
+      },
+      "kenley": {
+        "slug": "kenley",
+        "tier": "C",
+        "reason": "AI agents for advisory/financial services; likely sales-led vertical, no description.",
+        "unsure": true
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "B",
+        "reason": "Interactive avatar models for voice agents; developer-facing AI product, self-serve unclear.",
+        "unsure": false
+      },
+      "lighthouz-ai": {
+        "slug": "lighthouz-ai",
+        "tier": "C",
+        "reason": "Back-office AI for freight brokers; vertical sales-led, few self-serve users.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "B",
+        "reason": "Localization engineering platform with APIs for teams; dev-tool shape, PLG signups uncertain.",
+        "unsure": false
+      },
+      "marblism": {
+        "slug": "marblism",
+        "tier": "A",
+        "reason": "Self-serve AI employees for small businesses; many signups, churn-prone, tiny team.",
+        "unsure": false
+      },
+      "melder": {
+        "slug": "melder",
+        "tier": "B",
+        "reason": "Excel add-in for business users; installable self-serve product, 2-person team.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "C",
+        "reason": "AI outbound platform serving GTM teams; sales-led, adjacent outreach space.",
+        "unsure": false
+      },
+      "metofico": {
+        "slug": "metofico",
+        "tier": "C",
+        "reason": "No-code data analysis for life science researchers; academic users, life-science adjacent.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "AI QA tool used by 1,600+ teams; developer product with many self-serve users.",
+        "unsure": false
+      },
+      "onegrep": {
+        "slug": "onegrep",
+        "tier": "B",
+        "reason": "DevOps agent for engineers; developer tool, user volume and self-serve unclear.",
+        "unsure": false
+      },
+      "openbenchmarks": {
+        "slug": "openbenchmarks",
+        "tier": "C",
+        "reason": "Independent benchmarking and competitive analytics; unclear user base for retention.",
+        "unsure": false
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "C",
+        "reason": "Local business data intelligence platform; no description to judge PLG motion.",
+        "unsure": true
+      },
+      "pinnacle": {
+        "slug": "pinnacle",
+        "tier": "B",
+        "reason": "API & SDK for RCS messaging; developer tool, early 2-person team.",
+        "unsure": false
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "C",
+        "reason": "AI time platform for law firms; vertical enterprise sales, not product-led.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source AI gateway with observability for developers; large self-serve dev user base.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "B",
+        "reason": "Verification infrastructure for cloud agents; developer infra, self-serve unclear.",
+        "unsure": false
+      },
+      "sharpe": {
+        "slug": "sharpe",
+        "tier": "B",
+        "reason": "AI agents for traders' quant research; individual users, likely self-serve.",
+        "unsure": true
+      },
+      "spur": {
+        "slug": "spur",
+        "tier": "C",
+        "reason": "Validation infrastructure for enterprises; enterprise sales-led, not self-serve.",
+        "unsure": false
+      },
+      "struct-ai": {
+        "slug": "struct-ai",
+        "tier": "B",
+        "reason": "Datadog for agentic teams; developer observability tool, early-stage.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "A",
+        "reason": "Stripe for telephony with same-day startup onboarding; self-serve developer API.",
+        "unsure": false
+      },
+      "symphony": {
+        "slug": "symphony",
+        "tier": "C",
+        "reason": "Voice AI training sims sold to enterprise insurers; sales-led.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "A",
+        "reason": "GPU cloud for developers and agents; self-serve signups, usage-driven churn risk.",
+        "unsure": false
+      },
+      "titanio": {
+        "slug": "titanio",
+        "tier": "C",
+        "reason": "AI employees for wholesalers/distributors; vertical sales-led to traditional businesses.",
+        "unsure": false
+      },
+      "variant": {
+        "slug": "variant",
+        "tier": "C",
+        "reason": "Only 'Creative intelligence' given; too thin to assess fit.",
+        "unsure": true
+      },
+      "gauge": {
+        "slug": "gauge",
+        "tier": "B",
+        "reason": "B2B marketing tool for devtool companies; self-serve signups and user base unclear.",
+        "unsure": true
+      },
+      "getcrux": {
+        "slug": "getcrux",
+        "tier": "B",
+        "reason": "SaaS for performance marketers; likely trial-based, but self-serve motion not stated.",
+        "unsure": false
+      },
+      "heroui": {
+        "slug": "heroui",
+        "tier": "A",
+        "reason": "UI framework for developers and AI agents; broad developer user base suits product-led retention.",
+        "unsure": false
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "AI frontend agent for teams; three-person team may have too few users yet.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Developer memory layer for AI agents; self-serve platform with many active users.",
+        "unsure": false
+      },
+      "minusx": {
+        "slug": "minusx",
+        "tier": "B",
+        "reason": "Open source BI for founders is product-led, but tiny two-person team.",
+        "unsure": false
+      },
+      "ncompass-technologies": {
+        "slug": "ncompass-technologies",
+        "tier": "C",
+        "reason": "Niche GPU performance agent; small specialist user base, likely sales-led.",
+        "unsure": false
+      },
+      "odo": {
+        "slug": "odo",
+        "tier": "C",
+        "reason": "Individual email assistant; prosumer app, not a team or developer product.",
+        "unsure": false
+      },
+      "orgorg": {
+        "slug": "orgorg",
+        "tier": "B",
+        "reason": "Google Workspace productivity suite for teams; probably self-serve, need uncertain.",
+        "unsure": false
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "C",
+        "reason": "AI property manager for Airbnb hosts; SMB vertical, not a B2B software or developer audience.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "B",
+        "reason": "Engineering incident-debugging tool; developer product, but likely team sales rather than self-serve.",
+        "unsure": false
+      },
+      "scape": {
+        "slug": "scape",
+        "tier": "C",
+        "reason": "Intelligent email inbox for individual professionals; prosumer product, weaker B2B fit.",
+        "unsure": false
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "B",
+        "reason": "Open-source fine-tuning with 10M downloads; huge user base, paid self-serve product unclear.",
+        "unsure": false
+      },
+      "upsolve-ai": {
+        "slug": "upsolve-ai",
+        "tier": "C",
+        "reason": "Governed data agents for enterprise data teams; sales-led, not self-serve.",
+        "unsure": false
+      },
+      "vespper": {
+        "slug": "vespper",
+        "tier": "B",
+        "reason": "DOCX MCP for agent builders; developer tool, but small and niche.",
+        "unsure": false
+      },
+      "vibe": {
+        "slug": "vibe",
+        "tier": "B",
+        "reason": "Vibe-coding app builder likely has self-serve signups; description is very thin.",
+        "unsure": true
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "C",
+        "reason": "Research-style eval and environment scaling for post-training; no self-serve user base.",
+        "unsure": true
+      },
+      "void": {
+        "slug": "void",
+        "tier": "C",
+        "reason": "Free open-source code editor with no evident paid self-serve product to retain.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "B",
+        "reason": "Open-source agent memory with a developer community, but now positioned for enterprise.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "B",
+        "reason": "BAML language for AI agents; developer adoption, monetization path unclear.",
+        "unsure": false
+      },
+      "co-dev": {
+        "slug": "co-dev",
+        "tier": "A",
+        "reason": "Self-serve AI full-stack app builder; many signups and churn-prone users.",
+        "unsure": false
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "B",
+        "reason": "Sales intent-signal SaaS; B2B software, but likely sales-led onboarding.",
+        "unsure": false
+      },
+      "double-coding-copilot": {
+        "slug": "double-coding-copilot",
+        "tier": "A",
+        "reason": "Self-serve VS Code coding copilot for individual developers; retention against Copilot is critical.",
+        "unsure": false
+      },
+      "fastgen": {
+        "slug": "fastgen",
+        "tier": "A",
+        "reason": "Low-code API and workflow builder; self-serve developer platform with active users.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "C",
+        "reason": "Data-enrichment API overlaps Minro's enrichment; more likely a partner or vendor than buyer.",
+        "unsure": false
+      },
+      "uselemma": {
+        "slug": "uselemma",
+        "tier": "B",
+        "reason": "AI agent monitoring dev tool, likely self-serve, but 2-person team may lack user volume.",
+        "unsure": false
+      },
+      "velvet": {
+        "slug": "velvet",
+        "tier": "C",
+        "reason": "Only 'expressive conversational AI'; no signal of self-serve B2B user base.",
+        "unsure": true
+      },
+      "verbiflow": {
+        "slug": "verbiflow",
+        "tier": "B",
+        "reason": "Outbound sequencing SaaS for startups; plausible self-serve, small team.",
+        "unsure": false
+      },
+      "vesence": {
+        "slug": "vesence",
+        "tier": "A",
+        "reason": "Agent-native workspace product for individuals, device-agnostic; product-led with many users.",
+        "unsure": false
+      },
+      "weave-3": {
+        "slug": "weave-3",
+        "tier": "A",
+        "reason": "Used by 1000+ orgs, PostHog customer; product-led engineering analytics at scale.",
+        "unsure": false
+      },
+      "affil-ai": {
+        "slug": "affil-ai",
+        "tier": "C",
+        "reason": "AI compliance for financial creator marketing; service-like, not self-serve.",
+        "unsure": false
+      },
+      "autarc": {
+        "slug": "autarc",
+        "tier": "C",
+        "reason": "Vertical OS for energy installers via WhatsApp; sales-led, not product-led.",
+        "unsure": false
+      },
+      "betterbasket": {
+        "slug": "betterbasket",
+        "tier": "C",
+        "reason": "AI pricing for grocery retailers; enterprise sales, few users.",
+        "unsure": false
+      },
+      "capitol-ai": {
+        "slug": "capitol-ai",
+        "tier": "X",
+        "reason": "On-prem sovereign AI for regulated institutions and government; enterprise, not self-serve.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "B",
+        "reason": "AI agent testing platform with 75+ customers; dev tool but enterprise-leaning.",
+        "unsure": false
+      },
+      "centauri-ai": {
+        "slug": "centauri-ai",
+        "tier": "A",
+        "reason": "coSlash team management layer for coding agents; product-led dev tool.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "C",
+        "reason": "Relationship intelligence for enterprise revenue teams; sales-led enterprise.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "A",
+        "reason": "Developer API platform and open beta agent; self-serve developer signups.",
+        "unsure": false
+      },
+      "codeviz": {
+        "slug": "codeviz",
+        "tier": "A",
+        "reason": "Downloadable codebase maps adopted by engineers broadly; self-serve dev tool.",
+        "unsure": false
+      },
+      "crustdata": {
+        "slug": "crustdata",
+        "tier": "C",
+        "reason": "B2B data APIs sold to platforms; data-delivery deals, less self-serve.",
+        "unsure": false
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "Open platform for building agentic systems; plausibly self-serve, unclear user volume.",
+        "unsure": false
+      },
+      "diana": {
+        "slug": "diana",
+        "tier": "B",
+        "reason": "Slack AI assistant platform; likely self-serve installs, thin description.",
+        "unsure": true
+      },
+      "elevate-2": {
+        "slug": "elevate-2",
+        "tier": "X",
+        "reason": "Data integrations for PE roll-ups; services-heavy, no self-serve users.",
+        "unsure": false
+      },
+      "ficra": {
+        "slug": "ficra",
+        "tier": "C",
+        "reason": "Workflow automation for SMBs; too vague to judge product-led motion.",
+        "unsure": true
+      },
+      "formula-insight": {
+        "slug": "formula-insight",
+        "tier": "C",
+        "reason": "Excel model repository for institutional investors; enterprise sales, few users.",
+        "unsure": false
+      },
+      "freebuff": {
+        "slug": "freebuff",
+        "tier": "B",
+        "reason": "Free consumer coding agent CLI; many users, but ad-funded, not B2B SaaS.",
+        "unsure": false
+      },
+      "galini": {
+        "slug": "galini",
+        "tier": "C",
+        "reason": "Guardrails-as-a-service sold to enterprises; not self-serve.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "A",
+        "reason": "Developer orchestration platform, open source/self-serve signups for teams.",
+        "unsure": false
+      },
+      "henry-2": {
+        "slug": "henry-2",
+        "tier": "C",
+        "reason": "AI copilot for CRE brokers; vertical, sales-led brokerage deals.",
+        "unsure": false
+      },
+      "ideate-xyz": {
+        "slug": "ideate-xyz",
+        "tier": "B",
+        "reason": "Web AI 3D art suite, likely self-serve, but tiny team, prosumer leaning.",
+        "unsure": false
+      },
+      "evidence": {
+        "slug": "evidence",
+        "tier": "B",
+        "reason": "Open source code-based BI tool for developers; likely self-serve, but user scale is unclear.",
+        "unsure": false
+      },
+      "mobileboost": {
+        "slug": "mobileboost",
+        "tier": "B",
+        "reason": "Dev tool with GitHub Action, but named enterprise customers like Duolingo and Lyft suggest sales-led.",
+        "unsure": false
+      },
+      "signoz": {
+        "slug": "signoz",
+        "tier": "A",
+        "reason": "Open source DataDog alternative with large developer user base; product-led, 38-person team.",
+        "unsure": false
+      },
+      "staffbar": {
+        "slug": "staffbar",
+        "tier": "A",
+        "reason": "Free-at-any-scale infra across 10,000+ apps; self-serve developer platform with many accounts to retain.",
+        "unsure": false
+      },
+      "agent-relay": {
+        "slug": "agent-relay",
+        "tier": "B",
+        "reason": "Open source, hosted Slack for coding agents; right shape but very early, 2-person team.",
+        "unsure": false
+      },
+      "akon-labs": {
+        "slug": "akon-labs",
+        "tier": "C",
+        "reason": "Only 'Databricks for Enterprise Codebases'; enterprise focus, no description.",
+        "unsure": true
+      },
+      "armature": {
+        "slug": "armature",
+        "tier": "C",
+        "reason": "Service-heavy GEO for dev tools that also sells self-serve MCP analytics; adjacent, unlikely buyer.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "C",
+        "reason": "Enterprise investor relations contracts with Fortune 500; sales-led, not self-serve.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "C",
+        "reason": "AI sales agent for CPG brands; few high-touch customers, not product-led.",
+        "unsure": false
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "B",
+        "reason": "SDK-based AI debugging dev tool; plausible self-serve, user scale unknown.",
+        "unsure": false
+      },
+      "mirrors": {
+        "slug": "mirrors",
+        "tier": "B",
+        "reason": "Developer infrastructure for production AI agents; right shape, but 2-person early stage.",
+        "unsure": false
+      },
+      "o11": {
+        "slug": "o11",
+        "tier": "B",
+        "reason": "Wallet for AI agents aimed at developer teams; early, retention need uncertain.",
+        "unsure": false
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "A",
+        "reason": "Open-source coding-agent app with cloud workspaces and mobile apps; product-led with many users.",
+        "unsure": false
+      },
+      "poth-labs": {
+        "slug": "poth-labs",
+        "tier": "X",
+        "reason": "Platform explaining customer behavior from company data overlaps retention analytics; likely competitor.",
+        "unsure": true
+      },
+      "rindler": {
+        "slug": "rindler",
+        "tier": "C",
+        "reason": "Free desktop app, no account needed; there are no signed-up users to retain.",
+        "unsure": false
+      },
+      "salus": {
+        "slug": "salus",
+        "tier": "B",
+        "reason": "API guardrails for AI agents; developer product, but very early stage.",
+        "unsure": false
+      },
+      "sensordev": {
+        "slug": "sensordev",
+        "tier": "B",
+        "reason": "AI code review for teams that ship fast; likely self-serve, but description is thin.",
+        "unsure": true
+      },
+      "sherpa": {
+        "slug": "sherpa",
+        "tier": "B",
+        "reason": "AI-agent website platform for marketing teams; SaaS shape, unclear self-serve user base.",
+        "unsure": false
+      },
+      "tilo": {
+        "slug": "tilo",
+        "tier": "C",
+        "reason": "Operating system for AI agents; deep infra, no clear self-serve user base yet.",
+        "unsure": false
+      },
+      "asteroid": {
+        "slug": "asteroid",
+        "tier": "C",
+        "reason": "Healthcare EHR integration layer; enterprise-sold to operations teams, not product-led.",
+        "unsure": false
+      },
+      "bond": {
+        "slug": "bond",
+        "tier": "B",
+        "reason": "AI chief of staff SaaS for executives; plausible self-serve, user scale unknown.",
+        "unsure": false
+      },
+      "browser-use": {
+        "slug": "browser-use",
+        "tier": "A",
+        "reason": "Biggest open-source web agent project with 110k+ stars; large developer funnel to retain.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "C",
+        "reason": "Enterprise-grade AI reps for call centers; sales-led enterprise deals.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "B",
+        "reason": "Open-source WhoDB decision platform for teams; product-led shape, but user scale unclear.",
+        "unsure": false
+      },
+      "codevisor": {
+        "slug": "codevisor",
+        "tier": "B",
+        "reason": "Open-source native macOS app for coding agents; developer product, early stage.",
+        "unsure": false
+      },
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "C",
+        "reason": "Applied AI research lab with RL eval tooling; services-like, unlikely self-serve user base.",
+        "unsure": false
+      },
+      "trope": {
+        "slug": "trope",
+        "tier": "C",
+        "reason": "Custom AI agent deployments into mid-market ERPs; FDE-led, not self-serve.",
+        "unsure": false
+      },
+      "userlens": {
+        "slug": "userlens",
+        "tier": "X",
+        "reason": "AI product adoption agent watching user behavior and doing outreach; overlaps Minro's retention offering.",
+        "unsure": false
+      },
+      "useterse": {
+        "slug": "useterse",
+        "tier": "B",
+        "reason": "Open source infrastructure for agentic systems; dev tool shape, but user scale unclear.",
+        "unsure": true
+      },
+      "wideframe": {
+        "slug": "wideframe",
+        "tier": "B",
+        "reason": "AI video editing for teams; B2B software, but self-serve motion unclear.",
+        "unsure": true
+      },
+      "workers-io": {
+        "slug": "workers-io",
+        "tier": "C",
+        "reason": "Simulation for mission-critical software; enterprise-style sale, few self-serve users.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "C",
+        "reason": "Forward-deployed agents for financial services; sales-led, no self-serve signups.",
+        "unsure": false
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "A",
+        "reason": "AI platform for mobile developers with a large user base; product-led dev tool.",
+        "unsure": false
+      },
+      "aircaps-ai": {
+        "slug": "aircaps-ai",
+        "tier": "B",
+        "reason": "Voice AI model infrastructure; developer users likely, but self-serve not stated.",
+        "unsure": true
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "B",
+        "reason": "One-line-of-code AI eval/serving platform; dev tool, but customers are enterprises.",
+        "unsure": false
+      },
+      "anana": {
+        "slug": "anana",
+        "tier": "C",
+        "reason": "AI workspace sold to hotel groups; vertical, sales-led.",
+        "unsure": false
+      },
+      "artil": {
+        "slug": "artil",
+        "tier": "B",
+        "reason": "Agent messaging infrastructure on any harness; developer-facing, scale unknown.",
+        "unsure": true
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "C",
+        "reason": "Agentic OS for system integrators; 30-person enterprise focus, not PLG.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "A",
+        "reason": "No-setup E2E testing for coding agents; self-serve developer tool.",
+        "unsure": false
+      },
+      "bravi": {
+        "slug": "bravi",
+        "tier": "C",
+        "reason": "AI platform for home improvement manufacturers; vertical, sales-led.",
+        "unsure": false
+      },
+      "cactus-compute": {
+        "slug": "cactus-compute",
+        "tier": "B",
+        "reason": "On-device AI for developers; dev tool, though it touches robots and devices.",
+        "unsure": true
+      },
+      "caddy": {
+        "slug": "caddy",
+        "tier": "B",
+        "reason": "Personal AI used by texting; many users, but more prosumer than B2B.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "C",
+        "reason": "Voice AI for restaurant phone lines; vertical, sales-led SMB.",
+        "unsure": false
+      },
+      "docket": {
+        "slug": "docket",
+        "tier": "B",
+        "reason": "AI web testing agents for developers; dev tool, user scale unclear.",
+        "unsure": true
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "C",
+        "reason": "Revenue infrastructure that replaces Vitally/Gong; sales-led and partially overlapping.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "A",
+        "reason": "App platform for vibecoded software; broad self-serve user base.",
+        "unsure": false
+      },
+      "g-lnk": {
+        "slug": "g-lnk",
+        "tier": "X",
+        "reason": "Healthcare expert matching for drug development; excluded domain.",
+        "unsure": false
+      },
+      "human-behavior": {
+        "slug": "human-behavior",
+        "tier": "C",
+        "reason": "Session analytics on user behavior; adjacent analytics tool, likely partner or overlap.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "B",
+        "reason": "Company brain context graph for AI agents; developer infrastructure, PLG unclear.",
+        "unsure": false
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "AI-native CRM for teams; SaaS shape, possibly self-serve.",
+        "unsure": true
+      },
+      "kashikoi": {
+        "slug": "kashikoi",
+        "tier": "C",
+        "reason": "Agent benchmarking engine, 2-person team; enterprise-oriented, unclear self-serve user base.",
+        "unsure": true
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Open source agent browser infra with 1000+ customers, developer self-serve; retention matters at scale.",
+        "unsure": false
+      },
+      "kestral": {
+        "slug": "kestral",
+        "tier": "C",
+        "reason": "Closes loop with customers on product feedback; adjacent space, early 3-person team.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "X",
+        "reason": "Targets mid-market/enterprise contact centers; sales-led, not product-led self-serve.",
+        "unsure": false
+      },
+      "lopus": {
+        "slug": "lopus",
+        "tier": "C",
+        "reason": "Semantic layer for business data, 2-person team; unclear self-serve user volume.",
+        "unsure": true
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "A",
+        "reason": "Open-source TypeScript agent framework for product developers, 30 people; large developer user base.",
+        "unsure": false
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "B",
+        "reason": "Developer-facing semantic search runtime for voice agents; early, user volume uncertain.",
+        "unsure": true
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "X",
+        "reason": "Frontier AI research company for game dev; no self-serve product users.",
+        "unsure": false
+      },
+      "okibi": {
+        "slug": "okibi",
+        "tier": "C",
+        "reason": "Generates CLIs for companies like DoorDash, Ramp; enterprise-ish, tiny team.",
+        "unsure": true
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "B",
+        "reason": "Open-source managed agents platform with managed cloud; developer self-serve, early stage.",
+        "unsure": false
+      },
+      "onlook": {
+        "slug": "onlook",
+        "tier": "A",
+        "reason": "Open-source visual code editor, 26k GitHub stars; large self-serve user base to retain.",
+        "unsure": false
+      },
+      "pally": {
+        "slug": "pally",
+        "tier": "C",
+        "reason": "Personal AI assistant via text; more consumer-like, tiny team.",
+        "unsure": true
+      },
+      "patent-watch": {
+        "slug": "patent-watch",
+        "tier": "X",
+        "reason": "Patent infringement detection for legal/IP teams; sales-led, not product-led.",
+        "unsure": false
+      },
+      "praxim": {
+        "slug": "praxim",
+        "tier": "B",
+        "reason": "Agentic AI Word editor, likely self-serve productivity tool; early 2-person team.",
+        "unsure": true
+      },
+      "radiusbrowser": {
+        "slug": "radiusbrowser",
+        "tier": "B",
+        "reason": "macOS super-app for work with coding agents; self-serve app, very early.",
+        "unsure": true
+      },
+      "roark": {
+        "slug": "roark",
+        "tier": "B",
+        "reason": "Voice agent testing/monitoring for teams; product-led dev tool, user scale unclear.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "B",
+        "reason": "Developer streaming API with self-serve shape; early, user volume uncertain.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "C",
+        "reason": "People and entity intelligence infrastructure; enrichment-adjacent, likely data-sales oriented.",
+        "unsure": false
+      },
+      "specific": {
+        "slug": "specific",
+        "tier": "B",
+        "reason": "Cloud platform for coding agents with CLI self-serve; 2-person team, early.",
+        "unsure": false
+      },
+      "specific-labs": {
+        "slug": "specific-labs",
+        "tier": "X",
+        "reason": "Builds environments and datasets for AI labs; no self-serve user base.",
+        "unsure": false
+      },
+      "stagewise": {
+        "slug": "stagewise",
+        "tier": "B",
+        "reason": "Klex Cloud AI coworker platform for businesses; product-led potential, unclear signups.",
+        "unsure": true
+      },
+      "starsling": {
+        "slug": "starsling",
+        "tier": "B",
+        "reason": "Drop-in CI runners for developers; self-serve dev tool, early stage.",
+        "unsure": false
+      },
+      "stockline": {
+        "slug": "stockline",
+        "tier": "X",
+        "reason": "AI-native ERP for food wholesalers; vertical sales-led, no self-serve users.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "X",
+        "reason": "Enterprise back-office agents for distributors; sales-led, not product-led.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "B",
+        "reason": "Document parsing API for AI teams and startups; developer API, partly enterprise.",
+        "unsure": false
+      },
+      "floworks": {
+        "slug": "floworks",
+        "tier": "B",
+        "reason": "AI SDR SaaS with business customers; sales-led AI employees, self-serve usage base uncertain.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "B",
+        "reason": "Developer API with managed cloud and open-source self-host; tiny team, early user base.",
+        "unsure": false
+      },
+      "honeydew": {
+        "slug": "honeydew",
+        "tier": "C",
+        "reason": "Semantic layer for data teams; likely enterprise sales-led, not self-serve signups.",
+        "unsure": false
+      },
+      "icepanel": {
+        "slug": "icepanel",
+        "tier": "A",
+        "reason": "Collaborative diagramming tool for engineering teams; product-led SaaS with team workspaces.",
+        "unsure": false
+      },
+      "inconvo": {
+        "slug": "inconvo",
+        "tier": "B",
+        "reason": "Open-source developer platform for data agents; two-person team, user scale unclear.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "C",
+        "reason": "RFP response platform for sales teams; likely demo-led enterprise sales.",
+        "unsure": false
+      },
+      "morph": {
+        "slug": "morph",
+        "tier": "B",
+        "reason": "Inference API for coding agents; developer self-serve, but tiny team.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "A",
+        "reason": "Developer API for integrations with open-source, self-serve product-led motion.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "C",
+        "reason": "Vertical CRE integration API; likely sales-led to proptechs, few self-serve users.",
+        "unsure": false
+      },
+      "recipeui": {
+        "slug": "recipeui",
+        "tier": "B",
+        "reason": "Open-source Postman alternative for developers; tiny team, traction unclear.",
+        "unsure": true
+      },
+      "sage-ai": {
+        "slug": "sage-ai",
+        "tier": "B",
+        "reason": "Code knowledge base for engineering teams; enterprise focus mentioned, self-serve unclear.",
+        "unsure": false
+      },
+      "sameday": {
+        "slug": "sameday",
+        "tier": "X",
+        "reason": "AI workforce for trades businesses; not product-led software with self-serve users.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "A",
+        "reason": "Open-source Kubernetes interface for engineers and agents; developer product-led adoption.",
+        "unsure": false
+      },
+      "sola": {
+        "slug": "sola",
+        "tier": "C",
+        "reason": "RPA copilot for automation teams; likely sales-led workflow automation.",
+        "unsure": false
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "A",
+        "reason": "Visual AI agent workspace via a single prompt; self-serve AI product.",
+        "unsure": false
+      },
+      "tempo-2": {
+        "slug": "tempo-2",
+        "tier": "A",
+        "reason": "Design tool for developers working with production code; product-led dev tool.",
+        "unsure": false
+      },
+      "twenty": {
+        "slug": "twenty",
+        "tier": "A",
+        "reason": "Open-source CRM with self-serve cloud signups and a growing user base.",
+        "unsure": false
+      },
+      "versive": {
+        "slug": "versive",
+        "tier": "B",
+        "reason": "AI user research platform for teams; self-serve status unclear.",
+        "unsure": false
+      },
+      "ciro": {
+        "slug": "ciro",
+        "tier": "C",
+        "reason": "GTM AI that drafts personalized outreach, overlapping Minro's outreach drafting.",
+        "unsure": false
+      },
+      "dojah-inc": {
+        "slug": "dojah-inc",
+        "tier": "C",
+        "reason": "KYC/fraud APIs for fintechs and banks; compliance-focused, sales-led buyers.",
+        "unsure": false
+      },
+      "onboard-io": {
+        "slug": "onboard-io",
+        "tier": "C",
+        "reason": "Customer onboarding SaaS adjacent to customer success; sold to CS teams.",
+        "unsure": false
+      },
+      "paragon-ai": {
+        "slug": "paragon-ai",
+        "tier": "B",
+        "reason": "Sales call-to-CRM tool for reps; possible self-serve SaaS, scale unclear.",
+        "unsure": true
+      },
+      "popsy": {
+        "slug": "popsy",
+        "tier": "B",
+        "reason": "Self-serve AI lead tool for Reddit; small team, user base unknown.",
+        "unsure": true
+      },
+      "query-vary": {
+        "slug": "query-vary",
+        "tier": "B",
+        "reason": "No-code LLM workflow builder, but its 'book a demo' CTA suggests sales-led.",
+        "unsure": false
+      },
+      "stably-ai-orca": {
+        "slug": "stably-ai-orca",
+        "tier": "A",
+        "reason": "MIT open-source agent orchestrator for engineers; developer product-led, 25-person team.",
+        "unsure": false
+      },
+      "char": {
+        "slug": "char",
+        "tier": "B",
+        "reason": "Self-serve Mac AI notepad for power users; product-led, though more prosumer than B2B team.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "A",
+        "reason": "Open-source mcp-use SDK with 10M+ downloads; developer cloud platform with many self-serve users.",
+        "unsure": false
+      },
+      "quantstruct": {
+        "slug": "quantstruct",
+        "tier": "C",
+        "reason": "AI docs engineer sold to enterprise software teams; likely sales-led, few self-serve users.",
+        "unsure": false
+      },
+      "party": {
+        "slug": "party",
+        "tier": "A",
+        "reason": "Multiplayer workspace for teams and solo builders; self-serve, product-led collaboration tool.",
+        "unsure": false
+      },
+      "inkeep": {
+        "slug": "inkeep",
+        "tier": "B",
+        "reason": "Agent platform with no-code builder, but customer list is enterprise-heavy; at 18 people may have CS.",
+        "unsure": false
+      },
+      "linkgrep": {
+        "slug": "linkgrep",
+        "tier": "B",
+        "reason": "AI browser copilot for teams; self-serve shape but tiny team, unclear user volume.",
+        "unsure": false
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "B",
+        "reason": "Open-source LLM gateway with 50K stars; huge dev base but monetization is enterprise-leaning.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "B",
+        "reason": "Open-source browser automation agent via API; developer users, but workflows sound enterprise-focused.",
+        "unsure": false
+      },
+      "trigger-dev": {
+        "slug": "trigger-dev",
+        "tier": "A",
+        "reason": "Open-source TypeScript platform for developers; classic product-led dev tool with self-serve signups.",
+        "unsure": false
+      },
+      "dailybot": {
+        "slug": "dailybot",
+        "tier": "A",
+        "reason": "Team coordination tool in Slack/Teams with self-serve adoption across many software teams.",
+        "unsure": false
+      },
+      "whalesync": {
+        "slug": "whalesync",
+        "tier": "A",
+        "reason": "Self-serve two-way sync SaaS for business teams; many users, small team without CS function.",
+        "unsure": false
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "C",
+        "reason": "Brand-new AI agent for individuals; likely too early for enough users to need retention tooling.",
+        "unsure": true
+      },
+      "aucert": {
+        "slug": "aucert",
+        "tier": "C",
+        "reason": "Very early mobile QA agents; launch-stage, few users so far.",
+        "unsure": true
+      },
+      "deep-interactions": {
+        "slug": "deep-interactions",
+        "tier": "C",
+        "reason": "Collaborative AI builder with service-like delivery ('we ship a working AI product'); early stage.",
+        "unsure": true
+      },
+      "keyframe-labs": {
+        "slug": "keyframe-labs",
+        "tier": "B",
+        "reason": "Developer-facing avatar models via a few lines of code; API product-led, early stage.",
+        "unsure": true
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "X",
+        "reason": "Enterprise transformation delivered by forward-deployed engineers; services-led, not self-serve.",
+        "unsure": false
+      },
+      "opencrawl": {
+        "slug": "opencrawl",
+        "tier": "B",
+        "reason": "Open-source coding agent tool with free tier, no credit card; product-led but very early.",
+        "unsure": false
+      },
+      "pomerado": {
+        "slug": "pomerado",
+        "tier": "C",
+        "reason": "Website-to-API for enterprise back-office and forward deployments; sales-led orientation.",
+        "unsure": false
+      },
+      "spacesheep": {
+        "slug": "spacesheep",
+        "tier": "B",
+        "reason": "Workspace for agents and teams; product-led collaboration shape, but very early stage.",
+        "unsure": true
+      },
+      "assistant-ui": {
+        "slug": "assistant-ui",
+        "tier": "A",
+        "reason": "Open-source React library plus backend service for developers; product-led dev tool.",
+        "unsure": false
+      },
+      "cyberdesk": {
+        "slug": "cyberdesk",
+        "tier": "C",
+        "reason": "Computer use agent for healthcare/ERP workflows; few production customers, likely high-touch.",
+        "unsure": false
+      },
+      "dexto": {
+        "slug": "dexto",
+        "tier": "B",
+        "reason": "Developer platform exposing agents as APIs; dev-tool shape, but user scale unclear.",
+        "unsure": true
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "A",
+        "reason": "No-code self-serve AI app builder for anyone; high signup volume needs retention.",
+        "unsure": false
+      },
+      "logical": {
+        "slug": "logical",
+        "tier": "C",
+        "reason": "Consumer-ish desktop AI copilot; local data, possibly no analytics events; weak B2B fit.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "C",
+        "reason": "AI docs teammate sold to startups and Fortune 500; likely sales-led onboarding.",
+        "unsure": false
+      },
+      "abstra": {
+        "slug": "abstra",
+        "tier": "C",
+        "reason": "AI finance-ops workflow platform for finance teams, likely sales-led with SAP integrations, not clearly self-serve.",
+        "unsure": false
+      },
+      "authzed": {
+        "slug": "authzed",
+        "tier": "B",
+        "reason": "Developer authorization infrastructure, but enterprise customers like OpenAI and Zoom suggest sales-led motion.",
+        "unsure": false
+      },
+      "floweq": {
+        "slug": "floweq",
+        "tier": "B",
+        "reason": "No-code workflow tool for teams fits SaaS shape, but self-serve signup volume unclear.",
+        "unsure": true
+      },
+      "formance": {
+        "slug": "formance",
+        "tier": "B",
+        "reason": "Open-source fintech infrastructure for developers; open-source user base plausible, buyers skew enterprise fintech.",
+        "unsure": false
+      },
+      "getdot": {
+        "slug": "getdot",
+        "tier": "B",
+        "reason": "AI data analyst with native web app and Slack; possibly self-serve, user volume unclear.",
+        "unsure": true
+      },
+      "kaya": {
+        "slug": "kaya",
+        "tier": "X",
+        "reason": "Marketing agency for startups is a services business, not product-led software.",
+        "unsure": false
+      },
+      "svix": {
+        "slug": "svix",
+        "tier": "A",
+        "reason": "Open-source webhooks API used by startups; developer self-serve product with many users.",
+        "unsure": false
+      },
+      "varos": {
+        "slug": "varos",
+        "tier": "B",
+        "reason": "AI agent business analyst product; right shape but self-serve user base uncertain.",
+        "unsure": true
+      },
+      "warpbuild": {
+        "slug": "warpbuild",
+        "tier": "A",
+        "reason": "Developer CI tool set up in 30 seconds for GitHub Actions; classic self-serve dev tool.",
+        "unsure": false
+      },
+      "writesonic": {
+        "slug": "writesonic",
+        "tier": "A",
+        "reason": "Self-serve SaaS GEO platform with 15,000+ reviews implies large user base to retain.",
+        "unsure": false
+      },
+      "acyclic": {
+        "slug": "acyclic",
+        "tier": "C",
+        "reason": "Research-heavy benchmarks and RL environments for agent swarms; no self-serve user base described.",
+        "unsure": false
+      },
+      "agnost-ai": {
+        "slug": "agnost-ai",
+        "tier": "B",
+        "reason": "Agent monitoring tool for developer teams; adjacent user-frustration analytics, early with 2 people.",
+        "unsure": false
+      },
+      "ai-coach": {
+        "slug": "ai-coach",
+        "tier": "C",
+        "reason": "AI coaching for in-person sales reps, likely sales-led to sales orgs.",
+        "unsure": false
+      },
+      "alkera-ai": {
+        "slug": "alkera-ai",
+        "tier": "C",
+        "reason": "Enterprise data platform for regulated industries; sales-led, not self-serve.",
+        "unsure": false
+      },
+      "ashr": {
+        "slug": "ashr",
+        "tier": "B",
+        "reason": "Coding agent for ML is an AI dev product, but signup motion not described.",
+        "unsure": true
+      },
+      "boxesdev": {
+        "slug": "boxesdev",
+        "tier": "A",
+        "reason": "Developer cloud environments for AI coding agents, bring-your-own subscription, self-serve dev tool.",
+        "unsure": false
+      },
+      "byteask": {
+        "slug": "byteask",
+        "tier": "C",
+        "reason": "C/C++/CUDA software factory working with large customers; enterprise-led, not self-serve.",
+        "unsure": false
+      },
+      "captain": {
+        "slug": "captain",
+        "tier": "A",
+        "reason": "Developer-first agent search infra with free $0/mo tier; self-serve product-led.",
+        "unsure": false
+      },
+      "carrot-labs": {
+        "slug": "carrot-labs",
+        "tier": "B",
+        "reason": "Cost optimization for AI products with quick setup; plausible self-serve, user volume unknown.",
+        "unsure": false
+      },
+      "carsignal": {
+        "slug": "carsignal",
+        "tier": "C",
+        "reason": "Operating system for auto repair shops; vertical SMB software, not PLG dev/SaaS.",
+        "unsure": false
+      },
+      "caveman": {
+        "slug": "caveman",
+        "tier": "B",
+        "reason": "Infrastructure for running AI agents cheaply; developer product but description thin on motion.",
+        "unsure": true
+      },
+      "conifer": {
+        "slug": "conifer",
+        "tier": "B",
+        "reason": "AI model gateway behind one key suggests developer self-serve, though positioned for critical ops.",
+        "unsure": false
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "A",
+        "reason": "Web data API for developers with 800+ customer companies; self-serve developer API.",
+        "unsure": false
+      },
+      "corelayer": {
+        "slug": "corelayer",
+        "tier": "C",
+        "reason": "AI production engineer sold to top US banks and S&P 500; enterprise sales-led.",
+        "unsure": false
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "C",
+        "reason": "Custom post-training of models per customer is service-heavy, not self-serve.",
+        "unsure": false
+      },
+      "egoist-machines": {
+        "slug": "egoist-machines",
+        "tier": "B",
+        "reason": "Ink is a self-serve AI writing app; user scale and analytics use unclear.",
+        "unsure": true
+      },
+      "everyapp": {
+        "slug": "everyapp",
+        "tier": "A",
+        "reason": "Open-source SaaS alternatives; OpenSEO has 29k stars and thousands of customers to retain.",
+        "unsure": false
+      },
+      "flashdrive": {
+        "slug": "flashdrive",
+        "tier": "B",
+        "reason": "Team shared drive for AI agents via MCP; PLG shape but early user base.",
+        "unsure": false
+      },
+      "fleety": {
+        "slug": "fleety",
+        "tier": "C",
+        "reason": "Dispatch OS for trades businesses; vertical sales-led, not self-serve software.",
+        "unsure": false
+      },
+      "gatherhq": {
+        "slug": "gatherhq",
+        "tier": "C",
+        "reason": "Serves 65 enterprise marketing teams; sales-led enterprise GTM, not self-serve.",
+        "unsure": false
+      },
+      "gbrain": {
+        "slug": "gbrain",
+        "tier": "A",
+        "reason": "Self-serve personal/team AI assistant like ChatGPT; many individual users to retain.",
+        "unsure": false
+      },
+      "gitcafe": {
+        "slug": "gitcafe",
+        "tier": "B",
+        "reason": "Git forge for agents with hundreds of engineers moving over; developer PLG.",
+        "unsure": false
+      },
+      "glen": {
+        "slug": "glen",
+        "tier": "B",
+        "reason": "Team agent context layer integrating Claude Code, Cursor; likely team sales motion.",
+        "unsure": false
+      },
+      "graphide": {
+        "slug": "graphide",
+        "tier": "A",
+        "reason": "Self-serve CI runners, one-line switch, MRR doubling weekly; developer PLG.",
+        "unsure": false
+      },
+      "korso": {
+        "slug": "korso",
+        "tier": "C",
+        "reason": "Sales GTM enrichment platform in early access; adjacent, not a retention buyer.",
+        "unsure": false
+      },
+      "opentag": {
+        "slug": "opentag",
+        "tier": "B",
+        "reason": "AI coworker in Slack; installable product but user scale unclear.",
+        "unsure": true
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "B",
+        "reason": "Agent optimization tool for engineers; developer product, motion uncertain.",
+        "unsure": false
+      },
+      "perceptron-ml": {
+        "slug": "perceptron-ml",
+        "tier": "X",
+        "reason": "Private AI deployments for law firms; services-style, no self-serve user base.",
+        "unsure": false
+      },
+      "petrarch": {
+        "slug": "petrarch",
+        "tier": "X",
+        "reason": "Builds RL environments from court records; data vendor, no product users.",
+        "unsure": false
+      },
+      "ploid": {
+        "slug": "ploid",
+        "tier": "B",
+        "reason": "Developer people-data API; self-serve devs, though overlaps identity enrichment.",
+        "unsure": false
+      },
+      "plover-labs": {
+        "slug": "plover-labs",
+        "tier": "C",
+        "reason": "Targets enterprises shipping agent code; enterprise sales, not self-serve.",
+        "unsure": false
+      },
+      "quotient-labs": {
+        "slug": "quotient-labs",
+        "tier": "A",
+        "reason": "One-line install on Claude Code for developers; self-serve dev tool.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "C",
+        "reason": "Inference marketplace with consultative model selection; not self-serve signups.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "A",
+        "reason": "OpenAI-compatible API, CLI, open-source SDKs; developer self-serve usage.",
+        "unsure": false
+      },
+      "rystic": {
+        "slug": "rystic",
+        "tier": "B",
+        "reason": "Simulation testing harness for developers; PLG-shaped but early.",
+        "unsure": false
+      },
+      "screenpipe": {
+        "slug": "screenpipe",
+        "tier": "A",
+        "reason": "Source-available AI memory app with self-serve users across teams.",
+        "unsure": false
+      },
+      "studio": {
+        "slug": "studio",
+        "tier": "C",
+        "reason": "Market simulation for consumer enterprises; enterprise sales, no self-serve.",
+        "unsure": false
+      },
+      "superlog": {
+        "slug": "superlog",
+        "tier": "B",
+        "reason": "Developer log monitoring on top of Datadog/Sentry; PLG dev tool shape.",
+        "unsure": false
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "B",
+        "reason": "Cloud VMs for AI agents; developer infrastructure, likely self-serve.",
+        "unsure": false
+      },
+      "tenor": {
+        "slug": "tenor",
+        "tier": "C",
+        "reason": "Full-stack AI business infrastructure; vague, likely enterprise deployments.",
+        "unsure": true
+      }
+    }
+  },
+  "errored_chunks": 0
+}

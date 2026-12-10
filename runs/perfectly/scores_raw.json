@@ -1,0 +1,5411 @@
+{
+  "runs": {
+    "1": {
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "A",
+        "reason": "Six-person, recent-batch RL post-training platform for developers; likely hiring scarce ML engineers.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "A",
+        "reason": "Five-person AI teammate for docs, selling to startups and Fortune 500; an early AI-native B2B team.",
+        "unsure": false
+      },
+      "sourcebot": {
+        "slug": "sourcebot",
+        "tier": "A",
+        "reason": "Three-person open source code platform used by NVIDIA; early devtool needing founding engineers.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "A",
+        "reason": "Six-person enterprise agent infrastructure platform; core AI-infra ICP fit.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "25-person AI agent evaluation platform for engineers, scaling and likely hiring technical roles.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "A",
+        "reason": "Seven-person LLM localization engineering platform with APIs; developer-focused AI startup.",
+        "unsure": false
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "Three-person AI frontend agent; right shape, but hiring need uncertain at this size.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "B",
+        "reason": "Three-person enterprise AI email agents; AI-native, but hiring momentum unclear.",
+        "unsure": false
+      },
+      "redouble-ai": {
+        "slug": "redouble-ai",
+        "tier": "B",
+        "reason": "Three-person Java agentic OS for enterprise; technical, but hiring need uncertain.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "A",
+        "reason": "16-person verification infrastructure for cloud agents; growing infra team needs engineers.",
+        "unsure": false
+      },
+      "struct-ai": {
+        "slug": "struct-ai",
+        "tier": "B",
+        "reason": "Three-person agent observability tool; strong keyword fit, but tiny team limits hiring.",
+        "unsure": false
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "A",
+        "reason": "Open-source LLM fine-tuning with 40K GitHub stars, 12-person team; hard-to-hire ML talent.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "A",
+        "reason": "Ten-person enterprise context layer with popular open source Graphiti; AI infra fit.",
+        "unsure": false
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "C",
+        "reason": "Three-person sales intent-signal tool; less technical hiring need, older batch.",
+        "unsure": false
+      },
+      "infisical": {
+        "slug": "infisical",
+        "tier": "B",
+        "reason": "Developer security infrastructure, but at 70 people it may already have recruiters.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "B",
+        "reason": "15-person AI agents for RFP and sales response; AI-native, but buyers are sales-focused.",
+        "unsure": false
+      },
+      "rivet": {
+        "slug": "rivet",
+        "tier": "A",
+        "reason": "Seven-person open-source orchestrator for agentic workloads; core infra fit.",
+        "unsure": false
+      },
+      "silimate": {
+        "slug": "silimate",
+        "tier": "A",
+        "reason": "AI agents for chip design; hard-to-fill niche technical roles at eight people.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "A",
+        "reason": "Five-person open-source Kubernetes interface for agents; devtool startup.",
+        "unsure": false
+      },
+      "trainy": {
+        "slug": "trainy",
+        "tier": "B",
+        "reason": "Three-person GPU cluster infrastructure; good fit, but small team with unclear hiring.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "B",
+        "reason": "Three-person generative AI root cause analysis; dev-focused, but hiring need unclear.",
+        "unsure": false
+      },
+      "firecrawl": {
+        "slug": "firecrawl",
+        "tier": "A",
+        "reason": "Web data API for AI agents; fast-growing developer platform.",
+        "unsure": true
+      },
+      "growthbook": {
+        "slug": "growthbook",
+        "tier": "B",
+        "reason": "Open source feature-flag platform at 46 people; may have in-house recruiting.",
+        "unsure": false
+      },
+      "numind": {
+        "slug": "numind",
+        "tier": "B",
+        "reason": "Twelve-person document-extraction LLM provider; AI fit, but sells to banks and insurers.",
+        "unsure": false
+      },
+      "sieve": {
+        "slug": "sieve",
+        "tier": "B",
+        "reason": "34-person multimodal data infrastructure for frontier labs; larger, so the need is less certain.",
+        "unsure": false
+      },
+      "armilla-ai": {
+        "slug": "armilla-ai",
+        "tier": "B",
+        "reason": "AI insurance MGA, 14 people; hiring likely but less engineering-heavy than core dev-tool ICP.",
+        "unsure": false
+      },
+      "avina": {
+        "slug": "avina",
+        "tier": "B",
+        "reason": "AI agents for GTM outbound, 5-person team; small AI startup, hiring need uncertain.",
+        "unsure": false
+      },
+      "blitz": {
+        "slug": "blitz",
+        "tier": "B",
+        "reason": "Agent-built apps over MCP, 4-person dev platform; fits keywords but tiny team.",
+        "unsure": false
+      },
+      "ciro": {
+        "slug": "ciro",
+        "tier": "B",
+        "reason": "Slack-based AI sales agent, 5 people; AI-native but small, hiring need unclear.",
+        "unsure": false
+      },
+      "clearline": {
+        "slug": "clearline",
+        "tier": "C",
+        "reason": "AI OS for automotive dealerships; vertical SaaS, small team, weaker technical-hiring signal.",
+        "unsure": false
+      },
+      "cogram": {
+        "slug": "cogram",
+        "tier": "B",
+        "reason": "AI-native platform for architects, 15 people; growing AI startup likely hiring engineers.",
+        "unsure": false
+      },
+      "coris": {
+        "slug": "coris",
+        "tier": "A",
+        "reason": "AI agents for payments risk, Lux-backed, 10 people and 'just getting started' scaling.",
+        "unsure": false
+      },
+      "flagright": {
+        "slug": "flagright",
+        "tier": "B",
+        "reason": "AI-native AML platform at 58 people; may already have in-house recruiting.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "A",
+        "reason": "Code-first AI agent automation platform for developers, 15 people; strong technical hiring fit.",
+        "unsure": false
+      },
+      "lancedb": {
+        "slug": "lancedb",
+        "tier": "A",
+        "reason": "Open-source vector database for generative AI, 35 people; infra hiring hard technical roles.",
+        "unsure": false
+      },
+      "nyckel": {
+        "slug": "nyckel",
+        "tier": "C",
+        "reason": "ML classification platform with 4 people; small team, unlikely active hiring.",
+        "unsure": false
+      },
+      "paragon-ai": {
+        "slug": "paragon-ai",
+        "tier": "C",
+        "reason": "Sales call-to-CRM tool, 3-person team; little evidence of hiring scale.",
+        "unsure": false
+      },
+      "propelauth": {
+        "slug": "propelauth",
+        "tier": "B",
+        "reason": "Auth APIs for B2B SaaS developers, 5 people; dev-tool fit, small team.",
+        "unsure": false
+      },
+      "provision": {
+        "slug": "provision",
+        "tier": "B",
+        "reason": "AI estimator for construction, 19 people; growing AI startup, vertical focus.",
+        "unsure": false
+      },
+      "pump-co": {
+        "slug": "pump-co",
+        "tier": "B",
+        "reason": "AWS cost-savings for startups, 75 people; larger, may have recruiting function.",
+        "unsure": false
+      },
+      "sei-ai": {
+        "slug": "sei-ai",
+        "tier": "B",
+        "reason": "AI agents for mortgage, 8 people; AI-native but description very thin.",
+        "unsure": true
+      },
+      "silkchart": {
+        "slug": "silkchart",
+        "tier": "C",
+        "reason": "AI sales call coaching tool, 8 people; sales tooling, weaker technical hiring signal.",
+        "unsure": false
+      },
+      "snaptrade": {
+        "slug": "snaptrade",
+        "tier": "B",
+        "reason": "Brokerage connectivity API, 17 people; API/developer company likely hiring engineers.",
+        "unsure": false
+      },
+      "sota2": {
+        "slug": "sota2",
+        "tier": "C",
+        "reason": "Yelp for AI products, 4 people; marketplace, low hiring need.",
+        "unsure": false
+      },
+      "sphere": {
+        "slug": "sphere",
+        "tier": "A",
+        "reason": "AI-native tax engine serving Lovable, Replit; small team scaling fast, needs engineers.",
+        "unsure": false
+      },
+      "strac": {
+        "slug": "strac",
+        "tier": "B",
+        "reason": "DLP/DSPM security for SaaS and Gen AI, 8 people; technical, hiring need uncertain.",
+        "unsure": false
+      },
+      "stream": {
+        "slug": "stream",
+        "tier": "B",
+        "reason": "Custom AI agents for insurance claims, 15 people; AI startup in vertical.",
+        "unsure": false
+      },
+      "sunpia": {
+        "slug": "sunpia",
+        "tier": "C",
+        "reason": "Serverless deployment tool for developers with 3 people; too small for active hiring.",
+        "unsure": false
+      },
+      "theneo": {
+        "slug": "theneo",
+        "tier": "B",
+        "reason": "AI-generated API docs, 25 people; developer tool likely hiring technical roles.",
+        "unsure": false
+      },
+      "thera": {
+        "slug": "thera",
+        "tier": "B",
+        "reason": "AI-native finance OS incl. global payroll, 15 people; plausible engineering hiring.",
+        "unsure": false
+      },
+      "adentris": {
+        "slug": "adentris",
+        "tier": "B",
+        "reason": "Healthcare AI agents reading EHRs; technical team but vertical healthcare focus and billing-service ops.",
+        "unsure": false
+      },
+      "agentmail": {
+        "slug": "agentmail",
+        "tier": "A",
+        "reason": "Email inbox API for AI agents; developer infrastructure startup, 10 people.",
+        "unsure": false
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "A",
+        "reason": "Agentic operating system for system integrators; 30-person AI B2B startup likely scaling engineering.",
+        "unsure": false
+      },
+      "better-auth": {
+        "slug": "better-auth",
+        "tier": "A",
+        "reason": "TypeScript auth framework plus infrastructure layer; 4-person developer-tools team needing engineers.",
+        "unsure": false
+      },
+      "candor-security": {
+        "slug": "candor-security",
+        "tier": "B",
+        "reason": "Agentic DLP security startup; only 3 people, so hiring urgency is less certain.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "B",
+        "reason": "Restaurant voice AI agent; AI startup but vertical SMB product, less developer-focused.",
+        "unsure": false
+      },
+      "cotool": {
+        "slug": "cotool",
+        "tier": "A",
+        "reason": "Builds AI agents and log storage infrastructure for security teams; technical hiring need.",
+        "unsure": false
+      },
+      "delineate": {
+        "slug": "delineate",
+        "tier": "B",
+        "reason": "AI agents for clinical trial design with pharma customers; may need scientists over engineers.",
+        "unsure": false
+      },
+      "embedder": {
+        "slug": "embedder",
+        "tier": "A",
+        "reason": "SF autonomous firmware engineering platform; needs hard-to-find embedded and AI engineers.",
+        "unsure": false
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "B",
+        "reason": "AI no-code mobile app builder; 3-person team, early stage hiring uncertain.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "A",
+        "reason": "Full-stack infrastructure for AI-created apps; deep engineering build at 4 people.",
+        "unsure": false
+      },
+      "hud": {
+        "slug": "hud",
+        "tier": "A",
+        "reason": "RL environment and AI data platform, 24 people serving AI labs; strong technical hiring.",
+        "unsure": false
+      },
+      "hypercubic": {
+        "slug": "hypercubic",
+        "tier": "A",
+        "reason": "AI-native agentic platform for mainframe modernization; technical team with niche skills.",
+        "unsure": false
+      },
+      "lanesurf": {
+        "slug": "lanesurf",
+        "tier": "B",
+        "reason": "Logistics AI voice agents booking trucks; AI stack but vertical freight focus.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "A",
+        "reason": "E2E testing layer for AI-driven development; developer tool, small team.",
+        "unsure": false
+      },
+      "leadbay": {
+        "slug": "leadbay",
+        "tier": "B",
+        "reason": "MCP/API for company and people data; sales tool, AI-adjacent, technical CTO.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "B",
+        "reason": "Voice and texting AI agents for contact centers; AI startup, mid-market vertical sales focus.",
+        "unsure": false
+      },
+      "lilac": {
+        "slug": "lilac",
+        "tier": "B",
+        "reason": "GPU operations for neoclouds; infrastructure fit but thin description, 4 people.",
+        "unsure": true
+      },
+      "mindfort": {
+        "slug": "mindfort",
+        "tier": "A",
+        "reason": "Autonomous security swarms with in-house models; needs scarce AI and security engineers.",
+        "unsure": false
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "A",
+        "reason": "Real-time semantic search runtime for conversational AI; infrastructure for developers.",
+        "unsure": false
+      },
+      "movedot": {
+        "slug": "movedot",
+        "tier": "A",
+        "reason": "Operating system for agentic engineering; AI agents running simulation software, 10 people.",
+        "unsure": false
+      },
+      "naive": {
+        "slug": "naive",
+        "tier": "A",
+        "reason": "AI research lab building agent infrastructure; research-heavy technical hiring likely.",
+        "unsure": false
+      },
+      "paloma": {
+        "slug": "paloma",
+        "tier": "B",
+        "reason": "AI-native custom software for supply chain ops; 3 people, service-like model.",
+        "unsure": true
+      },
+      "patent-watch": {
+        "slug": "patent-watch",
+        "tier": "B",
+        "reason": "AI patent infringement detection; legal-tech vertical, small team.",
+        "unsure": false
+      },
+      "salespatriot": {
+        "slug": "salespatriot",
+        "tier": "B",
+        "reason": "Supply chain AI embedded in procurement teams; 30 people, deployment-heavy vertical.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "A",
+        "reason": "Seed-stage, 14-person enterprise AI agent startup; likely hiring technical engineers.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "B",
+        "reason": "Open-source data platform, tiny 5-person team; early, hiring need uncertain.",
+        "unsure": false
+      },
+      "dedalus-labs": {
+        "slug": "dedalus-labs",
+        "tier": "A",
+        "reason": "Persistent compute infra for AI agents; deep systems engineering roles, 6-person team.",
+        "unsure": false
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "A",
+        "reason": "AI revenue infrastructure, 9 people, YC-backed; hiring engineers likely.",
+        "unsure": false
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "B",
+        "reason": "Open-source LLM agent simulation library, 5 people; hiring pace unclear.",
+        "unsure": false
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "AI-native CRM with agents, 6-person team; plausible engineering hiring.",
+        "unsure": false
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "A",
+        "reason": "Open-source AI agent framework, 30 people and growing; heavy developer hiring.",
+        "unsure": false
+      },
+      "modelence": {
+        "slug": "modelence",
+        "tier": "B",
+        "reason": "Production infrastructure startup, only 3 people; founders may hire first engineers.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "B",
+        "reason": "Frontier AI research for game development; 8 people, research hiring plausible.",
+        "unsure": true
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "B",
+        "reason": "Open-source managed agents platform, 4 people; early hiring possible.",
+        "unsure": false
+      },
+      "ondeck-ai": {
+        "slug": "ondeck-ai",
+        "tier": "A",
+        "reason": "Vision Language Model infrastructure layer; needs hard-to-fill ML engineers.",
+        "unsure": false
+      },
+      "pangolin": {
+        "slug": "pangolin",
+        "tier": "B",
+        "reason": "Open-source networking/security infra, 3 people; need uncertain.",
+        "unsure": false
+      },
+      "rebolt": {
+        "slug": "rebolt",
+        "tier": "B",
+        "reason": "Agentic AI for aircraft maintenance, 3-person team; vertical, early hiring.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "A",
+        "reason": "Durable streams API infrastructure; needs hard-to-find systems engineers.",
+        "unsure": false
+      },
+      "starsling": {
+        "slug": "starsling",
+        "tier": "B",
+        "reason": "Self-improving CI devtool with AI agents; 3 people, early.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "A",
+        "reason": "Enterprise AI agents, 11 people, Fall 2025; growing engineering team.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "A",
+        "reason": "High-performance file system for AI, 11 people; needs storage/infra engineers.",
+        "unsure": false
+      },
+      "arva-ai": {
+        "slug": "arva-ai",
+        "tier": "A",
+        "reason": "AI agents for banking, 20 people, explicitly 'always hiring'.",
+        "unsure": false
+      },
+      "browseros": {
+        "slug": "browseros",
+        "tier": "B",
+        "reason": "Open-source agentic browser, consumer, 4 people; hiring need unclear.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "A",
+        "reason": "Voice/chat AI agent testing, 15 people, 75+ customers; scaling engineering.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "B",
+        "reason": "Video context layer developer API; 4-person team, early.",
+        "unsure": false
+      },
+      "cmux": {
+        "slug": "cmux",
+        "tier": "C",
+        "reason": "Open-source terminal devtool, 3 people; limited evident hiring need.",
+        "unsure": true
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "Open agentic systems platform, 7 people; plausible engineering hiring.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "A",
+        "reason": "Orchestration infra for AI agents, 7 people; needs infra engineers.",
+        "unsure": false
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "B",
+        "reason": "API generation platform, 5 people; developer tooling, hiring uncertain.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "B",
+        "reason": "Small AI agent platform for finance; tiny team likely hiring engineers, but less dev-focused.",
+        "unsure": false
+      },
+      "cedana": {
+        "slug": "cedana",
+        "tier": "A",
+        "reason": "GPU live migration infrastructure, 5-person team; needs hard-to-fill systems engineers.",
+        "unsure": false
+      },
+      "converge": {
+        "slug": "converge",
+        "tier": "B",
+        "reason": "AI agents for DTC ad buying, 13 people; growing AI team but marketing-focused product.",
+        "unsure": false
+      },
+      "corgea": {
+        "slug": "corgea",
+        "tier": "A",
+        "reason": "Autonomous AppSec AI platform, 6-person team; needs specialized security/AI engineers.",
+        "unsure": false
+      },
+      "extend": {
+        "slug": "extend",
+        "tier": "A",
+        "reason": "Document processing with vision models, 25 people scaling; hiring technical AI talent.",
+        "unsure": false
+      },
+      "fastgen": {
+        "slug": "fastgen",
+        "tier": "B",
+        "reason": "Low-code API builder, 7 people; developer tool but momentum unclear.",
+        "unsure": false
+      },
+      "frigade": {
+        "slug": "frigade",
+        "tier": "B",
+        "reason": "AI in-app assistant agent, 4 people; early team may need founding engineers.",
+        "unsure": false
+      },
+      "icepanel": {
+        "slug": "icepanel",
+        "tier": "B",
+        "reason": "Architecture diagramming tool for engineering teams, 9 people; dev tool, less AI-heavy.",
+        "unsure": false
+      },
+      "middleware": {
+        "slug": "middleware",
+        "tier": "B",
+        "reason": "Observability platform, 40 people; infrastructure fit but possibly has internal recruiting.",
+        "unsure": false
+      },
+      "nowadays": {
+        "slug": "nowadays",
+        "tier": "B",
+        "reason": "AI-native events platform, 12 people, growing; technical hiring plausible.",
+        "unsure": false
+      },
+      "opentools": {
+        "slug": "opentools",
+        "tier": "B",
+        "reason": "API for LLM tool use, 3 people; ICP keywords but no description.",
+        "unsure": true
+      },
+      "paradedb": {
+        "slug": "paradedb",
+        "tier": "A",
+        "reason": "Postgres search database, open source infra, 11 people; needs hard database engineers.",
+        "unsure": false
+      },
+      "refine": {
+        "slug": "refine",
+        "tier": "B",
+        "reason": "Open-source React framework, 10 people; developer platform, hiring need unclear.",
+        "unsure": false
+      },
+      "salient": {
+        "slug": "salient",
+        "tier": "A",
+        "reason": "AI automation for auto lenders, 40 people and explicitly hiring.",
+        "unsure": false
+      },
+      "sameday": {
+        "slug": "sameday",
+        "tier": "B",
+        "reason": "AI workforce for trades, 7 people; AI agents but vertical SMB focus.",
+        "unsure": false
+      },
+      "sweep": {
+        "slug": "sweep",
+        "tier": "A",
+        "reason": "AI coding agent for JetBrains, 4 people; needs founding AI engineers.",
+        "unsure": false
+      },
+      "tempo-2": {
+        "slug": "tempo-2",
+        "tier": "B",
+        "reason": "Design tool on production code, 6 people; dev tool, need less certain.",
+        "unsure": false
+      },
+      "truewind": {
+        "slug": "truewind",
+        "tier": "B",
+        "reason": "SF AI accounting agents, 30 people; growing but fintech vertical.",
+        "unsure": false
+      },
+      "twine": {
+        "slug": "twine",
+        "tier": "C",
+        "reason": "AI sales workspace for pest control businesses; vertical SMB, weaker technical hiring signal.",
+        "unsure": false
+      },
+      "variance": {
+        "slug": "variance",
+        "tier": "A",
+        "reason": "AI agents for fraud investigations for Fortune 500s, 12 people; enterprise AI.",
+        "unsure": false
+      },
+      "versive": {
+        "slug": "versive",
+        "tier": "C",
+        "reason": "AI user research platform, 3 people; small, limited hiring signal.",
+        "unsure": false
+      },
+      "yuma-ai": {
+        "slug": "yuma-ai",
+        "tier": "B",
+        "reason": "AI support agents for Shopify, 26 people; AI-native but ecommerce focus.",
+        "unsure": false
+      },
+      "activepieces": {
+        "slug": "activepieces",
+        "tier": "B",
+        "reason": "Open-source AI-first automation tool, 10 people; dev-oriented, need uncertain.",
+        "unsure": false
+      },
+      "agency": {
+        "slug": "agency",
+        "tier": "B",
+        "reason": "AI security/compliance with forward-deployed engineers, 50 people; may have recruiting in-house.",
+        "unsure": false
+      },
+      "aiprise": {
+        "slug": "aiprise",
+        "tier": "B",
+        "reason": "AI compliance API, 65 people San Jose; larger, likely has talent team.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "A",
+        "reason": "Seed-stage vision-model API infra team of 7; needs strong ML/founding engineers.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "B",
+        "reason": "Agent harness infrastructure API, but tiny 3-person team may not be hiring yet.",
+        "unsure": false
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "Open-source LLM gateway, seed-funded, 20 people scaling; core developer-infra ICP.",
+        "unsure": false
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "A",
+        "reason": "Web data API for agents with 800+ customers; small team likely hiring engineers.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "A",
+        "reason": "Inference kernels and engines need hard-to-fill systems engineers; small early team.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "B",
+        "reason": "AI agents for financial services with forward-deployed engineers; vertical focus, tiny team.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "A",
+        "reason": "Open-source MCP SDK with 10M+ downloads, now building a cloud platform; needs engineers.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "B",
+        "reason": "AI agent intelligence infrastructure with 12 people; AI-native, but buyer need is less certain.",
+        "unsure": false
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "B",
+        "reason": "Open-source agent improvement platform, but a 4-person team limits hiring volume.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Memory layer for AI agents, 10 people; popular open-source dev infra likely scaling.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "A",
+        "reason": "Building the BAML programming language needs rare compiler/language engineers.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "C",
+        "reason": "Generative AI customization layer; vague description and older batch.",
+        "unsure": true
+      },
+      "axle": {
+        "slug": "axle",
+        "tier": "B",
+        "reason": "AI-native insurance clearinghouse, 20 people; fintech vertical rather than developer tools.",
+        "unsure": false
+      },
+      "layerup": {
+        "slug": "layerup",
+        "tier": "B",
+        "reason": "Agentic AI OS for enterprises, 11 people; vertical financial services focus.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "B",
+        "reason": "Embeddable content-builder APIs, 35 people; older company may already have recruiters.",
+        "unsure": false
+      },
+      "axiomat": {
+        "slug": "axiomat",
+        "tier": "B",
+        "reason": "Formal verification for enterprise AI needs niche engineers, but is a 3-person very early team.",
+        "unsure": false
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "B",
+        "reason": "Post-training models to replace frontier APIs; 3-person team, very early.",
+        "unsure": false
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "B",
+        "reason": "Agent optimization engine; 3-person team, newest batch.",
+        "unsure": false
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "A",
+        "reason": "Model eval/fine-tune/serving with enterprise traction; needs ML infra engineers.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "B",
+        "reason": "AI E2E testing agents for developers; 5-person team, hiring need uncertain.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "Evals and monitoring for AI agents with enterprise offering; 7-person team scaling.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "A",
+        "reason": "Context graph infrastructure for agents, 8 people; developer-infra fit.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Accel-backed open-source browser infra for agents, 22 people; scaling systems engineering hiring.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "C",
+        "reason": "Sells AI agent monetization to MSPs; 3-person, channel-focused, weak technical hiring need.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "B",
+        "reason": "Cloud browser infra for agents; strong fit shape but 5-person team.",
+        "unsure": false
+      },
+      "merlin-ai": {
+        "slug": "merlin-ai",
+        "tier": "B",
+        "reason": "AI-powered construction ERP, 19 people; B2B software likely hiring engineers, but vertical, non-developer focus.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "B",
+        "reason": "AI-native sales platform, 5-person team; plausible founding-engineer hiring, but small vertical tool.",
+        "unsure": false
+      },
+      "mica-ai": {
+        "slug": "mica-ai",
+        "tier": "B",
+        "reason": "Agent-native infrastructure with a 3-person team; may need a founding engineer soon.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "AI QA engineer agents used by 1,600+ teams; 18-person devtool scaling engineering.",
+        "unsure": false
+      },
+      "oway": {
+        "slug": "oway",
+        "tier": "B",
+        "reason": "Infrastructure protocol for the physical economy, 16 people; technical but niche hiring needs.",
+        "unsure": false
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "B",
+        "reason": "AI-native time platform for law firms, 35 people; growing B2B software, thin description.",
+        "unsure": true
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "C",
+        "reason": "AI property manager for Airbnb hosts, 5 people; consumer-ish vertical, less technical hiring.",
+        "unsure": false
+      },
+      "reducto": {
+        "slug": "reducto",
+        "tier": "A",
+        "reason": "Agentic document platform for leading AI teams, 30 people; enterprise AI scaling.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "A",
+        "reason": "AI debugging notebooks for engineers, 3-person team; classic founding-engineer hire.",
+        "unsure": false
+      },
+      "ryvn": {
+        "slug": "ryvn",
+        "tier": "A",
+        "reason": "Devtools and infrastructure for BYOC deployments; 5-person team needs infra engineers.",
+        "unsure": false
+      },
+      "spur": {
+        "slug": "spur",
+        "tier": "A",
+        "reason": "Agent-based validation infrastructure for enterprises, 15 people; AI devtool hiring.",
+        "unsure": false
+      },
+      "superunit": {
+        "slug": "superunit",
+        "tier": "B",
+        "reason": "AI voice/email agents for employment verifications; not a recruiting competitor, 5 people.",
+        "unsure": false
+      },
+      "tamarind-bio": {
+        "slug": "tamarind-bio",
+        "tier": "B",
+        "reason": "Computational biology API, 20 people; technical, but needs bio-ML talent outside core ICP.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "A",
+        "reason": "GPU cloud for agents and developers, 10 people; hard-to-fill infrastructure roles.",
+        "unsure": false
+      },
+      "titanio": {
+        "slug": "titanio",
+        "tier": "B",
+        "reason": "AI employees for distributors, 4-person team; likely hiring engineers, but vertical SaaS.",
+        "unsure": false
+      },
+      "trellis-ai": {
+        "slug": "trellis-ai",
+        "tier": "B",
+        "reason": "Medication-access AI with 55 people; no description to judge hiring needs.",
+        "unsure": true
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "A",
+        "reason": "Scaling environments for post-training agents; 6-person team needs hard-to-find ML engineers.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "A",
+        "reason": "Agent analytics platform and SDK, 6 people; AI devtool hiring early engineers.",
+        "unsure": false
+      },
+      "agentcollect": {
+        "slug": "agentcollect",
+        "tier": "B",
+        "reason": "AI agents for B2B debt collection, 42 people; fintech scale-up, less developer-focused.",
+        "unsure": false
+      },
+      "artie": {
+        "slug": "artie",
+        "tier": "A",
+        "reason": "Real-time database streaming infrastructure, 20 people; needs specialized data engineers.",
+        "unsure": false
+      },
+      "bretton-ai": {
+        "slug": "bretton-ai",
+        "tier": "B",
+        "reason": "AI-native bank operations, 34 people; technical hiring, but a regulated fintech vertical.",
+        "unsure": false
+      },
+      "haven-2": {
+        "slug": "haven-2",
+        "tier": "C",
+        "reason": "AI agents for property-management maintenance, 3 people; vertical ops, weak technical-hiring signal.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "A",
+        "reason": "Single API for integrations, developer platform, 6 people; fits devtool founding-engineer profile.",
+        "unsure": false
+      },
+      "omnistrate": {
+        "slug": "omnistrate",
+        "tier": "A",
+        "reason": "Control plane for customer-VPC deployments, 25 people; infrastructure devtool hiring engineers.",
+        "unsure": false
+      },
+      "pier": {
+        "slug": "pier",
+        "tier": "B",
+        "reason": "API for launching credit products, 4 people; fintech infrastructure, plausible engineering hires.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "B",
+        "reason": "Developer infrastructure/API for CRE integrations; tiny 6-person team, so engineering hiring need is uncertain.",
+        "unsure": false
+      },
+      "reflex": {
+        "slug": "reflex",
+        "tier": "A",
+        "reason": "AI plus engineering-expertise infrastructure company at 15 people; likely hiring engineers.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "A",
+        "reason": "Open source AI agent API using LLMs; small infra team fits the founding-engineer hiring profile.",
+        "unsure": false
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "A",
+        "reason": "AI agent swarm workspace, 7-person team; early AI-native startup likely hiring engineers.",
+        "unsure": false
+      },
+      "strada": {
+        "slug": "strada",
+        "tier": "A",
+        "reason": "AI agents for insurance ops at 16 people serving large carriers; scaling technical team.",
+        "unsure": false
+      },
+      "terracotta-ai": {
+        "slug": "terracotta-ai",
+        "tier": "B",
+        "reason": "AI IaC PR reviewer is a dev tool, but the 3-person team may not be hiring yet.",
+        "unsure": false
+      },
+      "agave": {
+        "slug": "agave",
+        "tier": "B",
+        "reason": "Applied AI agents for construction, but at 50 people it is likely past seed/Series A.",
+        "unsure": false
+      },
+      "artemis-search": {
+        "slug": "artemis-search",
+        "tier": "B",
+        "reason": "Deep-learning vector search fits technically; 3-person team with uncertain hiring momentum.",
+        "unsure": true
+      },
+      "aviaryai": {
+        "slug": "aviaryai",
+        "tier": "B",
+        "reason": "Private-LLM voice agents for financial services; AI-native, but less dev-tool aligned.",
+        "unsure": false
+      },
+      "beam": {
+        "slug": "beam",
+        "tier": "A",
+        "reason": "AI-native cloud platform for inference and agents; small infra team fits founding-engineer hiring.",
+        "unsure": false
+      },
+      "bunkyr": {
+        "slug": "bunkyr",
+        "tier": "B",
+        "reason": "Developer-friendly security API, but the 3-person team makes the hiring need uncertain.",
+        "unsure": false
+      },
+      "cinder-2": {
+        "slug": "cinder-2",
+        "tier": "A",
+        "reason": "Infrastructure for AI safety serving frontier labs; 30 people, likely scaling engineering.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "A",
+        "reason": "AI agent management platform with 100k teams and a 10-person team; growth likely needs engineers.",
+        "unsure": false
+      },
+      "massdriver": {
+        "slug": "massdriver",
+        "tier": "B",
+        "reason": "Internal developer platform for infra; fits the ICP, but the 4-person team has uncertain hiring need.",
+        "unsure": false
+      },
+      "query-vary": {
+        "slug": "query-vary",
+        "tier": "B",
+        "reason": "No-code LLM workflow builder; AI-native, but small with an unclear hiring push.",
+        "unsure": false
+      },
+      "rallyuxr": {
+        "slug": "rallyuxr",
+        "tier": "A",
+        "reason": "Agentic infrastructure at 33 people; its participant recruitment is user research, not hiring.",
+        "unsure": false
+      },
+      "reality-defender": {
+        "slug": "reality-defender",
+        "tier": "B",
+        "reason": "Deepfake detection market leader at 54 people; likely beyond Series A.",
+        "unsure": false
+      },
+      "refinetrain-ai": {
+        "slug": "refinetrain-ai",
+        "tier": "B",
+        "reason": "AI agents optimizing docs for LLMs; very small 4-person team.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "B",
+        "reason": "Voice AI agent platform for call centers; AI-native, but its buyers are non-technical operators.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "Conversation data system for AI agents; description too thin to tell technical hiring need.",
+        "unsure": true
+      },
+      "stably-ai-orca": {
+        "slug": "stably-ai-orca",
+        "tier": "A",
+        "reason": "Open source coding-agent orchestrator for engineers; 25-person dev-tool team.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "A",
+        "reason": "SDK/infrastructure for agent and human governance; 15-person developer-platform company.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "C",
+        "reason": "AI photo animation for designers and stores; creative tool, not the dev/AI-infra core.",
+        "unsure": false
+      },
+      "workflow86": {
+        "slug": "workflow86",
+        "tier": "B",
+        "reason": "Agentic workflow platform; fits the keywords, but small with an unclear hiring need.",
+        "unsure": false
+      },
+      "ai-coach": {
+        "slug": "ai-coach",
+        "tier": "C",
+        "reason": "AI sales coaching for in-person reps; very early 4-person team outside the dev/AI-infra focus.",
+        "unsure": false
+      },
+      "sunlight": {
+        "slug": "sunlight",
+        "tier": "A",
+        "reason": "Agentic B2B payments with a single API; seed-stage fintech infra likely hiring engineers.",
+        "unsure": false
+      },
+      "10x-science": {
+        "slug": "10x-science",
+        "tier": "B",
+        "reason": "AI-native protein characterization; frontier AI models need ML talent, but biotech leaning.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "A",
+        "reason": "Agent-to-agent exchange with 6X MoM growth and $840K ARR; tiny team must hire fast.",
+        "unsure": false
+      },
+      "corelayer": {
+        "slug": "corelayer",
+        "tier": "A",
+        "reason": "AI production engineer for top banks; 3-person team selling to enterprises needs engineers.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "B",
+        "reason": "AI sales agent for CPG brands; early AI B2B app, hiring need less certain.",
+        "unsure": false
+      },
+      "daqstra": {
+        "slug": "daqstra",
+        "tier": "B",
+        "reason": "AI-native test infrastructure with API for hardware teams; niche technical hiring.",
+        "unsure": false
+      },
+      "dualizer": {
+        "slug": "dualizer",
+        "tier": "B",
+        "reason": "Agentic physics simulation for manufacturing; specialized engineering talent, early stage.",
+        "unsure": false
+      },
+      "hardware-intelligence": {
+        "slug": "hardware-intelligence",
+        "tier": "B",
+        "reason": "Chip design tools and agentic telemetry; hard-to-fill technical roles but niche.",
+        "unsure": false
+      },
+      "joinmarble": {
+        "slug": "joinmarble",
+        "tier": "B",
+        "reason": "AI-native restaurant back-of-house OS; AI agents and CV, but vertical SMB product.",
+        "unsure": false
+      },
+      "maritime": {
+        "slug": "maritime",
+        "tier": "A",
+        "reason": "Managed cloud infrastructure for AI agents; classic infra startup hiring founding engineers.",
+        "unsure": false
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "B",
+        "reason": "Platform plus forward-deployed engineers; needs FDE hires, description thin.",
+        "unsure": true
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "A",
+        "reason": "Open-source coding agent desktop app; developer tool matching ICP keywords.",
+        "unsure": false
+      },
+      "petrarch": {
+        "slug": "petrarch",
+        "tier": "B",
+        "reason": "Builds RL environments from enterprise data; AI data startup, hiring need unclear.",
+        "unsure": true
+      },
+      "quivly-ai": {
+        "slug": "quivly-ai",
+        "tier": "B",
+        "reason": "AI agents for customer expansion; B2B AI app, engineering hiring plausible.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "A",
+        "reason": "AI inference marketplace for production teams; infrastructure startup needing engineers.",
+        "unsure": false
+      },
+      "sona8": {
+        "slug": "sona8",
+        "tier": "B",
+        "reason": "AI voice agents interviewing employees; AI B2B app with consulting traction.",
+        "unsure": false
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "A",
+        "reason": "VMs for long-horizon agents; deep infra needs hard-to-fill systems engineers.",
+        "unsure": false
+      },
+      "tenor": {
+        "slug": "tenor",
+        "tier": "B",
+        "reason": "Full-stack infrastructure for AI-native businesses; vague but technical infra fit.",
+        "unsure": true
+      },
+      "tilion": {
+        "slug": "tilion",
+        "tier": "A",
+        "reason": "Browser infrastructure for agents at volume; developer infra startup needing engineers.",
+        "unsure": false
+      },
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "B",
+        "reason": "Applied AI research lab on RL evals; research hiring niche, possibly in-network.",
+        "unsure": false
+      },
+      "userlens": {
+        "slug": "userlens",
+        "tier": "B",
+        "reason": "AI product adoption agents for lean teams; B2B AI app, hiring need moderate.",
+        "unsure": false
+      },
+      "visibl-semiconductors": {
+        "slug": "visibl-semiconductors",
+        "tier": "C",
+        "reason": "Custom silicon design partner; hardware/ASIC hiring outside software recruiting focus.",
+        "unsure": false
+      },
+      "wideframe": {
+        "slug": "wideframe",
+        "tier": "B",
+        "reason": "AI-native video editing for teams; B2B AI software, need less certain.",
+        "unsure": false
+      },
+      "assistant-ui": {
+        "slug": "assistant-ui",
+        "tier": "A",
+        "reason": "Open-source React library for AI chat; developer tool used by LangChain, ICP match.",
+        "unsure": false
+      },
+      "cactus-compute": {
+        "slug": "cactus-compute",
+        "tier": "A",
+        "reason": "On-device foundation models; 8-person team hiring hard-to-find ML/systems engineers.",
+        "unsure": false
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "B",
+        "reason": "AI agent productivity suite, 3-person team; likely hiring engineers but less dev-focused.",
+        "unsure": false
+      },
+      "assemble": {
+        "slug": "assemble",
+        "tier": "B",
+        "reason": "Agents doing development work in ERP/CRM for IT teams; technical early team, enterprise focus.",
+        "unsure": false
+      },
+      "autoresearch-inc": {
+        "slug": "autoresearch-inc",
+        "tier": "A",
+        "reason": "Agent swarms for formal verification; deep technical infra needing rare engineering talent.",
+        "unsure": false
+      },
+      "conifer": {
+        "slug": "conifer",
+        "tier": "A",
+        "reason": "AI model gateway and router for agents; developer infrastructure, early team.",
+        "unsure": false
+      },
+      "elimentary": {
+        "slug": "elimentary",
+        "tier": "B",
+        "reason": "AI agents for private credit fund ops; vertical fintech, engineering need less central.",
+        "unsure": false
+      },
+      "epsilab-com": {
+        "slug": "epsilab-com",
+        "tier": "A",
+        "reason": "Applied AI research lab building RL environments; needs scarce technical hires.",
+        "unsure": false
+      },
+      "fleety": {
+        "slug": "fleety",
+        "tier": "B",
+        "reason": "Dispatch OS for trades; vertical SaaS, technical hiring plausible but not dev-focused.",
+        "unsure": false
+      },
+      "glen": {
+        "slug": "glen",
+        "tier": "A",
+        "reason": "Learning layer for coding agents like Claude Code and Cursor; AI-native dev tool.",
+        "unsure": false
+      },
+      "gradon": {
+        "slug": "gradon",
+        "tier": "B",
+        "reason": "Vertical AI for AEC firms; AI-native startup but domain-focused buyer.",
+        "unsure": false
+      },
+      "hickory-and-company": {
+        "slug": "hickory-and-company",
+        "tier": "B",
+        "reason": "Agentic workspace for bank compliance; vertical AI, engineering hiring plausible.",
+        "unsure": false
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "A",
+        "reason": "AI engineer debugging production via SDK probes; 8-person dev-tool startup scaling.",
+        "unsure": false
+      },
+      "inkbox": {
+        "slug": "inkbox",
+        "tier": "A",
+        "reason": "Infrastructure giving agents computers and comms channels; AI dev infrastructure.",
+        "unsure": false
+      },
+      "instabox": {
+        "slug": "instabox",
+        "tier": "A",
+        "reason": "Cloud Linux VMs for AI agents; 6-person infrastructure startup.",
+        "unsure": false
+      },
+      "korso": {
+        "slug": "korso",
+        "tier": "B",
+        "reason": "Agent-built GTM revenue system; AI-native but sales tooling, early access.",
+        "unsure": false
+      },
+      "limnion": {
+        "slug": "limnion",
+        "tier": "A",
+        "reason": "Open-source telemetry storage infrastructure; hard-to-hire infra engineers.",
+        "unsure": false
+      },
+      "litmus-hiring": {
+        "slug": "litmus-hiring",
+        "tier": "X",
+        "reason": "Evaluates talent for building technical teams; adjacent hiring/assessment player.",
+        "unsure": false
+      },
+      "onetriangle": {
+        "slug": "onetriangle",
+        "tier": "A",
+        "reason": "Inference prefill optimization infra; needs specialized GPU/systems engineers.",
+        "unsure": false
+      },
+      "opentag": {
+        "slug": "opentag",
+        "tier": "B",
+        "reason": "AI coworker in Slack; AI-native but small productivity tool.",
+        "unsure": false
+      },
+      "pirislabs": {
+        "slug": "pirislabs",
+        "tier": "B",
+        "reason": "Photonic networking hardware for AI; technical hires, but hardware-heavy roles.",
+        "unsure": false
+      },
+      "riften": {
+        "slug": "riften",
+        "tier": "B",
+        "reason": "Independent research lab on LLMs; technical but hiring pattern uncertain.",
+        "unsure": false
+      },
+      "simantic": {
+        "slug": "simantic",
+        "tier": "B",
+        "reason": "Firmware simulation for embedded teams and coding agents; niche dev tool.",
+        "unsure": false
+      },
+      "stacktrace": {
+        "slug": "stacktrace",
+        "tier": "A",
+        "reason": "Control layer infrastructure for AI agents; agentic infra startup.",
+        "unsure": false
+      },
+      "stoa": {
+        "slug": "stoa",
+        "tier": "C",
+        "reason": "GPU trading marketplace via dealers; fintech marketplace, weaker engineering-hire need.",
+        "unsure": false
+      },
+      "verdun": {
+        "slug": "verdun",
+        "tier": "C",
+        "reason": "AI-run security monitoring service; operator-heavy service business.",
+        "unsure": false
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "A",
+        "reason": "AI platform generating React Native apps; developer tool startup, small team.",
+        "unsure": false
+      },
+      "slashy": {
+        "slug": "slashy",
+        "tier": "B",
+        "reason": "AI-native email client with MCP server; tiny 3-person team, engineering need plausible but less certain.",
+        "unsure": false
+      },
+      "specific-labs": {
+        "slug": "specific-labs",
+        "tier": "A",
+        "reason": "Builds AI environments and datasets for AGI; early-stage AI infra needing technical hires.",
+        "unsure": false
+      },
+      "stormy": {
+        "slug": "stormy",
+        "tier": "B",
+        "reason": "AI agents for trades shop operations; vertical SMB software, technical hiring less certain.",
+        "unsure": false
+      },
+      "tinfoil": {
+        "slug": "tinfoil",
+        "tier": "A",
+        "reason": "Confidential-compute AI platform on NVIDIA GPUs; deep infra startup needing hard-to-fill engineers.",
+        "unsure": false
+      },
+      "trainloop": {
+        "slug": "trainloop",
+        "tier": "A",
+        "reason": "Training infrastructure for long horizon agents, 12 people; core AI infra fit despite empty description.",
+        "unsure": true
+      },
+      "velvet": {
+        "slug": "velvet",
+        "tier": "B",
+        "reason": "Expressive conversational AI, 4 people; description too thin to confirm hiring need.",
+        "unsure": true
+      },
+      "veria-labs": {
+        "slug": "veria-labs",
+        "tier": "A",
+        "reason": "AI-native pentesting agents from elite hackers; needs rare security and AI engineers.",
+        "unsure": false
+      },
+      "wafer": {
+        "slug": "wafer",
+        "tier": "A",
+        "reason": "AI agents optimizing GPU kernels, open source LLM inference; 21-person team scaling hard technical roles.",
+        "unsure": false
+      },
+      "artisan": {
+        "slug": "artisan",
+        "tier": "B",
+        "reason": "AI employees for sales, 50 people; likely past ICP stage with some in-house recruiting.",
+        "unsure": false
+      },
+      "betterbasket": {
+        "slug": "betterbasket",
+        "tier": "B",
+        "reason": "AI agents for grocery pricing; small AI startup, vertical focus makes need less certain.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "A",
+        "reason": "Coding agent swarm platform for engineering teams; small dev-tool startup matching ICP.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "B",
+        "reason": "Relationship intelligence for enterprise sales; B2B SaaS, less AI/dev-tool aligned.",
+        "unsure": false
+      },
+      "codes-health": {
+        "slug": "codes-health",
+        "tier": "B",
+        "reason": "AI-native medical record retrieval, 45 people; ops-heavy, may have recruiting already.",
+        "unsure": false
+      },
+      "commodityai": {
+        "slug": "commodityai",
+        "tier": "B",
+        "reason": "Automation agents for commodity traders; small AI startup, vertical, technical need plausible.",
+        "unsure": false
+      },
+      "ctgt": {
+        "slug": "ctgt",
+        "tier": "A",
+        "reason": "Applied AI research lab for enterprise AI reliability; needs scarce research engineers.",
+        "unsure": false
+      },
+      "decisional-ai": {
+        "slug": "decisional-ai",
+        "tier": "B",
+        "reason": "Custom AI agents for contractors, 3 people; thin description, hiring need unclear.",
+        "unsure": true
+      },
+      "domu-technology-inc": {
+        "slug": "domu-technology-inc",
+        "tier": "A",
+        "reason": "AI agents for collections, 50 people and explicitly says 'We are hiring'.",
+        "unsure": false
+      },
+      "duckie": {
+        "slug": "duckie",
+        "tier": "B",
+        "reason": "AI support agent builder, 4 people; plausible engineering hires but early.",
+        "unsure": false
+      },
+      "elevate-2": {
+        "slug": "elevate-2",
+        "tier": "B",
+        "reason": "AI data integrations for PE roll-ups; services-leaning B2B, technical need moderate.",
+        "unsure": false
+      },
+      "entangl": {
+        "slug": "entangl",
+        "tier": "B",
+        "reason": "AI for data center operations, 22 people; growing but niche infra-ops focus.",
+        "unsure": false
+      },
+      "freebuff": {
+        "slug": "freebuff",
+        "tier": "A",
+        "reason": "Free coding agent CLI using open source models; dev-tool startup building multiple products.",
+        "unsure": false
+      },
+      "freestyle": {
+        "slug": "freestyle",
+        "tier": "A",
+        "reason": "VM sandboxes for AI agents; deep infrastructure needing hard-to-hire systems engineers.",
+        "unsure": false
+      },
+      "greenboard": {
+        "slug": "greenboard",
+        "tier": "B",
+        "reason": "AI-native fintech compliance OS, 35 people; outside AI/dev-tool core but scaling.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "A",
+        "reason": "Platform for internal agents built for coding agents; small developer platform fitting ICP.",
+        "unsure": false
+      },
+      "kilvin": {
+        "slug": "kilvin",
+        "tier": "C",
+        "reason": "AI-native agency building custom software; services model, 3 people, unlikely buyer.",
+        "unsure": false
+      },
+      "laminar-com": {
+        "slug": "laminar-com",
+        "tier": "B",
+        "reason": "Enterprise systems implementation software, 15 people; B2B tech but vague on AI/dev focus.",
+        "unsure": true
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "A",
+        "reason": "Frontier AI research lab building avatar models; needs hard-to-hire ML engineers.",
+        "unsure": false
+      },
+      "monumint": {
+        "slug": "monumint",
+        "tier": "B",
+        "reason": "AI agents for financial services, 10 people; AI startup but vertical fintech focus.",
+        "unsure": false
+      },
+      "ncompass-technologies": {
+        "slug": "ncompass-technologies",
+        "tier": "B",
+        "reason": "GPU performance agent, deep technical team of 3; very early, hiring need uncertain.",
+        "unsure": false
+      },
+      "ocular-ai": {
+        "slug": "ocular-ai",
+        "tier": "B",
+        "reason": "Applied AI data research lab, 8 people; description empty so need unclear.",
+        "unsure": true
+      },
+      "offdeal": {
+        "slug": "offdeal",
+        "tier": "B",
+        "reason": "AI-native investment bank; hires M&A advisors as well as engineers.",
+        "unsure": false
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "C",
+        "reason": "Local business data platform; no description to confirm technical hiring needs.",
+        "unsure": true
+      },
+      "pathpilot": {
+        "slug": "pathpilot",
+        "tier": "B",
+        "reason": "AI agents for lending operations, team of 3; early, likely hiring founding engineers.",
+        "unsure": false
+      },
+      "pipeshift": {
+        "slug": "pipeshift",
+        "tier": "A",
+        "reason": "Low-latency inference infrastructure for engineering teams; needs scarce infra engineers.",
+        "unsure": false
+      },
+      "raindrop": {
+        "slug": "raindrop",
+        "tier": "A",
+        "reason": "Monitoring for AI agents, built for AI engineers; dev-tool startup hiring technical talent.",
+        "unsure": false
+      },
+      "rentflow": {
+        "slug": "rentflow",
+        "tier": "C",
+        "reason": "Fintech rent infrastructure for SMBs; small team, less AI/dev-tool aligned.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source Rust AI gateway, 17 people, scaling; classic developer infra hiring profile.",
+        "unsure": false
+      },
+      "sauna": {
+        "slug": "sauna",
+        "tier": "B",
+        "reason": "Consumer AI agents product, 20 people; AI-native but consumer focus.",
+        "unsure": false
+      },
+      "sharpe": {
+        "slug": "sharpe",
+        "tier": "B",
+        "reason": "Agents for quant research with high-performance infrastructure; tiny team of 3.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "B",
+        "reason": "Telephony APIs for developers; 3 people, early stage with uncertain hiring.",
+        "unsure": false
+      },
+      "symphony": {
+        "slug": "symphony",
+        "tier": "B",
+        "reason": "Voice AI simulations for enterprise training; small team of 5 with traction.",
+        "unsure": false
+      },
+      "ubicloud": {
+        "slug": "ubicloud",
+        "tier": "A",
+        "reason": "Open-source cloud infrastructure, 15 people; needs hard-to-fill systems engineers.",
+        "unsure": false
+      },
+      "veles": {
+        "slug": "veles",
+        "tier": "B",
+        "reason": "AI agents for CPQ, team of 5; B2B software, technical hiring likely.",
+        "unsure": false
+      },
+      "wavelength": {
+        "slug": "wavelength",
+        "tier": "B",
+        "reason": "AI-native customer intelligence platform, 3 people; early with uncertain hiring.",
+        "unsure": false
+      },
+      "yarn-2": {
+        "slug": "yarn-2",
+        "tier": "B",
+        "reason": "Agentic video product for GTM teams, 6 people; AI software startup.",
+        "unsure": false
+      },
+      "zeropath": {
+        "slug": "zeropath",
+        "tier": "A",
+        "reason": "AI developer security tool, 10 people; needs specialized security/AI engineers.",
+        "unsure": false
+      },
+      "aisdr": {
+        "slug": "aisdr",
+        "tier": "C",
+        "reason": "AI sales outreach agent overlaps outreach tooling; 34 people, Summer 2023 batch.",
+        "unsure": false
+      },
+      "automorphic": {
+        "slug": "automorphic",
+        "tier": "B",
+        "reason": "LLM fine-tuning for developers; fits keywords but team of 3, older batch.",
+        "unsure": false
+      },
+      "bronco-ai": {
+        "slug": "bronco-ai",
+        "tier": "A",
+        "reason": "Well-funded applied AI lab for chip verification; hard-to-fill technical roles.",
+        "unsure": false
+      },
+      "casca": {
+        "slug": "casca",
+        "tier": "A",
+        "reason": "AI-native lending platform, 40 people, says 'scaling our team very quickly'.",
+        "unsure": false
+      }
+    },
+    "2": {
+      "sunlight": {
+        "slug": "sunlight",
+        "tier": "A",
+        "reason": "AI agents executing B2B card payments via a single API; agentic fintech with engineering-heavy build.",
+        "unsure": false
+      },
+      "10x-science": {
+        "slug": "10x-science",
+        "tier": "B",
+        "reason": "Frontier AI models for protein characterization; AI-native but biotech-leaning hiring needs.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "A",
+        "reason": "Agent-to-agent exchange with $840K ARR and 6X MoM growth; tiny team must hire fast.",
+        "unsure": false
+      },
+      "corelayer": {
+        "slug": "corelayer",
+        "tier": "A",
+        "reason": "AI production engineer for top banks; agentic SRE product needs strong engineers.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "B",
+        "reason": "AI sales agent for CPG brands; AI-native but vertical, less infra-heavy.",
+        "unsure": false
+      },
+      "daqstra": {
+        "slug": "daqstra",
+        "tier": "B",
+        "reason": "AI-native test infrastructure with API for hardware teams; niche technical hiring.",
+        "unsure": false
+      },
+      "dualizer": {
+        "slug": "dualizer",
+        "tier": "B",
+        "reason": "Agentic physics simulation for manufacturing; specialized technical hires, less classic software.",
+        "unsure": false
+      },
+      "hardware-intelligence": {
+        "slug": "hardware-intelligence",
+        "tier": "B",
+        "reason": "Chip design tools and agentic telemetry; deep-tech engineering hires likely niche.",
+        "unsure": false
+      },
+      "joinmarble": {
+        "slug": "joinmarble",
+        "tier": "B",
+        "reason": "AI-native restaurant back-of-house OS with agents; vertical software, plausible engineer hiring.",
+        "unsure": false
+      },
+      "maritime": {
+        "slug": "maritime",
+        "tier": "A",
+        "reason": "Managed cloud infrastructure for AI agents; core infra needing founding engineers.",
+        "unsure": false
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "A",
+        "reason": "Agent-first platform delivered by forward-deployed engineers; hiring FDEs is hard-to-fill.",
+        "unsure": false
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "A",
+        "reason": "Open-source developer app for running coding agents; classic dev-tool ICP.",
+        "unsure": false
+      },
+      "petrarch": {
+        "slug": "petrarch",
+        "tier": "B",
+        "reason": "Builds RL environments from enterprise data; AI-adjacent, hiring needs less clear.",
+        "unsure": false
+      },
+      "quivly-ai": {
+        "slug": "quivly-ai",
+        "tier": "B",
+        "reason": "AI agents for customer expansion; B2B AI software, need less certain.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "A",
+        "reason": "AI inference marketplace for production teams; LLM infrastructure fit.",
+        "unsure": false
+      },
+      "sona8": {
+        "slug": "sona8",
+        "tier": "B",
+        "reason": "AI voice agents interviewing employees for consulting teams; AI B2B but ops-focused.",
+        "unsure": false
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "A",
+        "reason": "VMs for long-horizon AI agents; infrastructure startup needing systems engineers.",
+        "unsure": false
+      },
+      "tenor": {
+        "slug": "tenor",
+        "tier": "A",
+        "reason": "Full-stack infrastructure for AI-native businesses; agentic infra keywords match.",
+        "unsure": false
+      },
+      "tilion": {
+        "slug": "tilion",
+        "tier": "A",
+        "reason": "Browser infrastructure for agents at scale; infra team needs hard technical hires.",
+        "unsure": false
+      },
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "A",
+        "reason": "Applied AI research lab on RL environments and evals; hiring scarce ML researchers.",
+        "unsure": false
+      },
+      "userlens": {
+        "slug": "userlens",
+        "tier": "B",
+        "reason": "AI agents driving product adoption; AI-native B2B but go-to-market focused.",
+        "unsure": false
+      },
+      "visibl-semiconductors": {
+        "slug": "visibl-semiconductors",
+        "tier": "C",
+        "reason": "Custom silicon design partner for power electronics; hardware, far from software ICP.",
+        "unsure": false
+      },
+      "wideframe": {
+        "slug": "wideframe",
+        "tier": "B",
+        "reason": "AI-native video editing for teams; AI product, less developer-focused.",
+        "unsure": false
+      },
+      "assistant-ui": {
+        "slug": "assistant-ui",
+        "tier": "A",
+        "reason": "Open-source React library for AI chat used by LangChain; dev-tool fit.",
+        "unsure": false
+      },
+      "cactus-compute": {
+        "slug": "cactus-compute",
+        "tier": "A",
+        "reason": "On-device foundation models for tiny devices; 8-person AI infra team hiring engineers.",
+        "unsure": true
+      },
+      "armilla-ai": {
+        "slug": "armilla-ai",
+        "tier": "B",
+        "reason": "AI insurance MGA, 14 people; hires technical roles but insurance-heavy, need less certain.",
+        "unsure": false
+      },
+      "avina": {
+        "slug": "avina",
+        "tier": "C",
+        "reason": "Tiny 5-person AI sales agents startup; limited hiring need visible.",
+        "unsure": false
+      },
+      "blitz": {
+        "slug": "blitz",
+        "tier": "C",
+        "reason": "4-person MCP app-building platform; developer-tool fit but very small team.",
+        "unsure": false
+      },
+      "ciro": {
+        "slug": "ciro",
+        "tier": "C",
+        "reason": "5-person GTM AI agent in Slack; small team, hiring need unclear.",
+        "unsure": false
+      },
+      "clearline": {
+        "slug": "clearline",
+        "tier": "C",
+        "reason": "5-person AI OS for auto dealerships; vertical focus, small team.",
+        "unsure": false
+      },
+      "cogram": {
+        "slug": "cogram",
+        "tier": "B",
+        "reason": "AI-native platform for architects, 15 people; likely hiring engineers.",
+        "unsure": false
+      },
+      "coris": {
+        "slug": "coris",
+        "tier": "A",
+        "reason": "AI agents for payments risk, Lux-backed, 10 people and scaling; likely hiring engineers.",
+        "unsure": false
+      },
+      "flagright": {
+        "slug": "flagright",
+        "tier": "B",
+        "reason": "AI-native AML platform at 58 people; growth stage may already have recruiters.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "A",
+        "reason": "Developer browser-automation platform with AI agent, 15 people; core dev-tool ICP.",
+        "unsure": false
+      },
+      "lancedb": {
+        "slug": "lancedb",
+        "tier": "A",
+        "reason": "Open-source vector database for generative AI, 35 people; infra hiring hard engineers.",
+        "unsure": false
+      },
+      "nyckel": {
+        "slug": "nyckel",
+        "tier": "C",
+        "reason": "4-person ML classification platform; small, hiring need uncertain.",
+        "unsure": false
+      },
+      "paragon-ai": {
+        "slug": "paragon-ai",
+        "tier": "C",
+        "reason": "3-person sales call-to-CRM tool; tiny team, unlikely buyer.",
+        "unsure": false
+      },
+      "propelauth": {
+        "slug": "propelauth",
+        "tier": "B",
+        "reason": "Auth APIs for B2B SaaS, developer tool; only 5 people.",
+        "unsure": false
+      },
+      "provision": {
+        "slug": "provision",
+        "tier": "B",
+        "reason": "AI estimator for construction, 19 people; AI startup likely hiring engineers.",
+        "unsure": false
+      },
+      "pump-co": {
+        "slug": "pump-co",
+        "tier": "B",
+        "reason": "AWS cost savings via AI, 75 people; larger, may have talent team.",
+        "unsure": false
+      },
+      "sei-ai": {
+        "slug": "sei-ai",
+        "tier": "B",
+        "reason": "AI agents for mortgage, 8 people; thin description.",
+        "unsure": true
+      },
+      "silkchart": {
+        "slug": "silkchart",
+        "tier": "C",
+        "reason": "8-person AI sales coaching tool; less technical hiring signal.",
+        "unsure": false
+      },
+      "snaptrade": {
+        "slug": "snaptrade",
+        "tier": "B",
+        "reason": "Brokerage connectivity API, 17 people; API company likely hiring engineers.",
+        "unsure": false
+      },
+      "sota2": {
+        "slug": "sota2",
+        "tier": "C",
+        "reason": "4-person AI product review marketplace; low technical hiring need.",
+        "unsure": false
+      },
+      "sphere": {
+        "slug": "sphere",
+        "tier": "B",
+        "reason": "AI-native tax engine serving AI companies; only 7 people, growth likely.",
+        "unsure": false
+      },
+      "strac": {
+        "slug": "strac",
+        "tier": "B",
+        "reason": "DLP/DSPM security for SaaS and Gen AI, 8 people; technical but small.",
+        "unsure": false
+      },
+      "stream": {
+        "slug": "stream",
+        "tier": "B",
+        "reason": "AI agents for insurance claims, 15 people; likely hiring engineers.",
+        "unsure": false
+      },
+      "sunpia": {
+        "slug": "sunpia",
+        "tier": "C",
+        "reason": "3-person serverless deployment dev tool; too small for now.",
+        "unsure": false
+      },
+      "theneo": {
+        "slug": "theneo",
+        "tier": "B",
+        "reason": "AI API documentation dev tool, 25 people; plausible engineering hiring.",
+        "unsure": false
+      },
+      "thera": {
+        "slug": "thera",
+        "tier": "B",
+        "reason": "AI-native finance OS incl. payroll, 15 people; likely hiring engineers.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "A",
+        "reason": "Seed-stage AI infra team of 7 building vision models and parsing APIs; needs technical hires.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "B",
+        "reason": "Agent harness API infra, open source; only 3 people, so the hiring need is uncertain.",
+        "unsure": false
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "Open-source LLM gateway, seed-funded, 20 people, 50K stars; scaling an engineering team.",
+        "unsure": false
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "A",
+        "reason": "Web data API for agents, 800+ customers, team of 6; likely hiring founding engineers.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "B",
+        "reason": "Inference kernels and engines need hard-to-find engineers, but the team of 5 is very early.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "B",
+        "reason": "AI agents for financial services with forward-deployed engineers; small team, but technical hires are likely.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "B",
+        "reason": "MCP cloud infra with a popular open-source SDK; team of 5 likely hiring engineers.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "B",
+        "reason": "AI agent intelligence infra, team of 12; adjacent to sourcing data, but its own need is plausible.",
+        "unsure": true
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "B",
+        "reason": "Open-source agent improvement platform, team of 4; thin description and an early stage.",
+        "unsure": true
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Memory layer for AI agents, team of 10 in AI infra; strong developer-tool ICP match.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "A",
+        "reason": "Building the BAML programming language for agents, team of 10; needs specialized engineers.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "C",
+        "reason": "Vague generative AI customization layer for large companies; signals of momentum are unclear.",
+        "unsure": true
+      },
+      "axle": {
+        "slug": "axle",
+        "tier": "B",
+        "reason": "AI-native insurance clearinghouse, 20 people; a fintech vertical rather than a dev tool, but growing.",
+        "unsure": false
+      },
+      "layerup": {
+        "slug": "layerup",
+        "tier": "B",
+        "reason": "Enterprise agentic AI OS for finance and insurance, team of 11; plausible engineering hiring.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "C",
+        "reason": "Older content-builder infra with 35 people; likely past the founder-led hiring stage.",
+        "unsure": false
+      },
+      "axiomat": {
+        "slug": "axiomat",
+        "tier": "B",
+        "reason": "Formal verification for enterprise AI needs rare talent, but it is a 3-person, very new team.",
+        "unsure": false
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "B",
+        "reason": "Post-training small models for agents; 3-person team with ML hiring needs ahead.",
+        "unsure": false
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "B",
+        "reason": "Agent optimization engine; 3-person, very early team, so hiring timing is uncertain.",
+        "unsure": false
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "A",
+        "reason": "Eval, fine-tune and serve platform with enterprise traction; team of 5 likely hiring engineers.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "B",
+        "reason": "AI E2E testing for coding agents, team of 5; developer-tool fit, hiring need unclear.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "Evals and monitoring for AI agents, selling to enterprises, team of 7; strong dev-tool ICP.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "A",
+        "reason": "Company Brain context graph infra for agents, team of 8; AI infra startup scaling up.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Open-source browser infra for agents, Accel-backed, 22 people; actively scaling engineering.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "C",
+        "reason": "Agent monetization tool for MSPs; 3-person team with less of an AI dev-tool profile.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "B",
+        "reason": "Cloud browser infra for agents, team of 5; fits the ICP, but hiring need is uncertain.",
+        "unsure": false
+      },
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "A",
+        "reason": "Recent-batch RL post-training platform for AI companies; small technical team likely needs ML engineers.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "A",
+        "reason": "Early AI teammate for docs, selling to startups and Fortune 500; 5-person team scaling engineering.",
+        "unsure": false
+      },
+      "sourcebot": {
+        "slug": "sourcebot",
+        "tier": "A",
+        "reason": "Open source code understanding platform used by large enterprises; 3-person team needs founding engineers.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "A",
+        "reason": "Internal agent infrastructure for enterprise; small AI infra team fits technical-hiring ICP.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "AI agent simulation/evaluation platform at 25 people; growing, hiring engineers likely.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "A",
+        "reason": "LLM localization engineering platform with translation APIs; 7-person dev-tool startup.",
+        "unsure": false
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "AI frontend engineer agent, but 3-person team suggests limited current hiring.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "B",
+        "reason": "Enterprise AI email agents and fine-tuned LLMs; 3-person team, hiring need uncertain.",
+        "unsure": false
+      },
+      "redouble-ai": {
+        "slug": "redouble-ai",
+        "tier": "B",
+        "reason": "Java-native agentic AI OS for enterprise; tiny 3-person team, hiring need unclear.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "A",
+        "reason": "Verification infrastructure for cloud agents with VMs and simulators; 16 people, growing infra team.",
+        "unsure": false
+      },
+      "struct-ai": {
+        "slug": "struct-ai",
+        "tier": "B",
+        "reason": "Observability 'Datadog for agentic teams'; right shape but only 3 people.",
+        "unsure": false
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "A",
+        "reason": "Open-source LLM fine-tuning with 40K stars; 12-person team needs hard-to-find kernel/ML engineers.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "A",
+        "reason": "Enterprise context layer for agents with popular open source Graphiti; 10-person AI infra team.",
+        "unsure": false
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "C",
+        "reason": "Sales lead intent signals tool, not dev/AI infra; 3-person team, weak hiring signal.",
+        "unsure": false
+      },
+      "infisical": {
+        "slug": "infisical",
+        "tier": "B",
+        "reason": "Developer security infrastructure at 70 people; likely has in-house recruiting already.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "B",
+        "reason": "AI agents for RFP response; sales-focused AI app at 15 people, need less certain.",
+        "unsure": false
+      },
+      "rivet": {
+        "slug": "rivet",
+        "tier": "A",
+        "reason": "Open-source orchestrator for agentic workloads; 7-person infra team hiring systems engineers.",
+        "unsure": false
+      },
+      "silimate": {
+        "slug": "silimate",
+        "tier": "A",
+        "reason": "AI-native chip design agents; hard-to-fill technical roles for 8-person team.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "B",
+        "reason": "Open-source Kubernetes interface for humans and agents; 5 people, hiring need uncertain.",
+        "unsure": false
+      },
+      "trainy": {
+        "slug": "trainy",
+        "tier": "B",
+        "reason": "GPU cluster management infrastructure; only 3 people, hiring intent unclear.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "B",
+        "reason": "Generative AI root cause analysis; 3-person team, need uncertain.",
+        "unsure": false
+      },
+      "firecrawl": {
+        "slug": "firecrawl",
+        "tier": "A",
+        "reason": "Web data API for AI agents, high-growth developer platform; listed team size seems stale.",
+        "unsure": true
+      },
+      "growthbook": {
+        "slug": "growthbook",
+        "tier": "B",
+        "reason": "Open source feature flagging at 46 people; developer tool but likely past early-stage hiring.",
+        "unsure": false
+      },
+      "numind": {
+        "slug": "numind",
+        "tier": "B",
+        "reason": "LLM provider for document extraction selling to banks; 12 people, possibly non-US.",
+        "unsure": false
+      },
+      "sieve": {
+        "slug": "sieve",
+        "tier": "A",
+        "reason": "Multimodal data lab for frontier AI labs at 34 people; scaling research and infra hires.",
+        "unsure": false
+      },
+      "laminar-com": {
+        "slug": "laminar-com",
+        "tier": "B",
+        "reason": "Enterprise systems delivery startup, 15 people; AI angle implied but technical hiring need less certain.",
+        "unsure": true
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "A",
+        "reason": "Frontier AI research lab building interactive avatar models; small team needs hard-to-find ML engineers.",
+        "unsure": false
+      },
+      "monumint": {
+        "slug": "monumint",
+        "tier": "B",
+        "reason": "Conversational AI agents for financial services; vertical AI, likely hiring engineers.",
+        "unsure": false
+      },
+      "ncompass-technologies": {
+        "slug": "ncompass-technologies",
+        "tier": "B",
+        "reason": "GPU performance agent, 3-person team; technical fit but very early for hiring.",
+        "unsure": false
+      },
+      "ocular-ai": {
+        "slug": "ocular-ai",
+        "tier": "B",
+        "reason": "Applied AI data research lab; no description to confirm hiring needs.",
+        "unsure": true
+      },
+      "offdeal": {
+        "slug": "offdeal",
+        "tier": "B",
+        "reason": "AI-native investment bank, 25 people; hiring mix includes advisors, not purely technical.",
+        "unsure": false
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "C",
+        "reason": "Local business data intelligence platform; thin description, unclear technical hiring.",
+        "unsure": true
+      },
+      "pathpilot": {
+        "slug": "pathpilot",
+        "tier": "B",
+        "reason": "AI agents for lending operations; 3-person team, early for recruiting spend.",
+        "unsure": false
+      },
+      "pipeshift": {
+        "slug": "pipeshift",
+        "tier": "A",
+        "reason": "Low-latency inference infrastructure for engineering teams; needs scarce infra engineers.",
+        "unsure": false
+      },
+      "raindrop": {
+        "slug": "raindrop",
+        "tier": "A",
+        "reason": "Sentry for AI agents, dev tool for AI engineers; growing technical team.",
+        "unsure": false
+      },
+      "rentflow": {
+        "slug": "rentflow",
+        "tier": "C",
+        "reason": "Fintech rent product for SMBs, 3 people; less developer/AI-native profile.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source AI gateway in Rust, 17 people; hard-to-fill infra engineering roles.",
+        "unsure": false
+      },
+      "sauna": {
+        "slug": "sauna",
+        "tier": "B",
+        "reason": "AI agents product with 20 people; consumer-leaning but AI-native engineering hiring likely.",
+        "unsure": false
+      },
+      "sharpe": {
+        "slug": "sharpe",
+        "tier": "B",
+        "reason": "Agents for quant research with high-performance infra; 3-person team, early.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "B",
+        "reason": "Telephony APIs for developers; 3-person team limits near-term hiring.",
+        "unsure": false
+      },
+      "symphony": {
+        "slug": "symphony",
+        "tier": "B",
+        "reason": "Voice AI simulations for enterprise training; small team, AI engineering hires plausible.",
+        "unsure": false
+      },
+      "ubicloud": {
+        "slug": "ubicloud",
+        "tier": "A",
+        "reason": "Open source cloud alternative to AWS; needs scarce infrastructure engineers.",
+        "unsure": false
+      },
+      "veles": {
+        "slug": "veles",
+        "tier": "B",
+        "reason": "AI agent CPQ for founders; small B2B software team, hiring need uncertain.",
+        "unsure": false
+      },
+      "wavelength": {
+        "slug": "wavelength",
+        "tier": "C",
+        "reason": "AI customer intelligence for post-sales teams; 3 people, unlikely near-term buyer.",
+        "unsure": false
+      },
+      "yarn-2": {
+        "slug": "yarn-2",
+        "tier": "B",
+        "reason": "Agentic video system for GTM teams; small AI-native team.",
+        "unsure": false
+      },
+      "zeropath": {
+        "slug": "zeropath",
+        "tier": "A",
+        "reason": "Developer security tool autonomously fixing vulnerabilities; needs specialized engineers.",
+        "unsure": false
+      },
+      "aisdr": {
+        "slug": "aisdr",
+        "tier": "B",
+        "reason": "AI sales agent, 34 people; outreach-automation adjacent but still hires engineers.",
+        "unsure": false
+      },
+      "automorphic": {
+        "slug": "automorphic",
+        "tier": "B",
+        "reason": "LLM fine-tuning tooling for developers; 3-person team, early.",
+        "unsure": false
+      },
+      "bronco-ai": {
+        "slug": "bronco-ai",
+        "tier": "A",
+        "reason": "Well-funded applied AI lab for chip verification; needs rare AI/silicon engineers.",
+        "unsure": false
+      },
+      "casca": {
+        "slug": "casca",
+        "tier": "A",
+        "reason": "AI-native lending platform with PMF and 'scaling our team very quickly'.",
+        "unsure": false
+      },
+      "merlin-ai": {
+        "slug": "merlin-ai",
+        "tier": "B",
+        "reason": "AI-powered construction ERP, 19 people; software startup, but vertical SaaS makes the technical hiring need less certain.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "A",
+        "reason": "AI-native sales platform, 5-person YC team; likely hiring founding engineers.",
+        "unsure": false
+      },
+      "mica-ai": {
+        "slug": "mica-ai",
+        "tier": "B",
+        "reason": "Agent-native infrastructure fits the ICP, but a 3-person team may not be hiring yet.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "AI QA engineer devtool used by 1,600+ teams, 18 people; scaling engineering.",
+        "unsure": false
+      },
+      "oway": {
+        "slug": "oway",
+        "tier": "A",
+        "reason": "Open protocol infrastructure for AI and physical systems, 16 people; deep technical hiring.",
+        "unsure": false
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "B",
+        "reason": "AI time platform for law firms, 35 people; vertical SaaS, may have in-house recruiting.",
+        "unsure": false
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "C",
+        "reason": "AI property manager for Airbnb hosts; small consumer-ish vertical, unclear hiring need.",
+        "unsure": false
+      },
+      "reducto": {
+        "slug": "reducto",
+        "tier": "A",
+        "reason": "Agentic document platform for leading AI teams, 30 people; strong AI infra hiring fit.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "B",
+        "reason": "AI debugging notebooks for engineers fits devtools; a 3-person team may hire slowly.",
+        "unsure": false
+      },
+      "ryvn": {
+        "slug": "ryvn",
+        "tier": "A",
+        "reason": "Devtools and BYOC deployment infrastructure, 5 people; prime founding-engineer hiring profile.",
+        "unsure": false
+      },
+      "spur": {
+        "slug": "spur",
+        "tier": "A",
+        "reason": "Agent-based validation infrastructure for enterprises, 15 people; AI devtool scaling.",
+        "unsure": false
+      },
+      "superunit": {
+        "slug": "superunit",
+        "tier": "B",
+        "reason": "AI voice agents for employment verification; HR-adjacent but not recruiting, small team.",
+        "unsure": false
+      },
+      "tamarind-bio": {
+        "slug": "tamarind-bio",
+        "tier": "B",
+        "reason": "ML inference API for drug discovery, 20 people; technical, but bio tilt narrows the fit.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "A",
+        "reason": "GPU cloud for agents and developers, 10 people; infrastructure startup hiring engineers.",
+        "unsure": false
+      },
+      "titanio": {
+        "slug": "titanio",
+        "tier": "B",
+        "reason": "AI employees for distributors, 4-person YC team; AI startup but vertical focus.",
+        "unsure": false
+      },
+      "trellis-ai": {
+        "slug": "trellis-ai",
+        "tier": "B",
+        "reason": "AI for medication access, 55 people; no description and possibly past the ICP stage.",
+        "unsure": true
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "A",
+        "reason": "Scaling evals and environments for post-training agents; AI-native research infrastructure, 6 people.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "A",
+        "reason": "Agent analytics platform and SDK, 6 people; AI devtool likely hiring founding engineers.",
+        "unsure": false
+      },
+      "agentcollect": {
+        "slug": "agentcollect",
+        "tier": "B",
+        "reason": "AI agents for B2B debt collection, 42 people; fintech with less devtool alignment.",
+        "unsure": false
+      },
+      "artie": {
+        "slug": "artie",
+        "tier": "A",
+        "reason": "Real-time database-to-warehouse streaming infrastructure, 20 people; technical hiring fit.",
+        "unsure": false
+      },
+      "bretton-ai": {
+        "slug": "bretton-ai",
+        "tier": "B",
+        "reason": "AI-native bank operations, 34 people; fintech that may already have recruiters.",
+        "unsure": false
+      },
+      "haven-2": {
+        "slug": "haven-2",
+        "tier": "C",
+        "reason": "AI agents for property maintenance, 3 people; vertical ops focus, tiny team.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "A",
+        "reason": "Single API for integrations; developer platform, 6 people, fits technical hiring.",
+        "unsure": false
+      },
+      "omnistrate": {
+        "slug": "omnistrate",
+        "tier": "A",
+        "reason": "Control plane infrastructure for software companies, 25 people; devtool fit.",
+        "unsure": false
+      },
+      "pier": {
+        "slug": "pier",
+        "tier": "B",
+        "reason": "API for launching credit products, 4 people; fintech infra, hiring need uncertain.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "B",
+        "reason": "Developer infrastructure and API for CRE integrations; 6-person team, so hiring need is uncertain.",
+        "unsure": false
+      },
+      "reflex": {
+        "slug": "reflex",
+        "tier": "A",
+        "reason": "AI and engineering platform with a 15-person team; likely hiring technical talent.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "A",
+        "reason": "Open source AI agent API using LLMs; 11-person team fits the engineering-heavy startup profile.",
+        "unsure": false
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "A",
+        "reason": "Multi-agent AI workspace; a 7-person AI-native team likely hiring engineers.",
+        "unsure": false
+      },
+      "strada": {
+        "slug": "strada",
+        "tier": "A",
+        "reason": "AI agents for insurance with large carrier customers; 16-person team scaling technical hires.",
+        "unsure": false
+      },
+      "terracotta-ai": {
+        "slug": "terracotta-ai",
+        "tier": "B",
+        "reason": "AI-powered IaC PR reviewer fits the dev-tool profile, but a 3-person team may not be hiring yet.",
+        "unsure": false
+      },
+      "agave": {
+        "slug": "agave",
+        "tier": "B",
+        "reason": "Applied AI agents, but 50 people and 600+ customers suggest a later stage, possibly with in-house recruiting.",
+        "unsure": false
+      },
+      "artemis-search": {
+        "slug": "artemis-search",
+        "tier": "B",
+        "reason": "Vector database search with deep-learning models; 3-person team and a thin description.",
+        "unsure": true
+      },
+      "aviaryai": {
+        "slug": "aviaryai",
+        "tier": "B",
+        "reason": "AI voice agents on a private LLM for financial services; 10-person team with moderate need.",
+        "unsure": false
+      },
+      "beam": {
+        "slug": "beam",
+        "tier": "A",
+        "reason": "AI-native cloud platform for inference and agents; core infrastructure ICP.",
+        "unsure": false
+      },
+      "bunkyr": {
+        "slug": "bunkyr",
+        "tier": "B",
+        "reason": "Developer security API, but a 3-person team makes the hiring need uncertain.",
+        "unsure": false
+      },
+      "cinder-2": {
+        "slug": "cinder-2",
+        "tier": "A",
+        "reason": "AI safety infrastructure serving frontier AI labs; 30-person team scaling.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "A",
+        "reason": "Agent management platform used by 100,000+ teams; 10-person team likely hiring engineers.",
+        "unsure": false
+      },
+      "massdriver": {
+        "slug": "massdriver",
+        "tier": "B",
+        "reason": "Internal developer platform for infrastructure, but the team is only 4 people.",
+        "unsure": false
+      },
+      "query-vary": {
+        "slug": "query-vary",
+        "tier": "B",
+        "reason": "No-code LLM workflow builder; 6-person team with an uncertain hiring push.",
+        "unsure": false
+      },
+      "rallyuxr": {
+        "slug": "rallyuxr",
+        "tier": "B",
+        "reason": "Agentic research infrastructure; 'recruitment' means study participants, so not a competitor. 33 people.",
+        "unsure": false
+      },
+      "reality-defender": {
+        "slug": "reality-defender",
+        "tier": "B",
+        "reason": "Market-leading deepfake detection with 54 people; likely past seed, may have recruiters.",
+        "unsure": false
+      },
+      "refinetrain-ai": {
+        "slug": "refinetrain-ai",
+        "tier": "B",
+        "reason": "AI agents optimizing docs for LLMs; 4-person team.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "B",
+        "reason": "Voice AI agent platform for call centers; 12-person team.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "Conversation data system of record for AI agents; 6-person team.",
+        "unsure": false
+      },
+      "stably-ai-orca": {
+        "slug": "stably-ai-orca",
+        "tier": "A",
+        "reason": "Open source coding-agent orchestrator for engineers; 25-person team.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "A",
+        "reason": "SDK and infrastructure for agent and human governance; 15-person dev-tool team.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "B",
+        "reason": "AI image-animation platform and API for designers; less of a dev-tool fit.",
+        "unsure": false
+      },
+      "workflow86": {
+        "slug": "workflow86",
+        "tier": "B",
+        "reason": "Agentic workflow platform; small 6-person team.",
+        "unsure": false
+      },
+      "ai-coach": {
+        "slug": "ai-coach",
+        "tier": "C",
+        "reason": "AI coach for in-person sales reps; 4-person, very early team outside the dev-tool focus.",
+        "unsure": false
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "B",
+        "reason": "AI agent productivity suite for teams; technical B2B AI but only 3 people, hiring need unclear.",
+        "unsure": false
+      },
+      "assemble": {
+        "slug": "assemble",
+        "tier": "B",
+        "reason": "Agents doing development in ERP/CRM/HRIS for IT teams; AI-native B2B, small 4-person team.",
+        "unsure": false
+      },
+      "autoresearch-inc": {
+        "slug": "autoresearch-inc",
+        "tier": "A",
+        "reason": "Agent swarms for formal verification across hardware and code; deep technical hires needed.",
+        "unsure": false
+      },
+      "conifer": {
+        "slug": "conifer",
+        "tier": "A",
+        "reason": "AI gateway and model router for agents; developer infrastructure matching ICP keywords.",
+        "unsure": false
+      },
+      "elimentary": {
+        "slug": "elimentary",
+        "tier": "B",
+        "reason": "AI agents for private credit fund operations; vertical fintech, less dev-tool aligned.",
+        "unsure": false
+      },
+      "epsilab-com": {
+        "slug": "epsilab-com",
+        "tier": "A",
+        "reason": "Applied AI research lab building RL environments for frontier models; needs scarce technical talent.",
+        "unsure": false
+      },
+      "fleety": {
+        "slug": "fleety",
+        "tier": "B",
+        "reason": "Dispatch OS for trades listening to calls; AI software but vertical SMB focus.",
+        "unsure": false
+      },
+      "glen": {
+        "slug": "glen",
+        "tier": "A",
+        "reason": "Context layer for coding agents like Claude Code and Cursor; dev-tool AI infra.",
+        "unsure": false
+      },
+      "gradon": {
+        "slug": "gradon",
+        "tier": "B",
+        "reason": "AI platform for AEC engineering firms; vertical AI, 3-person team.",
+        "unsure": false
+      },
+      "hickory-and-company": {
+        "slug": "hickory-and-company",
+        "tier": "B",
+        "reason": "Agentic workspace for bank compliance teams; vertical AI, small team.",
+        "unsure": false
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "A",
+        "reason": "AI engineer debugging production via SDK probes; 8-person dev-tool startup likely hiring engineers.",
+        "unsure": false
+      },
+      "inkbox": {
+        "slug": "inkbox",
+        "tier": "A",
+        "reason": "Infrastructure giving agents computers and comms channels; agent dev platform.",
+        "unsure": false
+      },
+      "instabox": {
+        "slug": "instabox",
+        "tier": "A",
+        "reason": "Cloud Linux VMs for AI agents; infra startup with 6 people, growing.",
+        "unsure": false
+      },
+      "korso": {
+        "slug": "korso",
+        "tier": "B",
+        "reason": "Agent-built GTM revenue system; AI B2B software but sales-tool focus, early access.",
+        "unsure": false
+      },
+      "limnion": {
+        "slug": "limnion",
+        "tier": "A",
+        "reason": "Open-source telemetry storage on OTel/Iceberg; infra needing specialized engineers.",
+        "unsure": false
+      },
+      "litmus-hiring": {
+        "slug": "litmus-hiring",
+        "tier": "X",
+        "reason": "Evaluates talent for teams building technical hires; hiring-tool space adjacent to customer.",
+        "unsure": false
+      },
+      "onetriangle": {
+        "slug": "onetriangle",
+        "tier": "A",
+        "reason": "Inference prefill optimization with KV cache transfer; hard-to-hire systems engineers.",
+        "unsure": false
+      },
+      "opentag": {
+        "slug": "opentag",
+        "tier": "B",
+        "reason": "AI coworker in Slack; AI-native B2B but 3-person team, generic productivity.",
+        "unsure": false
+      },
+      "pirislabs": {
+        "slug": "pirislabs",
+        "tier": "A",
+        "reason": "Photonic networking for AI compute; 8-person deep-tech infra needing rare engineers.",
+        "unsure": false
+      },
+      "riften": {
+        "slug": "riften",
+        "tier": "A",
+        "reason": "Independent research lab on LLM post-training and routing; needs research engineers.",
+        "unsure": false
+      },
+      "simantic": {
+        "slug": "simantic",
+        "tier": "B",
+        "reason": "Firmware simulation for embedded teams and coding agents; niche dev tool, small team.",
+        "unsure": false
+      },
+      "stacktrace": {
+        "slug": "stacktrace",
+        "tier": "A",
+        "reason": "Control layer for AI agents; agent infrastructure matching ICP keywords.",
+        "unsure": false
+      },
+      "stoa": {
+        "slug": "stoa",
+        "tier": "B",
+        "reason": "GPU RFQ marketplace and pricing infra; fintech marketplace, less engineering-heavy.",
+        "unsure": false
+      },
+      "verdun": {
+        "slug": "verdun",
+        "tier": "B",
+        "reason": "AI-agent security monitoring center; 11 people but ops-heavy, partly human operators.",
+        "unsure": false
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "B",
+        "reason": "AI mobile app generation platform for developers; older batch, small 3-person team.",
+        "unsure": false
+      },
+      "adentris": {
+        "slug": "adentris",
+        "tier": "B",
+        "reason": "AI agents for healthcare billing; technical but vertical healthcare with tiny 5-person team.",
+        "unsure": false
+      },
+      "agentmail": {
+        "slug": "agentmail",
+        "tier": "A",
+        "reason": "Email inbox API for AI agents; infrastructure startup, 10 people, needs engineers.",
+        "unsure": false
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "A",
+        "reason": "Agentic OS for system integrators; 30-person B2B AI startup scaling hiring.",
+        "unsure": false
+      },
+      "better-auth": {
+        "slug": "better-auth",
+        "tier": "A",
+        "reason": "Open-source TypeScript auth framework plus infrastructure layer; 4-person developer-tool team needing engineers.",
+        "unsure": false
+      },
+      "candor-security": {
+        "slug": "candor-security",
+        "tier": "B",
+        "reason": "Agentic DLP security startup, but only 3 people; hiring need less certain.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "B",
+        "reason": "Voice AI agent for restaurants; AI startup but vertical SMB focus.",
+        "unsure": false
+      },
+      "cotool": {
+        "slug": "cotool",
+        "tier": "A",
+        "reason": "AI agents plus log infrastructure for security teams; technical build needs engineers.",
+        "unsure": false
+      },
+      "delineate": {
+        "slug": "delineate",
+        "tier": "B",
+        "reason": "AI agents for clinical trial design, 20 people; pharma-focused, may hire scientists over engineers.",
+        "unsure": false
+      },
+      "embedder": {
+        "slug": "embedder",
+        "tier": "A",
+        "reason": "Autonomous firmware engineer AI platform, SF-based, 6 people; hard-to-fill technical roles.",
+        "unsure": false
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "B",
+        "reason": "No-code AI mobile app builder; very small 3-person team.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "A",
+        "reason": "Full-stack infrastructure for AI-built apps; deep technical platform startup.",
+        "unsure": false
+      },
+      "hud": {
+        "slug": "hud",
+        "tier": "A",
+        "reason": "Platform for RL environments and AI training data, 24 people; scaling technical team.",
+        "unsure": false
+      },
+      "hypercubic": {
+        "slug": "hypercubic",
+        "tier": "A",
+        "reason": "AI-native agentic platform for mainframe modernization; specialized engineering hires.",
+        "unsure": false
+      },
+      "lanesurf": {
+        "slug": "lanesurf",
+        "tier": "B",
+        "reason": "AI voice agents for freight booking, 14 people; logistics vertical.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "A",
+        "reason": "E2E testing layer for AI-driven development; developer tool startup.",
+        "unsure": false
+      },
+      "leadbay": {
+        "slug": "leadbay",
+        "tier": "B",
+        "reason": "MCP/API for company and people data; sales-focused tool, not a recruiting competitor.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "B",
+        "reason": "Voice and texting AI agents for mid-market contact centers; 13 people.",
+        "unsure": false
+      },
+      "lilac": {
+        "slug": "lilac",
+        "tier": "B",
+        "reason": "GPU operations for neoclouds; infra startup but thin description, 4 people.",
+        "unsure": true
+      },
+      "mindfort": {
+        "slug": "mindfort",
+        "tier": "A",
+        "reason": "Autonomous security agents with in-house models; needs scarce AI/security engineers.",
+        "unsure": false
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "A",
+        "reason": "Real-time semantic search runtime for conversational AI; deep infra engineering.",
+        "unsure": false
+      },
+      "movedot": {
+        "slug": "movedot",
+        "tier": "A",
+        "reason": "Operating system for agentic engineering, AI agents running simulation software; 10 people.",
+        "unsure": false
+      },
+      "naive": {
+        "slug": "naive",
+        "tier": "A",
+        "reason": "AI research lab building agent infrastructure; 12 people hiring technical talent.",
+        "unsure": false
+      },
+      "paloma": {
+        "slug": "paloma",
+        "tier": "C",
+        "reason": "Custom software and analytics services for supply chain; 3 people, services-like.",
+        "unsure": false
+      },
+      "patent-watch": {
+        "slug": "patent-watch",
+        "tier": "B",
+        "reason": "AI for patent infringement detection; legal vertical, 6 people.",
+        "unsure": false
+      },
+      "salespatriot": {
+        "slug": "salespatriot",
+        "tier": "B",
+        "reason": "Supply chain AI embedded in procurement teams, 30 people; vertical ops focus.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "B",
+        "reason": "Small AI agent platform for finance ops; likely hiring engineers, less dev-tool aligned.",
+        "unsure": false
+      },
+      "cedana": {
+        "slug": "cedana",
+        "tier": "A",
+        "reason": "5-person GPU live-migration infrastructure startup; needs hard-to-find systems engineers.",
+        "unsure": false
+      },
+      "converge": {
+        "slug": "converge",
+        "tier": "A",
+        "reason": "13-person AI-native agent startup managing ad budgets; scaling engineering team.",
+        "unsure": false
+      },
+      "corgea": {
+        "slug": "corgea",
+        "tier": "A",
+        "reason": "6-person autonomous AppSec AI platform; needs specialized security/AI engineers.",
+        "unsure": false
+      },
+      "extend": {
+        "slug": "extend",
+        "tier": "A",
+        "reason": "25-person document processing with vision models; growing, technical hiring likely.",
+        "unsure": false
+      },
+      "fastgen": {
+        "slug": "fastgen",
+        "tier": "C",
+        "reason": "Low-code API builder, 7 people; traction and hiring need unclear.",
+        "unsure": true
+      },
+      "frigade": {
+        "slug": "frigade",
+        "tier": "B",
+        "reason": "4-person AI in-app assistant; small team, hiring need uncertain.",
+        "unsure": false
+      },
+      "icepanel": {
+        "slug": "icepanel",
+        "tier": "B",
+        "reason": "9-person architecture diagramming tool for engineering teams; non-AI, moderate hiring need.",
+        "unsure": false
+      },
+      "middleware": {
+        "slug": "middleware",
+        "tier": "B",
+        "reason": "40-person observability platform; larger, may have recruiting function already.",
+        "unsure": false
+      },
+      "nowadays": {
+        "slug": "nowadays",
+        "tier": "B",
+        "reason": "12-person AI-native events platform with enterprise traction; growing but ops-focused.",
+        "unsure": false
+      },
+      "opentools": {
+        "slug": "opentools",
+        "tier": "C",
+        "reason": "3-person LLM tool-use API, no description; very small, need unclear.",
+        "unsure": true
+      },
+      "paradedb": {
+        "slug": "paradedb",
+        "tier": "A",
+        "reason": "11-person Postgres search infrastructure; needs hard-to-hire database engineers.",
+        "unsure": false
+      },
+      "refine": {
+        "slug": "refine",
+        "tier": "B",
+        "reason": "Open-source React framework, 10 people; developer platform but hiring pace unclear.",
+        "unsure": false
+      },
+      "salient": {
+        "slug": "salient",
+        "tier": "A",
+        "reason": "40-person AI automation for auto lenders; description explicitly says 'are hiring'.",
+        "unsure": false
+      },
+      "sameday": {
+        "slug": "sameday",
+        "tier": "B",
+        "reason": "7-person AI workforce for trades; AI-native but vertical, need uncertain.",
+        "unsure": false
+      },
+      "sweep": {
+        "slug": "sweep",
+        "tier": "B",
+        "reason": "4-person AI coding assistant for JetBrains; fits ICP but tiny team.",
+        "unsure": false
+      },
+      "tempo-2": {
+        "slug": "tempo-2",
+        "tier": "B",
+        "reason": "6-person dev-focused design-to-code tool; technical, hiring need uncertain.",
+        "unsure": false
+      },
+      "truewind": {
+        "slug": "truewind",
+        "tier": "A",
+        "reason": "30-person SF AI accounting agents; scaling startup needing AI engineers.",
+        "unsure": false
+      },
+      "twine": {
+        "slug": "twine",
+        "tier": "B",
+        "reason": "6-person AI sales workspace for service businesses; vertical SaaS, moderate need.",
+        "unsure": false
+      },
+      "variance": {
+        "slug": "variance",
+        "tier": "A",
+        "reason": "12-person AI agents for fraud serving Fortune 500s; growing technical team.",
+        "unsure": false
+      },
+      "versive": {
+        "slug": "versive",
+        "tier": "C",
+        "reason": "3-person AI user research platform; too small, unlikely buyer now.",
+        "unsure": false
+      },
+      "yuma-ai": {
+        "slug": "yuma-ai",
+        "tier": "A",
+        "reason": "26-person autonomous AI support agent platform; scaling engineering hiring.",
+        "unsure": false
+      },
+      "activepieces": {
+        "slug": "activepieces",
+        "tier": "B",
+        "reason": "Open-source AI-first automation tool, 10 people; developer-adjacent, need uncertain.",
+        "unsure": false
+      },
+      "agency": {
+        "slug": "agency",
+        "tier": "B",
+        "reason": "50-person AI security services firm; beyond seed size, may have recruiters.",
+        "unsure": false
+      },
+      "aiprise": {
+        "slug": "aiprise",
+        "tier": "B",
+        "reason": "65-person AI compliance API; larger than ICP, likely some in-house recruiting.",
+        "unsure": false
+      },
+      "slashy": {
+        "slug": "slashy",
+        "tier": "B",
+        "reason": "AI-native email client with MCP server; tiny 3-person team, so the hiring need is uncertain.",
+        "unsure": false
+      },
+      "specific-labs": {
+        "slug": "specific-labs",
+        "tier": "A",
+        "reason": "Builds AI environments and datasets for AGI; early-stage AI infra likely hiring technical talent.",
+        "unsure": false
+      },
+      "stormy": {
+        "slug": "stormy",
+        "tier": "B",
+        "reason": "AI agents for trades-shop operations; a vertical SMB tool rather than a core AI/dev company.",
+        "unsure": false
+      },
+      "tinfoil": {
+        "slug": "tinfoil",
+        "tier": "A",
+        "reason": "Confidential-computing AI infrastructure platform on NVIDIA GPUs; small team needs specialized engineers.",
+        "unsure": false
+      },
+      "trainloop": {
+        "slug": "trainloop",
+        "tier": "A",
+        "reason": "Training infrastructure for long-horizon agents; 12-person AI infra startup fits the ICP.",
+        "unsure": true
+      },
+      "velvet": {
+        "slug": "velvet",
+        "tier": "B",
+        "reason": "Expressive conversational AI; the description is too thin to gauge hiring needs.",
+        "unsure": true
+      },
+      "veria-labs": {
+        "slug": "veria-labs",
+        "tier": "A",
+        "reason": "AI-native security agents built by elite hackers; needs scarce technical talent to scale.",
+        "unsure": false
+      },
+      "wafer": {
+        "slug": "wafer",
+        "tier": "A",
+        "reason": "AI agents optimizing GPU kernels plus LLM inference; 21-person infra startup with hard-to-fill roles.",
+        "unsure": false
+      },
+      "artisan": {
+        "slug": "artisan",
+        "tier": "B",
+        "reason": "AI employees for sales; at 50 people it may already have in-house recruiting.",
+        "unsure": false
+      },
+      "betterbasket": {
+        "slug": "betterbasket",
+        "tier": "B",
+        "reason": "AI pricing agents for grocery retailers; a vertical B2B AI startup, so the need is less certain.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "A",
+        "reason": "Coding agent swarm platform for engineering teams; small, fast-growing dev-tool startup.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "B",
+        "reason": "Relationship intelligence for enterprise sales; B2B software but not AI or dev-tool focused.",
+        "unsure": false
+      },
+      "codes-health": {
+        "slug": "codes-health",
+        "tier": "B",
+        "reason": "AI-native medical record retrieval; 45 people and healthcare ops focus make the need less certain.",
+        "unsure": false
+      },
+      "commodityai": {
+        "slug": "commodityai",
+        "tier": "B",
+        "reason": "AI automation agents for commodity traders; vertical AI with a small team.",
+        "unsure": false
+      },
+      "ctgt": {
+        "slug": "ctgt",
+        "tier": "A",
+        "reason": "Applied AI research lab for enterprise AI reliability; needs research and engineering hires.",
+        "unsure": false
+      },
+      "decisional-ai": {
+        "slug": "decisional-ai",
+        "tier": "C",
+        "reason": "Custom AI agents for contractors; 3-person team with a services-like model.",
+        "unsure": false
+      },
+      "domu-technology-inc": {
+        "slug": "domu-technology-inc",
+        "tier": "B",
+        "reason": "AI collections agents and states 'we are hiring'; at 50 people it may have recruiters.",
+        "unsure": false
+      },
+      "duckie": {
+        "slug": "duckie",
+        "tier": "B",
+        "reason": "Platform for building AI support agents; tiny 4-person team, so hiring scale is uncertain.",
+        "unsure": false
+      },
+      "elevate-2": {
+        "slug": "elevate-2",
+        "tier": "B",
+        "reason": "AI data integrations for PE roll-ups; B2B data startup, so the technical hiring need is less certain.",
+        "unsure": false
+      },
+      "entangl": {
+        "slug": "entangl",
+        "tier": "B",
+        "reason": "AI for data center operations; a 22-person technical startup outside core dev tools.",
+        "unsure": false
+      },
+      "freebuff": {
+        "slug": "freebuff",
+        "tier": "A",
+        "reason": "Free open-source coding agent CLI; 12-person dev-tool startup building multiple products.",
+        "unsure": false
+      },
+      "freestyle": {
+        "slug": "freestyle",
+        "tier": "A",
+        "reason": "VM sandboxes for AI agents; deep infrastructure that needs hard-to-hire systems engineers.",
+        "unsure": false
+      },
+      "greenboard": {
+        "slug": "greenboard",
+        "tier": "B",
+        "reason": "AI-native fintech compliance OS; 35 people and fintech focus put it outside core ICP.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "A",
+        "reason": "Developer platform for building internal agents in TypeScript; small dev-tool startup.",
+        "unsure": false
+      },
+      "kilvin": {
+        "slug": "kilvin",
+        "tier": "C",
+        "reason": "AI-native agency building custom software; 3-person services model makes it an unlikely buyer.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "A",
+        "reason": "14-person W25 enterprise AI support agents startup; needs engineers to build tool-using voice agents.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "B",
+        "reason": "Tiny 5-person open-source data platform; technical product but early, hiring need uncertain.",
+        "unsure": false
+      },
+      "dedalus-labs": {
+        "slug": "dedalus-labs",
+        "tier": "A",
+        "reason": "Persistent compute for AI agents; deep infra (virtualization, storage) roles are hard-to-fill.",
+        "unsure": false
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "A",
+        "reason": "YC-backed AI revenue infrastructure, 9 people; growing AI B2B team needing engineers.",
+        "unsure": false
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "B",
+        "reason": "5-person open-source LLM agent simulation library; technical but small, hiring unclear.",
+        "unsure": false
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "AI-native CRM with agents, 6 people; fits profile though hiring pace unknown.",
+        "unsure": false
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "A",
+        "reason": "30-person open-source AI agent framework scaling fast; heavy engineering hiring likely.",
+        "unsure": false
+      },
+      "modelence": {
+        "slug": "modelence",
+        "tier": "B",
+        "reason": "3-person production infrastructure startup; strong technical fit but very small team.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "B",
+        "reason": "Frontier AI research for game development; research hires hard-to-fill, description thin.",
+        "unsure": true
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "B",
+        "reason": "4-person open-source managed agents platform; right shape, early size.",
+        "unsure": false
+      },
+      "ondeck-ai": {
+        "slug": "ondeck-ai",
+        "tier": "A",
+        "reason": "Vision language model infrastructure; specialized ML engineering roles hard to fill.",
+        "unsure": false
+      },
+      "pangolin": {
+        "slug": "pangolin",
+        "tier": "B",
+        "reason": "3-person open-source networking/security infra; technical fit but tiny team.",
+        "unsure": false
+      },
+      "rebolt": {
+        "slug": "rebolt",
+        "tier": "B",
+        "reason": "Agentic AI for aircraft maintenance, 3 people; AI-native but niche vertical.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "A",
+        "reason": "Durable streams API infrastructure; distributed-systems engineers are hard-to-fill hires.",
+        "unsure": false
+      },
+      "starsling": {
+        "slug": "starsling",
+        "tier": "B",
+        "reason": "3-person self-improving CI dev tool; fits ICP but very small.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "A",
+        "reason": "11-person enterprise AI agents startup scaling into distributors; needs technical hires.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "A",
+        "reason": "11-person high-performance file system for AI; systems engineers hard to recruit.",
+        "unsure": false
+      },
+      "arva-ai": {
+        "slug": "arva-ai",
+        "tier": "A",
+        "reason": "20-person AI agents for banking, 'always hiring' explicitly stated.",
+        "unsure": false
+      },
+      "browseros": {
+        "slug": "browseros",
+        "tier": "B",
+        "reason": "Open-source agentic browser, consumer-facing; technical team but small.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "A",
+        "reason": "15-person voice/chat AI agent testing platform with 75+ customers; scaling engineering.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "B",
+        "reason": "Video context layer developer API, 4 people; fits keywords, small team.",
+        "unsure": false
+      },
+      "cmux": {
+        "slug": "cmux",
+        "tier": "B",
+        "reason": "Open-source devtools AI lab, 3 people; developer-tool fit but tiny.",
+        "unsure": false
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "7-person open platform for agentic systems; fits ICP, hiring need uncertain.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "A",
+        "reason": "Orchestration platform for AI agents, developer infra; 7-person growing engineering team.",
+        "unsure": false
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "B",
+        "reason": "5-person API generation dev tool; technical fit, hiring need unclear.",
+        "unsure": false
+      }
+    },
+    "3": {
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "A",
+        "reason": "Small AI post-training platform for agents; tiny technical team likely hiring ML engineers.",
+        "unsure": false
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "A",
+        "reason": "Early AI teammate for docs, 5-person team needing engineers to scale.",
+        "unsure": false
+      },
+      "sourcebot": {
+        "slug": "sourcebot",
+        "tier": "A",
+        "reason": "Open source code platform for AI agents, 3-person team likely hiring founding engineers.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "A",
+        "reason": "Internal agent infrastructure startup, 6 people, needs technical hires.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "Agent simulation/evaluation platform at 25 people, growing engineering team fast.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "A",
+        "reason": "LLM localization engineering platform with APIs, 7-person dev-tool team.",
+        "unsure": false
+      },
+      "magicode": {
+        "slug": "magicode",
+        "tier": "B",
+        "reason": "AI frontend agent with 3 people; early, hiring need less certain.",
+        "unsure": false
+      },
+      "proxis": {
+        "slug": "proxis",
+        "tier": "B",
+        "reason": "Enterprise AI email agents, 3-person team; fits shape, hiring need unclear.",
+        "unsure": false
+      },
+      "redouble-ai": {
+        "slug": "redouble-ai",
+        "tier": "B",
+        "reason": "Java agentic OS for enterprise, 3-person team; plausible but early.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "A",
+        "reason": "Verification infrastructure for cloud agents, 16 people, scaling infra engineering.",
+        "unsure": false
+      },
+      "struct-ai": {
+        "slug": "struct-ai",
+        "tier": "A",
+        "reason": "Observability for agentic teams, 3-person dev-tool startup needing founding engineers.",
+        "unsure": false
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "A",
+        "reason": "Open-source LLM fine-tuning with 40K stars, 12 people, needs specialized ML engineers.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "A",
+        "reason": "Agent memory/context platform with open source traction, 10 people, technical hiring.",
+        "unsure": false
+      },
+      "coldreach": {
+        "slug": "coldreach",
+        "tier": "C",
+        "reason": "Sales intent signal tool; older, small, monitors hiring signals, unlikely buyer.",
+        "unsure": false
+      },
+      "infisical": {
+        "slug": "infisical",
+        "tier": "B",
+        "reason": "Security infrastructure for developers, 70 people; likely has in-house recruiting.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "B",
+        "reason": "AI agents for RFP responses, 15 people; sales-focused, less engineering-heavy fit.",
+        "unsure": false
+      },
+      "rivet": {
+        "slug": "rivet",
+        "tier": "A",
+        "reason": "Open-source orchestrator for agentic workloads, 7-person infra team.",
+        "unsure": false
+      },
+      "silimate": {
+        "slug": "silimate",
+        "tier": "B",
+        "reason": "AI agents for chip design; niche hardware-adjacent engineering hires.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "A",
+        "reason": "Open-source Kubernetes interface for agents, 5-person developer tool team.",
+        "unsure": false
+      },
+      "trainy": {
+        "slug": "trainy",
+        "tier": "B",
+        "reason": "GPU cluster infrastructure, 3 people; fits shape but growth signals thin.",
+        "unsure": false
+      },
+      "wild-moose": {
+        "slug": "wild-moose",
+        "tier": "B",
+        "reason": "Generative AI root cause analysis, 3 people; short description, hiring unclear.",
+        "unsure": true
+      },
+      "firecrawl": {
+        "slug": "firecrawl",
+        "tier": "A",
+        "reason": "Web data API for AI agents, high-growth dev platform hiring engineers.",
+        "unsure": false
+      },
+      "growthbook": {
+        "slug": "growthbook",
+        "tier": "B",
+        "reason": "Open source feature flagging, 46 people; developer platform but less AI-native.",
+        "unsure": false
+      },
+      "numind": {
+        "slug": "numind",
+        "tier": "B",
+        "reason": "Document extraction LLM provider, 12 people; selling to banks, possibly non-US.",
+        "unsure": false
+      },
+      "sieve": {
+        "slug": "sieve",
+        "tier": "B",
+        "reason": "Multimodal data lab for frontier labs, 34 people; may have internal recruiting.",
+        "unsure": false
+      },
+      "slashy": {
+        "slug": "slashy",
+        "tier": "B",
+        "reason": "AI-native email client with MCP server; tiny 3-person team, engineering hiring need uncertain.",
+        "unsure": false
+      },
+      "specific-labs": {
+        "slug": "specific-labs",
+        "tier": "B",
+        "reason": "AI data/environments for AGI, technical team of 7; plausible engineering hires.",
+        "unsure": true
+      },
+      "stormy": {
+        "slug": "stormy",
+        "tier": "C",
+        "reason": "AI agent office software for trades shops; vertical SMB tool, weaker technical-hiring signal.",
+        "unsure": false
+      },
+      "tinfoil": {
+        "slug": "tinfoil",
+        "tier": "A",
+        "reason": "Confidential-computing AI infrastructure on NVIDIA GPUs; deep technical hires needed at small team.",
+        "unsure": false
+      },
+      "trainloop": {
+        "slug": "trainloop",
+        "tier": "A",
+        "reason": "Training infrastructure for long-horizon agents, 12 people; core AI infra ICP.",
+        "unsure": true
+      },
+      "velvet": {
+        "slug": "velvet",
+        "tier": "B",
+        "reason": "Expressive conversational AI, 4 people; description too thin to judge hiring need.",
+        "unsure": true
+      },
+      "veria-labs": {
+        "slug": "veria-labs",
+        "tier": "B",
+        "reason": "AI-native pentesting agents; 3-person team of elite hackers, niche hard-to-fill roles.",
+        "unsure": false
+      },
+      "wafer": {
+        "slug": "wafer",
+        "tier": "A",
+        "reason": "AI agents optimizing GPU kernels, open source LLM inference; 21 people scaling infra.",
+        "unsure": false
+      },
+      "artisan": {
+        "slug": "artisan",
+        "tier": "B",
+        "reason": "AI employees for sales, 50 people; likely has in-house recruiting already.",
+        "unsure": false
+      },
+      "betterbasket": {
+        "slug": "betterbasket",
+        "tier": "C",
+        "reason": "AI pricing agents for grocery retailers; vertical analytics, weaker tech-hiring signal.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "A",
+        "reason": "Agent swarm platform for engineering teams with traction; small 7-person dev-tool team.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "B",
+        "reason": "Relationship intelligence for enterprise revenue; B2B software, less AI/dev-tool aligned.",
+        "unsure": false
+      },
+      "codes-health": {
+        "slug": "codes-health",
+        "tier": "B",
+        "reason": "AI-native medical record retrieval, 45 people; ops-heavy, engineering hiring plausible.",
+        "unsure": false
+      },
+      "commodityai": {
+        "slug": "commodityai",
+        "tier": "B",
+        "reason": "AI automation agents for commodity traders; vertical AI startup, small team.",
+        "unsure": false
+      },
+      "ctgt": {
+        "slug": "ctgt",
+        "tier": "A",
+        "reason": "Applied AI research lab for enterprise AI reliability; needs scarce research engineers.",
+        "unsure": false
+      },
+      "decisional-ai": {
+        "slug": "decisional-ai",
+        "tier": "C",
+        "reason": "Custom AI agents for contractors, 3 people; services-like, thin description.",
+        "unsure": true
+      },
+      "domu-technology-inc": {
+        "slug": "domu-technology-inc",
+        "tier": "A",
+        "reason": "AI collections agents, 50 people, explicitly says 'We are hiring'.",
+        "unsure": false
+      },
+      "duckie": {
+        "slug": "duckie",
+        "tier": "B",
+        "reason": "Build-your-own AI support agents; 4-person team, hiring need uncertain.",
+        "unsure": false
+      },
+      "elevate-2": {
+        "slug": "elevate-2",
+        "tier": "B",
+        "reason": "AI data integrations for PE roll-ups; engineering-led team of 10.",
+        "unsure": false
+      },
+      "entangl": {
+        "slug": "entangl",
+        "tier": "A",
+        "reason": "AI for data center engineering ops, 22 people; scaling technical team.",
+        "unsure": false
+      },
+      "freebuff": {
+        "slug": "freebuff",
+        "tier": "A",
+        "reason": "Open-source-model coding agent CLI, 12 people; dev-tool startup expanding products.",
+        "unsure": false
+      },
+      "freestyle": {
+        "slug": "freestyle",
+        "tier": "A",
+        "reason": "Sandboxed VMs for AI agents; deep infrastructure needs founding engineers.",
+        "unsure": false
+      },
+      "greenboard": {
+        "slug": "greenboard",
+        "tier": "B",
+        "reason": "AI-native compliance OS for fintechs, 35 people; fintech outside core dev-tool tilt.",
+        "unsure": false
+      },
+      "keystroke": {
+        "slug": "keystroke",
+        "tier": "B",
+        "reason": "Platform for building internal agents in TypeScript; 4-person dev-tool team.",
+        "unsure": false
+      },
+      "kilvin": {
+        "slug": "kilvin",
+        "tier": "C",
+        "reason": "AI-native agency building custom software; services model, 3 people.",
+        "unsure": false
+      },
+      "laminar-com": {
+        "slug": "laminar-com",
+        "tier": "B",
+        "reason": "15-person B2B enterprise systems builder; engineering hiring plausible but description vague on tech depth.",
+        "unsure": true
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "A",
+        "reason": "Frontier AI research lab building avatar models; needs scarce ML/research engineers.",
+        "unsure": false
+      },
+      "monumint": {
+        "slug": "monumint",
+        "tier": "B",
+        "reason": "Conversational AI agents for financial services; AI-native but vertical fintech focus.",
+        "unsure": false
+      },
+      "ncompass-technologies": {
+        "slug": "ncompass-technologies",
+        "tier": "A",
+        "reason": "3-person GPU performance agent startup; will need specialized founding engineers.",
+        "unsure": false
+      },
+      "ocular-ai": {
+        "slug": "ocular-ai",
+        "tier": "B",
+        "reason": "Applied AI data research lab; likely technical hiring but no description.",
+        "unsure": true
+      },
+      "offdeal": {
+        "slug": "offdeal",
+        "tier": "C",
+        "reason": "AI-native investment bank; hiring skews toward M&A advisors, not core engineering.",
+        "unsure": false
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "B",
+        "reason": "Small data intelligence platform; technical hiring plausible but description empty.",
+        "unsure": true
+      },
+      "pathpilot": {
+        "slug": "pathpilot",
+        "tier": "A",
+        "reason": "3-person AI agents for lending ops; early team needs founding engineers.",
+        "unsure": false
+      },
+      "pipeshift": {
+        "slug": "pipeshift",
+        "tier": "A",
+        "reason": "Low-latency inference infrastructure for engineering teams; hard-to-fill infra roles.",
+        "unsure": false
+      },
+      "raindrop": {
+        "slug": "raindrop",
+        "tier": "A",
+        "reason": "Monitoring for AI agents, dev tool for AI engineers; matches ICP keywords.",
+        "unsure": false
+      },
+      "rentflow": {
+        "slug": "rentflow",
+        "tier": "B",
+        "reason": "3-person AI infrastructure for business rent; fintech, needs early engineers.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "Open-source Rust AI gateway for developers; growing 17-person infra team.",
+        "unsure": false
+      },
+      "sauna": {
+        "slug": "sauna",
+        "tier": "B",
+        "reason": "AI agents product, 20 people, but consumer focus is less central to ICP.",
+        "unsure": false
+      },
+      "sharpe": {
+        "slug": "sharpe",
+        "tier": "B",
+        "reason": "Agents for quant research on high-performance infrastructure; tiny team, niche.",
+        "unsure": false
+      },
+      "surge": {
+        "slug": "surge",
+        "tier": "A",
+        "reason": "Developer telephony APIs, 3-person team; needs founding engineers.",
+        "unsure": false
+      },
+      "symphony": {
+        "slug": "symphony",
+        "tier": "B",
+        "reason": "Voice AI simulations for enterprise training; AI startup, small team.",
+        "unsure": false
+      },
+      "ubicloud": {
+        "slug": "ubicloud",
+        "tier": "A",
+        "reason": "Open source cloud infrastructure; needs hard-to-find systems engineers.",
+        "unsure": false
+      },
+      "veles": {
+        "slug": "veles",
+        "tier": "B",
+        "reason": "AI agent CPQ for startups; small B2B software team, plausible eng hiring.",
+        "unsure": false
+      },
+      "wavelength": {
+        "slug": "wavelength",
+        "tier": "B",
+        "reason": "AI-native customer intelligence platform with agents; 3-person team.",
+        "unsure": false
+      },
+      "yarn-2": {
+        "slug": "yarn-2",
+        "tier": "B",
+        "reason": "Agentic video product for GTM teams; AI startup, need less certain.",
+        "unsure": false
+      },
+      "zeropath": {
+        "slug": "zeropath",
+        "tier": "A",
+        "reason": "Developer security tool autonomously fixing vulns; needs specialized engineers.",
+        "unsure": false
+      },
+      "aisdr": {
+        "slug": "aisdr",
+        "tier": "B",
+        "reason": "AI sales agent company, 34 people; past seed, may have recruiting in place.",
+        "unsure": false
+      },
+      "automorphic": {
+        "slug": "automorphic",
+        "tier": "A",
+        "reason": "LLM fine-tuning for developers; tiny team needing ML founding engineers.",
+        "unsure": false
+      },
+      "bronco-ai": {
+        "slug": "bronco-ai",
+        "tier": "A",
+        "reason": "Well-funded applied AI lab for chip verification; hard-to-fill technical roles.",
+        "unsure": false
+      },
+      "casca": {
+        "slug": "casca",
+        "tier": "A",
+        "reason": "AI-native banking platform, 40 people, explicitly 'scaling our team very quickly'.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "B",
+        "reason": "Enterprise AI support reps using internal tools; AI startup, 14 people, likely hiring engineers.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "B",
+        "reason": "Open-source data decision platform, 5-person team; technical product but early hiring need uncertain.",
+        "unsure": false
+      },
+      "dedalus-labs": {
+        "slug": "dedalus-labs",
+        "tier": "A",
+        "reason": "Persistent compute for AI agents across virtualization and orchestration; tiny team needing hard infra engineers.",
+        "unsure": false
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "B",
+        "reason": "AI revenue infrastructure for sales teams; B2B AI startup, 9 people, plausible engineering hiring.",
+        "unsure": false
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "B",
+        "reason": "Open-source LLM agent simulation library; 5-person AI team, hiring need unclear.",
+        "unsure": false
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "AI-native CRM with agents; 6-person B2B AI startup, likely needs engineers.",
+        "unsure": false
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "A",
+        "reason": "Open-source TypeScript AI agent framework, 30 people and growing; strong developer-tool fit.",
+        "unsure": false
+      },
+      "modelence": {
+        "slug": "modelence",
+        "tier": "B",
+        "reason": "Production infrastructure for developers, only 3 people; technical but very early hiring.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "B",
+        "reason": "Frontier AI research for game development; needs specialized researchers, description thin.",
+        "unsure": true
+      },
+      "omnara": {
+        "slug": "omnara",
+        "tier": "B",
+        "reason": "Open-source managed agents platform with one API; 4-person dev-tool team.",
+        "unsure": false
+      },
+      "ondeck-ai": {
+        "slug": "ondeck-ai",
+        "tier": "B",
+        "reason": "Vision language model infrastructure for enterprise; needs hard-to-find ML engineers, small team.",
+        "unsure": false
+      },
+      "pangolin": {
+        "slug": "pangolin",
+        "tier": "B",
+        "reason": "Open-source networking and security infra; 3-person team, hiring need uncertain.",
+        "unsure": false
+      },
+      "rebolt": {
+        "slug": "rebolt",
+        "tier": "C",
+        "reason": "Agentic AI for aircraft maintenance; vertical, 3 people, less dev-tool aligned.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "A",
+        "reason": "Durable streams API, Kafka-meets-S3 infrastructure; needs hard-to-fill systems engineers.",
+        "unsure": false
+      },
+      "starsling": {
+        "slug": "starsling",
+        "tier": "B",
+        "reason": "Self-improving CI runners with AI agents; dev-tool fit but only 3 people.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "B",
+        "reason": "Enterprise AI agents for back-office ops; 11 people, plausible engineer hiring.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "A",
+        "reason": "High-performance file system for AI over S3; 11-person infra team needing systems engineers.",
+        "unsure": false
+      },
+      "arva-ai": {
+        "slug": "arva-ai",
+        "tier": "A",
+        "reason": "AI agents for banking with proprietary models, 20 people, explicitly 'always hiring'.",
+        "unsure": false
+      },
+      "browseros": {
+        "slug": "browseros",
+        "tier": "C",
+        "reason": "Open-source agentic browser, consumer focus, 4 people; weaker B2B fit.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "A",
+        "reason": "Testing and observability for voice/chat AI agents, 15 people, 75+ customers; scaling engineering.",
+        "unsure": false
+      },
+      "cloudglue": {
+        "slug": "cloudglue",
+        "tier": "B",
+        "reason": "Video context layer and developer API for AI; 4-person team.",
+        "unsure": false
+      },
+      "cmux": {
+        "slug": "cmux",
+        "tier": "C",
+        "reason": "Open-source macOS terminal, 3 people; dev tool but little hiring signal.",
+        "unsure": false
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "Open platform for building agentic business systems; 7-person AI startup.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "A",
+        "reason": "Orchestration platform for AI agents and workflows for developers; infra team needing engineers.",
+        "unsure": false
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "B",
+        "reason": "Generates APIs for any platform; 5-person dev-tool startup, hiring need uncertain.",
+        "unsure": false
+      },
+      "merlin-ai": {
+        "slug": "merlin-ai",
+        "tier": "B",
+        "reason": "AI-powered ERP startup, 19 people, Summer 2024; growing but vertical construction software, less dev-centric.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "B",
+        "reason": "AI-native sales platform, 5-person YC team; early-stage, may need engineers but small.",
+        "unsure": false
+      },
+      "mica-ai": {
+        "slug": "mica-ai",
+        "tier": "B",
+        "reason": "Agent-native infrastructure fits keywords, but 3-person team limits near-term hiring volume.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "AI QA agent dev tool with 1,600+ teams, 18 people; scaling technical hiring likely.",
+        "unsure": false
+      },
+      "oway": {
+        "slug": "oway",
+        "tier": "A",
+        "reason": "Open protocol/infrastructure for AI and physical systems, 16 people; hard technical roles.",
+        "unsure": false
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "B",
+        "reason": "AI-native time platform, 35 people, growing; legal vertical, less dev-tool aligned.",
+        "unsure": true
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "C",
+        "reason": "AI property manager for Airbnb hosts, 5 people; small consumer-ish niche.",
+        "unsure": false
+      },
+      "reducto": {
+        "slug": "reducto",
+        "tier": "A",
+        "reason": "Agentic document platform for AI teams, 30 people, enterprise traction; heavy technical hiring.",
+        "unsure": false
+      },
+      "relvy-ai": {
+        "slug": "relvy-ai",
+        "tier": "B",
+        "reason": "AI debugging dev tool fits, but 3-person team means early limited hiring.",
+        "unsure": false
+      },
+      "ryvn": {
+        "slug": "ryvn",
+        "tier": "B",
+        "reason": "Devtools and BYOC infrastructure fit ICP; 5-person team, hiring need less certain.",
+        "unsure": false
+      },
+      "spur": {
+        "slug": "spur",
+        "tier": "A",
+        "reason": "Agentic validation infrastructure for enterprises, 15 people; technical AI startup scaling.",
+        "unsure": false
+      },
+      "superunit": {
+        "slug": "superunit",
+        "tier": "C",
+        "reason": "AI agents for background-check employment verification; adjacent to hiring, small 5-person ops team.",
+        "unsure": false
+      },
+      "tamarind-bio": {
+        "slug": "tamarind-bio",
+        "tier": "A",
+        "reason": "AI inference platform and API, 20 people, pharma traction; needs specialized ML engineers.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "A",
+        "reason": "GPU cloud for agents and developers, 10 people; infrastructure startup hiring engineers.",
+        "unsure": false
+      },
+      "titanio": {
+        "slug": "titanio",
+        "tier": "B",
+        "reason": "AI employees for distributors, 4-person team; early, need for hires uncertain.",
+        "unsure": false
+      },
+      "trellis-ai": {
+        "slug": "trellis-ai",
+        "tier": "B",
+        "reason": "AI for medication access, 55 people scaling; no description, healthcare focus.",
+        "unsure": true
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "B",
+        "reason": "Post-training eval environments for agents, deep AI infra; 6 people, thin description.",
+        "unsure": true
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "B",
+        "reason": "Agent analytics platform SDK fits keywords; 6-person team, early hiring need.",
+        "unsure": false
+      },
+      "agentcollect": {
+        "slug": "agentcollect",
+        "tier": "B",
+        "reason": "AI agents for debt collection, 42 people with enterprise customers; fintech, less dev-focused.",
+        "unsure": false
+      },
+      "artie": {
+        "slug": "artie",
+        "tier": "A",
+        "reason": "Real-time data streaming infrastructure, 20 people; hard-to-fill infra engineering roles.",
+        "unsure": false
+      },
+      "bretton-ai": {
+        "slug": "bretton-ai",
+        "tier": "B",
+        "reason": "AI-native bank operations, 34 people, growing; regulated fintech, technical hiring likely.",
+        "unsure": false
+      },
+      "haven-2": {
+        "slug": "haven-2",
+        "tier": "C",
+        "reason": "AI agents for property maintenance, 3-person team; small vertical play.",
+        "unsure": false
+      },
+      "nango": {
+        "slug": "nango",
+        "tier": "A",
+        "reason": "Integration API developer platform, open-source dev tool; strong engineering hiring profile.",
+        "unsure": false
+      },
+      "omnistrate": {
+        "slug": "omnistrate",
+        "tier": "A",
+        "reason": "Control plane infrastructure for software companies, 25 people; deep infra engineering needs.",
+        "unsure": false
+      },
+      "pier": {
+        "slug": "pier",
+        "tier": "B",
+        "reason": "Credit API for developers, 4 people; API fit but small team.",
+        "unsure": false
+      },
+      "sunlight": {
+        "slug": "sunlight",
+        "tier": "B",
+        "reason": "Agentic B2B payments via single API; seed-stage AI fintech likely hiring engineers.",
+        "unsure": false
+      },
+      "10x-science": {
+        "slug": "10x-science",
+        "tier": "B",
+        "reason": "AI-native protein characterization platform; frontier models need ML engineers, but biotech tilt.",
+        "unsure": false
+      },
+      "collar": {
+        "slug": "collar",
+        "tier": "A",
+        "reason": "Agent-to-agent exchange with 6X MoM growth; tiny team must hire engineers fast.",
+        "unsure": false
+      },
+      "corelayer": {
+        "slug": "corelayer",
+        "tier": "A",
+        "reason": "AI production engineer for top banks; 3-person team selling to enterprises needs engineers.",
+        "unsure": false
+      },
+      "corvera": {
+        "slug": "corvera",
+        "tier": "B",
+        "reason": "AI sales agent for CPG brands; early B2B AI, hiring need plausible.",
+        "unsure": false
+      },
+      "daqstra": {
+        "slug": "daqstra",
+        "tier": "B",
+        "reason": "AI-native test infrastructure with API for hardware teams; technical hires likely.",
+        "unsure": false
+      },
+      "dualizer": {
+        "slug": "dualizer",
+        "tier": "B",
+        "reason": "Agentic physics simulation; specialized technical hiring, but industrial focus.",
+        "unsure": false
+      },
+      "hardware-intelligence": {
+        "slug": "hardware-intelligence",
+        "tier": "B",
+        "reason": "Chip design tools and agentic telemetry; niche engineering hires, less core ICP.",
+        "unsure": false
+      },
+      "joinmarble": {
+        "slug": "joinmarble",
+        "tier": "B",
+        "reason": "AI-native restaurant OS with agents and computer vision; vertical, but engineering-heavy.",
+        "unsure": false
+      },
+      "maritime": {
+        "slug": "maritime",
+        "tier": "A",
+        "reason": "Managed cloud for AI agents; infrastructure startup needing founding engineers.",
+        "unsure": false
+      },
+      "marker": {
+        "slug": "marker",
+        "tier": "B",
+        "reason": "Platform plus forward-deployed engineers; needs FDE hiring, but description thin.",
+        "unsure": true
+      },
+      "paradev": {
+        "slug": "paradev",
+        "tier": "A",
+        "reason": "Open-source coding agent app for developers; dev-tool startup matching ICP.",
+        "unsure": false
+      },
+      "petrarch": {
+        "slug": "petrarch",
+        "tier": "B",
+        "reason": "RL environments for model capabilities; AI data company, hiring need unclear.",
+        "unsure": true
+      },
+      "quivly-ai": {
+        "slug": "quivly-ai",
+        "tier": "B",
+        "reason": "AI agents for customer expansion; early B2B AI, plausible engineering hiring.",
+        "unsure": false
+      },
+      "routerplus": {
+        "slug": "routerplus",
+        "tier": "A",
+        "reason": "AI inference marketplace infrastructure; developer-facing AI infra startup.",
+        "unsure": false
+      },
+      "sona8": {
+        "slug": "sona8",
+        "tier": "B",
+        "reason": "AI voice agents interviewing employees; early B2B AI with plausible hiring need.",
+        "unsure": false
+      },
+      "superserve": {
+        "slug": "superserve",
+        "tier": "A",
+        "reason": "VMs for long-horizon agents; agent infrastructure startup needing systems engineers.",
+        "unsure": false
+      },
+      "tenor": {
+        "slug": "tenor",
+        "tier": "B",
+        "reason": "Full-stack infrastructure for AI-native businesses; fits keywords, but hiring signal vague.",
+        "unsure": true
+      },
+      "tilion": {
+        "slug": "tilion",
+        "tier": "A",
+        "reason": "Browser infrastructure for agents; infra startup needing hard-to-find engineers.",
+        "unsure": false
+      },
+      "tokenless": {
+        "slug": "tokenless",
+        "tier": "A",
+        "reason": "Applied AI research lab on RL evals; research hires are hard-to-fill.",
+        "unsure": false
+      },
+      "userlens": {
+        "slug": "userlens",
+        "tier": "B",
+        "reason": "AI product adoption agents for lean teams; B2B AI, hiring need moderate.",
+        "unsure": false
+      },
+      "visibl-semiconductors": {
+        "slug": "visibl-semiconductors",
+        "tier": "C",
+        "reason": "Custom silicon design partner; hardware ASIC hiring, outside software ICP.",
+        "unsure": false
+      },
+      "wideframe": {
+        "slug": "wideframe",
+        "tier": "B",
+        "reason": "AI-native video editing for teams; seed-stage, engineering hires plausible.",
+        "unsure": false
+      },
+      "assistant-ui": {
+        "slug": "assistant-ui",
+        "tier": "A",
+        "reason": "Open-source React AI chat library used by LangChain; dev-tool startup matching ICP.",
+        "unsure": false
+      },
+      "cactus-compute": {
+        "slug": "cactus-compute",
+        "tier": "A",
+        "reason": "On-device foundation models; 8-person AI infra team needing specialized ML engineers.",
+        "unsure": false
+      },
+      "adentris": {
+        "slug": "adentris",
+        "tier": "B",
+        "reason": "Healthcare billing AI agents; 5-person seed team needs engineers, but vertical healthcare rather than dev-focused.",
+        "unsure": false
+      },
+      "agentmail": {
+        "slug": "agentmail",
+        "tier": "A",
+        "reason": "Email inbox API for AI agents; infrastructure startup, 10 people, likely hiring engineers.",
+        "unsure": false
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "B",
+        "reason": "Agentic OS for system integrators; 30 people, may already have recruiting help.",
+        "unsure": false
+      },
+      "better-auth": {
+        "slug": "better-auth",
+        "tier": "A",
+        "reason": "Open-source TypeScript auth framework with infra layer; 4-person dev-tool team.",
+        "unsure": false
+      },
+      "candor-security": {
+        "slug": "candor-security",
+        "tier": "B",
+        "reason": "Agentic DLP security startup; 3-person team, hiring need less certain.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "B",
+        "reason": "Restaurant voice AI agent; technical startup, but vertical SMB product.",
+        "unsure": false
+      },
+      "cotool": {
+        "slug": "cotool",
+        "tier": "A",
+        "reason": "Builds AI agents and log infrastructure for security teams; 8-person technical startup.",
+        "unsure": false
+      },
+      "delineate": {
+        "slug": "delineate",
+        "tier": "B",
+        "reason": "AI agents for clinical trial design; 20 people, likely needs domain and data hires.",
+        "unsure": false
+      },
+      "embedder": {
+        "slug": "embedder",
+        "tier": "A",
+        "reason": "SF-based autonomous firmware engineer platform, YC-backed; 6-person team needs specialized engineers.",
+        "unsure": false
+      },
+      "fastshot": {
+        "slug": "fastshot",
+        "tier": "B",
+        "reason": "AI no-code mobile app builder; 3-person team, hiring timing unclear.",
+        "unsure": false
+      },
+      "floot": {
+        "slug": "floot",
+        "tier": "A",
+        "reason": "Infrastructure platform for AI-built apps; 4-person dev-platform team, likely hiring founding engineers.",
+        "unsure": false
+      },
+      "hud": {
+        "slug": "hud",
+        "tier": "A",
+        "reason": "RL environment and AI data platform for AI labs; 24 people and scaling.",
+        "unsure": false
+      },
+      "hypercubic": {
+        "slug": "hypercubic",
+        "tier": "A",
+        "reason": "AI-native agentic mainframe modernization platform; 7-person team needs hard-to-find engineers.",
+        "unsure": false
+      },
+      "lanesurf": {
+        "slug": "lanesurf",
+        "tier": "B",
+        "reason": "Logistics voice AI agents; 14 people, technical but vertical freight focus.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "A",
+        "reason": "E2E testing layer for AI-driven development; 5-person dev-tool startup.",
+        "unsure": false
+      },
+      "leadbay": {
+        "slug": "leadbay",
+        "tier": "B",
+        "reason": "MCP/API for company and people data; sales-tech, adjacent but not a recruiter.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "B",
+        "reason": "Voice and texting AI agents for contact centers; 13 people, growing.",
+        "unsure": false
+      },
+      "lilac": {
+        "slug": "lilac",
+        "tier": "A",
+        "reason": "GPU infrastructure operations for neoclouds; 4-person infra team needs systems engineers.",
+        "unsure": false
+      },
+      "mindfort": {
+        "slug": "mindfort",
+        "tier": "A",
+        "reason": "Autonomous security agents on in-house models; 6-person team needs scarce AI/security talent.",
+        "unsure": false
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "A",
+        "reason": "Real-time semantic search runtime for conversational AI; 5-person infra startup.",
+        "unsure": false
+      },
+      "movedot": {
+        "slug": "movedot",
+        "tier": "A",
+        "reason": "OS for agentic engineering, AI agents for simulation software; 10-person team.",
+        "unsure": false
+      },
+      "naive": {
+        "slug": "naive",
+        "tier": "A",
+        "reason": "AI research lab building agent infrastructure; 12 people hiring research engineers.",
+        "unsure": false
+      },
+      "paloma": {
+        "slug": "paloma",
+        "tier": "B",
+        "reason": "AI-native custom software for supply chain operations; 3-person team, need unclear.",
+        "unsure": false
+      },
+      "patent-watch": {
+        "slug": "patent-watch",
+        "tier": "B",
+        "reason": "AI patent infringement detection; legal-tech vertical, 6-person team.",
+        "unsure": false
+      },
+      "salespatriot": {
+        "slug": "salespatriot",
+        "tier": "B",
+        "reason": "Supply chain AI for procurement; 30 people, may already have recruiting function.",
+        "unsure": false
+      },
+      "almanac": {
+        "slug": "almanac",
+        "tier": "B",
+        "reason": "AI agent productivity suite; B2B AI fits, but 3-person team makes hiring need uncertain.",
+        "unsure": false
+      },
+      "assemble": {
+        "slug": "assemble",
+        "tier": "B",
+        "reason": "Agents doing dev work in ERP/CRM; enterprise AI fit, tiny 4-person team.",
+        "unsure": false
+      },
+      "autoresearch-inc": {
+        "slug": "autoresearch-inc",
+        "tier": "A",
+        "reason": "Agent swarms for formal verification; needs rare technical talent, 5-person deep-tech infra team.",
+        "unsure": false
+      },
+      "conifer": {
+        "slug": "conifer",
+        "tier": "A",
+        "reason": "LLM gateway and router across 240+ models; core AI infrastructure keyword fit.",
+        "unsure": false
+      },
+      "elimentary": {
+        "slug": "elimentary",
+        "tier": "B",
+        "reason": "AI agents for private credit fund ops; vertical fintech, less developer-centric.",
+        "unsure": false
+      },
+      "epsilab-com": {
+        "slug": "epsilab-com",
+        "tier": "A",
+        "reason": "RL environments for frontier model training; research lab needs hard-to-find ML engineers.",
+        "unsure": false
+      },
+      "fleety": {
+        "slug": "fleety",
+        "tier": "B",
+        "reason": "Dispatch OS for trades; vertical SaaS, technical hiring plausible but less AI-native.",
+        "unsure": false
+      },
+      "glen": {
+        "slug": "glen",
+        "tier": "A",
+        "reason": "Learning layer for coding agents like Claude Code and Cursor; agentic developer tooling.",
+        "unsure": false
+      },
+      "gradon": {
+        "slug": "gradon",
+        "tier": "B",
+        "reason": "AI platform for AEC engineering firms; vertical AI, 3-person team.",
+        "unsure": false
+      },
+      "hickory-and-company": {
+        "slug": "hickory-and-company",
+        "tier": "B",
+        "reason": "Agentic workspace for bank compliance; vertical AI, need for engineering hires less clear.",
+        "unsure": false
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "A",
+        "reason": "AI engineer debugging production via SDK; dev tool with 8-person team scaling.",
+        "unsure": false
+      },
+      "inkbox": {
+        "slug": "inkbox",
+        "tier": "A",
+        "reason": "Infrastructure giving agents email/phone channels; agentic infra keyword fit.",
+        "unsure": false
+      },
+      "instabox": {
+        "slug": "instabox",
+        "tier": "A",
+        "reason": "Cloud Linux VMs for AI agents; infra startup with 6-person team growing.",
+        "unsure": false
+      },
+      "korso": {
+        "slug": "korso",
+        "tier": "B",
+        "reason": "Agent-native GTM revenue system; AI B2B but sales-tool focus, early access.",
+        "unsure": false
+      },
+      "limnion": {
+        "slug": "limnion",
+        "tier": "A",
+        "reason": "Open-source telemetry storage for agentic observability; infra and open source keyword fit.",
+        "unsure": false
+      },
+      "litmus-hiring": {
+        "slug": "litmus-hiring",
+        "tier": "X",
+        "reason": "Evals for humans used to build technical teams; hiring-assessment adjacent competitor.",
+        "unsure": false
+      },
+      "onetriangle": {
+        "slug": "onetriangle",
+        "tier": "A",
+        "reason": "Inference prefill optimization via KV cache; hard-to-hire GPU infra engineering.",
+        "unsure": false
+      },
+      "opentag": {
+        "slug": "opentag",
+        "tier": "B",
+        "reason": "Model-agnostic AI coworker in Slack; AI-native but tiny 3-person team.",
+        "unsure": false
+      },
+      "pirislabs": {
+        "slug": "pirislabs",
+        "tier": "B",
+        "reason": "Photonic AI networking hardware; 8-person team, but hardware roles less core to ICP.",
+        "unsure": false
+      },
+      "riften": {
+        "slug": "riften",
+        "tier": "B",
+        "reason": "Independent LM research lab; foundation-model fit but research hiring may be network-driven.",
+        "unsure": false
+      },
+      "simantic": {
+        "slug": "simantic",
+        "tier": "A",
+        "reason": "Firmware simulation for embedded teams and coding agents; developer tooling fit.",
+        "unsure": false
+      },
+      "stacktrace": {
+        "slug": "stacktrace",
+        "tier": "A",
+        "reason": "Control layer for AI agents; agentic infrastructure keyword fit.",
+        "unsure": false
+      },
+      "stoa": {
+        "slug": "stoa",
+        "tier": "C",
+        "reason": "GPU trading RFQ marketplace; fintech/dealer business, weaker technical hiring need.",
+        "unsure": false
+      },
+      "verdun": {
+        "slug": "verdun",
+        "tier": "B",
+        "reason": "AI agent security monitoring center, 11 people; ops-heavy, engineering hiring less certain.",
+        "unsure": false
+      },
+      "a0-dev": {
+        "slug": "a0-dev",
+        "tier": "B",
+        "reason": "AI mobile app builder for developers; dev tool fit but small, older batch.",
+        "unsure": false
+      },
+      "armilla-ai": {
+        "slug": "armilla-ai",
+        "tier": "B",
+        "reason": "14-person AI-risk insurance MGA; tech-adjacent but insurance focus makes engineering hiring need less certain.",
+        "unsure": false
+      },
+      "avina": {
+        "slug": "avina",
+        "tier": "B",
+        "reason": "AI agents for GTM signals, but a 5-person team may hire few engineers.",
+        "unsure": false
+      },
+      "blitz": {
+        "slug": "blitz",
+        "tier": "B",
+        "reason": "AI agent app-builder over MCP fits the developer-platform space; only 4 people.",
+        "unsure": false
+      },
+      "ciro": {
+        "slug": "ciro",
+        "tier": "B",
+        "reason": "Slack-based AI sales agent, but a 5-person team means limited hiring volume.",
+        "unsure": false
+      },
+      "clearline": {
+        "slug": "clearline",
+        "tier": "B",
+        "reason": "AI operating system for auto dealerships; 5-person team with uncertain technical hiring.",
+        "unsure": false
+      },
+      "cogram": {
+        "slug": "cogram",
+        "tier": "A",
+        "reason": "AI-native platform for architects at 15 people; likely hiring engineers.",
+        "unsure": false
+      },
+      "coris": {
+        "slug": "coris",
+        "tier": "A",
+        "reason": "AI agents for payments risk, Lux-backed, 10 people and scaling.",
+        "unsure": false
+      },
+      "flagright": {
+        "slug": "flagright",
+        "tier": "A",
+        "reason": "AI-native AML platform at 58 people, growing fast across 6 continents.",
+        "unsure": false
+      },
+      "intuned": {
+        "slug": "intuned",
+        "tier": "A",
+        "reason": "Developer automation platform with an AI agent, 15 people; strong dev-tool fit.",
+        "unsure": false
+      },
+      "lancedb": {
+        "slug": "lancedb",
+        "tier": "A",
+        "reason": "Open-source vector DB for gen AI at 35 people; infra profile matches LlamaIndex-type customers.",
+        "unsure": false
+      },
+      "nyckel": {
+        "slug": "nyckel",
+        "tier": "B",
+        "reason": "ML platform for developers but only 4 people.",
+        "unsure": false
+      },
+      "paragon-ai": {
+        "slug": "paragon-ai",
+        "tier": "C",
+        "reason": "3-person sales-call-to-CRM tool; tiny team makes it an unlikely buyer.",
+        "unsure": false
+      },
+      "propelauth": {
+        "slug": "propelauth",
+        "tier": "B",
+        "reason": "Auth APIs for B2B SaaS fit the dev-tool space; 5-person team.",
+        "unsure": false
+      },
+      "provision": {
+        "slug": "provision",
+        "tier": "A",
+        "reason": "AI Estimator for construction, 19 people; YC-backed and likely hiring engineers.",
+        "unsure": false
+      },
+      "pump-co": {
+        "slug": "pump-co",
+        "tier": "B",
+        "reason": "75-person AWS cost-savings startup; larger team may already have recruiters.",
+        "unsure": false
+      },
+      "sei-ai": {
+        "slug": "sei-ai",
+        "tier": "B",
+        "reason": "Building 'AI agents for mortgage' at 8 people; the description is very thin.",
+        "unsure": true
+      },
+      "silkchart": {
+        "slug": "silkchart",
+        "tier": "B",
+        "reason": "8-person AI sales coaching tool; the need for technical hiring is moderate.",
+        "unsure": false
+      },
+      "snaptrade": {
+        "slug": "snaptrade",
+        "tier": "B",
+        "reason": "Brokerage API platform at 17 people; API-first, but fintech rather than AI.",
+        "unsure": false
+      },
+      "sota2": {
+        "slug": "sota2",
+        "tier": "C",
+        "reason": "4-person 'Yelp for AI' directory; low technical hiring need.",
+        "unsure": false
+      },
+      "sphere": {
+        "slug": "sphere",
+        "tier": "A",
+        "reason": "AI-native tax engine serving Replit and ElevenLabs, small team with strong traction.",
+        "unsure": false
+      },
+      "strac": {
+        "slug": "strac",
+        "tier": "B",
+        "reason": "8-person data security/DLP platform; enterprise customers, but hiring scale is unclear.",
+        "unsure": false
+      },
+      "stream": {
+        "slug": "stream",
+        "tier": "A",
+        "reason": "Custom AI agents for insurance claims at 15 people; AI-native and growing.",
+        "unsure": false
+      },
+      "sunpia": {
+        "slug": "sunpia",
+        "tier": "C",
+        "reason": "3-person serverless dev tool; too small to be a likely buyer.",
+        "unsure": false
+      },
+      "theneo": {
+        "slug": "theneo",
+        "tier": "B",
+        "reason": "AI API-docs dev tool at 25 people; hiring need is plausible but uncertain.",
+        "unsure": false
+      },
+      "thera": {
+        "slug": "thera",
+        "tier": "B",
+        "reason": "AI-native finance OS at 15 people; its payroll product is adjacent but not recruiting.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "A",
+        "reason": "Developer infrastructure API for CRE integrations; small 6-person seed team likely hiring engineers.",
+        "unsure": false
+      },
+      "reflex": {
+        "slug": "reflex",
+        "tier": "A",
+        "reason": "AI and engineering platform in infrastructure, 15-person team needing technical talent.",
+        "unsure": false
+      },
+      "skyvern": {
+        "slug": "skyvern",
+        "tier": "A",
+        "reason": "Open source AI agent API with LLMs and computer vision; 11-person team fits founding-engineer hiring.",
+        "unsure": false
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "A",
+        "reason": "AI agent swarm workspace, 7-person seed team likely hiring engineers.",
+        "unsure": false
+      },
+      "strada": {
+        "slug": "strada",
+        "tier": "B",
+        "reason": "AI agents for insurance ops; AI-native but vertical, so the technical hiring need is less certain.",
+        "unsure": false
+      },
+      "terracotta-ai": {
+        "slug": "terracotta-ai",
+        "tier": "B",
+        "reason": "AI IaC PR reviewer dev tool, but only 3 people, so hiring may be limited.",
+        "unsure": false
+      },
+      "agave": {
+        "slug": "agave",
+        "tier": "B",
+        "reason": "Applied AI agents for construction; 50 people, so it may already have in-house recruiting.",
+        "unsure": false
+      },
+      "artemis-search": {
+        "slug": "artemis-search",
+        "tier": "B",
+        "reason": "Deep-learning vector search for B2B, but the 3-person team suggests uncertain hiring activity.",
+        "unsure": true
+      },
+      "aviaryai": {
+        "slug": "aviaryai",
+        "tier": "B",
+        "reason": "Private-LLM voice agents for financial services; AI-native but a vertical fintech focus.",
+        "unsure": false
+      },
+      "beam": {
+        "slug": "beam",
+        "tier": "A",
+        "reason": "AI-native cloud platform for inference and agents; 5-person infrastructure startup.",
+        "unsure": false
+      },
+      "bunkyr": {
+        "slug": "bunkyr",
+        "tier": "B",
+        "reason": "Developer-friendly security API, but a 3-person team with an uncertain hiring need.",
+        "unsure": false
+      },
+      "cinder-2": {
+        "slug": "cinder-2",
+        "tier": "A",
+        "reason": "AI safety infrastructure for frontier labs; a 30-person team scaling technical hires.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "A",
+        "reason": "AI agent management platform used by 100k teams; 10-person team likely hiring engineers.",
+        "unsure": false
+      },
+      "massdriver": {
+        "slug": "massdriver",
+        "tier": "B",
+        "reason": "Internal developer platform for Terraform, but a small 4-person team.",
+        "unsure": false
+      },
+      "query-vary": {
+        "slug": "query-vary",
+        "tier": "B",
+        "reason": "No-code LLM workflow builder; 6-person team with a less certain need.",
+        "unsure": false
+      },
+      "rallyuxr": {
+        "slug": "rallyuxr",
+        "tier": "A",
+        "reason": "Agentic research infrastructure with enterprise customers; 33-person team; recruits research participants, not job candidates.",
+        "unsure": false
+      },
+      "reality-defender": {
+        "slug": "reality-defender",
+        "tier": "B",
+        "reason": "Deepfake detection API at 54 people; likely later stage with an existing talent team.",
+        "unsure": false
+      },
+      "refinetrain-ai": {
+        "slug": "refinetrain-ai",
+        "tier": "B",
+        "reason": "AI agents optimizing docs for LLMs; tiny 4-person team.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "B",
+        "reason": "Voice AI agent platform for call centers; AI-native but sells to non-technical operators.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "Conversation-data system of record for AI agents; 6-person team.",
+        "unsure": false
+      },
+      "stably-ai-orca": {
+        "slug": "stably-ai-orca",
+        "tier": "A",
+        "reason": "Open source coding-agent orchestrator for engineers; 25-person dev-tool team.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "A",
+        "reason": "SDK and infrastructure for agent governance; 15-person developer-platform startup.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "C",
+        "reason": "Image animation for designers and stores; weak fit to the dev-tool, AI-infrastructure profile.",
+        "unsure": false
+      },
+      "workflow86": {
+        "slug": "workflow86",
+        "tier": "B",
+        "reason": "Agentic workflow platform for business ops; 6-person team.",
+        "unsure": false
+      },
+      "ai-coach": {
+        "slug": "ai-coach",
+        "tier": "C",
+        "reason": "AI sales coaching for field reps; 4-person very early team, unlikely buyer.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "A",
+        "reason": "Seed-stage vision-model API infrastructure, 7 people; likely hiring technical early engineers.",
+        "unsure": false
+      },
+      "harnessrouter": {
+        "slug": "harnessrouter",
+        "tier": "A",
+        "reason": "3-person agent-harness API infrastructure startup; founding engineer hires likely.",
+        "unsure": false
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "Seed-funded open-source LLM gateway, 20 people, scaling technical team.",
+        "unsure": false
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "A",
+        "reason": "Early web data API for agents with 800+ customers; small team needs engineers.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "A",
+        "reason": "Inference research, kernel and inference-engine work; hard-to-fill technical roles, 5 people.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "A",
+        "reason": "Early AI agents startup with forward-deployed engineers; small team needs technical hires.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "A",
+        "reason": "Open-source MCP cloud infrastructure, 5 people; developer-platform shape fits ICP.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "B",
+        "reason": "AI agents for people and entity intelligence; it may overlap with sourcing data.",
+        "unsure": true
+      },
+      "traceroot": {
+        "slug": "traceroot",
+        "tier": "A",
+        "reason": "4-person open-source agent improvement platform; early engineering hiring likely.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "A",
+        "reason": "Memory layer infrastructure for AI agents, 10 people; growing technical team.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "A",
+        "reason": "Builds BAML, a programming language for AI; needs specialized compiler engineers.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "B",
+        "reason": "Generative AI customization infrastructure, but the description is vague about stage and traction.",
+        "unsure": true
+      },
+      "axle": {
+        "slug": "axle",
+        "tier": "B",
+        "reason": "AI-native insurance clearinghouse with 20 people; fintech vertical is less core to ICP.",
+        "unsure": false
+      },
+      "layerup": {
+        "slug": "layerup",
+        "tier": "B",
+        "reason": "Agentic AI OS for financial enterprises; enterprise vertical focus is less core.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "B",
+        "reason": "Content builder infrastructure with 35 people, Winter 2022; likely past founder-led hiring.",
+        "unsure": false
+      },
+      "axiomat": {
+        "slug": "axiomat",
+        "tier": "A",
+        "reason": "3-person formal verification for enterprise AI; needs rare technical founding hires.",
+        "unsure": false
+      },
+      "duet-machines": {
+        "slug": "duet-machines",
+        "tier": "A",
+        "reason": "3-person post-training and model infrastructure startup; needs ML founding engineers.",
+        "unsure": false
+      },
+      "papaya": {
+        "slug": "papaya",
+        "tier": "A",
+        "reason": "3-person AI agent optimization engine; early founding engineer need.",
+        "unsure": false
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "A",
+        "reason": "Evaluate, fine-tune and serve models; 5-person technical team.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "A",
+        "reason": "AI agents for end-to-end testing, developer tool, 5 people.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "A",
+        "reason": "AI agent evals and monitoring platform, 7 people; dev-tool fit.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "A",
+        "reason": "Context graph infrastructure for AI agents, 8 people, early stage.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "Open-source browser infrastructure for agents, Accel-backed, 22 people scaling fast.",
+        "unsure": false
+      },
+      "mspilot": {
+        "slug": "mspilot",
+        "tier": "B",
+        "reason": "3-person AI agent platform for MSPs; channel-focused, but likely needs engineers.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "A",
+        "reason": "Cloud browser infrastructure for AI agents, 5 people; developer API fit.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "B",
+        "reason": "Small AI agent platform for finance; technical hiring likely but vertical B2B, not dev-tool.",
+        "unsure": false
+      },
+      "cedana": {
+        "slug": "cedana",
+        "tier": "A",
+        "reason": "GPU live migration infra on K8s/Slurm; 5-person team needs hard-to-fill infra engineers.",
+        "unsure": false
+      },
+      "converge": {
+        "slug": "converge",
+        "tier": "B",
+        "reason": "AI ad-buying agents for DTC, 13 people; growing but less dev-tool aligned.",
+        "unsure": false
+      },
+      "corgea": {
+        "slug": "corgea",
+        "tier": "A",
+        "reason": "Autonomous AppSec platform, 6 people; needs specialized security/AI engineers.",
+        "unsure": false
+      },
+      "extend": {
+        "slug": "extend",
+        "tier": "A",
+        "reason": "Document processing with vision models, 25 people scaling; AI engineering hires likely.",
+        "unsure": false
+      },
+      "fastgen": {
+        "slug": "fastgen",
+        "tier": "C",
+        "reason": "Low-code API builder, 7 people; less evident growth or hiring push.",
+        "unsure": false
+      },
+      "frigade": {
+        "slug": "frigade",
+        "tier": "B",
+        "reason": "In-app AI assistant agent, 4-person team; early, hiring need uncertain.",
+        "unsure": false
+      },
+      "icepanel": {
+        "slug": "icepanel",
+        "tier": "B",
+        "reason": "Architecture diagramming tool for engineering teams, 9 people; dev-tool but not AI-native.",
+        "unsure": false
+      },
+      "middleware": {
+        "slug": "middleware",
+        "tier": "B",
+        "reason": "AI observability platform, 40 people; infra fit but may have own recruiting.",
+        "unsure": false
+      },
+      "nowadays": {
+        "slug": "nowadays",
+        "tier": "B",
+        "reason": "AI-native events platform growing to enterprise clients; engineering hiring plausible.",
+        "unsure": false
+      },
+      "opentools": {
+        "slug": "opentools",
+        "tier": "B",
+        "reason": "API for LLM tool use fits keywords, but 3 people and no description.",
+        "unsure": true
+      },
+      "paradedb": {
+        "slug": "paradedb",
+        "tier": "A",
+        "reason": "Postgres search infrastructure, open source, 11 people; needs hard-to-find database engineers.",
+        "unsure": false
+      },
+      "refine": {
+        "slug": "refine",
+        "tier": "B",
+        "reason": "Open-source React framework with community; dev-tool fit, hiring urgency unclear.",
+        "unsure": false
+      },
+      "salient": {
+        "slug": "salient",
+        "tier": "A",
+        "reason": "AI automation for auto lenders, 40 people and explicitly says 'are hiring'.",
+        "unsure": false
+      },
+      "sameday": {
+        "slug": "sameday",
+        "tier": "B",
+        "reason": "AI workforce for trades, 7 people; AI-native but vertical SMB focus.",
+        "unsure": false
+      },
+      "sweep": {
+        "slug": "sweep",
+        "tier": "B",
+        "reason": "AI coding assistant for JetBrains, 4 people; strong fit but tiny team.",
+        "unsure": false
+      },
+      "tempo-2": {
+        "slug": "tempo-2",
+        "tier": "B",
+        "reason": "Design tool on production code, 6 people; developer-facing, hiring need uncertain.",
+        "unsure": false
+      },
+      "truewind": {
+        "slug": "truewind",
+        "tier": "B",
+        "reason": "AI accounting agents, SF-based, 30 people; growing but fintech vertical.",
+        "unsure": false
+      },
+      "twine": {
+        "slug": "twine",
+        "tier": "C",
+        "reason": "AI sales workspace for pest control service businesses; weaker technical-hiring signal.",
+        "unsure": false
+      },
+      "variance": {
+        "slug": "variance",
+        "tier": "A",
+        "reason": "AI agents for fraud investigations, enterprise customers, 12 people; AI engineering hires likely.",
+        "unsure": false
+      },
+      "versive": {
+        "slug": "versive",
+        "tier": "C",
+        "reason": "AI user research platform with 3 people; little scale or hiring signal.",
+        "unsure": false
+      },
+      "yuma-ai": {
+        "slug": "yuma-ai",
+        "tier": "B",
+        "reason": "AI support agents for Shopify, 26 people; AI-native but ecommerce focus.",
+        "unsure": false
+      },
+      "activepieces": {
+        "slug": "activepieces",
+        "tier": "B",
+        "reason": "Open-source AI-first automation tool, 10 people; dev-oriented open source fit.",
+        "unsure": false
+      },
+      "agency": {
+        "slug": "agency",
+        "tier": "B",
+        "reason": "AI security/compliance services with forward-deployed engineers, 50 people; may have recruiting in-house.",
+        "unsure": false
+      },
+      "aiprise": {
+        "slug": "aiprise",
+        "tier": "C",
+        "reason": "Compliance API at 65 people, Series stage likely beyond seed–A ICP.",
+        "unsure": false
+      }
+    }
+  },
+  "errored_chunks": 0
+}

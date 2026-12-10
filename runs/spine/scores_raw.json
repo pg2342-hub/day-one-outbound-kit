@@ -1,0 +1,5411 @@
+{
+  "runs": {
+    "3": {
+      "agency": {
+        "slug": "agency",
+        "tier": "A",
+        "reason": "50-person AI security/compliance services firm with forward-deployed engineers; sizable team likely without dedicated HR.",
+        "unsure": false
+      },
+      "arintra": {
+        "slug": "arintra",
+        "tier": "A",
+        "reason": "50-person healthcare AI platform serving US health systems; growing headcount needs benefits and payroll ops.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "6-person AI productivity startup; right profile but early, so benefits need is less certain.",
+        "unsure": false
+      },
+      "sunlight": {
+        "slug": "sunlight",
+        "tier": "B",
+        "reason": "6-person agentic B2B payments fintech; ICP vertical but very small team.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "A",
+        "reason": "35-person content infrastructure SaaS; mid-size team with likely no dedicated HR.",
+        "unsure": true
+      },
+      "curvenote": {
+        "slug": "curvenote",
+        "tier": "B",
+        "reason": "8-person scientific CMS for R&D teams; small team, benefits need uncertain.",
+        "unsure": false
+      },
+      "scispot-io": {
+        "slug": "scispot-io",
+        "tier": "B",
+        "reason": "16-person biotech data infrastructure SaaS; reasonable size, but location and HR setup unclear.",
+        "unsure": true
+      },
+      "staffbar": {
+        "slug": "staffbar",
+        "tier": "A",
+        "reason": "25-person subscription infrastructure company managing $1.6B revenue; scaling team fits ICP.",
+        "unsure": false
+      },
+      "sully": {
+        "slug": "sully",
+        "tier": "A",
+        "reason": "44-person healthcare AI agents company; growing headcount fits multi-state benefits and payroll pain.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "B",
+        "reason": "5-person AI testing startup; very early-stage team.",
+        "unsure": false
+      },
+      "clicks-health": {
+        "slug": "clicks-health",
+        "tier": "B",
+        "reason": "11-person healthcare back-office AI startup; ICP vertical but early stage.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "C",
+        "reason": "5-person open-source data platform; tiny team, benefits need unlikely yet.",
+        "unsure": true
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "B",
+        "reason": "7-person AI evals platform; ICP space but small team.",
+        "unsure": false
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "B",
+        "reason": "9-person YC-backed revenue AI SaaS; early team possibly setting up benefits.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "C",
+        "reason": "5-person MCP cloud infrastructure startup; too early for a strong benefits need.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "C",
+        "reason": "5-person browser infrastructure startup; tiny team, location unclear.",
+        "unsure": true
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "B",
+        "reason": "5-person AI docs startup selling to fast-growing startups; early stage.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "B",
+        "reason": "11-person enterprise AI agents startup; plausible size, need not certain.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "B",
+        "reason": "7-person document parsing API startup; small team, location unclear.",
+        "unsure": true
+      },
+      "uplane": {
+        "slug": "uplane",
+        "tier": "B",
+        "reason": "26-person AI marketing company; good size, but US presence unclear from description.",
+        "unsure": true
+      },
+      "arva-ai": {
+        "slug": "arva-ai",
+        "tier": "B",
+        "reason": "20-person banking AI firm, 'always hiring'; good size, but US base unconfirmed.",
+        "unsure": true
+      },
+      "careforce": {
+        "slug": "careforce",
+        "tier": "B",
+        "reason": "9-person healthcare AI workers startup; ICP vertical but small team.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "B",
+        "reason": "15-person voice AI QA startup with 75+ customers; growing, but need uncertain.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "B",
+        "reason": "9-person B2B sales intelligence startup; early-stage team.",
+        "unsure": false
+      },
+      "codes-health": {
+        "slug": "codes-health",
+        "tier": "A",
+        "reason": "45-person AI-native records retrieval company working with providers nationwide; scaling team fits ICP.",
+        "unsure": false
+      },
+      "warp": {
+        "slug": "warp",
+        "tier": "X",
+        "reason": "Competitor: runs payroll, HR, compliance and benefits on its own platform for startups.",
+        "unsure": false
+      },
+      "aiprise": {
+        "slug": "aiprise",
+        "tier": "A",
+        "reason": "65-person YC fintech in San Jose; growing team likely needs benefits and multi-state payroll.",
+        "unsure": false
+      },
+      "avina": {
+        "slug": "avina",
+        "tier": "B",
+        "reason": "5-person AI sales startup; early stage, benefits need still forming.",
+        "unsure": false
+      },
+      "chariot-2": {
+        "slug": "chariot-2",
+        "tier": "A",
+        "reason": "24-person US payments fintech, a scaling team with no evident HR function.",
+        "unsure": false
+      },
+      "coris": {
+        "slug": "coris",
+        "tier": "B",
+        "reason": "10-person VC-backed payments risk startup; small team, benefits need less certain.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "B",
+        "reason": "10-person productivity SaaS; right shape but small, HR need unclear.",
+        "unsure": false
+      },
+      "entvin": {
+        "slug": "entvin",
+        "tier": "B",
+        "reason": "5-person life sciences AI startup; very early, location unclear.",
+        "unsure": true
+      },
+      "flagright": {
+        "slug": "flagright",
+        "tier": "B",
+        "reason": "58-person AML fintech, but serves 6 continents; US employee base uncertain.",
+        "unsure": true
+      },
+      "knowtex": {
+        "slug": "knowtex",
+        "tier": "A",
+        "reason": "35-person healthcare AI startup, a scaling team in Spine's core verticals.",
+        "unsure": false
+      },
+      "layerup": {
+        "slug": "layerup",
+        "tier": "B",
+        "reason": "11-person enterprise agentic AI startup; small team, uncertain need.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "B",
+        "reason": "12-person voice AI SaaS; right profile but small headcount.",
+        "unsure": false
+      },
+      "snaptrade": {
+        "slug": "snaptrade",
+        "tier": "B",
+        "reason": "17-person brokerage API fintech; fits vertical, US presence unclear.",
+        "unsure": true
+      },
+      "spade": {
+        "slug": "spade",
+        "tier": "A",
+        "reason": "30-person finance data/AI fintech; scaling team in core ICP vertical.",
+        "unsure": false
+      },
+      "affogato-ai": {
+        "slug": "affogato-ai",
+        "tier": "B",
+        "reason": "5-person AI creative studio; very small, benefits need uncertain.",
+        "unsure": false
+      },
+      "anakin": {
+        "slug": "anakin",
+        "tier": "B",
+        "reason": "70-person web data infrastructure startup; good size but location unknown.",
+        "unsure": true
+      },
+      "confido": {
+        "slug": "confido",
+        "tier": "A",
+        "reason": "65-person fast-growing finance automation SaaS; strong size fit for benefits and payroll help.",
+        "unsure": false
+      },
+      "datrics": {
+        "slug": "datrics",
+        "tier": "B",
+        "reason": "22-person healthcare coding AI; vertical fits, US base unclear.",
+        "unsure": true
+      },
+      "expent-inc": {
+        "slug": "expent-inc",
+        "tier": "B",
+        "reason": "10-person procurement marketplace; small team, thin description.",
+        "unsure": true
+      },
+      "mach9": {
+        "slug": "mach9",
+        "tier": "A",
+        "reason": "25-person San Francisco AI CAD startup; VC-scale team with no stated HR.",
+        "unsure": false
+      },
+      "openlayer": {
+        "slug": "openlayer",
+        "tier": "B",
+        "reason": "24-person AI governance platform; good size but description is thin.",
+        "unsure": true
+      },
+      "resquared": {
+        "slug": "resquared",
+        "tier": "A",
+        "reason": "40-person marketing SaaS; mid-size team likely needs benefits and payroll ops.",
+        "unsure": false
+      },
+      "rootly": {
+        "slug": "rootly",
+        "tier": "A",
+        "reason": "75-person AI incident response SaaS, scaling with many enterprise customers.",
+        "unsure": false
+      },
+      "tavus": {
+        "slug": "tavus",
+        "tier": "A",
+        "reason": "75-person AI video startup; growing team that fits the ICP size band.",
+        "unsure": false
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "B",
+        "reason": "6-person web data API startup; first hires stage, need emerging.",
+        "unsure": false
+      },
+      "lemonlime": {
+        "slug": "lemonlime",
+        "tier": "B",
+        "reason": "5-person SMB growth automation startup; very early, need uncertain.",
+        "unsure": false
+      },
+      "superunit": {
+        "slug": "superunit",
+        "tier": "B",
+        "reason": "5-person AI verification startup; early-stage, benefits need plausible but small team.",
+        "unsure": false
+      },
+      "syntra": {
+        "slug": "syntra",
+        "tier": "B",
+        "reason": "8-person healthcare IT startup serving practices nationwide; small team, need uncertain.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "B",
+        "reason": "10-person GPU cloud infrastructure startup; right shape, no HR pain signals.",
+        "unsure": false
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "B",
+        "reason": "12-person open-source AI startup; right shape, unclear US hiring footprint.",
+        "unsure": false
+      },
+      "veles": {
+        "slug": "veles",
+        "tier": "B",
+        "reason": "5-person AI CPQ startup; very early, benefits need less certain.",
+        "unsure": false
+      },
+      "yarn-2": {
+        "slug": "yarn-2",
+        "tier": "B",
+        "reason": "6-person agentic video SaaS; early-stage, thin HR need so far.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "B",
+        "reason": "10-person enterprise AI context layer startup; fits ICP shape, no HR signals.",
+        "unsure": false
+      },
+      "zeropath": {
+        "slug": "zeropath",
+        "tier": "B",
+        "reason": "10-person security developer tool; right profile, need unproven at size.",
+        "unsure": false
+      },
+      "aisdr": {
+        "slug": "aisdr",
+        "tier": "A",
+        "reason": "34-person AI sales agent SaaS; size where benefits and multi-state ops strain founders.",
+        "unsure": true
+      },
+      "bluedot": {
+        "slug": "bluedot",
+        "tier": "B",
+        "reason": "15-person fintech growing fast; plausible benefits need, no multi-state signal.",
+        "unsure": false
+      },
+      "campfire-2": {
+        "slug": "campfire-2",
+        "tier": "A",
+        "reason": "190-person AI-native ERP scaling fast; heavy benefits/payroll load near ICP ceiling.",
+        "unsure": false
+      },
+      "casca": {
+        "slug": "casca",
+        "tier": "A",
+        "reason": "40-person AI banking fintech 'scaling team very quickly'; strong benefits and compliance need.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "B",
+        "reason": "6-person AI finance-ops startup; early, benefits need uncertain.",
+        "unsure": false
+      },
+      "combinehealth": {
+        "slug": "combinehealth",
+        "tier": "B",
+        "reason": "15-person healthcare RCM AI startup; right shape, need less certain.",
+        "unsure": true
+      },
+      "corgea": {
+        "slug": "corgea",
+        "tier": "B",
+        "reason": "6-person app security startup; early-stage, small benefits need.",
+        "unsure": false
+      },
+      "dili": {
+        "slug": "dili",
+        "tier": "B",
+        "reason": "15-person compliance/payroll tool for construction; adjacent, not startup HR competitor.",
+        "unsure": false
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "B",
+        "reason": "20-person seed-funded open-source LLM gateway; growing team, plausible benefits need.",
+        "unsure": false
+      },
+      "nowadays": {
+        "slug": "nowadays",
+        "tier": "B",
+        "reason": "12-person AI corporate events platform; right shape, no HR pain signal.",
+        "unsure": false
+      },
+      "numen": {
+        "slug": "numen",
+        "tier": "B",
+        "reason": "18-person cancer diagnostics startup; no description to judge HR needs.",
+        "unsure": true
+      },
+      "omnistrate": {
+        "slug": "omnistrate",
+        "tier": "B",
+        "reason": "25-person B2B SaaS control plane; good size, no multi-state signal.",
+        "unsure": false
+      },
+      "outset": {
+        "slug": "outset",
+        "tier": "A",
+        "reason": "120-person AI user-research SaaS; large team likely needs benefits and multi-state compliance.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "B",
+        "reason": "6-person CRE integrations API; early-stage, modest benefits need.",
+        "unsure": false
+      },
+      "punchcard": {
+        "slug": "punchcard",
+        "tier": "B",
+        "reason": "6-person AI audit platform; early-stage, need less certain.",
+        "unsure": false
+      },
+      "rollstack-2": {
+        "slug": "rollstack-2",
+        "tier": "A",
+        "reason": "30-person NY, remote-friendly, Insight-backed; multi-state hiring pain likely.",
+        "unsure": false
+      },
+      "scanbase": {
+        "slug": "scanbase",
+        "tier": "B",
+        "reason": "10-person diagnostics API startup; right shape, location and need unclear.",
+        "unsure": true
+      },
+      "lanesurf": {
+        "slug": "lanesurf",
+        "tier": "A",
+        "reason": "14-person venture-backed AI logistics startup in US market; growing team with no HR mentioned.",
+        "unsure": false
+      },
+      "lapel": {
+        "slug": "lapel",
+        "tier": "A",
+        "reason": "14-person B2B infrastructure startup; hiring-stage size where founders typically carry benefits work.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "B",
+        "reason": "5-person AI testing tool; right shape but early, benefits need less certain.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "A",
+        "reason": "13-person AI voice agent platform selling to US mid-market; scaling team fits ICP.",
+        "unsure": false
+      },
+      "lexi": {
+        "slug": "lexi",
+        "tier": "A",
+        "reason": "15-person enterprise legal AI platform; size suits outsourced benefits and people ops.",
+        "unsure": false
+      },
+      "liquid-compute": {
+        "slug": "liquid-compute",
+        "tier": "B",
+        "reason": "5-person fintech exchange pending CFTC regulation; no description to confirm hiring needs.",
+        "unsure": true
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "A",
+        "reason": "30-person open-source AI agent framework; likely multi-state hiring and no thick HR team.",
+        "unsure": false
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "B",
+        "reason": "5-person real-time semantic search infrastructure; early team, benefits need uncertain.",
+        "unsure": false
+      },
+      "naive": {
+        "slug": "naive",
+        "tier": "A",
+        "reason": "12-person AI research lab building autonomous companies; growing team fits benefits ICP.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "B",
+        "reason": "8-person AI game development research company; plausible fit, need uncertain.",
+        "unsure": false
+      },
+      "nomi": {
+        "slug": "nomi",
+        "tier": "B",
+        "reason": "5-person realtime sales copilot; very small team, benefits need less certain.",
+        "unsure": false
+      },
+      "patent-watch": {
+        "slug": "patent-watch",
+        "tier": "B",
+        "reason": "6-person AI patent infringement software; small team, possible first benefits setup.",
+        "unsure": false
+      },
+      "perspectives-health": {
+        "slug": "perspectives-health",
+        "tier": "B",
+        "reason": "5-person behavioral health AI startup; healthcare vertical fits but team is tiny.",
+        "unsure": false
+      },
+      "photonium": {
+        "slug": "photonium",
+        "tier": "B",
+        "reason": "6-person AI optical design software; early stage, benefits need unclear.",
+        "unsure": false
+      },
+      "procindex": {
+        "slug": "procindex",
+        "tier": "B",
+        "reason": "5-person AI accounting agents for construction; right shape, small headcount.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "B",
+        "reason": "5-person durable streams API infrastructure; early team, need less certain.",
+        "unsure": false
+      },
+      "specific-labs": {
+        "slug": "specific-labs",
+        "tier": "B",
+        "reason": "7-person AI data and environments startup; plausible early benefits buyer.",
+        "unsure": false
+      },
+      "stormy": {
+        "slug": "stormy",
+        "tier": "B",
+        "reason": "5-person AI office ops for trades shops; small team, need uncertain.",
+        "unsure": false
+      },
+      "trainloop": {
+        "slug": "trainloop",
+        "tier": "B",
+        "reason": "12-person agent training infrastructure; size fits but no description to confirm.",
+        "unsure": true
+      },
+      "weave-3": {
+        "slug": "weave-3",
+        "tier": "A",
+        "reason": "20-person engineering analytics startup used by 1000+ orgs; scaling team fits ICP.",
+        "unsure": false
+      },
+      "angstrom-ai": {
+        "slug": "angstrom-ai",
+        "tier": "C",
+        "reason": "5-person Cambridge University team; likely UK-based, outside US benefits focus.",
+        "unsure": true
+      },
+      "arini": {
+        "slug": "arini",
+        "tier": "A",
+        "reason": "17-person healthcare ops platform with forward-deployed engineers; likely multi-state staff.",
+        "unsure": false
+      },
+      "asha-health": {
+        "slug": "asha-health",
+        "tier": "B",
+        "reason": "9-person healthcare AI startup; plausible fit but thin description.",
+        "unsure": true
+      },
+      "centauri-ai": {
+        "slug": "centauri-ai",
+        "tier": "B",
+        "reason": "5-person AI coding agent management tool; early team, need less certain.",
+        "unsure": false
+      },
+      "cheers": {
+        "slug": "cheers",
+        "tier": "B",
+        "reason": "6-person San Francisco local visibility service; small team, benefits need uncertain.",
+        "unsure": false
+      },
+      "luca-iq": {
+        "slug": "luca-iq",
+        "tier": "B",
+        "reason": "Five-person API tax engine startup; venture-backed but too early to feel much benefits or payroll pain.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "B",
+        "reason": "Five-person AI inference infrastructure startup; right ICP sector but very early headcount.",
+        "unsure": false
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "B",
+        "reason": "Five-person AI model optimization startup; fits AI sector, but the benefits need is still small.",
+        "unsure": false
+      },
+      "asteroid": {
+        "slug": "asteroid",
+        "tier": "B",
+        "reason": "Six-person healthcare integration startup; good sector fit but a tiny team.",
+        "unsure": false
+      },
+      "blindpay": {
+        "slug": "blindpay",
+        "tier": "B",
+        "reason": "Nine-person stablecoin payments fintech; fintech fit, but US hiring footprint is unclear.",
+        "unsure": true
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "A",
+        "reason": "14-person enterprise AI support startup, scaling past founders handling benefits and payroll.",
+        "unsure": false
+      },
+      "cotool": {
+        "slug": "cotool",
+        "tier": "B",
+        "reason": "Eight-person AI security agents startup; fits the sector, early-stage team.",
+        "unsure": false
+      },
+      "dedalus-labs": {
+        "slug": "dedalus-labs",
+        "tier": "B",
+        "reason": "Six-person agent compute infrastructure startup; right shape, small headcount.",
+        "unsure": false
+      },
+      "delineate": {
+        "slug": "delineate",
+        "tier": "A",
+        "reason": "20-person clinical trial AI startup with pharma customers; growing team likely lacks an HR function.",
+        "unsure": false
+      },
+      "embedder": {
+        "slug": "embedder",
+        "tier": "B",
+        "reason": "Six-person San Francisco AI firmware startup; ICP fit but very early.",
+        "unsure": false
+      },
+      "hud": {
+        "slug": "hud",
+        "tier": "A",
+        "reason": "24-person RL data platform serving 50+ businesses; scaling headcount with a thin HR function likely.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "B",
+        "reason": "Eight-person AI context infrastructure startup; good sector fit, early team.",
+        "unsure": false
+      },
+      "infinite": {
+        "slug": "infinite",
+        "tier": "B",
+        "reason": "Eight-person AI-native payments fintech; fintech fit, still small.",
+        "unsure": false
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "Six-person AI-native CRM startup; B2B SaaS fit, but the team is tiny.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "22-person, Accel-backed agent infrastructure startup; scaling team likely needs benefits and multi-state payroll help.",
+        "unsure": false
+      },
+      "leadbay": {
+        "slug": "leadbay",
+        "tier": "B",
+        "reason": "Eight-person sales data API; founders may be France-based, so US benefits need is uncertain.",
+        "unsure": true
+      },
+      "mindfort": {
+        "slug": "mindfort",
+        "tier": "B",
+        "reason": "Six-person autonomous security startup; ICP sector, very early stage.",
+        "unsure": false
+      },
+      "ondeck-ai": {
+        "slug": "ondeck-ai",
+        "tier": "B",
+        "reason": "Six-person vision AI infrastructure startup; right shape, small team.",
+        "unsure": false
+      },
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "B",
+        "reason": "Six-person RL post-training platform; AI sector fit, early headcount.",
+        "unsure": false
+      },
+      "salespatriot": {
+        "slug": "salespatriot",
+        "tier": "A",
+        "reason": "30-person supply chain AI company deploying into customer teams; likely multi-state hiring pain.",
+        "unsure": false
+      },
+      "synthio-labs": {
+        "slug": "synthio-labs",
+        "tier": "A",
+        "reason": "29-person pharma GTM AI platform; growing team with field-facing staff likely spread across states.",
+        "unsure": false
+      },
+      "tinfoil": {
+        "slug": "tinfoil",
+        "tier": "B",
+        "reason": "Five-person confidential AI compute startup; good sector fit but very early.",
+        "unsure": false
+      },
+      "toothy-ai": {
+        "slug": "toothy-ai",
+        "tier": "A",
+        "reason": "15-person healthcare IT AI startup; growing team likely without dedicated HR.",
+        "unsure": false
+      },
+      "veritus": {
+        "slug": "veritus",
+        "tier": "B",
+        "reason": "Ten-person lending AI fintech; fits the ICP, approaching the size where benefits matter.",
+        "unsure": false
+      },
+      "anthrogen": {
+        "slug": "anthrogen",
+        "tier": "A",
+        "reason": "15-person biotech building AI plus experimental infrastructure; lab hires need benefits, no HR team.",
+        "unsure": false
+      },
+      "clearly-ai": {
+        "slug": "clearly-ai",
+        "tier": "A",
+        "reason": "17-person venture-backed B2B security startup; likely no HR team, needs benefits and payroll ops.",
+        "unsure": false
+      },
+      "ctgt": {
+        "slug": "ctgt",
+        "tier": "B",
+        "reason": "10-person AI research lab selling to enterprises; early team, benefits need less certain.",
+        "unsure": false
+      },
+      "dench-com": {
+        "slug": "dench-com",
+        "tier": "B",
+        "reason": "6-person AI sales startup; small team, founders likely carry HR, but need is early.",
+        "unsure": false
+      },
+      "dodo": {
+        "slug": "dodo",
+        "tier": "B",
+        "reason": "10-person healthcare IT AI startup; right shape, but HR need unclear at this size.",
+        "unsure": false
+      },
+      "elevate-2": {
+        "slug": "elevate-2",
+        "tier": "B",
+        "reason": "10-person AI data startup for PE roll-ups; startup shape fits, benefits need uncertain.",
+        "unsure": false
+      },
+      "entangl": {
+        "slug": "entangl",
+        "tier": "A",
+        "reason": "22-person AI infrastructure startup; growing headcount with likely thin HR, so benefits and payroll pain.",
+        "unsure": false
+      },
+      "freestyle": {
+        "slug": "freestyle",
+        "tier": "B",
+        "reason": "5-person AI infrastructure startup; very early, benefits need still forming.",
+        "unsure": false
+      },
+      "henry-2": {
+        "slug": "henry-2",
+        "tier": "A",
+        "reason": "20-person AI copilot startup for CRE brokers; sized for broker replacement and people ops.",
+        "unsure": false
+      },
+      "laminar-com": {
+        "slug": "laminar-com",
+        "tier": "A",
+        "reason": "15-person B2B enterprise systems startup; scaling team, likely no dedicated HR.",
+        "unsure": true
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "B",
+        "reason": "8-person AI video research lab; early team, benefits need plausible but less certain.",
+        "unsure": false
+      },
+      "lighthouz-ai": {
+        "slug": "lighthouz-ai",
+        "tier": "B",
+        "reason": "8-person back-office AI startup for freight brokers; small team, moderate need.",
+        "unsure": false
+      },
+      "luthor": {
+        "slug": "luthor",
+        "tier": "B",
+        "reason": "6-person enterprise compliance AI startup; early stage, founders likely handle HR.",
+        "unsure": false
+      },
+      "raindrop": {
+        "slug": "raindrop",
+        "tier": "B",
+        "reason": "9-person dev-tool startup ('Sentry for AI agents'); right shape, need less certain.",
+        "unsure": false
+      },
+      "reducto": {
+        "slug": "reducto",
+        "tier": "A",
+        "reason": "30-person enterprise AI document platform; scaling hiring with likely thin HR.",
+        "unsure": false
+      },
+      "reform": {
+        "slug": "reform",
+        "tier": "B",
+        "reason": "13-person AI agents platform startup; plausible benefits and payroll need.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "17-person open-source AI infrastructure startup; growing team likely lacks HR staff.",
+        "unsure": false
+      },
+      "ryse": {
+        "slug": "ryse",
+        "tier": "B",
+        "reason": "13-person real estate lease marketplace; venture-backed startup, need plausible.",
+        "unsure": false
+      },
+      "sauna": {
+        "slug": "sauna",
+        "tier": "A",
+        "reason": "20-person AI agents startup; headcount fits ICP, likely no dedicated HR.",
+        "unsure": false
+      },
+      "simple-ai": {
+        "slug": "simple-ai",
+        "tier": "B",
+        "reason": "11-person AI voice sales startup; right shape, need less certain.",
+        "unsure": false
+      },
+      "symphony": {
+        "slug": "symphony",
+        "tier": "B",
+        "reason": "5-person enterprise voice AI training startup; very early team.",
+        "unsure": false
+      },
+      "taxgpt": {
+        "slug": "taxgpt",
+        "tier": "A",
+        "reason": "45-person AI tax copilot startup; sizable team needs benefits and multi-state payroll help.",
+        "unsure": false
+      },
+      "trellis-ai": {
+        "slug": "trellis-ai",
+        "tier": "A",
+        "reason": "55-person healthcare AI ('medication access') startup; scale fits, but description is empty.",
+        "unsure": true
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "B",
+        "reason": "6-person AI evals infrastructure startup; tiny team, early benefits need.",
+        "unsure": true
+      },
+      "videogen": {
+        "slug": "videogen",
+        "tier": "B",
+        "reason": "6-person AI video API startup; small team, founders likely run HR.",
+        "unsure": false
+      },
+      "zaymo": {
+        "slug": "zaymo",
+        "tier": "A",
+        "reason": "19-person marketing AI startup serving ~500 brands; growing team likely lacks HR.",
+        "unsure": false
+      },
+      "version-story-compare": {
+        "slug": "version-story-compare",
+        "tier": "A",
+        "reason": "30-person B2B legal-tech API startup; benefits and payroll needs likely, no HR team signaled.",
+        "unsure": false
+      },
+      "warpbuild": {
+        "slug": "warpbuild",
+        "tier": "A",
+        "reason": "14-person CI infra startup; growing tech team likely needs benefits and people ops.",
+        "unsure": false
+      },
+      "waterplan": {
+        "slug": "waterplan",
+        "tier": "B",
+        "reason": "20-person climate SaaS; founder team may be Latin America-based, so US benefits need unclear.",
+        "unsure": true
+      },
+      "autoresearch-inc": {
+        "slug": "autoresearch-inc",
+        "tier": "B",
+        "reason": "5-person AI infrastructure startup; early, benefits need not yet certain.",
+        "unsure": false
+      },
+      "avoca-systems": {
+        "slug": "avoca-systems",
+        "tier": "B",
+        "reason": "6-person healthcare AI startup; early-stage, benefits setup plausible but not urgent.",
+        "unsure": false
+      },
+      "callab-ai": {
+        "slug": "callab-ai",
+        "tier": "B",
+        "reason": "7-person contact-center AI startup; small team, benefits need less certain.",
+        "unsure": false
+      },
+      "gatherhq": {
+        "slug": "gatherhq",
+        "tier": "A",
+        "reason": "9-person enterprise GTM AI startup by repeat founders; likely offering benefits without HR staff.",
+        "unsure": false
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "B",
+        "reason": "8-person AI debugging startup; early team, people-ops need plausible.",
+        "unsure": false
+      },
+      "instabox": {
+        "slug": "instabox",
+        "tier": "B",
+        "reason": "6-person agent VM infrastructure startup; description too thin to judge.",
+        "unsure": true
+      },
+      "native": {
+        "slug": "native",
+        "tier": "B",
+        "reason": "6-person marketing AI with San Francisco and Oslo teams; US benefits share unclear.",
+        "unsure": false
+      },
+      "nex": {
+        "slug": "nex",
+        "tier": "B",
+        "reason": "5-person GTM AI agents startup; very early for benefits.",
+        "unsure": false
+      },
+      "omanta": {
+        "slug": "omanta",
+        "tier": "B",
+        "reason": "6-person healthcare research startup; clinical hires may need benefits soon.",
+        "unsure": false
+      },
+      "overshoot": {
+        "slug": "overshoot",
+        "tier": "B",
+        "reason": "5-person inference optimization startup; early-stage, benefits need uncertain.",
+        "unsure": false
+      },
+      "pirislabs": {
+        "slug": "pirislabs",
+        "tier": "B",
+        "reason": "8-person photonic AI networking hardware startup; plausible but early.",
+        "unsure": false
+      },
+      "prescience-inc": {
+        "slug": "prescience-inc",
+        "tier": "X",
+        "reason": "Sells employer health benefits and insurance; competes with Spine's benefits offering.",
+        "unsure": false
+      },
+      "verdun": {
+        "slug": "verdun",
+        "tier": "A",
+        "reason": "11-person security monitoring firm with human operators; payroll and benefits complexity likely.",
+        "unsure": false
+      },
+      "agentmail": {
+        "slug": "agentmail",
+        "tier": "A",
+        "reason": "10-person AI infrastructure API startup; right size to need benefits and payroll ops.",
+        "unsure": false
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "A",
+        "reason": "30-person B2B agentic platform; scaling headcount with no HR team signaled.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "B",
+        "reason": "8-person restaurant voice AI startup; small team, need plausible.",
+        "unsure": false
+      },
+      "claim-health": {
+        "slug": "claim-health",
+        "tier": "B",
+        "reason": "6-person healthcare revenue startup; early, benefits need less certain.",
+        "unsure": false
+      },
+      "diligencesquared-inc": {
+        "slug": "diligencesquared-inc",
+        "tier": "B",
+        "reason": "5-person AI due diligence startup; very early team.",
+        "unsure": false
+      },
+      "eloquent-ai": {
+        "slug": "eloquent-ai",
+        "tier": "A",
+        "reason": "12-person fintech AI operator startup; core ICP vertical and size.",
+        "unsure": false
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "B",
+        "reason": "5-person AI customer simulation startup; small, benefits need uncertain.",
+        "unsure": false
+      },
+      "f2": {
+        "slug": "f2",
+        "tier": "A",
+        "reason": "15-person AI platform for private markets; fintech-adjacent and right size.",
+        "unsure": false
+      },
+      "hypercubic": {
+        "slug": "hypercubic",
+        "tier": "B",
+        "reason": "7-person mainframe modernization AI startup; early-stage, need plausible.",
+        "unsure": false
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "7-person B2B agentic platform startup; benefits need is plausible but early-stage.",
+        "unsure": false
+      },
+      "gauge": {
+        "slug": "gauge",
+        "tier": "B",
+        "reason": "5-person AI marketing startup; right profile, but too small to signal benefits urgency.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "B",
+        "reason": "7-person infrastructure/orchestration startup; ICP shape, need uncertain at this size.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "B",
+        "reason": "10-person AI infrastructure startup; growing team likely formalizing benefits soon.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "B",
+        "reason": "5-person AI-native sales platform, VC-backed; early, so the need is less certain.",
+        "unsure": false
+      },
+      "planbase": {
+        "slug": "planbase",
+        "tier": "C",
+        "reason": "Sells payroll and workforce tools to clinics; adjacent product, tiny 6-person team.",
+        "unsure": false
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "A",
+        "reason": "35-person AI time platform; scaling headcount with likely benefits and multi-state needs.",
+        "unsure": false
+      },
+      "prosights": {
+        "slug": "prosights",
+        "tier": "B",
+        "reason": "14-person New York data services firm; professional services fit, moderate size.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "A",
+        "reason": "16-person cloud agent infrastructure startup; at the stage benefits and payroll get complex.",
+        "unsure": false
+      },
+      "understood-care": {
+        "slug": "understood-care",
+        "tier": "B",
+        "reason": "7-person healthcare startup with patient advocates; possible multi-state workforce, still small.",
+        "unsure": true
+      },
+      "agentcollect": {
+        "slug": "agentcollect",
+        "tier": "A",
+        "reason": "42-person fintech serving enterprises; sizable team without likely HR depth.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "B",
+        "reason": "10-person developer platform building BAML; right profile, need uncertain.",
+        "unsure": false
+      },
+      "cair-health": {
+        "slug": "cair-health",
+        "tier": "B",
+        "reason": "6-person healthcare RCM AI startup, VC-backed; small team.",
+        "unsure": false
+      },
+      "concourse": {
+        "slug": "concourse",
+        "tier": "A",
+        "reason": "15-person finance AI platform with $20M raised; scaling and needs solid benefits.",
+        "unsure": false
+      },
+      "fours": {
+        "slug": "fours",
+        "tier": "A",
+        "reason": "76-person revenue infrastructure company; large enough for multi-state and benefits complexity.",
+        "unsure": false
+      },
+      "hockeystack": {
+        "slug": "hockeystack",
+        "tier": "X",
+        "reason": "Already a named Spine customer (GM quote); not a new outbound target.",
+        "unsure": false
+      },
+      "maven-bio": {
+        "slug": "maven-bio",
+        "tier": "B",
+        "reason": "10-person biopharma intelligence startup; ICP vertical but still small.",
+        "unsure": false
+      },
+      "metal": {
+        "slug": "metal",
+        "tier": "A",
+        "reason": "17-person AI platform for private capital; growing VC-backed team at prime size.",
+        "unsure": false
+      },
+      "miracle": {
+        "slug": "miracle",
+        "tier": "B",
+        "reason": "7-person clinical trial software startup; biotech fit, early stage.",
+        "unsure": false
+      },
+      "novelcare": {
+        "slug": "novelcare",
+        "tier": "B",
+        "reason": "5-person healthcare research startup; fits vertical, very early.",
+        "unsure": false
+      },
+      "prosper": {
+        "slug": "prosper",
+        "tier": "A",
+        "reason": "60-person healthcare AI phone agent company; scaling headcount needs benefits and compliance.",
+        "unsure": false
+      },
+      "readily": {
+        "slug": "readily",
+        "tier": "A",
+        "reason": "20-person healthcare compliance AI startup; prime size for broker/PEO replacement.",
+        "unsure": false
+      },
+      "salient": {
+        "slug": "salient",
+        "tier": "A",
+        "reason": "40-person AI lender automation company, actively hiring; likely multi-state pain.",
+        "unsure": false
+      },
+      "silimate": {
+        "slug": "silimate",
+        "tier": "B",
+        "reason": "8-person AI chip-design tools startup; right shape, the need is less certain.",
+        "unsure": false
+      },
+      "twine": {
+        "slug": "twine",
+        "tier": "B",
+        "reason": "6-person AI sales workspace startup; small team, plausible future need.",
+        "unsure": false
+      },
+      "dailybot": {
+        "slug": "dailybot",
+        "tier": "B",
+        "reason": "11-person B2B productivity SaaS; right shape, but location and benefits need not stated.",
+        "unsure": false
+      },
+      "10x-science": {
+        "slug": "10x-science",
+        "tier": "B",
+        "reason": "5-person AI biotech startup in the ICP vertical, but very early for a benefits program.",
+        "unsure": false
+      },
+      "adentris": {
+        "slug": "adentris",
+        "tier": "B",
+        "reason": "5-person healthcare IT AI startup; ICP vertical but tiny team, need less certain.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "A",
+        "reason": "12-person AI infrastructure startup, venture-backed, at the stage of formalizing benefits.",
+        "unsure": false
+      },
+      "clearest-health": {
+        "slug": "clearest-health",
+        "tier": "A",
+        "reason": "11-person healthcare IT startup in the ICP range, likely without dedicated HR.",
+        "unsure": false
+      },
+      "truewind": {
+        "slug": "truewind",
+        "tier": "A",
+        "reason": "30-person San Francisco AI accounting startup; growing team that needs benefits and payroll.",
+        "unsure": false
+      },
+      "axle": {
+        "slug": "axle",
+        "tier": "A",
+        "reason": "20-person venture-backed fintech infrastructure startup, in the ICP size sweet spot.",
+        "unsure": false
+      },
+      "metriport": {
+        "slug": "metriport",
+        "tier": "A",
+        "reason": "29-person healthcare data infrastructure startup; scaling team with likely multi-state hires.",
+        "unsure": false
+      },
+      "vantedgeai": {
+        "slug": "vantedgeai",
+        "tier": "B",
+        "reason": "11-person fintech serving New York and London clients; US base not fully clear.",
+        "unsure": true
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "B",
+        "reason": "5-person new AI agents startup; very early stage, benefits need uncertain.",
+        "unsure": false
+      },
+      "pelica": {
+        "slug": "pelica",
+        "tier": "B",
+        "reason": "5-person healthcare AI startup; ICP vertical but small team.",
+        "unsure": false
+      },
+      "andy-ai": {
+        "slug": "andy-ai",
+        "tier": "B",
+        "reason": "5-person healthcare IT startup; ICP vertical, small team.",
+        "unsure": false
+      },
+      "artisan": {
+        "slug": "artisan",
+        "tier": "A",
+        "reason": "50-person fast-growing AI startup; scaling hiring creates benefits and compliance load.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "B",
+        "reason": "6-person enterprise agent infrastructure startup; early, and the description is thin.",
+        "unsure": true
+      },
+      "clarion": {
+        "slug": "clarion",
+        "tier": "A",
+        "reason": "16-person New York healthcare AI startup that raised $5.4M; growing in-person team.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "25-person AI agent evaluation startup, in the ICP size and stage.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "B",
+        "reason": "7-person localization platform; small team, US base unclear.",
+        "unsure": true
+      },
+      "tamarind-bio": {
+        "slug": "tamarind-bio",
+        "tier": "A",
+        "reason": "20-person AI drug-discovery platform; biotech/tech vertical at the ICP size.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "B",
+        "reason": "6-person agent analytics startup; early, need less certain.",
+        "unsure": false
+      },
+      "bretton-ai": {
+        "slug": "bretton-ai",
+        "tier": "A",
+        "reason": "34-person fintech AI startup; scaling team fits the ICP sweet spot.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "B",
+        "reason": "7-person enterprise AI infrastructure startup; description is thin.",
+        "unsure": true
+      },
+      "converge": {
+        "slug": "converge",
+        "tier": "A",
+        "reason": "13-person AI growth platform with large customers; growing startup at the ICP size.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "B",
+        "reason": "8-person data API startup; right shape but small team.",
+        "unsure": false
+      },
+      "infisical": {
+        "slug": "infisical",
+        "tier": "A",
+        "reason": "70-person security infrastructure startup; likely multi-state hiring and a thin HR team.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "A",
+        "reason": "15-person B2B AI SaaS, in the ICP size and stage.",
+        "unsure": false
+      },
+      "strac": {
+        "slug": "strac",
+        "tier": "B",
+        "reason": "8-person B2B security SaaS; right shape but early, benefits need uncertain.",
+        "unsure": false
+      },
+      "tank-payments": {
+        "slug": "tank-payments",
+        "tier": "B",
+        "reason": "10-person fintech infrastructure startup; ICP vertical, small team with likely no HR.",
+        "unsure": false
+      },
+      "thera": {
+        "slug": "thera",
+        "tier": "X",
+        "reason": "Offers global payroll in its finance OS; overlaps Spine's payroll offering, so treated as competitor.",
+        "unsure": false
+      },
+      "trellus": {
+        "slug": "trellus",
+        "tier": "B",
+        "reason": "8-person B2B sales SaaS; fits shape, but benefits need unclear at this size.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "B",
+        "reason": "15-person AI infrastructure SDK company; ICP shape, no multi-state or benefits signal.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "B",
+        "reason": "10-person AI creator platform/API; small tech startup, need uncertain.",
+        "unsure": false
+      },
+      "workflow86": {
+        "slug": "workflow86",
+        "tier": "B",
+        "reason": "6-person agentic workflow platform; tiny team, US presence not stated.",
+        "unsure": true
+      },
+      "adni": {
+        "slug": "adni",
+        "tier": "B",
+        "reason": "5-person healthcare career network; ICP vertical but very early headcount.",
+        "unsure": false
+      },
+      "authzed": {
+        "slug": "authzed",
+        "tier": "A",
+        "reason": "31-person authorization infrastructure company; venture-backed SaaS at size where founders carry HR.",
+        "unsure": false
+      },
+      "coast": {
+        "slug": "coast",
+        "tier": "A",
+        "reason": "35-person demo platform for enterprises; growing SaaS team likely lacking dedicated HR.",
+        "unsure": false
+      },
+      "contraforce": {
+        "slug": "contraforce",
+        "tier": "B",
+        "reason": "15-person AI security platform; right shape, benefits pain uncertain.",
+        "unsure": false
+      },
+      "cyble": {
+        "slug": "cyble",
+        "tier": "B",
+        "reason": "197 staff, Georgia HQ with many global offices; near size cap, likely has HR.",
+        "unsure": false
+      },
+      "dots-2": {
+        "slug": "dots-2",
+        "tier": "B",
+        "reason": "10-person payouts API fintech; contractor payouts, not employee benefits, so not a competitor.",
+        "unsure": false
+      },
+      "epsilon3-inc": {
+        "slug": "epsilon3-inc",
+        "tier": "A",
+        "reason": "Fully remote, US-based 12-person SaaS; strong multi-state payroll and compliance signal.",
+        "unsure": false
+      },
+      "forage-2": {
+        "slug": "forage-2",
+        "tier": "A",
+        "reason": "66-person payments fintech; scale-up headcount in ICP sweet spot for benefits and compliance.",
+        "unsure": false
+      },
+      "jestor": {
+        "slug": "jestor",
+        "tier": "B",
+        "reason": "12-person internal-tools platform; right shape, US base not evident.",
+        "unsure": true
+      },
+      "levro": {
+        "slug": "levro",
+        "tier": "B",
+        "reason": "12-person multicurrency payments fintech; fits vertical, need not evident.",
+        "unsure": false
+      },
+      "medme-health": {
+        "slug": "medme-health",
+        "tier": "C",
+        "reason": "60-person pharmacy software, likely Canada-based; US benefits need doubtful.",
+        "unsure": true
+      },
+      "mobileboost": {
+        "slug": "mobileboost",
+        "tier": "B",
+        "reason": "15-person AI testing tool; tech startup shape, no hiring or benefits signal.",
+        "unsure": false
+      },
+      "navattic": {
+        "slug": "navattic",
+        "tier": "A",
+        "reason": "40-person interactive demo SaaS; growth-stage team likely without dedicated HR.",
+        "unsure": false
+      },
+      "oneschema": {
+        "slug": "oneschema",
+        "tier": "B",
+        "reason": "20-person AI data platform; ICP fit, benefits urgency unknown.",
+        "unsure": false
+      },
+      "popl": {
+        "slug": "popl",
+        "tier": "A",
+        "reason": "70-person AI GTM platform; mid-size startup where benefits and people ops strain.",
+        "unsure": false
+      },
+      "slope": {
+        "slug": "slope",
+        "tier": "B",
+        "reason": "16-person B2B payments fintech; right vertical, description very thin.",
+        "unsure": true
+      },
+      "varos": {
+        "slug": "varos",
+        "tier": "B",
+        "reason": "9-person AI agents startup; small team, benefits need uncertain.",
+        "unsure": false
+      },
+      "venu-ai": {
+        "slug": "venu-ai",
+        "tier": "B",
+        "reason": "5-person AI events startup; very early, benefits need uncertain.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "B",
+        "reason": "5-person open-source Kubernetes tooling startup; right shape but too early for clear benefits pain.",
+        "unsure": false
+      },
+      "sola": {
+        "slug": "sola",
+        "tier": "B",
+        "reason": "5-person workflow automation copilot startup; plausible early benefits need, uncertain urgency.",
+        "unsure": false
+      },
+      "speccheck": {
+        "slug": "speccheck",
+        "tier": "B",
+        "reason": "5-person B2B optical ordering platform; small team, benefits need uncertain.",
+        "unsure": false
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "B",
+        "reason": "Unrelated name match; 7-person AI agent workspace startup, early-stage, not a competitor.",
+        "unsure": false
+      },
+      "strada": {
+        "slug": "strada",
+        "tier": "A",
+        "reason": "16-person AI agents for insurance carriers; scaling team likely lacking dedicated HR.",
+        "unsure": false
+      },
+      "syncly": {
+        "slug": "syncly",
+        "tier": "B",
+        "reason": "15-person, $2.1M ARR growing fast; Korean founders, US HR footprint unclear.",
+        "unsure": true
+      },
+      "vector": {
+        "slug": "vector",
+        "tier": "A",
+        "reason": "20-person B2B advertising startup; growth-stage team size typical of thin HR.",
+        "unsure": false
+      },
+      "agave": {
+        "slug": "agave",
+        "tier": "A",
+        "reason": "50-person construction AI with 600+ customers; scaling headcount needs benefits and people ops.",
+        "unsure": false
+      },
+      "aviaryai": {
+        "slug": "aviaryai",
+        "tier": "B",
+        "reason": "10-person fintech voice AI startup; plausible benefits need, small team.",
+        "unsure": false
+      },
+      "beam": {
+        "slug": "beam",
+        "tier": "B",
+        "reason": "5-person AI cloud platform; early stage, benefits need not yet clear.",
+        "unsure": true
+      },
+      "blaze": {
+        "slug": "blaze",
+        "tier": "B",
+        "reason": "10-person marketing automation startup; right shape, need uncertain.",
+        "unsure": true
+      },
+      "broccoli-ai": {
+        "slug": "broccoli-ai",
+        "tier": "A",
+        "reason": "85 employees after Khosla-led Series A, rapid growth; prime for benefits and multi-state ops.",
+        "unsure": false
+      },
+      "cinder-2": {
+        "slug": "cinder-2",
+        "tier": "A",
+        "reason": "30-person trust and safety infrastructure startup; scaling size with likely thin HR.",
+        "unsure": false
+      },
+      "ciro": {
+        "slug": "ciro",
+        "tier": "B",
+        "reason": "5-person GTM AI agent startup; very early, benefits need less certain.",
+        "unsure": false
+      },
+      "cogram": {
+        "slug": "cogram",
+        "tier": "B",
+        "reason": "15-person AI for architects; size fits but US base uncertain.",
+        "unsure": true
+      },
+      "flair-labs": {
+        "slug": "flair-labs",
+        "tier": "B",
+        "reason": "6-person mortgage AI startup; small team, benefits need uncertain.",
+        "unsure": false
+      },
+      "growthbook": {
+        "slug": "growthbook",
+        "tier": "A",
+        "reason": "46-person open source platform; likely distributed team, multi-state payroll and benefits pain.",
+        "unsure": false
+      },
+      "medplum": {
+        "slug": "medplum",
+        "tier": "A",
+        "reason": "20-person healthcare IT startup; ICP vertical and size suggest benefits/people ops need.",
+        "unsure": false
+      },
+      "nash-2": {
+        "slug": "nash-2",
+        "tier": "C",
+        "reason": "Finance platform for borderless businesses in Africa; likely non-US team outside ICP.",
+        "unsure": false
+      },
+      "propelauth": {
+        "slug": "propelauth",
+        "tier": "B",
+        "reason": "5-person B2B SaaS auth startup; right shape but tiny team.",
+        "unsure": false
+      },
+      "pump-co": {
+        "slug": "pump-co",
+        "tier": "A",
+        "reason": "75-person fintech cloud savings startup; large headcount needs benefits and compliance help.",
+        "unsure": false
+      },
+      "reality-defender": {
+        "slug": "reality-defender",
+        "tier": "A",
+        "reason": "54-person enterprise deepfake detection leader; growing headcount fits benefits and people ops need.",
+        "unsure": false
+      },
+      "redbrick-ai": {
+        "slug": "redbrick-ai",
+        "tier": "B",
+        "reason": "13-person radiology AI infrastructure; size fits but UK focus hints non-US team.",
+        "unsure": true
+      },
+      "relate": {
+        "slug": "relate",
+        "tier": "B",
+        "reason": "7-person B2B CRM startup; small team, need and US base uncertain.",
+        "unsure": true
+      },
+      "silkchart": {
+        "slug": "silkchart",
+        "tier": "B",
+        "reason": "8-person AI sales assistant startup; plausible early benefits need.",
+        "unsure": false
+      },
+      "apten": {
+        "slug": "apten",
+        "tier": "B",
+        "reason": "6-person AI agent startup for enterprises; early-stage, benefits need plausible but small team.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "B",
+        "reason": "11-person infrastructure startup; right shape, nearing need for structured benefits and payroll.",
+        "unsure": false
+      },
+      "betterbasket": {
+        "slug": "betterbasket",
+        "tier": "B",
+        "reason": "5-person AI pricing startup; ICP-shaped but very early, benefits need less certain.",
+        "unsure": false
+      },
+      "capitol-ai": {
+        "slug": "capitol-ai",
+        "tier": "B",
+        "reason": "11-person enterprise AI startup; right stage, no clear multi-state or renewal signal.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "B",
+        "reason": "7-person AI dev platform; fits tech ICP but small headcount.",
+        "unsure": false
+      },
+      "cloudcruise": {
+        "slug": "cloudcruise",
+        "tier": "B",
+        "reason": "8-person healthcare developer platform; ICP sector fit, early headcount.",
+        "unsure": false
+      },
+      "commodityai": {
+        "slug": "commodityai",
+        "tier": "B",
+        "reason": "6-person AI operations startup; right shape, benefits need uncertain at this size.",
+        "unsure": false
+      },
+      "domu-technology-inc": {
+        "slug": "domu-technology-inc",
+        "tier": "A",
+        "reason": "50-person AI collections startup, 'we are hiring'; scaling without implied HR team.",
+        "unsure": false
+      },
+      "elayne": {
+        "slug": "elayne",
+        "tier": "B",
+        "reason": "8-person fintech startup; ICP sector, early headcount.",
+        "unsure": false
+      },
+      "fazeshift": {
+        "slug": "fazeshift",
+        "tier": "B",
+        "reason": "8-person AI accounts receivable startup; ICP shape but small team.",
+        "unsure": false
+      },
+      "getcrux": {
+        "slug": "getcrux",
+        "tier": "B",
+        "reason": "9-person AI ad analytics startup; right shape, need less certain.",
+        "unsure": false
+      },
+      "greenboard": {
+        "slug": "greenboard",
+        "tier": "A",
+        "reason": "35-person AI-native fintech compliance startup; growing headcount likely lacking dedicated HR.",
+        "unsure": false
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "B",
+        "reason": "5-person API startup; fits tech ICP but very small.",
+        "unsure": false
+      },
+      "justai": {
+        "slug": "justai",
+        "tier": "A",
+        "reason": "15-person agentic marketing platform; size where benefits and payroll ops become founder burden.",
+        "unsure": false
+      },
+      "merlin-ai": {
+        "slug": "merlin-ai",
+        "tier": "A",
+        "reason": "19-person AI ERP startup; growing team in ICP range, likely thin HR.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "18-person AI QA startup with 1,600+ teams; scaling, benefits ops need likely.",
+        "unsure": false
+      },
+      "monumint": {
+        "slug": "monumint",
+        "tier": "B",
+        "reason": "10-person fintech conversational AI; right shape, moderate headcount.",
+        "unsure": false
+      },
+      "offdeal": {
+        "slug": "offdeal",
+        "tier": "A",
+        "reason": "25-person AI-native investment bank with in-house advisors; benefits and multi-state hiring likely.",
+        "unsure": false
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "B",
+        "reason": "6-person B2B data startup; no description to judge need.",
+        "unsure": true
+      },
+      "oway": {
+        "slug": "oway",
+        "tier": "A",
+        "reason": "16-person infrastructure startup; headcount in sweet spot for broker/PEO replacement.",
+        "unsure": false
+      },
+      "party": {
+        "slug": "party",
+        "tier": "B",
+        "reason": "8-person agent workspace startup; ICP-shaped, early headcount.",
+        "unsure": false
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "B",
+        "reason": "5-person AI property manager startup; small team, benefits need uncertain.",
+        "unsure": false
+      },
+      "raycaster": {
+        "slug": "raycaster",
+        "tier": "B",
+        "reason": "6-person agentic AI for life sciences; right shape, small team.",
+        "unsure": false
+      },
+      "ryvn": {
+        "slug": "ryvn",
+        "tier": "B",
+        "reason": "5-person devtools infrastructure startup; ICP fit but very early.",
+        "unsure": false
+      },
+      "spur": {
+        "slug": "spur",
+        "tier": "A",
+        "reason": "15-person validation infrastructure startup selling to enterprises; growing, likely thin HR.",
+        "unsure": false
+      }
+    },
+    "1": {
+      "warp": {
+        "slug": "warp",
+        "tier": "X",
+        "reason": "Competitor: runs payroll, HR, compliance and benefits for startups on its own platform.",
+        "unsure": false
+      },
+      "aiprise": {
+        "slug": "aiprise",
+        "tier": "A",
+        "reason": "65-person, San Jose-headquartered, venture-backed fintech; right size and sector for a benefits and payroll buyer.",
+        "unsure": false
+      },
+      "avina": {
+        "slug": "avina",
+        "tier": "B",
+        "reason": "5-person AI sales tool; very early, so the near-term benefits need is less certain.",
+        "unsure": false
+      },
+      "chariot-2": {
+        "slug": "chariot-2",
+        "tier": "B",
+        "reason": "24-person payments fintech; good shape, but location and hiring footprint are not stated.",
+        "unsure": false
+      },
+      "coris": {
+        "slug": "coris",
+        "tier": "B",
+        "reason": "10-person, Lux-backed fintech infrastructure startup; small team, so the need is plausible.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "B",
+        "reason": "10-person B2B productivity SaaS; fits the profile, but no HQ or growth signal is given.",
+        "unsure": false
+      },
+      "entvin": {
+        "slug": "entvin",
+        "tier": "B",
+        "reason": "5-person life-sciences AI startup; tiny team and no stated location.",
+        "unsure": true
+      },
+      "flagright": {
+        "slug": "flagright",
+        "tier": "B",
+        "reason": "58-person AML fintech; serves 6 continents, so its US workforce share is unclear.",
+        "unsure": true
+      },
+      "knowtex": {
+        "slug": "knowtex",
+        "tier": "A",
+        "reason": "35-person healthcare AI startup focused on the US health system; solid size for benefits and payroll.",
+        "unsure": false
+      },
+      "layerup": {
+        "slug": "layerup",
+        "tier": "B",
+        "reason": "11-person enterprise agentic AI startup; early stage, with HR need not yet pressing.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "B",
+        "reason": "12-person voice AI SaaS; fits the shape, but location is not stated.",
+        "unsure": false
+      },
+      "snaptrade": {
+        "slug": "snaptrade",
+        "tier": "B",
+        "reason": "17-person trading API fintech; good sector fit, but no US HQ is stated.",
+        "unsure": true
+      },
+      "spade": {
+        "slug": "spade",
+        "tier": "B",
+        "reason": "30-person finance data platform; good size, but the description is thin on location and growth.",
+        "unsure": true
+      },
+      "affogato-ai": {
+        "slug": "affogato-ai",
+        "tier": "C",
+        "reason": "5-person AI creative studio; tiny team, so benefits need is unlikely soon.",
+        "unsure": false
+      },
+      "anakin": {
+        "slug": "anakin",
+        "tier": "B",
+        "reason": "70-person web data infrastructure startup; size fits, but HQ is unstated.",
+        "unsure": true
+      },
+      "confido": {
+        "slug": "confido",
+        "tier": "A",
+        "reason": "65-person, fast-growing financial automation SaaS; strong size and sector fit.",
+        "unsure": false
+      },
+      "datrics": {
+        "slug": "datrics",
+        "tier": "B",
+        "reason": "22-person healthcare AI startup; plausible fit, but the brief description gives no location.",
+        "unsure": true
+      },
+      "expent-inc": {
+        "slug": "expent-inc",
+        "tier": "B",
+        "reason": "10-person procurement SaaS; small team, so the need is uncertain.",
+        "unsure": false
+      },
+      "mach9": {
+        "slug": "mach9",
+        "tier": "A",
+        "reason": "25-person, San Francisco-headquartered AI software company; clear US startup fit.",
+        "unsure": false
+      },
+      "openlayer": {
+        "slug": "openlayer",
+        "tier": "B",
+        "reason": "24-person AI governance SaaS; the one-line description gives little context.",
+        "unsure": true
+      },
+      "resquared": {
+        "slug": "resquared",
+        "tier": "B",
+        "reason": "40-person sales and marketing SaaS; size fits, but location is not stated.",
+        "unsure": false
+      },
+      "rootly": {
+        "slug": "rootly",
+        "tier": "A",
+        "reason": "75-person incident management SaaS serving top tech companies; scaling and a strong ICP fit.",
+        "unsure": false
+      },
+      "tavus": {
+        "slug": "tavus",
+        "tier": "A",
+        "reason": "75-person AI video and avatar company; growth-stage AI startup in the ICP sweet spot.",
+        "unsure": false
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "B",
+        "reason": "6-person web data API with traction; early team that will soon need benefits.",
+        "unsure": false
+      },
+      "lemonlime": {
+        "slug": "lemonlime",
+        "tier": "C",
+        "reason": "5-person, very new small-business growth tool; unlikely near-term buyer.",
+        "unsure": false
+      },
+      "clearly-ai": {
+        "slug": "clearly-ai",
+        "tier": "A",
+        "reason": "17-person AI security SaaS startup; growing team likely needs benefits and payroll ops without HR.",
+        "unsure": false
+      },
+      "ctgt": {
+        "slug": "ctgt",
+        "tier": "B",
+        "reason": "10-person enterprise AI research lab; right shape, but early headcount makes benefits need less certain.",
+        "unsure": false
+      },
+      "dench-com": {
+        "slug": "dench-com",
+        "tier": "B",
+        "reason": "6-person B2B AI sales startup; in ICP but very small team, benefits need uncertain.",
+        "unsure": false
+      },
+      "dodo": {
+        "slug": "dodo",
+        "tier": "B",
+        "reason": "10-person healthcare IT AI agents startup; fits sector, modest headcount.",
+        "unsure": false
+      },
+      "elevate-2": {
+        "slug": "elevate-2",
+        "tier": "B",
+        "reason": "10-person AI data integration startup for PE roll-ups; right shape, early stage.",
+        "unsure": false
+      },
+      "entangl": {
+        "slug": "entangl",
+        "tier": "A",
+        "reason": "22-person AI startup for data center ops; size suggests benefits and multi-state payroll needs.",
+        "unsure": false
+      },
+      "freestyle": {
+        "slug": "freestyle",
+        "tier": "B",
+        "reason": "5-person AI agent infrastructure startup; ICP sector but very early headcount.",
+        "unsure": false
+      },
+      "henry-2": {
+        "slug": "henry-2",
+        "tier": "A",
+        "reason": "20-person AI copilot startup for CRE brokers; headcount fits benefits and people-ops need.",
+        "unsure": false
+      },
+      "laminar-com": {
+        "slug": "laminar-com",
+        "tier": "A",
+        "reason": "15-person B2B enterprise systems startup; size fits, but description is thin.",
+        "unsure": true
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "B",
+        "reason": "8-person AI video avatar lab; right sector, small team.",
+        "unsure": false
+      },
+      "lighthouz-ai": {
+        "slug": "lighthouz-ai",
+        "tier": "B",
+        "reason": "8-person back-office AI startup for freight brokers; right shape, small team.",
+        "unsure": false
+      },
+      "luthor": {
+        "slug": "luthor",
+        "tier": "B",
+        "reason": "6-person enterprise compliance AI startup; ICP sector, very small headcount.",
+        "unsure": false
+      },
+      "raindrop": {
+        "slug": "raindrop",
+        "tier": "B",
+        "reason": "9-person AI agent monitoring dev tool; fits ICP shape, early headcount.",
+        "unsure": false
+      },
+      "reducto": {
+        "slug": "reducto",
+        "tier": "A",
+        "reason": "30-person enterprise AI document platform; scaling team likely needs benefits and payroll compliance.",
+        "unsure": false
+      },
+      "reform": {
+        "slug": "reform",
+        "tier": "B",
+        "reason": "13-person AI agents platform for operations; plausible fit at mid-early headcount.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "17-person AI gateway infrastructure startup; growing team fits benefits and people-ops need.",
+        "unsure": false
+      },
+      "ryse": {
+        "slug": "ryse",
+        "tier": "B",
+        "reason": "13-person real estate lease marketplace; venture startup, less core sector.",
+        "unsure": false
+      },
+      "sauna": {
+        "slug": "sauna",
+        "tier": "A",
+        "reason": "20-person AI agents startup; headcount suggests benefits and payroll handled without HR.",
+        "unsure": false
+      },
+      "simple-ai": {
+        "slug": "simple-ai",
+        "tier": "B",
+        "reason": "11-person AI voice sales startup; right shape, moderate headcount.",
+        "unsure": false
+      },
+      "symphony": {
+        "slug": "symphony",
+        "tier": "B",
+        "reason": "5-person enterprise voice AI training startup; ICP sector, very small team.",
+        "unsure": false
+      },
+      "taxgpt": {
+        "slug": "taxgpt",
+        "tier": "A",
+        "reason": "45-person AI tax copilot startup; sizable team likely multi-state with benefits needs.",
+        "unsure": false
+      },
+      "trellis-ai": {
+        "slug": "trellis-ai",
+        "tier": "A",
+        "reason": "55-person healthcare AI startup for medication access; size fits, but description is empty.",
+        "unsure": true
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "B",
+        "reason": "6-person AI evals infrastructure startup; thin description, small team.",
+        "unsure": true
+      },
+      "videogen": {
+        "slug": "videogen",
+        "tier": "B",
+        "reason": "6-person AI video generation startup; ICP sector but tiny team.",
+        "unsure": false
+      },
+      "zaymo": {
+        "slug": "zaymo",
+        "tier": "A",
+        "reason": "19-person AI marketing tools startup with ~500 brands; growing team needs benefits ops.",
+        "unsure": false
+      },
+      "apten": {
+        "slug": "apten",
+        "tier": "B",
+        "reason": "6-person B2B AI agent startup; early-stage team, benefits need plausible but not urgent.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "B",
+        "reason": "11-person AI infrastructure startup; growing tech team likely needs benefits and payroll ops.",
+        "unsure": false
+      },
+      "betterbasket": {
+        "slug": "betterbasket",
+        "tier": "B",
+        "reason": "5-person AI pricing startup; very small team, so the people-ops need is less pressing.",
+        "unsure": false
+      },
+      "capitol-ai": {
+        "slug": "capitol-ai",
+        "tier": "B",
+        "reason": "11-person enterprise AI startup; right size and sector, with no explicit hiring signal.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "B",
+        "reason": "7-person dev platform for coding agents; core ICP sector but small headcount.",
+        "unsure": false
+      },
+      "cloudcruise": {
+        "slug": "cloudcruise",
+        "tier": "B",
+        "reason": "8-person healthcare developer platform; fits ICP sectors, early team size.",
+        "unsure": false
+      },
+      "commodityai": {
+        "slug": "commodityai",
+        "tier": "B",
+        "reason": "6-person AI operations startup; fits the ICP shape but is small, so need is uncertain.",
+        "unsure": false
+      },
+      "domu-technology-inc": {
+        "slug": "domu-technology-inc",
+        "tier": "A",
+        "reason": "50-person AI collections company, 'we are hiring'; scaling headcount needs benefits and compliance.",
+        "unsure": true
+      },
+      "elayne": {
+        "slug": "elayne",
+        "tier": "B",
+        "reason": "8-person fintech estate platform; ICP sector, early-stage team.",
+        "unsure": false
+      },
+      "fazeshift": {
+        "slug": "fazeshift",
+        "tier": "B",
+        "reason": "8-person AI accounts-receivable fintech; fits ICP, modest headcount.",
+        "unsure": false
+      },
+      "getcrux": {
+        "slug": "getcrux",
+        "tier": "B",
+        "reason": "9-person B2B analytics SaaS; right shape, need not yet acute.",
+        "unsure": false
+      },
+      "greenboard": {
+        "slug": "greenboard",
+        "tier": "A",
+        "reason": "35-person AI-native fintech compliance OS; scaling team without a likely HR function.",
+        "unsure": false
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "B",
+        "reason": "5-person API developer platform; tiny team, so benefits need is less certain.",
+        "unsure": false
+      },
+      "justai": {
+        "slug": "justai",
+        "tier": "A",
+        "reason": "15-person agentic marketing platform; B2B SaaS at the size where benefits and people ops pain starts.",
+        "unsure": false
+      },
+      "merlin-ai": {
+        "slug": "merlin-ai",
+        "tier": "A",
+        "reason": "19-person AI ERP SaaS; growing team likely lacks dedicated HR.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "18-person AI QA platform serving 1,600+ teams; scaling SaaS needs benefits and people ops.",
+        "unsure": false
+      },
+      "monumint": {
+        "slug": "monumint",
+        "tier": "B",
+        "reason": "10-person conversational AI for financial services; fintech fit at mid-early size.",
+        "unsure": false
+      },
+      "offdeal": {
+        "slug": "offdeal",
+        "tier": "A",
+        "reason": "25-person AI-native investment bank with in-house advisors; professional services at growth stage.",
+        "unsure": false
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "B",
+        "reason": "6-person B2B data platform; no description beyond the one-liner.",
+        "unsure": true
+      },
+      "oway": {
+        "slug": "oway",
+        "tier": "A",
+        "reason": "16-person infrastructure startup; headcount in the benefits and compliance pain zone.",
+        "unsure": false
+      },
+      "party": {
+        "slug": "party",
+        "tier": "B",
+        "reason": "8-person team workspace for agents; tech startup, early headcount.",
+        "unsure": false
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "B",
+        "reason": "5-person AI property manager; very small team, so need is uncertain.",
+        "unsure": false
+      },
+      "raycaster": {
+        "slug": "raycaster",
+        "tier": "B",
+        "reason": "6-person agentic AI for life sciences; right sector but small team.",
+        "unsure": false
+      },
+      "ryvn": {
+        "slug": "ryvn",
+        "tier": "B",
+        "reason": "5-person devtools and infrastructure startup; fits sector, tiny headcount.",
+        "unsure": false
+      },
+      "spur": {
+        "slug": "spur",
+        "tier": "A",
+        "reason": "15-person enterprise validation infrastructure; growing tech team likely without an HR lead.",
+        "unsure": false
+      },
+      "dailybot": {
+        "slug": "dailybot",
+        "tier": "B",
+        "reason": "11-person B2B productivity SaaS; venture-backed startup shape, no explicit hiring or benefits signal.",
+        "unsure": false
+      },
+      "10x-science": {
+        "slug": "10x-science",
+        "tier": "B",
+        "reason": "5-person AI biotech platform, Winter 2026 batch; very early, benefits need likely soon.",
+        "unsure": false
+      },
+      "adentris": {
+        "slug": "adentris",
+        "tier": "B",
+        "reason": "5-person healthcare IT AI startup; ICP vertical but very small team.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "B",
+        "reason": "12-person AI infrastructure startup; right shape, no hiring or multi-state signal.",
+        "unsure": false
+      },
+      "clearest-health": {
+        "slug": "clearest-health",
+        "tier": "B",
+        "reason": "11-person healthcare IT startup; ICP vertical, need for benefits help uncertain.",
+        "unsure": false
+      },
+      "truewind": {
+        "slug": "truewind",
+        "tier": "A",
+        "reason": "30-person San Francisco AI accounting startup; growing team in sweet spot, likely no HR team.",
+        "unsure": false
+      },
+      "axle": {
+        "slug": "axle",
+        "tier": "A",
+        "reason": "20-person venture-backed fintech, Gradient/YC funded; size and vertical squarely in ICP.",
+        "unsure": false
+      },
+      "metriport": {
+        "slug": "metriport",
+        "tier": "A",
+        "reason": "29-person healthcare data infrastructure startup; ideal size, likely thin HR team.",
+        "unsure": false
+      },
+      "vantedgeai": {
+        "slug": "vantedgeai",
+        "tier": "B",
+        "reason": "11-person fintech serving fund managers; right shape, hiring needs unclear.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "B",
+        "reason": "5-person Summer 2026 AI agents startup; very early, first hires stage.",
+        "unsure": false
+      },
+      "pelica": {
+        "slug": "pelica",
+        "tier": "B",
+        "reason": "5-person healthcare AI agents startup; vertical fits, team very small.",
+        "unsure": false
+      },
+      "andy-ai": {
+        "slug": "andy-ai",
+        "tier": "B",
+        "reason": "5-person home health documentation AI startup; ICP vertical, early stage.",
+        "unsure": false
+      },
+      "artisan": {
+        "slug": "artisan",
+        "tier": "A",
+        "reason": "50-person fast-growing AI employees company; scaling headcount needs benefits and payroll ops.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "B",
+        "reason": "6-person enterprise agent infrastructure; thin description, early-stage startup shape.",
+        "unsure": true
+      },
+      "clarion": {
+        "slug": "clarion",
+        "tier": "A",
+        "reason": "16-person New York healthcare AI startup, raised $5.4M; growing team fits ICP well.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "25-person AI agent evaluation SaaS; ideal headcount for benefits and people-ops outsourcing.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "B",
+        "reason": "7-person localization engineering platform; right shape, possibly non-US team.",
+        "unsure": true
+      },
+      "tamarind-bio": {
+        "slug": "tamarind-bio",
+        "tier": "A",
+        "reason": "20-person AI drug discovery platform used by top pharma; biotech/SaaS at ideal size.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "B",
+        "reason": "6-person agent analytics SaaS; early-stage, benefits need less certain.",
+        "unsure": false
+      },
+      "bretton-ai": {
+        "slug": "bretton-ai",
+        "tier": "A",
+        "reason": "34-person AI fintech for banks; growing team likely lacking dedicated HR.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "B",
+        "reason": "7-person AI infrastructure startup; thin description, generic startup fit.",
+        "unsure": true
+      },
+      "converge": {
+        "slug": "converge",
+        "tier": "B",
+        "reason": "13-person AI growth platform for DTC; right size, no hiring signal.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "B",
+        "reason": "8-person data API startup; early-stage SaaS, need uncertain.",
+        "unsure": false
+      },
+      "infisical": {
+        "slug": "infisical",
+        "tier": "A",
+        "reason": "70-person security infrastructure company; larger team likely multi-state, high people-ops load.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "B",
+        "reason": "15-person AI RFP SaaS; fits shape, benefits/multi-state need unclear.",
+        "unsure": false
+      },
+      "strac": {
+        "slug": "strac",
+        "tier": "B",
+        "reason": "B2B security SaaS, 8 people; small team likely founder-run HR, benefits need uncertain.",
+        "unsure": false
+      },
+      "tank-payments": {
+        "slug": "tank-payments",
+        "tier": "B",
+        "reason": "Fintech infrastructure startup with 10 staff; right shape, benefits need not yet clear.",
+        "unsure": false
+      },
+      "thera": {
+        "slug": "thera",
+        "tier": "X",
+        "reason": "Sells global payroll inside its finance OS, which overlaps an excluded category.",
+        "unsure": false
+      },
+      "trellus": {
+        "slug": "trellus",
+        "tier": "B",
+        "reason": "Sales SaaS with 8 people; plausible early benefits buyer, need less certain.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "A",
+        "reason": "AI infrastructure SDK startup with 15 staff; prime size for broker/PEO replacement.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "B",
+        "reason": "AI image API startup with 10 people; fits shape, benefits need uncertain.",
+        "unsure": false
+      },
+      "workflow86": {
+        "slug": "workflow86",
+        "tier": "B",
+        "reason": "Agentic workflow platform with 6 people; location unclear and team very small.",
+        "unsure": true
+      },
+      "adni": {
+        "slug": "adni",
+        "tier": "B",
+        "reason": "Healthcare career network with 5 people; very early, light benefits need.",
+        "unsure": false
+      },
+      "authzed": {
+        "slug": "authzed",
+        "tier": "A",
+        "reason": "Authorization infrastructure, 31 staff; scaled SaaS team likely needs benefits and compliance help.",
+        "unsure": false
+      },
+      "coast": {
+        "slug": "coast",
+        "tier": "A",
+        "reason": "Demo platform for enterprises with 35 staff; growth-stage SaaS with thin HR.",
+        "unsure": false
+      },
+      "contraforce": {
+        "slug": "contraforce",
+        "tier": "A",
+        "reason": "AI security platform with 15 staff; venture-backed SaaS of the right size.",
+        "unsure": false
+      },
+      "cyble": {
+        "slug": "cyble",
+        "tier": "B",
+        "reason": "Security firm at 197 staff with offices in many countries; likely outgrowing the ICP's thin-HR profile.",
+        "unsure": false
+      },
+      "dots-2": {
+        "slug": "dots-2",
+        "tier": "B",
+        "reason": "Payouts API fintech with 10 people; right sector, need less certain.",
+        "unsure": false
+      },
+      "epsilon3-inc": {
+        "slug": "epsilon3-inc",
+        "tier": "A",
+        "reason": "Fully remote US-based SaaS hiring; points to multi-state payroll and compliance pain.",
+        "unsure": false
+      },
+      "forage-2": {
+        "slug": "forage-2",
+        "tier": "A",
+        "reason": "Payments fintech with 66 staff; growing team needs benefits and multi-state operations.",
+        "unsure": false
+      },
+      "jestor": {
+        "slug": "jestor",
+        "tier": "B",
+        "reason": "Internal tools platform with 12 people; US presence unclear.",
+        "unsure": true
+      },
+      "levro": {
+        "slug": "levro",
+        "tier": "B",
+        "reason": "Payments fintech with 12 people; sector fits, benefits need uncertain.",
+        "unsure": false
+      },
+      "medme-health": {
+        "slug": "medme-health",
+        "tier": "B",
+        "reason": "Pharmacy software with 60 staff; possibly non-US, which would weaken fit.",
+        "unsure": true
+      },
+      "mobileboost": {
+        "slug": "mobileboost",
+        "tier": "A",
+        "reason": "AI testing SaaS with 15 staff selling to big tech; fits ICP size and stage.",
+        "unsure": false
+      },
+      "navattic": {
+        "slug": "navattic",
+        "tier": "A",
+        "reason": "Product demo SaaS with 40 staff; mid-size startup likely without a full HR team.",
+        "unsure": false
+      },
+      "oneschema": {
+        "slug": "oneschema",
+        "tier": "A",
+        "reason": "AI data platform with 20 staff; venture SaaS in the sweet spot.",
+        "unsure": false
+      },
+      "popl": {
+        "slug": "popl",
+        "tier": "A",
+        "reason": "AI GTM platform with 70 staff; growing team with likely benefits and compliance load.",
+        "unsure": false
+      },
+      "slope": {
+        "slug": "slope",
+        "tier": "A",
+        "reason": "B2B payments fintech with 16 staff; fits the fintech ICP size.",
+        "unsure": false
+      },
+      "varos": {
+        "slug": "varos",
+        "tier": "B",
+        "reason": "AI agents startup with 9 people; early stage, need less certain.",
+        "unsure": false
+      },
+      "venu-ai": {
+        "slug": "venu-ai",
+        "tier": "B",
+        "reason": "AI events startup with 5 people; very early, benefits need uncertain.",
+        "unsure": false
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "7-person B2B agentic platform startup; right shape, but too small to show clear benefits/multi-state pain.",
+        "unsure": false
+      },
+      "gauge": {
+        "slug": "gauge",
+        "tier": "B",
+        "reason": "5-person AI marketing startup; ICP shape, but HR and benefits needs are still early.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "B",
+        "reason": "7-person developer orchestration infrastructure startup; fits tech ICP, but the need is unproven at this size.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "B",
+        "reason": "10-person AI infrastructure startup; right profile, and benefits setup is likely soon.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "B",
+        "reason": "5-person AI-native sales platform; VC-backed tech fit, but tiny team.",
+        "unsure": false
+      },
+      "planbase": {
+        "slug": "planbase",
+        "tier": "B",
+        "reason": "6-person healthcare IT startup; overlaps on clinic payroll but isn't a direct competitor.",
+        "unsure": true
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "A",
+        "reason": "35-person AI-native SaaS for law firms; growing team without an HR function is the ideal size.",
+        "unsure": false
+      },
+      "prosights": {
+        "slug": "prosights",
+        "tier": "A",
+        "reason": "14-person New York data services firm; professional services in the ICP band.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "A",
+        "reason": "16-person agent infrastructure startup; scaling tech team needs benefits and payroll ops.",
+        "unsure": false
+      },
+      "understood-care": {
+        "slug": "understood-care",
+        "tier": "B",
+        "reason": "7-person AI healthcare startup employing patient advocates; plausible multi-state hiring.",
+        "unsure": true
+      },
+      "agentcollect": {
+        "slug": "agentcollect",
+        "tier": "A",
+        "reason": "42-person fintech AI startup with enterprise customers; growth stage where people ops strain shows.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "B",
+        "reason": "10-person developer platform (BAML); tech ICP fit, but modest headcount.",
+        "unsure": false
+      },
+      "cair-health": {
+        "slug": "cair-health",
+        "tier": "B",
+        "reason": "6-person healthcare RCM AI startup; right sector, but small team.",
+        "unsure": false
+      },
+      "concourse": {
+        "slug": "concourse",
+        "tier": "A",
+        "reason": "15-person AI finance platform that raised $20M from a16z; scaling hires need benefits.",
+        "unsure": false
+      },
+      "fours": {
+        "slug": "fours",
+        "tier": "A",
+        "reason": "76-person B2B infrastructure company with 300+ customers; likely multi-state with thin HR.",
+        "unsure": false
+      },
+      "hockeystack": {
+        "slug": "hockeystack",
+        "tier": "X",
+        "reason": "HockeyStack is already the customer's named reference account; not a new outbound target.",
+        "unsure": false
+      },
+      "maven-bio": {
+        "slug": "maven-bio",
+        "tier": "B",
+        "reason": "10-person biopharma intelligence platform; biotech/SaaS fit, but the need is unclear.",
+        "unsure": false
+      },
+      "metal": {
+        "slug": "metal",
+        "tier": "A",
+        "reason": "17-person AI platform for private capital; VC-backed and growing past the founder-run HR stage.",
+        "unsure": false
+      },
+      "miracle": {
+        "slug": "miracle",
+        "tier": "B",
+        "reason": "7-person clinical trials software startup; biotech fit, but early stage.",
+        "unsure": false
+      },
+      "novelcare": {
+        "slug": "novelcare",
+        "tier": "B",
+        "reason": "5-person healthcare research startup; sector fits, but very small team.",
+        "unsure": false
+      },
+      "prosper": {
+        "slug": "prosper",
+        "tier": "A",
+        "reason": "60-person AI phone agents for healthcare; scaling headcount with likely multi-state complexity.",
+        "unsure": false
+      },
+      "readily": {
+        "slug": "readily",
+        "tier": "A",
+        "reason": "20-person AI healthcare compliance platform; growth-stage team that likely lacks dedicated HR.",
+        "unsure": false
+      },
+      "salient": {
+        "slug": "salient",
+        "tier": "A",
+        "reason": "40-person AI workflow automation for lenders and actively hiring; strong people ops need.",
+        "unsure": false
+      },
+      "silimate": {
+        "slug": "silimate",
+        "tier": "B",
+        "reason": "8-person AI chip design tools startup; tech fit, but small team.",
+        "unsure": false
+      },
+      "twine": {
+        "slug": "twine",
+        "tier": "B",
+        "reason": "6-person AI sales workspace startup; SaaS fit, but early headcount.",
+        "unsure": false
+      },
+      "version-story-compare": {
+        "slug": "version-story-compare",
+        "tier": "A",
+        "reason": "30-person B2B legal SaaS with API product; size fits benefits and payroll need without HR team.",
+        "unsure": false
+      },
+      "warpbuild": {
+        "slug": "warpbuild",
+        "tier": "A",
+        "reason": "14-person developer infrastructure startup; core tech ICP at stage where benefits and multi-state payroll matter.",
+        "unsure": false
+      },
+      "waterplan": {
+        "slug": "waterplan",
+        "tier": "B",
+        "reason": "20-person climate SaaS serving multinationals; size fits, but US base and HQ unclear.",
+        "unsure": true
+      },
+      "autoresearch-inc": {
+        "slug": "autoresearch-inc",
+        "tier": "B",
+        "reason": "5-person AI infrastructure startup; right shape but very early for benefits setup.",
+        "unsure": false
+      },
+      "avoca-systems": {
+        "slug": "avoca-systems",
+        "tier": "B",
+        "reason": "6-person healthcare AI platform; ICP vertical, but small team makes need less certain.",
+        "unsure": false
+      },
+      "callab-ai": {
+        "slug": "callab-ai",
+        "tier": "B",
+        "reason": "7-person AI contact center platform; fits tech ICP but early headcount.",
+        "unsure": false
+      },
+      "gatherhq": {
+        "slug": "gatherhq",
+        "tier": "B",
+        "reason": "9-person enterprise GTM AI startup by repeat founders; likely scaling, still small.",
+        "unsure": false
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "B",
+        "reason": "8-person AI debugging dev tool; tech ICP, early team size.",
+        "unsure": false
+      },
+      "instabox": {
+        "slug": "instabox",
+        "tier": "B",
+        "reason": "6-person cloud VMs for agents; one-line description gives little signal.",
+        "unsure": true
+      },
+      "native": {
+        "slug": "native",
+        "tier": "B",
+        "reason": "6-person marketing AI based in San Francisco and Oslo; small, split geography.",
+        "unsure": false
+      },
+      "nex": {
+        "slug": "nex",
+        "tier": "B",
+        "reason": "5-person GTM AI agents startup; right space, very early team.",
+        "unsure": false
+      },
+      "omanta": {
+        "slug": "omanta",
+        "tier": "B",
+        "reason": "6-person healthcare research lab; ICP vertical but early headcount.",
+        "unsure": false
+      },
+      "overshoot": {
+        "slug": "overshoot",
+        "tier": "B",
+        "reason": "5-person AI inference optimization startup; fits tech ICP, early team.",
+        "unsure": false
+      },
+      "pirislabs": {
+        "slug": "pirislabs",
+        "tier": "B",
+        "reason": "8-person photonic AI networking hardware startup; deep-tech fit, early team.",
+        "unsure": false
+      },
+      "prescience-inc": {
+        "slug": "prescience-inc",
+        "tier": "X",
+        "reason": "Sells employer health benefits and insurance, overlapping Spine's benefits offering; competitor.",
+        "unsure": false
+      },
+      "verdun": {
+        "slug": "verdun",
+        "tier": "A",
+        "reason": "11-person AI security monitoring with human operators; growing staffed team needs benefits and payroll.",
+        "unsure": false
+      },
+      "agentmail": {
+        "slug": "agentmail",
+        "tier": "A",
+        "reason": "10-person email API infrastructure startup; core tech ICP at benefits-needing size.",
+        "unsure": false
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "A",
+        "reason": "30-person B2B agentic platform; size suggests benefits renewals and multi-state hiring.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "B",
+        "reason": "8-person restaurant voice AI startup; fits shape, early team.",
+        "unsure": false
+      },
+      "claim-health": {
+        "slug": "claim-health",
+        "tier": "B",
+        "reason": "6-person healthcare revenue AI; ICP vertical, small team.",
+        "unsure": false
+      },
+      "diligencesquared-inc": {
+        "slug": "diligencesquared-inc",
+        "tier": "B",
+        "reason": "5-person AI due diligence startup; right shape, very early.",
+        "unsure": false
+      },
+      "eloquent-ai": {
+        "slug": "eloquent-ai",
+        "tier": "A",
+        "reason": "12-person fintech AI operators startup; ICP vertical at size needing benefits and payroll.",
+        "unsure": false
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "B",
+        "reason": "5-person AI customer simulation startup; early team, need uncertain.",
+        "unsure": false
+      },
+      "f2": {
+        "slug": "f2",
+        "tier": "A",
+        "reason": "15-person AI platform for private markets; fintech ICP, scaling team.",
+        "unsure": false
+      },
+      "hypercubic": {
+        "slug": "hypercubic",
+        "tier": "B",
+        "reason": "7-person AI mainframe modernization startup; tech fit, early headcount.",
+        "unsure": false
+      },
+      "lanesurf": {
+        "slug": "lanesurf",
+        "tier": "A",
+        "reason": "14-person US logistics AI-agent startup, growing team likely needs benefits and payroll ops.",
+        "unsure": false
+      },
+      "lapel": {
+        "slug": "lapel",
+        "tier": "A",
+        "reason": "14-person B2B infrastructure startup at a size where benefits and people ops strain founders.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "B",
+        "reason": "5-person E2E testing tool; early-stage startup, benefits need plausible but small team.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "B",
+        "reason": "13-person AI voice agent startup; good size, but US hiring footprint unclear.",
+        "unsure": true
+      },
+      "lexi": {
+        "slug": "lexi",
+        "tier": "A",
+        "reason": "15-person AI legal OS startup; size fits benefits/payroll pain without dedicated HR.",
+        "unsure": false
+      },
+      "liquid-compute": {
+        "slug": "liquid-compute",
+        "tier": "B",
+        "reason": "5-person fintech pending CFTC regulation; empty description, too thin to judge need.",
+        "unsure": true
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "A",
+        "reason": "30-person open-source AI framework company; scaling team likely multi-state with benefits needs.",
+        "unsure": false
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "B",
+        "reason": "5-person semantic search infrastructure startup; early, benefits need emerging.",
+        "unsure": false
+      },
+      "naive": {
+        "slug": "naive",
+        "tier": "A",
+        "reason": "12-person AI research lab building agent infrastructure; size fits ICP's thin-HR stage.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "B",
+        "reason": "8-person AI game-development research company; small team, need plausible.",
+        "unsure": false
+      },
+      "nomi": {
+        "slug": "nomi",
+        "tier": "B",
+        "reason": "5-person realtime sales copilot startup; early hires stage, need less certain.",
+        "unsure": false
+      },
+      "patent-watch": {
+        "slug": "patent-watch",
+        "tier": "B",
+        "reason": "6-person AI patent infringement startup; small team, benefits need plausible.",
+        "unsure": false
+      },
+      "perspectives-health": {
+        "slug": "perspectives-health",
+        "tier": "B",
+        "reason": "5-person behavioral health AI startup; healthcare vertical fits, team still small.",
+        "unsure": false
+      },
+      "photonium": {
+        "slug": "photonium",
+        "tier": "B",
+        "reason": "6-person optical design AI software startup; early-stage, need plausible.",
+        "unsure": false
+      },
+      "procindex": {
+        "slug": "procindex",
+        "tier": "B",
+        "reason": "5-person AI accounting startup for construction; early team, benefits need emerging.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "B",
+        "reason": "5-person streams API infrastructure startup; right shape, small headcount.",
+        "unsure": false
+      },
+      "specific-labs": {
+        "slug": "specific-labs",
+        "tier": "B",
+        "reason": "7-person AI data/environments startup; plausible benefits need at early stage.",
+        "unsure": false
+      },
+      "stormy": {
+        "slug": "stormy",
+        "tier": "B",
+        "reason": "5-person AI office operations startup for trades; small team, need plausible.",
+        "unsure": false
+      },
+      "trainloop": {
+        "slug": "trainloop",
+        "tier": "B",
+        "reason": "12-person agent training infrastructure; good size, but no description to confirm.",
+        "unsure": true
+      },
+      "weave-3": {
+        "slug": "weave-3",
+        "tier": "A",
+        "reason": "20-person engineering analytics startup used by 1000+ orgs; scaling team needs people ops.",
+        "unsure": false
+      },
+      "angstrom-ai": {
+        "slug": "angstrom-ai",
+        "tier": "C",
+        "reason": "Cambridge University team; likely UK-based, outside US-focused ICP.",
+        "unsure": true
+      },
+      "arini": {
+        "slug": "arini",
+        "tier": "A",
+        "reason": "17-person healthcare ops platform with forward-deployed engineers; likely multi-state hiring.",
+        "unsure": false
+      },
+      "asha-health": {
+        "slug": "asha-health",
+        "tier": "B",
+        "reason": "9-person healthcare AI startup; fits vertical, description thin.",
+        "unsure": true
+      },
+      "centauri-ai": {
+        "slug": "centauri-ai",
+        "tier": "B",
+        "reason": "5-person AI coding agent management startup; early stage, need plausible.",
+        "unsure": false
+      },
+      "cheers": {
+        "slug": "cheers",
+        "tier": "B",
+        "reason": "6-person San Francisco local visibility startup; US-based, small team.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "B",
+        "reason": "5-person open-source Kubernetes tooling startup; right shape, but too small for urgent benefits need.",
+        "unsure": false
+      },
+      "sola": {
+        "slug": "sola",
+        "tier": "B",
+        "reason": "5-person workflow automation copilot startup; early-stage tech, benefits need uncertain at this size.",
+        "unsure": false
+      },
+      "speccheck": {
+        "slug": "speccheck",
+        "tier": "B",
+        "reason": "5-person B2B optical ordering and billing software; small team, need less certain.",
+        "unsure": false
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "B",
+        "reason": "7-person AI agent workspace; only shares the name and is not a competitor. Small team.",
+        "unsure": false
+      },
+      "strada": {
+        "slug": "strada",
+        "tier": "A",
+        "reason": "16-person AI agents startup selling to large US insurers; growing team likely needs benefits and payroll ops.",
+        "unsure": false
+      },
+      "syncly": {
+        "slug": "syncly",
+        "tier": "B",
+        "reason": "15-person agentic video marketing startup at $2.1M ARR; Korean founder roots make US base uncertain.",
+        "unsure": true
+      },
+      "vector": {
+        "slug": "vector",
+        "tier": "A",
+        "reason": "20-person B2B ad-tech SaaS; ideal size with no evident HR team.",
+        "unsure": false
+      },
+      "agave": {
+        "slug": "agave",
+        "tier": "A",
+        "reason": "50-person construction AI startup with 600+ customers; scaling headcount fits ICP.",
+        "unsure": false
+      },
+      "aviaryai": {
+        "slug": "aviaryai",
+        "tier": "B",
+        "reason": "10-person fintech AI voice agents startup; fits sector, but benefits need is moderate at this size.",
+        "unsure": false
+      },
+      "beam": {
+        "slug": "beam",
+        "tier": "B",
+        "reason": "5-person AI cloud infrastructure startup; thin description, small team.",
+        "unsure": true
+      },
+      "blaze": {
+        "slug": "blaze",
+        "tier": "B",
+        "reason": "10-person AI marketing automation startup; plausible fit, but description is thin.",
+        "unsure": true
+      },
+      "broccoli-ai": {
+        "slug": "broccoli-ai",
+        "tier": "A",
+        "reason": "85-person Series A (Khosla) AI startup growing fast; prime candidate for benefits and multi-state needs.",
+        "unsure": false
+      },
+      "cinder-2": {
+        "slug": "cinder-2",
+        "tier": "A",
+        "reason": "30-person AI safety infrastructure startup; ideal size for outsourced HR and benefits.",
+        "unsure": false
+      },
+      "ciro": {
+        "slug": "ciro",
+        "tier": "B",
+        "reason": "5-person GTM AI agent startup; very early, need less certain.",
+        "unsure": false
+      },
+      "cogram": {
+        "slug": "cogram",
+        "tier": "B",
+        "reason": "15-person AI platform for architects; right size, but HQ location unclear.",
+        "unsure": true
+      },
+      "flair-labs": {
+        "slug": "flair-labs",
+        "tier": "B",
+        "reason": "6-person mortgage AI platform; small team, need less certain.",
+        "unsure": false
+      },
+      "growthbook": {
+        "slug": "growthbook",
+        "tier": "A",
+        "reason": "46-person open-source SaaS company; scaling, likely remote and multi-state.",
+        "unsure": false
+      },
+      "medplum": {
+        "slug": "medplum",
+        "tier": "A",
+        "reason": "20-person healthcare IT API company; fits healthcare/SaaS sector and size.",
+        "unsure": false
+      },
+      "nash-2": {
+        "slug": "nash-2",
+        "tier": "C",
+        "reason": "Finance platform for businesses in Africa; likely not US-based, so weak fit.",
+        "unsure": false
+      },
+      "propelauth": {
+        "slug": "propelauth",
+        "tier": "B",
+        "reason": "5-person B2B SaaS auth startup; right profile, but small team.",
+        "unsure": false
+      },
+      "pump-co": {
+        "slug": "pump-co",
+        "tier": "A",
+        "reason": "75-person fintech cloud-savings startup; large enough to feel broker/PEO pain.",
+        "unsure": false
+      },
+      "reality-defender": {
+        "slug": "reality-defender",
+        "tier": "A",
+        "reason": "54-person enterprise deepfake detection security startup; scaling team fits ICP.",
+        "unsure": false
+      },
+      "redbrick-ai": {
+        "slug": "redbrick-ai",
+        "tier": "B",
+        "reason": "13-person radiology AI annotation startup; UK references make US base uncertain.",
+        "unsure": true
+      },
+      "relate": {
+        "slug": "relate",
+        "tier": "B",
+        "reason": "7-person B2B sales CRM startup; small team, thin description.",
+        "unsure": true
+      },
+      "silkchart": {
+        "slug": "silkchart",
+        "tier": "B",
+        "reason": "8-person AI sales assistant startup; right shape, but early.",
+        "unsure": false
+      },
+      "agency": {
+        "slug": "agency",
+        "tier": "A",
+        "reason": "50-person AI security services startup; scaling headcount likely spans states with no large HR team.",
+        "unsure": false
+      },
+      "arintra": {
+        "slug": "arintra",
+        "tier": "A",
+        "reason": "50-person healthcare AI selling to health systems; fits size, vertical, and benefits need.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "6-person B2B productivity startup; early hires need benefits, but the need is less urgent.",
+        "unsure": false
+      },
+      "sunlight": {
+        "slug": "sunlight",
+        "tier": "B",
+        "reason": "6-person fintech payments startup; right vertical but very small team.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "B",
+        "reason": "35-person content infrastructure company; good size, but US employee base is unclear.",
+        "unsure": true
+      },
+      "curvenote": {
+        "slug": "curvenote",
+        "tier": "B",
+        "reason": "8-person scientific CMS for R&D teams; small team with modest benefits needs.",
+        "unsure": false
+      },
+      "scispot-io": {
+        "slug": "scispot-io",
+        "tier": "B",
+        "reason": "16-person biotech data infrastructure; right size and vertical, but location is unclear.",
+        "unsure": true
+      },
+      "staffbar": {
+        "slug": "staffbar",
+        "tier": "A",
+        "reason": "25-person subscription infrastructure company managing $1.6B revenue; growing team likely needs benefits and compliance.",
+        "unsure": false
+      },
+      "sully": {
+        "slug": "sully",
+        "tier": "A",
+        "reason": "44-person AI agents for hospital operations; healthcare AI at prime size for broker/PEO replacement.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "B",
+        "reason": "5-person AI testing startup; very early, benefits need emerging.",
+        "unsure": false
+      },
+      "clicks-health": {
+        "slug": "clicks-health",
+        "tier": "B",
+        "reason": "11-person healthcare back-office AI startup; fits vertical, but the team is small.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "B",
+        "reason": "5-person open-source data platform; early stage with limited HR needs.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "B",
+        "reason": "7-person AI evals platform; fits tech ICP but a small team.",
+        "unsure": false
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "B",
+        "reason": "9-person AI revenue infrastructure startup; right shape, early hiring stage.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "B",
+        "reason": "5-person MCP cloud infrastructure startup; early stage, benefits need uncertain.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "B",
+        "reason": "5-person browser infra for AI agents; small team, US presence unclear.",
+        "unsure": true
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "B",
+        "reason": "5-person AI docs teammate startup; early, so benefits need is modest.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "B",
+        "reason": "11-person enterprise AI agents startup; right shape, need less certain.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "B",
+        "reason": "7-person document parsing API; small, and location unclear.",
+        "unsure": true
+      },
+      "uplane": {
+        "slug": "uplane",
+        "tier": "B",
+        "reason": "26-person AI marketing startup; good size, but may be non-US based.",
+        "unsure": true
+      },
+      "arva-ai": {
+        "slug": "arva-ai",
+        "tier": "B",
+        "reason": "20-person banking AI company; fintech fit, but US workforce unclear.",
+        "unsure": true
+      },
+      "careforce": {
+        "slug": "careforce",
+        "tier": "B",
+        "reason": "9-person healthcare AI workers startup; vertical fits, team still small.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "B",
+        "reason": "15-person voice AI QA startup; growing team, need plausible.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "B",
+        "reason": "9-person relationship intelligence for enterprise sales; early-stage SaaS.",
+        "unsure": false
+      },
+      "codes-health": {
+        "slug": "codes-health",
+        "tier": "A",
+        "reason": "45-person nationwide medical records operation; likely multi-state workforce needing benefits and compliance.",
+        "unsure": false
+      },
+      "superunit": {
+        "slug": "superunit",
+        "tier": "B",
+        "reason": "5-person AI verification startup; early team, benefits need plausible but not yet pressing.",
+        "unsure": false
+      },
+      "syntra": {
+        "slug": "syntra",
+        "tier": "B",
+        "reason": "8-person healthcare IT startup scaling nationwide; right shape, small headcount.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "B",
+        "reason": "10-person GPU cloud startup; right ICP shape, benefits urgency unclear.",
+        "unsure": false
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "B",
+        "reason": "12-person open-source AI company; fits size, HR need unproven.",
+        "unsure": false
+      },
+      "veles": {
+        "slug": "veles",
+        "tier": "B",
+        "reason": "5-person CPQ SaaS; very early, benefits need likely light.",
+        "unsure": false
+      },
+      "yarn-2": {
+        "slug": "yarn-2",
+        "tier": "B",
+        "reason": "6-person agentic video startup; right profile but tiny team.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "B",
+        "reason": "10-person enterprise AI infrastructure startup; fits ICP shape, modest headcount.",
+        "unsure": false
+      },
+      "zeropath": {
+        "slug": "zeropath",
+        "tier": "B",
+        "reason": "10-person security developer tool; right shape, need less certain.",
+        "unsure": false
+      },
+      "aisdr": {
+        "slug": "aisdr",
+        "tier": "A",
+        "reason": "34-person B2B sales AI company; growing headcount without likely HR team.",
+        "unsure": false
+      },
+      "bluedot": {
+        "slug": "bluedot",
+        "tier": "A",
+        "reason": "15-person fintech growing 40-45% weekly; scaling team needs benefits and payroll.",
+        "unsure": false
+      },
+      "campfire-2": {
+        "slug": "campfire-2",
+        "tier": "B",
+        "reason": "190-person AI ERP near ICP ceiling; likely already has People team.",
+        "unsure": false
+      },
+      "casca": {
+        "slug": "casca",
+        "tier": "A",
+        "reason": "40-person fintech 'scaling our team very quickly'; strong benefits and multi-state need.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "B",
+        "reason": "6-person AI finance agents startup; early, limited HR need.",
+        "unsure": false
+      },
+      "combinehealth": {
+        "slug": "combinehealth",
+        "tier": "A",
+        "reason": "15-person healthcare RCM AI startup; fits vertical and size sweet spot.",
+        "unsure": true
+      },
+      "corgea": {
+        "slug": "corgea",
+        "tier": "B",
+        "reason": "6-person AppSec startup; right shape but small team.",
+        "unsure": false
+      },
+      "dili": {
+        "slug": "dili",
+        "tier": "B",
+        "reason": "15-person compliance AI that also runs payroll for construction; adjacent, still potential buyer.",
+        "unsure": false
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "20-person seed-funded LLM gateway with big adoption; growing team needing benefits.",
+        "unsure": false
+      },
+      "nowadays": {
+        "slug": "nowadays",
+        "tier": "B",
+        "reason": "12-person AI events platform; plausible fit, need not explicit.",
+        "unsure": false
+      },
+      "numen": {
+        "slug": "numen",
+        "tier": "B",
+        "reason": "18-person cancer diagnostics startup; biotech fits, but no description.",
+        "unsure": true
+      },
+      "omnistrate": {
+        "slug": "omnistrate",
+        "tier": "A",
+        "reason": "25-person B2B infrastructure SaaS; size fits ICP sweet spot.",
+        "unsure": false
+      },
+      "outset": {
+        "slug": "outset",
+        "tier": "A",
+        "reason": "120-person AI research platform; large headcount with likely thin HR, multi-state.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "B",
+        "reason": "6-person CRE integrations API; early-stage, light benefits need.",
+        "unsure": false
+      },
+      "punchcard": {
+        "slug": "punchcard",
+        "tier": "B",
+        "reason": "6-person audit AI startup; right shape, tiny team.",
+        "unsure": false
+      },
+      "rollstack-2": {
+        "slug": "rollstack-2",
+        "tier": "A",
+        "reason": "30-person NY, remote-friendly, Insight-backed; multi-state hiring pain likely.",
+        "unsure": false
+      },
+      "scanbase": {
+        "slug": "scanbase",
+        "tier": "B",
+        "reason": "10-person diagnostics API; healthcare fit, modest headcount.",
+        "unsure": false
+      },
+      "luca-iq": {
+        "slug": "luca-iq",
+        "tier": "B",
+        "reason": "Five-person fintech tax API startup; needs benefits soon but small team.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "B",
+        "reason": "Five-person AI inference infrastructure startup; early hires, benefits need plausible.",
+        "unsure": false
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "B",
+        "reason": "Five-person AI model optimization startup; early stage, founders likely handle HR.",
+        "unsure": false
+      },
+      "asteroid": {
+        "slug": "asteroid",
+        "tier": "B",
+        "reason": "Six-person healthcare integration startup; fits ICP vertical, still very small.",
+        "unsure": false
+      },
+      "blindpay": {
+        "slug": "blindpay",
+        "tier": "B",
+        "reason": "Nine-person stablecoin payments fintech; growing team, no HR function implied.",
+        "unsure": false
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "A",
+        "reason": "14-person enterprise AI support startup; scaling team likely needs benefits and payroll ops.",
+        "unsure": false
+      },
+      "cotool": {
+        "slug": "cotool",
+        "tier": "B",
+        "reason": "Eight-person AI security operations startup; small, founders likely run people ops.",
+        "unsure": false
+      },
+      "dedalus-labs": {
+        "slug": "dedalus-labs",
+        "tier": "B",
+        "reason": "Six-person AI agent compute infrastructure startup; early-stage hiring.",
+        "unsure": false
+      },
+      "delineate": {
+        "slug": "delineate",
+        "tier": "A",
+        "reason": "20-person AI clinical trials startup with pharma customers; growing team, no HR noted.",
+        "unsure": false
+      },
+      "embedder": {
+        "slug": "embedder",
+        "tier": "B",
+        "reason": "Six-person San Francisco AI firmware startup; early, benefits need emerging.",
+        "unsure": false
+      },
+      "hud": {
+        "slug": "hud",
+        "tier": "A",
+        "reason": "24-person AI data platform startup; size suggests benefits and multi-state hiring needs.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "B",
+        "reason": "Eight-person AI infrastructure startup; small team, plausible early benefits buyer.",
+        "unsure": false
+      },
+      "infinite": {
+        "slug": "infinite",
+        "tier": "B",
+        "reason": "Eight-person AI-native payments fintech; small, needs benefits as it hires.",
+        "unsure": false
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "Six-person AI-native CRM startup; early stage, founders carry HR.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "22-person Accel-backed AI infra startup; scaling headcount fits benefits/PEO replacement.",
+        "unsure": false
+      },
+      "leadbay": {
+        "slug": "leadbay",
+        "tier": "C",
+        "reason": "Eight-person sales data API; founders appear possibly non-US based.",
+        "unsure": true
+      },
+      "mindfort": {
+        "slug": "mindfort",
+        "tier": "B",
+        "reason": "Six-person autonomous security startup; small team, early benefits need.",
+        "unsure": false
+      },
+      "ondeck-ai": {
+        "slug": "ondeck-ai",
+        "tier": "B",
+        "reason": "Six-person vision AI infrastructure startup; early hires, plausible need.",
+        "unsure": false
+      },
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "B",
+        "reason": "Six-person RL post-training platform; small venture-backed team.",
+        "unsure": false
+      },
+      "salespatriot": {
+        "slug": "salespatriot",
+        "tier": "A",
+        "reason": "30-person supply chain AI startup; deploys into teams, likely multi-state hiring.",
+        "unsure": false
+      },
+      "synthio-labs": {
+        "slug": "synthio-labs",
+        "tier": "A",
+        "reason": "29-person pharma GTM AI platform; healthcare, field teams suggest multi-state employees.",
+        "unsure": false
+      },
+      "tinfoil": {
+        "slug": "tinfoil",
+        "tier": "B",
+        "reason": "Five-person encrypted AI security startup; very early, benefits need possible.",
+        "unsure": false
+      },
+      "toothy-ai": {
+        "slug": "toothy-ai",
+        "tier": "A",
+        "reason": "15-person healthcare IT AI startup; growing team in core ICP vertical.",
+        "unsure": false
+      },
+      "veritus": {
+        "slug": "veritus",
+        "tier": "B",
+        "reason": "Ten-person lending AI fintech; growing, plausible benefits and payroll need.",
+        "unsure": false
+      },
+      "anthrogen": {
+        "slug": "anthrogen",
+        "tier": "A",
+        "reason": "15-person biotech with experimental infrastructure; biotech ICP, growing team.",
+        "unsure": false
+      }
+    },
+    "2": {
+      "apten": {
+        "slug": "apten",
+        "tier": "B",
+        "reason": "6-person B2B AI agent startup; right shape, but too small to show benefits or multi-state pain.",
+        "unsure": false
+      },
+      "archil": {
+        "slug": "archil",
+        "tier": "B",
+        "reason": "11-person AI infrastructure startup; fits the ICP size, but no hiring or benefits signal.",
+        "unsure": false
+      },
+      "betterbasket": {
+        "slug": "betterbasket",
+        "tier": "B",
+        "reason": "5-person AI pricing startup; an early-hire company, so the benefits need is uncertain.",
+        "unsure": false
+      },
+      "capitol-ai": {
+        "slug": "capitol-ai",
+        "tier": "B",
+        "reason": "11-person enterprise AI startup; fits the ICP size, but no hiring signal.",
+        "unsure": false
+      },
+      "capy": {
+        "slug": "capy",
+        "tier": "B",
+        "reason": "7-person AI developer platform; right profile, but too small to show a clear benefits need.",
+        "unsure": false
+      },
+      "cloudcruise": {
+        "slug": "cloudcruise",
+        "tier": "B",
+        "reason": "8-person healthcare automation developer platform; fits the ICP, but early stage.",
+        "unsure": false
+      },
+      "commodityai": {
+        "slug": "commodityai",
+        "tier": "B",
+        "reason": "6-person AI operations startup; plausible fit, but a small team.",
+        "unsure": false
+      },
+      "domu-technology-inc": {
+        "slug": "domu-technology-inc",
+        "tier": "A",
+        "reason": "50-person fintech/healthcare AI firm stating 'we are hiring'; likely has growing HR load.",
+        "unsure": false
+      },
+      "elayne": {
+        "slug": "elayne",
+        "tier": "B",
+        "reason": "8-person fintech estate platform; fits the ICP sector, but an early team.",
+        "unsure": false
+      },
+      "fazeshift": {
+        "slug": "fazeshift",
+        "tier": "B",
+        "reason": "8-person AI accounts receivable startup; a finance tool, not a competitor, and a small team.",
+        "unsure": false
+      },
+      "getcrux": {
+        "slug": "getcrux",
+        "tier": "B",
+        "reason": "9-person AI marketing analytics startup; plausible fit at small size.",
+        "unsure": false
+      },
+      "greenboard": {
+        "slug": "greenboard",
+        "tier": "A",
+        "reason": "35-person AI-native fintech compliance OS; sized for real benefits and payroll complexity.",
+        "unsure": false
+      },
+      "integuru": {
+        "slug": "integuru",
+        "tier": "B",
+        "reason": "5-person API startup; right shape, but very early for a benefits need.",
+        "unsure": false
+      },
+      "justai": {
+        "slug": "justai",
+        "tier": "A",
+        "reason": "15-person agentic marketing platform; growing team likely needs benefits and people ops.",
+        "unsure": false
+      },
+      "merlin-ai": {
+        "slug": "merlin-ai",
+        "tier": "A",
+        "reason": "19-person AI ERP startup; growing headcount without likely HR staff.",
+        "unsure": false
+      },
+      "momentic": {
+        "slug": "momentic",
+        "tier": "A",
+        "reason": "18-person AI QA startup with 1,600+ teams as customers; scaling headcount.",
+        "unsure": false
+      },
+      "monumint": {
+        "slug": "monumint",
+        "tier": "B",
+        "reason": "10-person fintech conversational AI; fits the ICP, but no hiring signal.",
+        "unsure": false
+      },
+      "offdeal": {
+        "slug": "offdeal",
+        "tier": "A",
+        "reason": "25-person AI-native investment bank; professional services at a size where benefits pain is likely.",
+        "unsure": false
+      },
+      "openmart": {
+        "slug": "openmart",
+        "tier": "B",
+        "reason": "6-person B2B data platform; description is empty.",
+        "unsure": true
+      },
+      "oway": {
+        "slug": "oway",
+        "tier": "A",
+        "reason": "16-person infrastructure startup; scaling team fits the ICP size.",
+        "unsure": false
+      },
+      "party": {
+        "slug": "party",
+        "tier": "B",
+        "reason": "8-person agent workspace startup; plausible fit, but early.",
+        "unsure": false
+      },
+      "prohostai": {
+        "slug": "prohostai",
+        "tier": "B",
+        "reason": "5-person AI property manager; a founder-run team with an uncertain benefits need.",
+        "unsure": false
+      },
+      "raycaster": {
+        "slug": "raycaster",
+        "tier": "B",
+        "reason": "6-person agentic AI startup serving healthcare; fits the sector, but a small team.",
+        "unsure": false
+      },
+      "ryvn": {
+        "slug": "ryvn",
+        "tier": "B",
+        "reason": "5-person infrastructure devtools startup; right shape, but very early.",
+        "unsure": false
+      },
+      "spur": {
+        "slug": "spur",
+        "tier": "A",
+        "reason": "15-person enterprise validation infrastructure startup; growing team fits the ICP.",
+        "unsure": false
+      },
+      "clearly-ai": {
+        "slug": "clearly-ai",
+        "tier": "A",
+        "reason": "17-person venture-backed AI security startup, likely growing team needing benefits and payroll without HR staff.",
+        "unsure": false
+      },
+      "ctgt": {
+        "slug": "ctgt",
+        "tier": "B",
+        "reason": "10-person applied AI research lab; right startup shape but small team, need less certain.",
+        "unsure": false
+      },
+      "dench-com": {
+        "slug": "dench-com",
+        "tier": "B",
+        "reason": "6-person B2B AI sales startup; fits ICP shape but very early, benefits need uncertain.",
+        "unsure": false
+      },
+      "dodo": {
+        "slug": "dodo",
+        "tier": "B",
+        "reason": "10-person healthcare IT AI startup; fits sector, small team makes need less certain.",
+        "unsure": false
+      },
+      "elevate-2": {
+        "slug": "elevate-2",
+        "tier": "B",
+        "reason": "10-person AI data integration startup for roll-ups; right shape, modest size.",
+        "unsure": false
+      },
+      "entangl": {
+        "slug": "entangl",
+        "tier": "A",
+        "reason": "22-person AI data center ops startup; size suggests benefits, payroll, multi-state pain without HR team.",
+        "unsure": false
+      },
+      "freestyle": {
+        "slug": "freestyle",
+        "tier": "B",
+        "reason": "5-person AI agent infrastructure startup; ICP sector fit but very few hires yet.",
+        "unsure": false
+      },
+      "henry-2": {
+        "slug": "henry-2",
+        "tier": "A",
+        "reason": "20-person AI copilot startup for CRE brokers; growing team likely needs benefits and people ops.",
+        "unsure": false
+      },
+      "laminar-com": {
+        "slug": "laminar-com",
+        "tier": "A",
+        "reason": "15-person B2B enterprise systems startup; size fits ICP, description thin on specifics.",
+        "unsure": false
+      },
+      "lemonslice": {
+        "slug": "lemonslice",
+        "tier": "B",
+        "reason": "8-person AI video avatar lab; right sector, small team so need less certain.",
+        "unsure": false
+      },
+      "lighthouz-ai": {
+        "slug": "lighthouz-ai",
+        "tier": "B",
+        "reason": "8-person back-office AI for freight brokers; fits shape, early headcount.",
+        "unsure": false
+      },
+      "luthor": {
+        "slug": "luthor",
+        "tier": "B",
+        "reason": "6-person AI compliance governance startup; ICP shape but very small team.",
+        "unsure": false
+      },
+      "raindrop": {
+        "slug": "raindrop",
+        "tier": "B",
+        "reason": "9-person AI agent monitoring startup; dev tooling fit, small team.",
+        "unsure": false
+      },
+      "reducto": {
+        "slug": "reducto",
+        "tier": "A",
+        "reason": "30-person agentic document platform scaling fast; strong benefits, payroll, multi-state need likely.",
+        "unsure": false
+      },
+      "reform": {
+        "slug": "reform",
+        "tier": "B",
+        "reason": "13-person AI agent platform for operations; mid-size early team, need plausible.",
+        "unsure": false
+      },
+      "respan": {
+        "slug": "respan",
+        "tier": "A",
+        "reason": "17-person AI gateway infrastructure startup; growing team fits benefits and people ops need.",
+        "unsure": false
+      },
+      "ryse": {
+        "slug": "ryse",
+        "tier": "B",
+        "reason": "13-person lease marketplace startup; venture-backed shape, need less certain.",
+        "unsure": false
+      },
+      "sauna": {
+        "slug": "sauna",
+        "tier": "A",
+        "reason": "20-person AI agent startup; headcount suggests benefits and payroll complexity without HR.",
+        "unsure": false
+      },
+      "simple-ai": {
+        "slug": "simple-ai",
+        "tier": "B",
+        "reason": "11-person AI voice sales startup; right shape, modest size.",
+        "unsure": false
+      },
+      "symphony": {
+        "slug": "symphony",
+        "tier": "B",
+        "reason": "5-person voice AI training startup; ICP sector but very early team.",
+        "unsure": false
+      },
+      "taxgpt": {
+        "slug": "taxgpt",
+        "tier": "A",
+        "reason": "45-person AI tax copilot startup; sizable team likely multi-state with thin HR.",
+        "unsure": false
+      },
+      "trellis-ai": {
+        "slug": "trellis-ai",
+        "tier": "A",
+        "reason": "55-person healthcare AI medication access startup; size strongly fits, but no description.",
+        "unsure": true
+      },
+      "vibrant-labs": {
+        "slug": "vibrant-labs",
+        "tier": "B",
+        "reason": "6-person AI evals infrastructure startup; tiny team, thin description.",
+        "unsure": true
+      },
+      "videogen": {
+        "slug": "videogen",
+        "tier": "B",
+        "reason": "6-person AI video generation startup; ICP shape but small team.",
+        "unsure": false
+      },
+      "zaymo": {
+        "slug": "zaymo",
+        "tier": "A",
+        "reason": "19-person AI marketing tools startup with ~500 brands; growing team needs benefits and payroll.",
+        "unsure": false
+      },
+      "warp": {
+        "slug": "warp",
+        "tier": "X",
+        "reason": "Runs payroll, HR, compliance and benefits for startups: a direct competitor.",
+        "unsure": false
+      },
+      "aiprise": {
+        "slug": "aiprise",
+        "tier": "A",
+        "reason": "65-person San Jose fintech compliance startup, VC-backed; likely needs benefits and multi-state help.",
+        "unsure": false
+      },
+      "avina": {
+        "slug": "avina",
+        "tier": "B",
+        "reason": "5-person AI sales tool; early-stage team, benefits need less certain.",
+        "unsure": false
+      },
+      "chariot-2": {
+        "slug": "chariot-2",
+        "tier": "A",
+        "reason": "24-person fintech payments infrastructure startup at a growth stage for formal benefits.",
+        "unsure": false
+      },
+      "coris": {
+        "slug": "coris",
+        "tier": "B",
+        "reason": "10-person VC-backed payments risk AI startup; small team, early benefits need.",
+        "unsure": false
+      },
+      "dart": {
+        "slug": "dart",
+        "tier": "B",
+        "reason": "10-person AI work management platform; small team, need less certain.",
+        "unsure": false
+      },
+      "entvin": {
+        "slug": "entvin",
+        "tier": "B",
+        "reason": "5-person life sciences regulatory AI startup; tiny team, location unclear.",
+        "unsure": true
+      },
+      "flagright": {
+        "slug": "flagright",
+        "tier": "B",
+        "reason": "58-person AML compliance platform serving 6 continents; US presence unclear.",
+        "unsure": true
+      },
+      "knowtex": {
+        "slug": "knowtex",
+        "tier": "A",
+        "reason": "35-person healthcare AI startup, right size for benefits and people ops.",
+        "unsure": false
+      },
+      "layerup": {
+        "slug": "layerup",
+        "tier": "B",
+        "reason": "11-person enterprise agentic AI OS; early team, need less certain.",
+        "unsure": false
+      },
+      "sigmamind-ai": {
+        "slug": "sigmamind-ai",
+        "tier": "B",
+        "reason": "12-person voice AI platform for call centers; small, early team.",
+        "unsure": false
+      },
+      "snaptrade": {
+        "slug": "snaptrade",
+        "tier": "B",
+        "reason": "17-person fintech trading API; right shape, but HQ location not stated.",
+        "unsure": true
+      },
+      "spade": {
+        "slug": "spade",
+        "tier": "A",
+        "reason": "30-person fintech data and AI platform, squarely in the ICP size and sector.",
+        "unsure": false
+      },
+      "affogato-ai": {
+        "slug": "affogato-ai",
+        "tier": "B",
+        "reason": "5-person AI creative studio; very small team, benefits need uncertain.",
+        "unsure": false
+      },
+      "anakin": {
+        "slug": "anakin",
+        "tier": "B",
+        "reason": "70-person web data infrastructure company; size fits, US base not stated.",
+        "unsure": true
+      },
+      "confido": {
+        "slug": "confido",
+        "tier": "A",
+        "reason": "65-person, fast-growing AI finance automation startup at the right size for HR outsourcing.",
+        "unsure": false
+      },
+      "datrics": {
+        "slug": "datrics",
+        "tier": "B",
+        "reason": "22-person healthcare coding AI company; size fits, location unclear.",
+        "unsure": true
+      },
+      "expent-inc": {
+        "slug": "expent-inc",
+        "tier": "B",
+        "reason": "10-person software procurement marketplace; early team, need less certain.",
+        "unsure": false
+      },
+      "mach9": {
+        "slug": "mach9",
+        "tier": "A",
+        "reason": "25-person San Francisco HQ AI CAD startup, VC-backed, fits size and location.",
+        "unsure": false
+      },
+      "openlayer": {
+        "slug": "openlayer",
+        "tier": "A",
+        "reason": "24-person AI governance platform startup, fits ICP size; description is thin.",
+        "unsure": true
+      },
+      "resquared": {
+        "slug": "resquared",
+        "tier": "A",
+        "reason": "40-person B2B SaaS marketing platform, at scale needing benefits and people ops.",
+        "unsure": false
+      },
+      "rootly": {
+        "slug": "rootly",
+        "tier": "A",
+        "reason": "75-person AI-native incident response SaaS, growing team without obvious HR depth.",
+        "unsure": false
+      },
+      "tavus": {
+        "slug": "tavus",
+        "tier": "A",
+        "reason": "75-person AI video/API startup, fits ICP size and tech sector.",
+        "unsure": false
+      },
+      "contextdev": {
+        "slug": "contextdev",
+        "tier": "B",
+        "reason": "6-person web data API startup; very early, first benefits possibly soon.",
+        "unsure": false
+      },
+      "lemonlime": {
+        "slug": "lemonlime",
+        "tier": "B",
+        "reason": "5-person automated growth tool for small business; tiny team, need uncertain.",
+        "unsure": false
+      },
+      "version-story-compare": {
+        "slug": "version-story-compare",
+        "tier": "A",
+        "reason": "30-person B2B legal tech startup, big enough for benefits and payroll pain without a dedicated HR team.",
+        "unsure": false
+      },
+      "warpbuild": {
+        "slug": "warpbuild",
+        "tier": "B",
+        "reason": "14-person CI infrastructure startup fits the size; HQ location and benefits setup unclear.",
+        "unsure": true
+      },
+      "waterplan": {
+        "slug": "waterplan",
+        "tier": "B",
+        "reason": "20-person climate SaaS fits the size, but team may be largely outside the US.",
+        "unsure": true
+      },
+      "autoresearch-inc": {
+        "slug": "autoresearch-inc",
+        "tier": "B",
+        "reason": "5-person AI infrastructure startup; early stage, so the benefits need is still emerging.",
+        "unsure": false
+      },
+      "avoca-systems": {
+        "slug": "avoca-systems",
+        "tier": "B",
+        "reason": "6-person healthcare AI startup; right sector but a very small team.",
+        "unsure": false
+      },
+      "callab-ai": {
+        "slug": "callab-ai",
+        "tier": "B",
+        "reason": "7-person AI contact center platform; right shape but early headcount.",
+        "unsure": false
+      },
+      "gatherhq": {
+        "slug": "gatherhq",
+        "tier": "B",
+        "reason": "9-person enterprise GTM AI startup with serial founders; nearing benefits-setup scale.",
+        "unsure": false
+      },
+      "hyperprobe": {
+        "slug": "hyperprobe",
+        "tier": "B",
+        "reason": "8-person AI debugging dev tool; early team, so the need is less certain.",
+        "unsure": false
+      },
+      "instabox": {
+        "slug": "instabox",
+        "tier": "B",
+        "reason": "6-person cloud VM startup for agents; description too thin to judge.",
+        "unsure": true
+      },
+      "native": {
+        "slug": "native",
+        "tier": "B",
+        "reason": "6-person marketing AI split between San Francisco and Oslo; US headcount likely small.",
+        "unsure": false
+      },
+      "nex": {
+        "slug": "nex",
+        "tier": "B",
+        "reason": "5-person GTM AI agents startup; very early team.",
+        "unsure": false
+      },
+      "omanta": {
+        "slug": "omanta",
+        "tier": "B",
+        "reason": "6-person healthcare research startup; sector fits, team is small.",
+        "unsure": false
+      },
+      "overshoot": {
+        "slug": "overshoot",
+        "tier": "B",
+        "reason": "5-person inference optimization startup; early-stage benefits need.",
+        "unsure": false
+      },
+      "pirislabs": {
+        "slug": "pirislabs",
+        "tier": "B",
+        "reason": "8-person photonic AI networking hardware startup; early team.",
+        "unsure": false
+      },
+      "prescience-inc": {
+        "slug": "prescience-inc",
+        "tier": "X",
+        "reason": "Sells health benefits and insurance to employers; competes for the customer's benefits role.",
+        "unsure": false
+      },
+      "verdun": {
+        "slug": "verdun",
+        "tier": "A",
+        "reason": "11-person AI security monitoring startup with ops staff, which raises payroll and benefits complexity.",
+        "unsure": false
+      },
+      "agentmail": {
+        "slug": "agentmail",
+        "tier": "A",
+        "reason": "10-person AI infrastructure API startup at the size where benefits and payroll need structure.",
+        "unsure": false
+      },
+      "auctor": {
+        "slug": "auctor",
+        "tier": "A",
+        "reason": "30-person B2B agentic platform, growing headcount with likely no dedicated HR.",
+        "unsure": false
+      },
+      "certus-ai": {
+        "slug": "certus-ai",
+        "tier": "B",
+        "reason": "8-person restaurant voice AI startup; early team.",
+        "unsure": false
+      },
+      "claim-health": {
+        "slug": "claim-health",
+        "tier": "B",
+        "reason": "6-person healthcare revenue AI startup; sector fits but team is small.",
+        "unsure": false
+      },
+      "diligencesquared-inc": {
+        "slug": "diligencesquared-inc",
+        "tier": "B",
+        "reason": "5-person AI due diligence startup; very early headcount.",
+        "unsure": false
+      },
+      "eloquent-ai": {
+        "slug": "eloquent-ai",
+        "tier": "A",
+        "reason": "12-person fintech AI operators startup, an ICP sector at a scale that needs benefits.",
+        "unsure": false
+      },
+      "expected-parrot": {
+        "slug": "expected-parrot",
+        "tier": "B",
+        "reason": "5-person AI customer simulation startup; early stage.",
+        "unsure": false
+      },
+      "f2": {
+        "slug": "f2",
+        "tier": "A",
+        "reason": "15-person AI platform for private markets; fintech-adjacent and scaling.",
+        "unsure": false
+      },
+      "hypercubic": {
+        "slug": "hypercubic",
+        "tier": "B",
+        "reason": "7-person AI mainframe modernization startup; early team.",
+        "unsure": false
+      },
+      "dailybot": {
+        "slug": "dailybot",
+        "tier": "B",
+        "reason": "11-person B2B productivity SaaS; right size, but no HR or multi-state signals given.",
+        "unsure": true
+      },
+      "10x-science": {
+        "slug": "10x-science",
+        "tier": "B",
+        "reason": "5-person AI biotech platform, very early; benefits need may be just starting.",
+        "unsure": false
+      },
+      "adentris": {
+        "slug": "adentris",
+        "tier": "B",
+        "reason": "5-person US healthcare IT AI startup; ICP vertical, but the team is tiny.",
+        "unsure": false
+      },
+      "sixtyfour": {
+        "slug": "sixtyfour",
+        "tier": "B",
+        "reason": "12-person AI infrastructure startup; fits the ICP shape, but HR need not evident.",
+        "unsure": false
+      },
+      "clearest-health": {
+        "slug": "clearest-health",
+        "tier": "B",
+        "reason": "11-person US healthcare IT company; right size, but no hiring signals given.",
+        "unsure": false
+      },
+      "truewind": {
+        "slug": "truewind",
+        "tier": "A",
+        "reason": "30-person San Francisco AI accounting startup; growing team with likely no dedicated HR.",
+        "unsure": false
+      },
+      "axle": {
+        "slug": "axle",
+        "tier": "A",
+        "reason": "20-person venture-backed fintech (Gradient, YC); sweet-spot size for benefits and payroll.",
+        "unsure": false
+      },
+      "metriport": {
+        "slug": "metriport",
+        "tier": "A",
+        "reason": "29-person healthcare data infrastructure startup; scaling team in a core ICP vertical.",
+        "unsure": false
+      },
+      "vantedgeai": {
+        "slug": "vantedgeai",
+        "tier": "B",
+        "reason": "11-person fintech serving New York and London clients; plausible, but the team is small.",
+        "unsure": false
+      },
+      "zomma": {
+        "slug": "zomma",
+        "tier": "B",
+        "reason": "5-person Summer 2026 fintech AI agent startup; very early for benefits.",
+        "unsure": false
+      },
+      "pelica": {
+        "slug": "pelica",
+        "tier": "B",
+        "reason": "5-person healthcare AI startup; ICP vertical, but small team.",
+        "unsure": false
+      },
+      "andy-ai": {
+        "slug": "andy-ai",
+        "tier": "B",
+        "reason": "5-person home health documentation AI; early-stage, need uncertain.",
+        "unsure": false
+      },
+      "artisan": {
+        "slug": "artisan",
+        "tier": "A",
+        "reason": "50-person AI employees company; scale suggests multi-state hiring and a thin HR function.",
+        "unsure": false
+      },
+      "brainbase-labs": {
+        "slug": "brainbase-labs",
+        "tier": "B",
+        "reason": "6-person enterprise agent infrastructure startup; thin description, early stage.",
+        "unsure": true
+      },
+      "clarion": {
+        "slug": "clarion",
+        "tier": "A",
+        "reason": "16-person New York healthcare AI startup that raised $5.4M; in-person team growing.",
+        "unsure": false
+      },
+      "coval": {
+        "slug": "coval",
+        "tier": "A",
+        "reason": "25-person AI agent evaluation platform; sweet-spot size for broker and PEO replacement.",
+        "unsure": false
+      },
+      "lingodotdev": {
+        "slug": "lingodotdev",
+        "tier": "B",
+        "reason": "7-person localization platform; small, and US location unclear.",
+        "unsure": true
+      },
+      "tamarind-bio": {
+        "slug": "tamarind-bio",
+        "tier": "A",
+        "reason": "20-person drug discovery AI platform with pharma customers; growing biotech-tech team.",
+        "unsure": false
+      },
+      "voker": {
+        "slug": "voker",
+        "tier": "B",
+        "reason": "6-person agent analytics SDK startup; early, need uncertain.",
+        "unsure": false
+      },
+      "bretton-ai": {
+        "slug": "bretton-ai",
+        "tier": "A",
+        "reason": "34-person fintech serving regulated banks; scaling team that likely lacks a deep HR function.",
+        "unsure": false
+      },
+      "chima": {
+        "slug": "chima",
+        "tier": "C",
+        "reason": "7-person team with a vague generative AI infrastructure description; little evidence of growth.",
+        "unsure": true
+      },
+      "converge": {
+        "slug": "converge",
+        "tier": "B",
+        "reason": "13-person AI ad growth platform; right size, but no hiring or HR signals.",
+        "unsure": false
+      },
+      "fiber-ai": {
+        "slug": "fiber-ai",
+        "tier": "B",
+        "reason": "8-person data API startup; small, plausible future benefits buyer.",
+        "unsure": false
+      },
+      "infisical": {
+        "slug": "infisical",
+        "tier": "A",
+        "reason": "70-person security infrastructure company; likely multi-state hiring and complex benefits.",
+        "unsure": false
+      },
+      "inventive-ai": {
+        "slug": "inventive-ai",
+        "tier": "B",
+        "reason": "15-person RFP automation SaaS; fits size, but need is less certain.",
+        "unsure": false
+      },
+      "agency": {
+        "slug": "agency",
+        "tier": "A",
+        "reason": "50-person AI security services firm with forward-deployed engineers; likely multi-state hiring, no HR team.",
+        "unsure": false
+      },
+      "arintra": {
+        "slug": "arintra",
+        "tier": "A",
+        "reason": "50-person healthcare AI platform for health systems; a size where benefits and multi-state payroll hurt.",
+        "unsure": false
+      },
+      "spinach-ai": {
+        "slug": "spinach-ai",
+        "tier": "B",
+        "reason": "6-person AI productivity startup; early, so the benefits need is less certain.",
+        "unsure": false
+      },
+      "sunlight": {
+        "slug": "sunlight",
+        "tier": "B",
+        "reason": "6-person fintech payments startup; tiny team, benefits setup may be early.",
+        "unsure": false
+      },
+      "unlayer": {
+        "slug": "unlayer",
+        "tier": "B",
+        "reason": "35-person content infrastructure company; good size, but the team may be largely non-US.",
+        "unsure": true
+      },
+      "curvenote": {
+        "slug": "curvenote",
+        "tier": "B",
+        "reason": "8-person scientific content platform; small team, uncertain benefits need.",
+        "unsure": false
+      },
+      "scispot-io": {
+        "slug": "scispot-io",
+        "tier": "B",
+        "reason": "16-person biotech data infrastructure; fits the ICP, but US location is unclear.",
+        "unsure": true
+      },
+      "staffbar": {
+        "slug": "staffbar",
+        "tier": "A",
+        "reason": "25-person Superwall subscription infrastructure, scaling; a classic no-HR-team SaaS fit.",
+        "unsure": false
+      },
+      "sully": {
+        "slug": "sully",
+        "tier": "A",
+        "reason": "44-person healthcare AI agents company; size and stage fit benefits and payroll pain.",
+        "unsure": false
+      },
+      "autosana": {
+        "slug": "autosana",
+        "tier": "B",
+        "reason": "5-person AI testing startup; very early, so the benefits need is uncertain.",
+        "unsure": false
+      },
+      "clicks-health": {
+        "slug": "clicks-health",
+        "tier": "B",
+        "reason": "11-person healthcare back-office AI startup; plausible first benefits setup.",
+        "unsure": false
+      },
+      "clidey": {
+        "slug": "clidey",
+        "tier": "B",
+        "reason": "5-person open-source data platform; tiny team, weak near-term need.",
+        "unsure": false
+      },
+      "confident-ai": {
+        "slug": "confident-ai",
+        "tier": "B",
+        "reason": "7-person AI evals platform; early-stage, benefits need less certain.",
+        "unsure": false
+      },
+      "ergo": {
+        "slug": "ergo",
+        "tier": "B",
+        "reason": "9-person revenue AI startup; small, likely approaching a first group plan.",
+        "unsure": false
+      },
+      "manufact": {
+        "slug": "manufact",
+        "tier": "B",
+        "reason": "5-person MCP cloud infrastructure; very small team.",
+        "unsure": false
+      },
+      "notte": {
+        "slug": "notte",
+        "tier": "B",
+        "reason": "5-person browser infrastructure for AI agents; very early, US presence unclear.",
+        "unsure": true
+      },
+      "promptless": {
+        "slug": "promptless",
+        "tier": "B",
+        "reason": "5-person AI docs startup; tiny team, uncertain benefits need.",
+        "unsure": false
+      },
+      "trelium": {
+        "slug": "trelium",
+        "tier": "B",
+        "reason": "11-person enterprise AI agents startup; plausible, but still early.",
+        "unsure": false
+      },
+      "unsiloed-ai": {
+        "slug": "unsiloed-ai",
+        "tier": "B",
+        "reason": "7-person document parsing API; small team, need less certain.",
+        "unsure": false
+      },
+      "uplane": {
+        "slug": "uplane",
+        "tier": "A",
+        "reason": "26-person AI marketing company scaling fast; fits the ICP size, though location is unclear.",
+        "unsure": true
+      },
+      "arva-ai": {
+        "slug": "arva-ai",
+        "tier": "A",
+        "reason": "20-person banking AI company that is 'always hiring'; growth drives benefits and payroll load.",
+        "unsure": true
+      },
+      "careforce": {
+        "slug": "careforce",
+        "tier": "B",
+        "reason": "9-person healthcare AI workers startup; early-stage, need plausible.",
+        "unsure": false
+      },
+      "cekura-ai": {
+        "slug": "cekura-ai",
+        "tier": "B",
+        "reason": "15-person voice AI QA company with 75+ customers; growing, need moderately likely.",
+        "unsure": false
+      },
+      "centralize": {
+        "slug": "centralize",
+        "tier": "B",
+        "reason": "9-person sales intelligence startup; small, benefits need uncertain.",
+        "unsure": false
+      },
+      "codes-health": {
+        "slug": "codes-health",
+        "tier": "A",
+        "reason": "45-person AI medical records firm operating nationwide; likely multi-state hiring, thin HR.",
+        "unsure": false
+      },
+      "superunit": {
+        "slug": "superunit",
+        "tier": "B",
+        "reason": "Five-person AI verification startup; venture-backed but too early to signal benefits or multi-state pain.",
+        "unsure": false
+      },
+      "syntra": {
+        "slug": "syntra",
+        "tier": "B",
+        "reason": "Eight-person healthcare payments startup scaling nationwide; early team likely needs benefits soon.",
+        "unsure": false
+      },
+      "thunder-compute": {
+        "slug": "thunder-compute",
+        "tier": "B",
+        "reason": "Ten-person GPU cloud infrastructure startup; right shape, but no explicit hiring or benefits signal.",
+        "unsure": false
+      },
+      "unsloth-ai": {
+        "slug": "unsloth-ai",
+        "tier": "B",
+        "reason": "Twelve-person open-source AI startup; fits stage, but US employee base is uncertain.",
+        "unsure": true
+      },
+      "veles": {
+        "slug": "veles",
+        "tier": "B",
+        "reason": "Five-person CPQ startup; very early team with an uncertain near-term benefits need.",
+        "unsure": false
+      },
+      "yarn-2": {
+        "slug": "yarn-2",
+        "tier": "B",
+        "reason": "Six-person agentic video startup; fits the ICP shape, but HR need is unproven.",
+        "unsure": false
+      },
+      "zep-ai": {
+        "slug": "zep-ai",
+        "tier": "B",
+        "reason": "Ten-person enterprise context-layer AI startup; plausible early benefits setup buyer.",
+        "unsure": false
+      },
+      "zeropath": {
+        "slug": "zeropath",
+        "tier": "B",
+        "reason": "Ten-person security developer tool; right stage, but no hiring-scale signal.",
+        "unsure": false
+      },
+      "aisdr": {
+        "slug": "aisdr",
+        "tier": "B",
+        "reason": "34-person AI sales agent company sized well, but team location possibly outside US.",
+        "unsure": true
+      },
+      "bluedot": {
+        "slug": "bluedot",
+        "tier": "B",
+        "reason": "15-person fintech growing fast; plausible benefits and payroll need as team expands.",
+        "unsure": false
+      },
+      "campfire-2": {
+        "slug": "campfire-2",
+        "tier": "A",
+        "reason": "190-person fast-growing AI ERP startup; large team without obvious HR depth fits the upper ICP range.",
+        "unsure": false
+      },
+      "casca": {
+        "slug": "casca",
+        "tier": "A",
+        "reason": "40-person AI fintech \"scaling team very quickly\"; growing headcount fits multi-state benefits pain.",
+        "unsure": false
+      },
+      "cedalio": {
+        "slug": "cedalio",
+        "tier": "B",
+        "reason": "Six-person AI finance-agent startup; early stage with an uncertain benefits need.",
+        "unsure": false
+      },
+      "combinehealth": {
+        "slug": "combinehealth",
+        "tier": "B",
+        "reason": "15-person healthcare RCM AI startup; fits the vertical, but description is thin.",
+        "unsure": true
+      },
+      "corgea": {
+        "slug": "corgea",
+        "tier": "B",
+        "reason": "Six-person appsec startup; right space, but too small to show clear HR pain.",
+        "unsure": false
+      },
+      "dili": {
+        "slug": "dili",
+        "tier": "C",
+        "reason": "Builds labor compliance and payroll tooling for construction; adjacent offering, unlikely buyer.",
+        "unsure": false
+      },
+      "litellm": {
+        "slug": "litellm",
+        "tier": "A",
+        "reason": "20-person seed-funded open-source LLM gateway; growing US team fits the benefits setup stage.",
+        "unsure": false
+      },
+      "nowadays": {
+        "slug": "nowadays",
+        "tier": "B",
+        "reason": "12-person AI events platform; fits ICP shape, but needs moderate.",
+        "unsure": false
+      },
+      "numen": {
+        "slug": "numen",
+        "tier": "B",
+        "reason": "18-person cancer diagnostics startup; biotech fits, but there is no description.",
+        "unsure": true
+      },
+      "omnistrate": {
+        "slug": "omnistrate",
+        "tier": "B",
+        "reason": "25-person B2B infrastructure SaaS; good size, but no growth or hiring signal.",
+        "unsure": false
+      },
+      "outset": {
+        "slug": "outset",
+        "tier": "A",
+        "reason": "120-person AI user-interview SaaS; mid-size team likely needs strong benefits and multi-state ops.",
+        "unsure": false
+      },
+      "propexo": {
+        "slug": "propexo",
+        "tier": "B",
+        "reason": "Six-person CRE integrations API; early team with an uncertain benefits need.",
+        "unsure": false
+      },
+      "punchcard": {
+        "slug": "punchcard",
+        "tier": "B",
+        "reason": "Six-person audit AI startup; right shape, but small team.",
+        "unsure": false
+      },
+      "rollstack-2": {
+        "slug": "rollstack-2",
+        "tier": "A",
+        "reason": "30-person NY-based, remote-friendly, Insight-backed SaaS; multi-state payroll and benefits pain likely.",
+        "unsure": false
+      },
+      "scanbase": {
+        "slug": "scanbase",
+        "tier": "B",
+        "reason": "Ten-person diagnostics API healthcare startup; plausible but early.",
+        "unsure": false
+      },
+      "lanesurf": {
+        "slug": "lanesurf",
+        "tier": "A",
+        "reason": "14-person venture-backed AI agents startup in US logistics; growing team likely needs benefits and payroll ops.",
+        "unsure": false
+      },
+      "lapel": {
+        "slug": "lapel",
+        "tier": "A",
+        "reason": "14-person B2B customer-data infrastructure startup; right size for outsourced benefits and people ops.",
+        "unsure": false
+      },
+      "lark": {
+        "slug": "lark",
+        "tier": "B",
+        "reason": "5-person E2E testing startup; right space but early, benefits need less certain.",
+        "unsure": false
+      },
+      "leaping-ai": {
+        "slug": "leaping-ai",
+        "tier": "B",
+        "reason": "13-person AI voice agents platform fits size; US location not stated in description.",
+        "unsure": true
+      },
+      "lexi": {
+        "slug": "lexi",
+        "tier": "A",
+        "reason": "15-person AI legal OS startup; scaling team without HR fits benefits and payroll need.",
+        "unsure": false
+      },
+      "liquid-compute": {
+        "slug": "liquid-compute",
+        "tier": "B",
+        "reason": "5-person fintech exchange pending CFTC regulation; description empty, need unclear.",
+        "unsure": true
+      },
+      "mastra": {
+        "slug": "mastra",
+        "tier": "A",
+        "reason": "30-person open-source AI framework team from Gatsby devs; likely multi-state hiring, benefits need.",
+        "unsure": false
+      },
+      "moss": {
+        "slug": "moss",
+        "tier": "B",
+        "reason": "5-person real-time semantic search startup; ICP shape but early-stage need.",
+        "unsure": false
+      },
+      "naive": {
+        "slug": "naive",
+        "tier": "A",
+        "reason": "12-person AI research lab building agent infrastructure; size fits benefits and people-ops outsourcing.",
+        "unsure": false
+      },
+      "nitrode": {
+        "slug": "nitrode",
+        "tier": "B",
+        "reason": "8-person AI research company for game development; plausible early benefits buyer.",
+        "unsure": false
+      },
+      "nomi": {
+        "slug": "nomi",
+        "tier": "B",
+        "reason": "5-person realtime sales copilot startup; small team, benefits need uncertain.",
+        "unsure": false
+      },
+      "patent-watch": {
+        "slug": "patent-watch",
+        "tier": "B",
+        "reason": "6-person AI patent infringement startup; right shape, early stage.",
+        "unsure": false
+      },
+      "perspectives-health": {
+        "slug": "perspectives-health",
+        "tier": "B",
+        "reason": "5-person behavioral health AI startup; healthcare IT fits ICP but very small.",
+        "unsure": false
+      },
+      "photonium": {
+        "slug": "photonium",
+        "tier": "B",
+        "reason": "6-person AI optical design software startup; plausible but small team.",
+        "unsure": false
+      },
+      "procindex": {
+        "slug": "procindex",
+        "tier": "B",
+        "reason": "5-person AI accounting team for construction; ICP shape, early benefits need.",
+        "unsure": false
+      },
+      "s2-dev": {
+        "slug": "s2-dev",
+        "tier": "B",
+        "reason": "5-person streaming API infrastructure startup; fits shape, small team.",
+        "unsure": false
+      },
+      "specific-labs": {
+        "slug": "specific-labs",
+        "tier": "B",
+        "reason": "7-person AI data and environments startup; plausible early benefits need.",
+        "unsure": false
+      },
+      "stormy": {
+        "slug": "stormy",
+        "tier": "B",
+        "reason": "5-person AI office ops for trades shops; small team, need less certain.",
+        "unsure": false
+      },
+      "trainloop": {
+        "slug": "trainloop",
+        "tier": "A",
+        "reason": "12-person agent training infrastructure startup; size fits, though description is empty.",
+        "unsure": true
+      },
+      "weave-3": {
+        "slug": "weave-3",
+        "tier": "A",
+        "reason": "20-person engineering AI spend startup used by 1000+ orgs; scaling team needs benefits ops.",
+        "unsure": false
+      },
+      "angstrom-ai": {
+        "slug": "angstrom-ai",
+        "tier": "B",
+        "reason": "5-person biotech simulation startup from Cambridge; may be UK-based, outside US ICP.",
+        "unsure": true
+      },
+      "arini": {
+        "slug": "arini",
+        "tier": "A",
+        "reason": "17-person healthcare operations platform with forward deployed engineers; likely multi-state hiring.",
+        "unsure": false
+      },
+      "asha-health": {
+        "slug": "asha-health",
+        "tier": "B",
+        "reason": "9-person healthcare AI startup; fits vertical, description thin.",
+        "unsure": true
+      },
+      "centauri-ai": {
+        "slug": "centauri-ai",
+        "tier": "B",
+        "reason": "5-person AI coding agent management startup; small, benefits need uncertain.",
+        "unsure": false
+      },
+      "cheers": {
+        "slug": "cheers",
+        "tier": "B",
+        "reason": "6-person San Francisco local visibility startup; US-based but small team.",
+        "unsure": false
+      },
+      "dataleap": {
+        "slug": "dataleap",
+        "tier": "B",
+        "reason": "7-person AI agent platform; venture-backed B2B fits ICP, but too small for urgent benefits need.",
+        "unsure": false
+      },
+      "gauge": {
+        "slug": "gauge",
+        "tier": "B",
+        "reason": "5-person AI marketing startup; right profile, but benefits and payroll need likely early.",
+        "unsure": false
+      },
+      "hatchet-run": {
+        "slug": "hatchet-run",
+        "tier": "B",
+        "reason": "7-person developer infrastructure startup; ICP shape, no dedicated HR, but small team.",
+        "unsure": false
+      },
+      "mem0": {
+        "slug": "mem0",
+        "tier": "B",
+        "reason": "10-person AI infrastructure startup; growing team likely needs benefits soon, no HR signals yet.",
+        "unsure": false
+      },
+      "meticulate": {
+        "slug": "meticulate",
+        "tier": "B",
+        "reason": "5-person AI sales platform, YC-backed; fits ICP, but very early for benefits pain.",
+        "unsure": false
+      },
+      "planbase": {
+        "slug": "planbase",
+        "tier": "C",
+        "reason": "Sells workforce and payroll tools for clinics, adjacent to excluded payroll software; tiny team.",
+        "unsure": true
+      },
+      "pointone": {
+        "slug": "pointone",
+        "tier": "A",
+        "reason": "35-person AI-native legal time platform; size where benefits, payroll and compliance burden founders.",
+        "unsure": false
+      },
+      "prosights": {
+        "slug": "prosights",
+        "tier": "A",
+        "reason": "14-person New York finance data services firm; professional services ICP, scaling team.",
+        "unsure": false
+      },
+      "revyl": {
+        "slug": "revyl",
+        "tier": "A",
+        "reason": "16-person cloud agent infrastructure startup; growing team likely lacks HR, needs benefits.",
+        "unsure": false
+      },
+      "understood-care": {
+        "slug": "understood-care",
+        "tier": "B",
+        "reason": "7-person Medicare patient advocacy startup; healthcare ICP fit, but small team.",
+        "unsure": false
+      },
+      "agentcollect": {
+        "slug": "agentcollect",
+        "tier": "A",
+        "reason": "42-person AI fintech with enterprise customers; scaling headcount likely multi-state, thin HR.",
+        "unsure": false
+      },
+      "boundary": {
+        "slug": "boundary",
+        "tier": "B",
+        "reason": "10-person developer tooling startup building BAML; fits ICP, benefits need less certain.",
+        "unsure": false
+      },
+      "cair-health": {
+        "slug": "cair-health",
+        "tier": "B",
+        "reason": "6-person healthcare RCM AI startup; VC-backed fit, but small headcount.",
+        "unsure": false
+      },
+      "concourse": {
+        "slug": "concourse",
+        "tier": "A",
+        "reason": "15-person AI finance platform, $20M raised; well-funded, scaling team needs benefits and people ops.",
+        "unsure": false
+      },
+      "fours": {
+        "slug": "fours",
+        "tier": "A",
+        "reason": "76-person B2B SaaS revenue infrastructure; large team with thin HR, likely multi-state complexity.",
+        "unsure": false
+      },
+      "hockeystack": {
+        "slug": "hockeystack",
+        "tier": "X",
+        "reason": "HockeyStack is already Spine's named customer; not a new outbound target.",
+        "unsure": false
+      },
+      "maven-bio": {
+        "slug": "maven-bio",
+        "tier": "B",
+        "reason": "10-person biopharma intelligence platform; biotech-adjacent ICP fit, modest team size.",
+        "unsure": false
+      },
+      "metal": {
+        "slug": "metal",
+        "tier": "A",
+        "reason": "17-person AI platform for private capital; growing VC-backed team in prime benefits window.",
+        "unsure": false
+      },
+      "miracle": {
+        "slug": "miracle",
+        "tier": "B",
+        "reason": "7-person clinical trial software startup; biotech fit, but small team.",
+        "unsure": false
+      },
+      "novelcare": {
+        "slug": "novelcare",
+        "tier": "B",
+        "reason": "5-person clinical trial recruitment startup; healthcare fit, very early stage.",
+        "unsure": false
+      },
+      "prosper": {
+        "slug": "prosper",
+        "tier": "A",
+        "reason": "60-person healthcare AI phone agents; sizable team likely needs benefits and multi-state compliance.",
+        "unsure": false
+      },
+      "readily": {
+        "slug": "readily",
+        "tier": "A",
+        "reason": "20-person healthcare compliance AI startup; growing team fits benefits and people ops need.",
+        "unsure": false
+      },
+      "salient": {
+        "slug": "salient",
+        "tier": "A",
+        "reason": "40-person AI lender automation, actively hiring; scaling headcount strains HR and benefits.",
+        "unsure": false
+      },
+      "silimate": {
+        "slug": "silimate",
+        "tier": "B",
+        "reason": "8-person AI chip design tools startup; ICP shape, benefits need uncertain at size.",
+        "unsure": false
+      },
+      "twine": {
+        "slug": "twine",
+        "tier": "B",
+        "reason": "6-person AI sales workspace startup; fits profile, but small team.",
+        "unsure": false
+      },
+      "skyhook": {
+        "slug": "skyhook",
+        "tier": "B",
+        "reason": "5-person Kubernetes tooling startup; right shape but tiny team, benefits need early.",
+        "unsure": false
+      },
+      "sola": {
+        "slug": "sola",
+        "tier": "B",
+        "reason": "5-person workflow automation copilot; early-stage SaaS, benefits/payroll need still small.",
+        "unsure": false
+      },
+      "speccheck": {
+        "slug": "speccheck",
+        "tier": "B",
+        "reason": "5-person optical B2B software; venture-backed but very small team.",
+        "unsure": false
+      },
+      "spine-ai": {
+        "slug": "spine-ai",
+        "tier": "B",
+        "reason": "7-person AI agent workspace; name overlap only, not a competitor; small team.",
+        "unsure": false
+      },
+      "strada": {
+        "slug": "strada",
+        "tier": "A",
+        "reason": "16-person AI agents for insurance carriers; growing US startup needing benefits and payroll.",
+        "unsure": false
+      },
+      "syncly": {
+        "slug": "syncly",
+        "tier": "B",
+        "reason": "15-person, $2.1M ARR video AI; founders' prior startup Korean, US footprint unclear.",
+        "unsure": true
+      },
+      "vector": {
+        "slug": "vector",
+        "tier": "A",
+        "reason": "20-person B2B advertising SaaS; scaling team fits benefits and people-ops need.",
+        "unsure": false
+      },
+      "agave": {
+        "slug": "agave",
+        "tier": "A",
+        "reason": "50-person construction AI with 600+ customers; sized for multi-state HR and benefits.",
+        "unsure": false
+      },
+      "aviaryai": {
+        "slug": "aviaryai",
+        "tier": "B",
+        "reason": "10-person fintech voice AI; right shape, need less pressing at this size.",
+        "unsure": false
+      },
+      "beam": {
+        "slug": "beam",
+        "tier": "B",
+        "reason": "5-person AI cloud platform; fits ICP keywords but very small team.",
+        "unsure": false
+      },
+      "blaze": {
+        "slug": "blaze",
+        "tier": "B",
+        "reason": "10-person marketing automation startup; plausible but early.",
+        "unsure": false
+      },
+      "broccoli-ai": {
+        "slug": "broccoli-ai",
+        "tier": "A",
+        "reason": "85 people post-Series A (Khosla); rapid hiring drives benefits and multi-state compliance.",
+        "unsure": false
+      },
+      "cinder-2": {
+        "slug": "cinder-2",
+        "tier": "A",
+        "reason": "30-person AI safety infrastructure; growing team with no likely dedicated HR.",
+        "unsure": false
+      },
+      "ciro": {
+        "slug": "ciro",
+        "tier": "B",
+        "reason": "5-person GTM AI agent; early stage, benefits need still small.",
+        "unsure": false
+      },
+      "cogram": {
+        "slug": "cogram",
+        "tier": "B",
+        "reason": "15-person AI for architects; possibly Europe-based, US presence unclear.",
+        "unsure": true
+      },
+      "flair-labs": {
+        "slug": "flair-labs",
+        "tier": "B",
+        "reason": "6-person mortgage AI platform; right profile but tiny team.",
+        "unsure": false
+      },
+      "growthbook": {
+        "slug": "growthbook",
+        "tier": "A",
+        "reason": "46-person open-source SaaS, likely distributed; multi-state payroll and benefits pain.",
+        "unsure": false
+      },
+      "medplum": {
+        "slug": "medplum",
+        "tier": "A",
+        "reason": "20-person healthcare IT API startup; healthcare vertical in ICP, scaling team.",
+        "unsure": false
+      },
+      "nash-2": {
+        "slug": "nash-2",
+        "tier": "C",
+        "reason": "Finance platform for borderless businesses in Africa; likely non-US team.",
+        "unsure": false
+      },
+      "propelauth": {
+        "slug": "propelauth",
+        "tier": "B",
+        "reason": "5-person B2B auth SaaS; fits shape but very small.",
+        "unsure": false
+      },
+      "pump-co": {
+        "slug": "pump-co",
+        "tier": "A",
+        "reason": "75-person fintech cloud savings startup; sized for benefits renewals and multi-state hiring.",
+        "unsure": false
+      },
+      "reality-defender": {
+        "slug": "reality-defender",
+        "tier": "A",
+        "reason": "54-person enterprise deepfake detection; growing venture-backed team needs benefits and people ops.",
+        "unsure": false
+      },
+      "redbrick-ai": {
+        "slug": "redbrick-ai",
+        "tier": "B",
+        "reason": "13-person radiology AI infrastructure; UK references make US base uncertain.",
+        "unsure": true
+      },
+      "relate": {
+        "slug": "relate",
+        "tier": "B",
+        "reason": "7-person B2B CRM; early team, modest benefits need.",
+        "unsure": false
+      },
+      "silkchart": {
+        "slug": "silkchart",
+        "tier": "B",
+        "reason": "8-person AI sales assistant; right shape, small team.",
+        "unsure": false
+      },
+      "luca-iq": {
+        "slug": "luca-iq",
+        "tier": "B",
+        "reason": "Five-person fintech tax API startup; early-stage, so the benefits need is still emerging.",
+        "unsure": false
+      },
+      "runanywhere": {
+        "slug": "runanywhere",
+        "tier": "B",
+        "reason": "Five-person AI inference infrastructure startup; right sector, but very small team.",
+        "unsure": false
+      },
+      "ambral": {
+        "slug": "ambral",
+        "tier": "B",
+        "reason": "Five-person AI model optimization startup; ICP sector, but early headcount.",
+        "unsure": false
+      },
+      "asteroid": {
+        "slug": "asteroid",
+        "tier": "B",
+        "reason": "Six-person healthcare integration startup; fits sector, but the team is small.",
+        "unsure": false
+      },
+      "blindpay": {
+        "slug": "blindpay",
+        "tier": "B",
+        "reason": "Nine-person stablecoin payments fintech; fits sector, but US base unclear.",
+        "unsure": true
+      },
+      "calltree": {
+        "slug": "calltree",
+        "tier": "A",
+        "reason": "14-person enterprise AI support startup; growing team likely needs benefits and payroll help.",
+        "unsure": false
+      },
+      "cotool": {
+        "slug": "cotool",
+        "tier": "B",
+        "reason": "Eight-person AI security agents startup; ICP shape, but needs are moderate at this size.",
+        "unsure": false
+      },
+      "dedalus-labs": {
+        "slug": "dedalus-labs",
+        "tier": "B",
+        "reason": "Six-person AI agent compute infrastructure startup; early-stage team.",
+        "unsure": false
+      },
+      "delineate": {
+        "slug": "delineate",
+        "tier": "A",
+        "reason": "20-person AI clinical trials company with pharma customers; scaling team needs HR/benefits.",
+        "unsure": false
+      },
+      "embedder": {
+        "slug": "embedder",
+        "tier": "B",
+        "reason": "Six-person SF-based AI firmware startup; ICP location and sector, but a small team.",
+        "unsure": false
+      },
+      "hud": {
+        "slug": "hud",
+        "tier": "A",
+        "reason": "24-person AI data platform with 50+ customers; scaling headcount fits benefits/PEO pain.",
+        "unsure": false
+      },
+      "hyperspell": {
+        "slug": "hyperspell",
+        "tier": "B",
+        "reason": "Eight-person AI context infrastructure startup; right shape, but early.",
+        "unsure": false
+      },
+      "infinite": {
+        "slug": "infinite",
+        "tier": "B",
+        "reason": "Eight-person AI-native payments fintech; fits sector, but a small team.",
+        "unsure": false
+      },
+      "item": {
+        "slug": "item",
+        "tier": "B",
+        "reason": "Six-person AI-native CRM startup; ICP sector, but early headcount.",
+        "unsure": false
+      },
+      "kernel": {
+        "slug": "kernel",
+        "tier": "A",
+        "reason": "22-person Accel-backed agent infrastructure startup; growing team fits the benefits need.",
+        "unsure": false
+      },
+      "leadbay": {
+        "slug": "leadbay",
+        "tier": "C",
+        "reason": "Eight-person sales data API; founders appear non-US, so US benefits need is uncertain.",
+        "unsure": true
+      },
+      "mindfort": {
+        "slug": "mindfort",
+        "tier": "B",
+        "reason": "Six-person autonomous security startup; ICP sector, but a small team.",
+        "unsure": false
+      },
+      "ondeck-ai": {
+        "slug": "ondeck-ai",
+        "tier": "B",
+        "reason": "Six-person vision AI infrastructure startup; early-stage team.",
+        "unsure": false
+      },
+      "osmosis": {
+        "slug": "osmosis",
+        "tier": "B",
+        "reason": "Six-person RL post-training platform; ICP sector, but small headcount.",
+        "unsure": false
+      },
+      "salespatriot": {
+        "slug": "salespatriot",
+        "tier": "A",
+        "reason": "30-person supply chain AI company; scaling team likely carries multi-state HR load.",
+        "unsure": false
+      },
+      "synthio-labs": {
+        "slug": "synthio-labs",
+        "tier": "A",
+        "reason": "29-person pharma GTM AI platform with field teams; likely multi-state hiring.",
+        "unsure": false
+      },
+      "tinfoil": {
+        "slug": "tinfoil",
+        "tier": "B",
+        "reason": "Five-person encrypted AI startup; fits sector, but very early.",
+        "unsure": false
+      },
+      "toothy-ai": {
+        "slug": "toothy-ai",
+        "tier": "A",
+        "reason": "15-person healthcare AI startup; growing team likely needs benefits and payroll support.",
+        "unsure": false
+      },
+      "veritus": {
+        "slug": "veritus",
+        "tier": "B",
+        "reason": "Ten-person lending AI fintech; right shape, with a moderately sized team.",
+        "unsure": false
+      },
+      "anthrogen": {
+        "slug": "anthrogen",
+        "tier": "A",
+        "reason": "15-person AI biotech with experimental infrastructure; growing team fits the benefits need.",
+        "unsure": false
+      },
+      "strac": {
+        "slug": "strac",
+        "tier": "B",
+        "reason": "8-person B2B security SaaS; venture-backed tech startup, but a small team makes the benefits need less certain.",
+        "unsure": false
+      },
+      "tank-payments": {
+        "slug": "tank-payments",
+        "tier": "B",
+        "reason": "10-person fintech infrastructure startup; right shape, early headcount.",
+        "unsure": false
+      },
+      "thera": {
+        "slug": "thera",
+        "tier": "X",
+        "reason": "Offers global payroll in its finance OS, which overlaps the customer's offering.",
+        "unsure": false
+      },
+      "trellus": {
+        "slug": "trellus",
+        "tier": "B",
+        "reason": "8-person B2B sales SaaS; fits the ICP shape but is small.",
+        "unsure": false
+      },
+      "velt": {
+        "slug": "velt",
+        "tier": "B",
+        "reason": "15-person B2B infrastructure SDK; tech startup with a growing team.",
+        "unsure": false
+      },
+      "vimmerse": {
+        "slug": "vimmerse",
+        "tier": "B",
+        "reason": "10-person AI API platform; right sector, small headcount.",
+        "unsure": false
+      },
+      "workflow86": {
+        "slug": "workflow86",
+        "tier": "B",
+        "reason": "6-person agentic workflow platform; very small, and US presence is unclear.",
+        "unsure": true
+      },
+      "adni": {
+        "slug": "adni",
+        "tier": "B",
+        "reason": "5-person healthcare startup; fits the ICP sector but is very early stage.",
+        "unsure": false
+      },
+      "authzed": {
+        "slug": "authzed",
+        "tier": "A",
+        "reason": "31-person authorization infrastructure startup; fits the ICP size for benefits and people ops.",
+        "unsure": false
+      },
+      "coast": {
+        "slug": "coast",
+        "tier": "A",
+        "reason": "35-person B2B infrastructure platform for enterprises; squarely in ICP size.",
+        "unsure": false
+      },
+      "contraforce": {
+        "slug": "contraforce",
+        "tier": "B",
+        "reason": "15-person AI security platform; right shape, need less certain.",
+        "unsure": false
+      },
+      "cyble": {
+        "slug": "cyble",
+        "tier": "B",
+        "reason": "197 people with many global offices and Georgia HQ; likely has HR staff already.",
+        "unsure": false
+      },
+      "dots-2": {
+        "slug": "dots-2",
+        "tier": "B",
+        "reason": "10-person contractor payouts API; adjacent to payroll but not a competitor.",
+        "unsure": false
+      },
+      "epsilon3-inc": {
+        "slug": "epsilon3-inc",
+        "tier": "A",
+        "reason": "Fully remote US-based SaaS team of 12; multi-state hiring pain.",
+        "unsure": false
+      },
+      "forage-2": {
+        "slug": "forage-2",
+        "tier": "A",
+        "reason": "66-person US fintech payments API; strong size fit, likely multi-state.",
+        "unsure": false
+      },
+      "jestor": {
+        "slug": "jestor",
+        "tier": "B",
+        "reason": "12-person internal tools platform; HQ location not stated.",
+        "unsure": true
+      },
+      "levro": {
+        "slug": "levro",
+        "tier": "B",
+        "reason": "12-person fintech payments platform; right sector, small team.",
+        "unsure": false
+      },
+      "medme-health": {
+        "slug": "medme-health",
+        "tier": "B",
+        "reason": "60-person healthcare IT company; size fits, but US base not stated.",
+        "unsure": true
+      },
+      "mobileboost": {
+        "slug": "mobileboost",
+        "tier": "B",
+        "reason": "15-person AI developer tool; tech startup with modest headcount.",
+        "unsure": false
+      },
+      "navattic": {
+        "slug": "navattic",
+        "tier": "A",
+        "reason": "40-person B2B SaaS for sales and marketing teams; strong ICP size fit.",
+        "unsure": false
+      },
+      "oneschema": {
+        "slug": "oneschema",
+        "tier": "B",
+        "reason": "20-person B2B data platform; plausible benefits buyer.",
+        "unsure": false
+      },
+      "popl": {
+        "slug": "popl",
+        "tier": "A",
+        "reason": "70-person AI GTM SaaS platform; scaling team that likely needs benefits and people ops.",
+        "unsure": false
+      },
+      "slope": {
+        "slug": "slope",
+        "tier": "B",
+        "reason": "16-person B2B payments fintech; right shape, need less certain.",
+        "unsure": false
+      },
+      "varos": {
+        "slug": "varos",
+        "tier": "B",
+        "reason": "9-person AI agents startup; early team.",
+        "unsure": false
+      },
+      "venu-ai": {
+        "slug": "venu-ai",
+        "tier": "C",
+        "reason": "5-person B2B event automation startup; very early, unlikely buyer now.",
+        "unsure": false
+      }
+    }
+  },
+  "errored_chunks": 0
+}
