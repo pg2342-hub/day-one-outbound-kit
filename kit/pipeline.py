@@ -259,9 +259,9 @@ def stage_signals(now: datetime | None = None) -> None:
             if t["tier"] not in ("A", "B"):
                 continue
             b = boards[t["slug"]]
-            h = sources.hiring_signal(b["jobs"], icp["signal_roles"], now)
+            h = sources.hiring_signal(b["jobs"] if b["confirmed_by"] else [], icp["signal_roles"], now)
             f = funding[t["slug"]]
-            rows.append(dict(t, board=b["board"], board_url=b["url"], hiring=h, form_d=f,
+            rows.append(dict(t, board=b["board"], board_url=b["url"], board_confirmed_by=b["confirmed_by"], hiring=h, form_d=f,
                              live_signal=bool(h["matched"]) or bool(f)))
         write(RUNS / c["slug"] / "signals.json", rows)
 
@@ -300,29 +300,48 @@ def facts_for(row: dict) -> list[str]:
     for d in row["form_d"][:1]:
         f.append(f"filed a Form D with the SEC on {d['filed']}")
     if row.get("one_liner"):
-        f.append(f"describes itself as: {row['one_liner']}")
+        f.append(f"describes itself as: {row['one_liner'].strip()}")
     return f
 
 
-def check_opener(op: dict, allowed: dict[str, list[str]], names: dict[str, str]) -> list[str]:
-    """Code checks on one drafted opener. Empty list = passes."""
+def check_opener(op: dict, allowed: dict[str, list[str]], others: dict[str, str]) -> list[str]:
+    """Code checks on one drafted opener. Empty list = passes.
+
+    The opener must rest on one of the facts it was given, and every date or number in it must come from those
+    facts. `others` maps the other accounts' slugs to names, so a line that names a different account is caught.
+    """
     problems = []
     facts = allowed.get(op["slug"])
     if facts is None:
         return ["account was not in the list given"]
+    facts = [f.strip() for f in facts]
     if op["fact_used"].strip() not in facts:
         problems.append("fact_used is not one of the facts given")
-    line = op["line"].lower()
-    # dates and role titles quoted in the line must come from the facts
+    pool = " ".join(facts).lower()
     for date in re.findall(r"\d{4}-\d{2}-\d{2}", op["line"]):
-        if not any(date in f for f in facts):
+        if date not in pool:
             problems.append(f"date {date} not in facts")
-    if re.search(r"\$\s?\d|\d+\s?(%|percent|x\b)", line) and not any(
-            re.search(r"\$\s?\d|\d+\s?(%|percent)", f.lower()) for f in facts):
-        problems.append("line quotes a number that is not in the facts")
-    if names.get(op["slug"], "").lower().split(" ")[0] not in line and "{{company}}" not in line:
-        problems.append("line does not name the account")
+    for num in re.findall(r"(?<![a-z0-9])\$?\d[\d,.]*\s?(?:%|x\b|k\b|m\b|million|billion)?", op["line"].lower()):
+        core = re.sub(r"[^\d.]", "", num)
+        if core and core not in re.sub(r"[,]", "", pool):
+            problems.append(f"number {num.strip()} not in facts")
+    line = op["line"].lower()
+    for slug, name in others.items():
+        if slug != op["slug"] and len(name) > 3 and re.search(r"\b" + re.escape(name.lower()) + r"\b", line):
+            problems.append(f"names another account ({name})")
     return problems
+
+
+def recheck(slug: str) -> dict:
+    """Re-run the code checks on saved openers (no model call)."""
+    rows = {r["slug"]: r for r in read(RUNS / slug / "signals.json")}
+    out = read(RUNS / slug / "outbound.json")
+    allowed = {s: facts_for(rows[s]) for s in out["account_slugs"]}
+    names = {s: rows[s]["name"] for s in out["account_slugs"]}
+    for op in out["openers"]:
+        op["problems"] = check_opener(op, allowed, names)
+    write(RUNS / slug / "outbound.json", out)
+    return out
 
 
 def stage_outbound(tally: llm.Tally) -> None:
@@ -344,4 +363,5 @@ def stage_outbound(tally: llm.Tally) -> None:
         for op in out["openers"]:
             op["problems"] = check_opener(op, allowed, names)
         out["accounts_given"] = len(top)
+        out["account_slugs"] = [r["slug"] for r in top]
         write(RUNS / c["slug"] / "outbound.json", out)

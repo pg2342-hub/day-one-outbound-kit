@@ -75,11 +75,20 @@ def test_combine_majority_and_holds():
 
 
 def test_opener_checks():
-    allowed = {"acme": ["posted a Account Executive role on 2026-12-01"]}
-    names = {"acme": "Acme"}
-    ok = {"slug": "acme", "line": "Saw Acme just opened an Account Executive role.", "fact_used": allowed["acme"][0]}
+    allowed = {"acme": ["posted a Account Executive role on 2026-12-01", "describes itself as: Cuts LLM costs by 100x"],
+               "beta": ["describes itself as: Payroll"]}
+    names = {"acme": "Acme", "beta": "Betafish"}
+    ok = {"slug": "acme", "line": "Saw you just opened an Account Executive role.", "fact_used": allowed["acme"][0]}
     assert p.check_opener(ok, allowed, names) == []
-    bad = {"slug": "acme", "line": "Congrats on Acme's $5M raise on 2026-11-01.", "fact_used": "raised $5M"}
+    ok2 = {"slug": "acme", "line": "When you promise 100x cheaper LLM calls, billing has to show it.", "fact_used": allowed["acme"][1] + " "}
+    assert p.check_opener(ok2, allowed, names) == []
+    bad = {"slug": "acme", "line": "Congrats on the $5M raise on 2026-11-01, like Betafish.", "fact_used": "raised $5M"}
     probs = p.check_opener(bad, allowed, names)
-    assert len(probs) == 3
+    assert any("fact_used" in x for x in probs) and any("2026-11-01" in x for x in probs)
+    assert any("$5" in x for x in probs) and any("Betafish" in x for x in probs)
     assert p.check_opener({"slug": "zzz", "line": "", "fact_used": ""}, allowed, names)
+
+
+def test_board_links_from_site_html():
+    h = '<a href="https://jobs.ashbyhq.com/WeaveOS">Jobs</a> <a href="https://boards.greenhouse.io/acme/jobs/1">x</a>'
+    assert s.board_links(h) == [("ashby", "weaveos"), ("greenhouse", "acme")]

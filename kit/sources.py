@@ -108,13 +108,18 @@ def _iso(s: str | None) -> datetime | None:
         return None
 
 
+def _strip(h: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", h or ""))).lower()
+
+
 def parse_ashby(js: dict) -> list[dict]:
-    return [{"title": j.get("title", ""), "posted": j.get("publishedAt")}
+    return [{"title": j.get("title", ""), "posted": j.get("publishedAt"), "text": _strip(j.get("descriptionPlain") or j.get("descriptionHtml"))[:4000]}
             for j in js.get("jobs", []) if j.get("isListed", True)]
 
 
 def parse_greenhouse(js: dict) -> list[dict]:
-    return [{"title": j.get("title", ""), "posted": j.get("first_published") or j.get("updated_at")}
+    return [{"title": j.get("title", ""), "posted": j.get("first_published") or j.get("updated_at"),
+             "text": _strip(html.unescape(j.get("content") or ""))[:4000]}
             for j in js.get("jobs", [])]
 
 
@@ -123,34 +128,84 @@ def parse_lever(js: list) -> list[dict]:
     for j in js if isinstance(js, list) else []:
         ms = j.get("createdAt")
         posted = datetime.fromtimestamp(ms / 1000, tz=timezone.utc).isoformat() if ms else None
-        out.append({"title": j.get("text", ""), "posted": posted})
+        out.append({"title": j.get("text", ""), "posted": posted,
+                    "text": _strip((j.get("descriptionPlain") or "") + " " + (j.get("additionalPlain") or ""))[:4000]})
     return out
 
 
-ATS = [
-    ("ashby", "https://api.ashbyhq.com/posting-api/job-board/{}", parse_ashby),
-    ("greenhouse", "https://boards-api.greenhouse.io/v1/boards/{}/jobs", parse_greenhouse),
-    ("lever", "https://api.lever.co/v0/postings/{}?mode=json", parse_lever),
-]
+ATS = {
+    "ashby": ("https://api.ashbyhq.com/posting-api/job-board/{}", parse_ashby),
+    "greenhouse": ("https://boards-api.greenhouse.io/v1/boards/{}/jobs?content=true", parse_greenhouse),
+    "lever": ("https://api.lever.co/v0/postings/{}?mode=json", parse_lever),
+}
+LINK = re.compile(r"(?:jobs\.ashbyhq\.com|app\.ashbyhq\.com/jobs)/([A-Za-z0-9._%-]+)|(?:job-boards|boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board\?for=)?([A-Za-z0-9._-]+)|jobs\.lever\.co/([A-Za-z0-9._-]+)")
+
+
+def board_links(raw_html: str) -> list[tuple[str, str]]:
+    """ATS boards a company's own site links to, as (ats, slug)."""
+    out = []
+    for m in LINK.finditer(raw_html or ""):
+        for ats, slug in zip(("ashby", "greenhouse", "lever"), m.groups()):
+            if slug and (ats, slug.lower()) not in out and slug.lower() not in ("embed", "api"):
+                out.append((ats, slug.lower()))
+    return out
+
+
+def site_board_links(website: str) -> list[tuple[str, str]]:
+    found = []
+    base = (website or "").split("?")[0].rstrip("/")
+    if not base:
+        return found
+    for suffix in ["", "/careers", "/jobs"]:
+        try:
+            r = requests.get(base + suffix, headers=UA, timeout=15)
+            if r.status_code == 200:
+                for x in board_links(r.text):
+                    if x not in found:
+                        found.append(x)
+        except requests.RequestException:
+            continue
+    return found
+
+
+def host_of(website: str | None) -> str:
+    return urlparse(website or "").netloc.lower().removeprefix("www.")
+
+
+def _get_board(ats: str, slug: str) -> list[dict] | None:
+    url, parse = ATS[ats]
+    try:
+        r = requests.get(url.format(quote(slug)), headers=UA, timeout=15)
+        if r.status_code != 200:
+            return None
+        return parse(r.json())
+    except (requests.RequestException, ValueError):
+        return None
 
 
 def fetch_jobs(company: dict) -> dict:
-    """First public job board that answers for one of the company's slugs."""
+    """The company's public job board, and how we know it is theirs.
+
+    confirmed_by = "site link" when the company's own website links to the board, or "domain in posting" when a
+    guessed board's postings mention the company's web domain. A guessed board with neither stays unconfirmed and
+    never counts as a signal (common names like Weave or Tempo belong to several companies).
+    """
+    host = host_of(company.get("website"))
+    for ats, slug in site_board_links(company.get("website")):
+        jobs = _get_board(ats, slug)
+        if jobs is not None:
+            return {"board": ats, "slug": slug, "url": ATS[ats][0].format(slug), "confirmed_by": "site link",
+                    "jobs": [{k: j[k] for k in ("title", "posted")} for j in jobs]}
     for slug in slug_candidates(company):
-        for name, url, parse in ATS:
-            try:
-                r = requests.get(url.format(quote(slug)), headers=UA, timeout=15)
-            except requests.RequestException:
+        for ats in ATS:
+            jobs = _get_board(ats, slug)
+            if not jobs:
                 continue
-            if r.status_code != 200:
-                continue
-            try:
-                jobs = parse(r.json())
-            except ValueError:
-                continue
-            if jobs:
-                return {"board": name, "slug": slug, "url": url.format(slug), "jobs": jobs}
-    return {"board": None, "slug": None, "url": None, "jobs": []}
+            ok = bool(host) and any(host in j["text"] for j in jobs)
+            return {"board": ats, "slug": slug, "url": ATS[ats][0].format(slug),
+                    "confirmed_by": "domain in posting" if ok else None,
+                    "jobs": [{k: j[k] for k in ("title", "posted")} for j in jobs]}
+    return {"board": None, "slug": None, "url": None, "confirmed_by": None, "jobs": []}
 
 
 def hiring_signal(jobs: list[dict], role_keywords: list[str], now: datetime, days: int = 30) -> dict:
