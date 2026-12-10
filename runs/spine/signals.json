@@ -163,13 +163,7 @@
         }
       ]
     },
-    "form_d": [
-      {
-        "filer": "Axle Labs, Inc.  (CIK 0001951844)",
-        "filed": "2026-10-01",
-        "form": "D"
-      }
-    ],
+    "form_d": [],
     "live_signal": true
   },
   {
@@ -1894,10 +1888,10 @@
     "website": "http://www.knowtex.ai/",
     "one_liner": "Making doctors 2x more efficient with AI note-taking & charge capture",
     "board": "ashby",
-    "board_url": "https://api.ashbyhq.com/posting-api/job-board/ashby-embed-demo-org",
+    "board_url": "https://api.ashbyhq.com/posting-api/job-board/knowtex",
     "board_confirmed_by": "site link",
     "hiring": {
-      "open_roles": 9,
+      "open_roles": 2,
       "posted_30d": 0,
       "matched": []
     },
@@ -3408,7 +3402,7 @@
     "one_liner": "Spur is the validation infrastructure enterprises use to ship at the…",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/pear-vc",
-    "board_confirmed_by": "site link",
+    "board_confirmed_by": "domain in posting",
     "hiring": {
       "open_roles": 110,
       "posted_30d": 10,
@@ -3673,14 +3667,8 @@
       "posted_30d": 3,
       "matched": []
     },
-    "form_d": [
-      {
-        "filer": "Campfire Software, Inc.  (CIK 0002081415)",
-        "filed": "2026-12-08",
-        "form": "D"
-      }
-    ],
-    "live_signal": true
+    "form_d": [],
+    "live_signal": false
   },
   {
     "slug": "casca",

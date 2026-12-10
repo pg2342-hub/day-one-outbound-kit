@@ -288,14 +288,8 @@
       "posted_30d": 1,
       "matched": []
     },
-    "form_d": [
-      {
-        "filer": "Axle Labs, Inc.  (CIK 0001951844)",
-        "filed": "2026-10-01",
-        "form": "D"
-      }
-    ],
-    "live_signal": true
+    "form_d": [],
+    "live_signal": false
   },
   {
     "slug": "layerup",
@@ -2466,7 +2460,7 @@
     "one_liner": "Spur is the validation infrastructure enterprises use to ship at the…",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/pear-vc",
-    "board_confirmed_by": "site link",
+    "board_confirmed_by": "domain in posting",
     "hiring": {
       "open_roles": 110,
       "posted_30d": 10,

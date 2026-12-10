@@ -1,74 +1,74 @@
 {
   "plays": [
     {
-      "name": "Growth or retention hire",
-      "trigger": "Account posted a role matching a signal role (Customer Success, Growth, Lifecycle, Retention, Product Analyst, User Research, Customer Experience, Onboarding, Developer Advocate, Community Manager, Account Manager) in the last 30 days",
+      "name": "Relevant job posting",
+      "trigger": "Account posts a role matching the signal list (Customer Success, Growth, Lifecycle, Retention, Product Analyst, User Research, Customer Experience, Onboarding, Developer Advocate, Community Manager, Account Manager) in the last 30 days",
       "steps": [
         {
           "day": 1,
           "channel": "email",
-          "subject": "before your new growth hire starts",
-          "body": "Hi {{first_name}}, saw {{company}} is hiring on the growth side. That's usually the point where there are too many users for the founders to know each one. I'm building Minro. It connects to your product analytics (e.g. PostHog), adds identity and company context to each user, predicts who's likely to churn, and drafts founder-style outreach to keep them. It could give whoever you hire a retention list on day one. Open to a 20-minute look next week? [Founder first name], Minro"
+          "subject": "The new role at {{company}}",
+          "body": "Hi {{first_name}}, I saw the new role {{company}} posted. Whoever takes that seat will need to know which active users are drifting away. Minro connects to your product analytics, like PostHog, adds identity and company context to each user, predicts who is likely to churn, and drafts a founder style note to each of them. Your new hire would start with a ranked list instead of a blank dashboard. Open to a 20 minute call next week?"
         },
         {
           "day": 4,
           "channel": "linkedin",
           "subject": "",
-          "body": "Hi {{first_name}}, saw {{company}} is building out growth. I'm the founder of Minro. We flag which users are likely to churn from your product analytics and draft founder-style notes to keep them. Would be glad to connect."
+          "body": "Hi {{first_name}}, I emailed about the role {{company}} posted. Short version: Minro reads your product events, flags the users likely to churn, and drafts a personal message for each one. Happy to walk you through it. Would a quick call work?"
         },
         {
           "day": 10,
           "channel": "email",
-          "subject": "Re: before your new growth hire starts",
-          "body": "Hi {{first_name}}, one more note on this. If {{company}} already sends product events to a tool like PostHog, Minro can connect to it and show you which active users look likely to churn, with a draft outreach note for each. Would a short call to walk through it be useful, or is there someone else on the team I should talk to? [Founder first name]"
+          "subject": "Re: The new role at {{company}}",
+          "body": "Hi {{first_name}}, last note from me. If it helps, I can connect Minro to your PostHog project with your permission and send back a list of users who look at risk, with the reason for each. You could hand it straight to the person you hire. Want me to set that up?"
         }
       ]
     },
     {
-      "name": "Recent funding filing",
-      "trigger": "Account filed a Form D with the SEC in the last 90 days",
+      "name": "Recent funding",
+      "trigger": "Account has a funding filing in the last 60 days",
       "steps": [
         {
           "day": 1,
           "channel": "email",
-          "subject": "keeping the users you already have",
-          "body": "Hi {{first_name}}, saw {{company}}'s recent SEC filing. New capital usually means a push for signups, and churn among existing users gets harder to see. I'm building Minro. It connects to your product analytics (e.g. PostHog), enriches each user with identity and company context, predicts who's likely to churn, and drafts founder-style outreach to keep them. Worth 20 minutes to see what it flags for {{company}}? [Founder first name], Minro"
+          "subject": "Congrats on the raise, {{first_name}}",
+          "body": "Hi {{first_name}}, congrats on {{company}}'s recent funding. As signups grow, it gets hard to personally know every active user. Minro connects to your product analytics, like PostHog, enriches each user with identity and company context, predicts who is likely to churn, and drafts outreach in your voice. You keep the founder touch on retention without building a CS team yet. Open to 20 minutes next week?"
         },
         {
-          "day": 5,
+          "day": 4,
           "channel": "linkedin",
           "subject": "",
-          "body": "Hi {{first_name}}, founder of Minro here. We help product-led teams spot which users are likely to churn and draft founder-style notes to retain them. Thought it might be relevant for {{company}} as you grow. Happy to connect."
+          "body": "Hi {{first_name}}, congrats again on the raise. I sent a note about Minro, which tells founders which users are likely to churn and drafts the message to win them back. Worth a quick call?"
         },
         {
           "day": 10,
           "channel": "email",
-          "subject": "Re: keeping the users you already have",
-          "body": "Hi {{first_name}}, quick follow-up. Most early teams I talk to don't have a dedicated retention person yet, so a founder ends up owning it. Minro is built for that setup: a short list of at-risk users plus a draft note you can edit and send. Is retention on your plate at {{company}}? If so, could we find 20 minutes next week? [Founder first name]"
+          "subject": "Re: Congrats on the raise",
+          "body": "Hi {{first_name}}, one more idea. With your permission, I can connect Minro to {{company}}'s PostHog project and send you the users who look most at risk this month, with a drafted note for each. You decide if any of it is useful. Should I set it up?"
         }
       ]
     },
     {
       "name": "Strong fit, no signal",
-      "trigger": "Account matches the ICP (product-led B2B software, self-serve signups, no dedicated CS function) but has no current hiring or funding signal",
+      "trigger": "Account matches the ICP (product led B2B software, self serve signups, no dedicated retention or CS function) but has no live job or funding signal",
       "steps": [
         {
           "day": 1,
           "channel": "email",
-          "subject": "which {{company}} users are about to leave",
-          "body": "Hi {{first_name}}, once a self-serve product has more users than the founders can know personally, the quiet churners are hard to spot. I'm building Minro. It connects to your product analytics (e.g. PostHog), adds identity and company context to each user, predicts who's likely to churn, and drafts founder-style outreach to keep them. Would it be worth 20 minutes to see how it would work for {{company}}? [Founder first name], Minro"
+          "subject": "Which {{company}} users are about to leave?",
+          "body": "Hi {{first_name}}, I'm the founder of Minro. We built it for teams like {{company}} where the founders still own retention but can no longer know every user. Minro connects to your product analytics, like PostHog, adds identity and company context to each user, predicts who is likely to churn, and drafts a founder style message to each one. Open to a 20 minute call next week?"
         },
         {
-          "day": 4,
+          "day": 5,
           "channel": "linkedin",
           "subject": "",
-          "body": "Hi {{first_name}}, I'm the founder of Minro. We help product-led startups like {{company}} see which users are likely to churn and draft founder-style notes to keep them. Would like to connect."
+          "body": "Hi {{first_name}}, I sent a note about Minro. It turns your product events into a short list of users likely to churn, with a drafted message for each. Would a quick call be useful?"
         },
         {
           "day": 10,
           "channel": "email",
-          "subject": "Re: which {{company}} users are about to leave",
-          "body": "Hi {{first_name}}, last note from me. If retention at {{company}} currently means a founder scanning dashboards, Minro aims to replace that with a short at-risk list and a draft message for each user. Is this a problem you're feeling yet? A one-line reply either way helps. [Founder first name]"
+          "subject": "Re: Which {{company}} users are about to leave?",
+          "body": "Hi {{first_name}}, last one from me. If you send product events to PostHog, I can connect Minro with your permission and show you which users look at risk and why. No call needed to start. Want me to send setup details?"
         }
       ]
     }
@@ -76,95 +76,94 @@
   "openers": [
     {
       "slug": "kernel",
-      "line": "Saw KERNEL posted a Growth Engineer role, which usually means the user base is getting too big to know everyone by name.",
+      "line": "I saw Kernel posted a Growth Engineer role on November 18.",
       "fact_used": "posted a Growth Engineer role on 2026-11-18",
       "problems": []
     },
     {
-      "slug": "twenty",
-      "line": "Saw Twenty filed a Form D with the SEC in September, so I'm guessing growth is a big focus right now.",
-      "fact_used": "filed a Form D with the SEC on 2026-09-25",
-      "problems": []
-    },
-    {
       "slug": "a0-dev",
-      "line": "A product that makes mobile apps using AI must get plenty of curious signups, and I'm curious how you tell which ones are sticking around.",
+      "line": "I came across a0.dev and saw that you make mobile apps using AI.",
       "fact_used": "describes itself as: We make mobile apps using AI.",
       "problems": []
     },
     {
       "slug": "activepieces",
-      "line": "An open-source, AI-first, no-code automation tool must attract a wide mix of users, and I'm wondering how you spot the ones drifting away.",
+      "line": "Activepieces is building an open source, AI first, no code tool for business automation.",
       "fact_used": "describes itself as: Open-source, AI-first and no-code business automation tool",
       "problems": []
     },
     {
       "slug": "assistant-ui",
-      "line": "With an open source React.js library for AI chat, I imagine plenty of developers use assistant-ui without ever talking to you directly.",
+      "line": "I came across assistant-ui, the open source React.js library for AI chat.",
       "fact_used": "describes itself as: Open Source React.js Library for AI Chat",
       "problems": []
     },
     {
       "slug": "autosana",
-      "line": "AI agents for E2E testing across mobile and web feels like a product teams either build into their workflow or quietly stop using.",
+      "line": "Autosana builds AI agents for end to end testing across mobile and web.",
       "fact_used": "describes itself as: AI agents for E2E testing across mobile & web",
       "problems": []
     },
     {
       "slug": "boxesdev",
-      "line": "With team development environments for coding with AI, I'd guess the hard part is telling which teams actually get set up and which stall.",
+      "line": "Boxes.dev gives teams shared development environments for coding with AI.",
       "fact_used": "describes itself as: Team development environments for coding with AI",
       "problems": []
     },
     {
       "slug": "browser-use",
-      "line": "'Agents that use the browser' is about as clean a one-liner as I've seen, and I'd guess it pulls in a huge range of users.",
+      "line": "Browser Use builds agents that use the browser.",
       "fact_used": "describes itself as: Agents that use the browser.",
       "problems": []
     },
     {
       "slug": "captain",
-      "line": "Agent infra for file search seems like a product where usage patterns tell you a lot about who's getting value.",
+      "line": "Captain is building agent infrastructure for file search.",
       "fact_used": "describes itself as: Agent Infra for File Search",
       "problems": []
     },
     {
       "slug": "centauri-ai",
-      "line": "Helping teams work effectively with AI coding agents is a crowded space to win in, so keeping the teams you already have matters even more.",
+      "line": "Centauri AI helps teams work effectively with AI coding agents.",
       "fact_used": "describes itself as: Helps teams work effectively with AI coding agents.",
       "problems": []
     },
     {
       "slug": "cloudglue",
-      "line": "'The video context layer for AI' is a sharp positioning line, and I'm curious how you track which builders keep coming back to it.",
+      "line": "Cloudglue describes itself as the video context layer for AI.",
       "fact_used": "describes itself as: The video context layer for AI.",
       "problems": []
     },
     {
       "slug": "co-dev",
-      "line": "Turning ideas into full-stack apps probably means a lot of people start a project, and the open question is who keeps building.",
+      "line": "co.dev turns ideas into full stack apps.",
       "fact_used": "describes itself as: Turn your ideas into full-stack apps",
+      "problems": []
+    },
+    {
+      "slug": "codeviz",
+      "line": "CodeViz keeps one living model of a team's software architecture.",
+      "fact_used": "describes itself as: One living model of your software architecture",
       "problems": []
     }
   ],
   "launch_checklist": [
-    "Resolve the product mismatch: the current Minro website describes memory for robots, while this outbound describes churn prediction from product analytics. Confirm which product is live and update the site or the copy before anything is sent.",
-    "Confirm the founder's name, title, and signature, and that the founder approves emails sent in their voice from their mailbox and LinkedIn account.",
-    "Confirm which analytics integrations actually work today (PostHog and any others) so 'e.g. PostHog' and 'connects to your product analytics' are accurate.",
-    "Confirm each capability claimed (identity and company enrichment, churn prediction, drafted founder-style outreach) is available now, not on the roadmap.",
-    "Confirm the customer is comfortable referencing SEC Form D filings, and that the copy never implies a round size or investors, since a Form D alone does not show either.",
-    "Check signal recency against the launch date: KERNEL's job posts are dated 2026-11-14 and 2026-11-18, and Twenty's Form D is dated 2026-09-25. Drop or move accounts whose signals are too old to reference.",
-    "Confirm fit for open-source and library accounts (e.g. assistant-ui, Activepieces, Twenty) that may not have self-serve signups or product analytics, and decide whether to keep them in the fallback play.",
-    "Confirm the target buyer title for each account (founder vs. growth or product lead) and that contacts are verified before enrollment.",
-    "Confirm the meeting ask (20-minute call), the booking link or reply handling, and who responds to replies.",
-    "Confirm sending setup: domain authentication, warmed mailbox, daily send limits, unsubscribe and opt-out handling, and compliance with applicable email laws.",
-    "Confirm the customer has no customer logos, metrics, or case studies they want added, and that none are added without written approval.",
-    "Confirm an exclusion list of current customers, investors, partners, and open deals so none of them receive cold outreach."
+    "Resolve the product mismatch first: the ICP and all copy describe a churn prediction and retention tool built on product analytics, but the current website describes memory for robots. Confirm which product Minro sells today and update the website or rewrite the plays before anything goes out.",
+    "Confirm the founder's name, title, sending email address, and LinkedIn profile, and add a signature to every email.",
+    "Confirm which analytics integrations are live today (PostHog and any others) so the copy only names tools Minro actually supports.",
+    "Confirm the customer is willing to offer the no cost connect and at risk list in the final steps, how long it takes, and what data access and permissions it requires.",
+    "Confirm any security or data handling statements the customer wants made about connecting to a prospect's PostHog project, and that none are implied beyond what is true.",
+    "Confirm the meeting length (20 minutes) and add a booking link if the customer wants one.",
+    "Verify each job posting is still live and matches a signal role before sending; note that Kernel's postings are dated in November 2026, so check the dates are correct.",
+    "Confirm the funding signal source and keep the copy free of amounts, investors, or round names unless verified per account.",
+    "Review every opener with the customer and confirm the accounts are not already customers, active deals, or on a do not contact list.",
+    "Confirm target buyer titles per account (founder versus growth or product lead) and that contacts are verified.",
+    "Confirm sending domain setup, warmup, daily volume limits, and unsubscribe and compliance requirements for the regions being contacted.",
+    "Confirm the customer is comfortable with the claims in the copy (predicts churn, drafts founder style outreach, adds identity and company context) and that no customer names or results will be cited."
   ],
   "accounts_given": 12,
   "account_slugs": [
     "kernel",
-    "twenty",
     "a0-dev",
     "activepieces",
     "assistant-ui",
@@ -174,6 +173,7 @@
     "captain",
     "centauri-ai",
     "cloudglue",
-    "co-dev"
+    "co-dev",
+    "codeviz"
   ]
 }

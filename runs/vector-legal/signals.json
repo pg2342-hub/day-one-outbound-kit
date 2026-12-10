@@ -537,13 +537,7 @@
         }
       ]
     },
-    "form_d": [
-      {
-        "filer": "Axle Labs, Inc.  (CIK 0001951844)",
-        "filed": "2026-10-01",
-        "form": "D"
-      }
-    ],
+    "form_d": [],
     "live_signal": true
   },
   {

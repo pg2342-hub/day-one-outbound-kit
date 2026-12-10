@@ -1,74 +1,74 @@
 {
   "plays": [
     {
-      "name": "Hiring signal: revenue or billing-adjacent role posted",
-      "trigger": "Account posted a role matching Autumn's signal roles (account executive, founding AE, growth engineer, billing, pricing, monetization, payments, revenue operations, deal desk, finance, platform or full stack engineer) in the last 30 days, and the posting is still live. The account-specific opener replaces the first sentence of the Day 1 email.",
+      "name": "New relevant job posting",
+      "trigger": "Account posted a role matching a signal role (billing, pricing, monetization, growth engineer, payments, account executive, founding account executive, revenue operations, deal desk, finance, platform or full stack engineer) in the last 30 days. The account's personalized opener replaces the first line of step 1.",
       "steps": [
         {
           "day": 1,
           "channel": "email",
-          "subject": "billing before the new hire lands",
-          "body": "Hi {{first_name}},\n\nSaw {{company}} is hiring for a role that usually means pricing is about to get more complicated: new plans, credits, or the first custom enterprise contracts.\n\nThat's when billing logic on Stripe starts eating engineering time. Autumn is open-source billing infrastructure on top of Stripe for AI startups. It handles usage-based pricing, credits, subscriptions, entitlements and enterprise contracts in real time, so your engineers don't have to maintain it.\n\nWorth a 20-minute call to see if it fits how {{company}} charges today?"
+          "subject": "billing at {{company}}",
+          "body": "Hi {{first_name}},\n\nSaw {{company}} is hiring. As AI companies add growth and sales people, pricing tends to change faster: new credit packs, usage tiers, the first custom contract. That is often when billing code on top of Stripe starts taking real engineering time.\n\nAutumn is open source billing infrastructure on Stripe for AI companies. It handles usage pricing, credits, subscriptions, entitlements and enterprise contracts in real time, so your engineers don't have to.\n\nOpen to a 20 minute call next week?"
         },
         {
           "day": 4,
           "channel": "linkedin",
-          "subject": "Connection request note",
-          "body": "Hi {{first_name}}, I'm building Autumn, open-source billing on top of Stripe for AI startups. Noticed {{company}} is hiring and figured pricing and billing might be on your mind. Would be glad to connect."
-        },
-        {
-          "day": 9,
-          "channel": "email",
-          "subject": "re: billing before the new hire lands",
-          "body": "Hi {{first_name}},\n\nOne concrete case: a self-serve customer asks for a custom contract with committed spend, a credit balance and a different usage rate. With hand-rolled Stripe logic, that usually means new billing code. In Autumn it's configuration, and entitlements update in real time.\n\nShould I send a short walkthrough of how that setup would look for {{company}}?"
-        }
-      ]
-    },
-    {
-      "name": "Funding signal: recent Form D filing",
-      "trigger": "Account filed a Form D with the SEC in the last 90 days. Never state or guess the amount, round name or investors; the filing alone does not confirm them. The account-specific opener replaces the first sentence of the Day 1 email.",
-      "steps": [
-        {
-          "day": 1,
-          "channel": "email",
-          "subject": "pricing after the raise",
-          "body": "Hi {{first_name}},\n\nSaw {{company}}'s recent Form D filing. New capital usually means a push on growth: new plans, usage tiers, maybe the first enterprise deals. Each of those tends to land on an engineer as billing code.\n\nAutumn is open-source billing infrastructure on top of Stripe for AI startups, covering usage-based pricing, credits, subscriptions, entitlements and enterprise contracts. Teams like Mintlify, Firecrawl and T3.chat use it.\n\nOpen to a 20-minute call to see whether it would take that work off your team?"
-        },
-        {
-          "day": 4,
-          "channel": "linkedin",
-          "subject": "Connection request note",
-          "body": "Hi {{first_name}}, I'm the founder of Autumn, open-source billing on Stripe for AI startups. Saw {{company}}'s recent filing and wanted to connect before pricing gets complicated on your side."
+          "subject": "LinkedIn connection note",
+          "body": "Hi {{first_name}}, I'm building Autumn, open source billing on Stripe for AI companies that charge per use. I sent you a short note about how {{company}} handles pricing changes. Happy to connect either way."
         },
         {
           "day": 10,
           "channel": "email",
-          "subject": "re: pricing after the raise",
-          "body": "Hi {{first_name}},\n\nLast note from me. If {{company}} plans to change pricing this quarter, whether that's adding credits, metering a new feature or signing a first custom contract, Autumn lets you do it without rewriting billing logic on Stripe. It's open source, so your engineers can read every line before deciding.\n\nIs a pricing change on the roadmap for the next few months?"
+          "subject": "Re: billing at {{company}}",
+          "body": "Hi {{first_name}},\n\nOne quick question: who owns billing logic at {{company}} today, and how long does a pricing change take to ship?\n\nIf the answer is an engineer and a sprint, Autumn is worth 20 minutes. We sit on top of Stripe, so nothing about your payments setup has to move.\n\nIf the timing is wrong, just tell me and I'll stop here."
         }
       ]
     },
     {
-      "name": "Fallback: strong-fit AI account, no live signal",
-      "trigger": "Account matches the ICP (AI-native product that charges or likely will charge per use) but has no qualifying job posting or Form D filing. Strategist approves the account list before launch. The account-specific opener replaces the first sentence of the Day 1 email.",
+      "name": "Recent funding filing",
+      "trigger": "Account filed a Form D with the SEC in the last 90 days. Do not state or imply an amount, investors or round name. The account's personalized opener replaces the first line of step 1.",
+      "steps": [
+        {
+          "day": 1,
+          "channel": "email",
+          "subject": "{{company}} pricing after the Form D",
+          "body": "Hi {{first_name}},\n\nSaw {{company}} filed a Form D recently. Congrats.\n\nThis is often when AI companies revisit pricing: new plans, usage limits, credits, and enterprise deals that don't fit the self serve setup.\n\nAutumn is open source billing infrastructure on top of Stripe. It handles usage pricing, credits, entitlements and enterprise contracts in real time, so your team can change pricing without rewriting billing code.\n\nWorth a 20 minute call to see if it fits {{company}}?"
+        },
+        {
+          "day": 4,
+          "channel": "linkedin",
+          "subject": "LinkedIn connection note",
+          "body": "Hi {{first_name}}, congrats on the recent filing. I'm building Autumn, open source billing on Stripe for AI companies that charge per use. Would be glad to connect."
+        },
+        {
+          "day": 10,
+          "channel": "email",
+          "subject": "Re: {{company}} pricing after the Form D",
+          "body": "Hi {{first_name}},\n\nLast note from me. If {{company}} plans to change pricing or sign its first enterprise contracts this year, Autumn lets you do that on Stripe without building credits, metering and entitlements yourself. It's open source, so your engineers can read every line.\n\nIf a 20 minute walkthrough would help, reply with a time that works. If not, no problem."
+        }
+      ]
+    },
+    {
+      "name": "Strong fit, no signal",
+      "trigger": "Account matches the ICP (AI native product that charges or could charge per use) but has no job posting or funding signal. The account's personalized opener replaces the first line of step 1.",
       "steps": [
         {
           "day": 1,
           "channel": "email",
           "subject": "how {{company}} bills for usage",
-          "body": "Hi {{first_name}},\n\nQuick question: how does {{company}} handle billing for usage today?\n\nMost AI teams we talk to start with a few Stripe webhooks, then end up maintaining credits, usage limits, plan changes and one-off contracts by hand. Autumn is open-source billing infrastructure on top of Stripe that handles all of that in real time, so pricing changes stop being engineering projects.\n\nWould a 20-minute call be useful to compare notes on your setup?"
+          "body": "Hi {{first_name}},\n\nI'm the founder of Autumn. We build open source billing infrastructure on Stripe for AI companies that charge per use.\n\nMost teams we talk to start with a Stripe subscription, then add credits, usage limits and custom deals, and end up with billing code an engineer has to maintain. Autumn handles usage pricing, credits, entitlements and enterprise contracts in real time instead.\n\nWould a 20 minute call to compare notes on {{company}}'s pricing be useful?"
         },
         {
-          "day": 5,
+          "day": 4,
           "channel": "linkedin",
-          "subject": "Connection request note",
-          "body": "Hi {{first_name}}, I'm building Autumn, open-source billing on Stripe for AI products that charge per use. Following what {{company}} is building and would be glad to connect."
+          "subject": "LinkedIn connection note",
+          "body": "Hi {{first_name}}, I'm building Autumn, open source billing on Stripe for AI products that charge per use. I'd like to follow what you're building at {{company}}."
         },
         {
           "day": 10,
           "channel": "email",
-          "subject": "re: how {{company}} bills for usage",
-          "body": "Hi {{first_name}},\n\nOne more thought. The billing questions that slow AI teams down are rarely the first plan. They're the fifth pricing change: new credit packs, a usage cap per tier, a custom deal for one customer. Autumn is built so those are config changes, not code changes.\n\nIf billing is something your engineers maintain today, could I send a two-minute demo video?"
+          "subject": "Re: how {{company}} bills for usage",
+          "body": "Hi {{first_name}},\n\nA short follow up. Mintlify, Firecrawl and T3.chat run billing on Autumn, across developer tools, APIs and consumer AI chat.\n\nIf {{company}} changes pricing often or is starting to sell enterprise contracts, I can show you how they set it up in 20 minutes.\n\nIf billing isn't a problem for you right now, just say so and I'll leave it there."
         }
       ]
     }
@@ -76,90 +76,91 @@
   "openers": [
     {
       "slug": "kernel",
-      "line": "Saw KERNEL posted a Growth Engineer role on Nov 18. Growth engineers often end up owning pricing experiments, so I wanted to reach out before billing lands on their plate.",
+      "line": "Saw Kernel posted a Growth Engineer role on November 18, and wanted to share how we handle usage billing for teams that run a lot of pricing experiments.",
       "fact_used": "posted a Growth Engineer role on 2026-11-18",
       "problems": []
     },
     {
       "slug": "agentmail",
-      "line": "Saw AgentMail opened a Founding Account Executive role. The first AE usually brings the first custom contracts, which is where billing on Stripe tends to get messy.",
+      "line": "Saw AgentMail posted a Founding Account Executive role on November 20, which is usually when custom contracts start showing up next to self serve plans.",
       "fact_used": "posted a Founding Account Executive role on 2026-11-20",
       "problems": []
     },
     {
       "slug": "wafer",
-      "line": "Noticed Wafer is hiring an Account Executive, AI Native, which usually means custom deals are about to sit alongside whatever you sell today.",
-      "fact_used": "posted a Account Executive, AI Native role on 2026-11-12",
+      "line": "Saw Wafer posted an Account Executive, AI Native role on November 12, and enterprise deals tend to need billing that self serve plans don't cover.",
+      "fact_used": "posted an Account Executive, AI Native role on 2026-11-12",
       "problems": []
     },
     {
       "slug": "mireye",
-      "line": "Saw Mireye filed a Form D with the SEC at the end of September, so I imagine plans for growth are moving quickly.",
+      "line": "Saw Mireye filed a Form D with the SEC at the end of September.",
       "fact_used": "filed a Form D with the SEC on 2026-09-30",
       "problems": []
     },
     {
       "slug": "a0-dev",
-      "line": "Making mobile apps using AI raises an interesting pricing question, and I was curious how a0.dev decides what each build should cost the user.",
+      "line": "a0.dev makes mobile apps using AI, which is the kind of product where credits and usage pricing come up early.",
       "fact_used": "describes itself as: We make mobile apps using AI.",
       "problems": []
     },
     {
       "slug": "absurd",
-      "line": "A production canvas for AI film teams sounds like a product where usage can vary a lot from team to team, so I was curious how Absurd prices it.",
+      "line": "Absurd is building the production canvas for AI film teams, so I wanted to ask how you plan to charge for generation heavy work.",
       "fact_used": "describes itself as: The production canvas for AI film teams",
       "problems": []
     },
     {
       "slug": "activepieces",
-      "line": "As an open-source company ourselves, I liked seeing Activepieces lead with being open-source, AI-first and no-code business automation.",
+      "line": "Activepieces is open source and AI first like Autumn, so I figured you'd value billing infrastructure where you can read the code.",
       "fact_used": "describes itself as: Open-source, AI-first and no-code business automation tool",
       "problems": []
     },
     {
       "slug": "agentweb",
-      "line": "Building reliable web infrastructure for agents means a lot of different things you could meter, and I wanted to ask how AgentWeb thinks about pricing it.",
+      "line": "AgentWeb builds web infrastructure for agents, and agent usage is hard to bill well with flat monthly plans.",
       "fact_used": "describes itself as: we build reliable web infrastructure for agents",
       "problems": []
     },
     {
       "slug": "aircaps-ai",
-      "line": "\"Voice AI that hears what other models miss\" is a great line, and I wanted to ask how AirCaps AI is thinking about pricing it.",
+      "line": "AirCaps AI builds voice AI, and I wanted to ask how you meter and bill for it today.",
       "fact_used": "describes itself as: Voice AI that hears what other models miss.",
       "problems": []
     },
     {
       "slug": "ample-computer",
-      "line": "A one-stop cloud for agents to deploy ambitious web apps has a lot of moving parts to bill for, which is exactly the problem we work on.",
+      "line": "Ample Computer is building a cloud for agents to deploy web apps, and compute for agents rarely fits a simple monthly plan.",
       "fact_used": "describes itself as: The one-stop cloud built for agents to deploy ambitious web apps",
       "problems": []
     },
     {
       "slug": "artil",
-      "line": "Letting agents message teammates and other agents raises a fun pricing question: per seat, per agent or per message? Curious where Artil landed.",
+      "line": "Artil lets agents message teammates and other agents, so I'm curious whether you plan to charge per seat, per message, or both.",
       "fact_used": "describes itself as: Let your agents message teammates and other agents",
       "problems": []
     },
     {
       "slug": "assistant-ui",
-      "line": "An open-source React.js library for AI chat is close to home for us, since Autumn is open source too, and I was curious how assistant-ui thinks about what to charge for.",
+      "line": "assistant-ui is an open source React library for AI chat, and I wanted to ask how you think about billing if you add a paid tier.",
       "fact_used": "describes itself as: Open Source React.js Library for AI Chat",
       "problems": []
     }
   ],
   "launch_checklist": [
-    "Confirm which founder is the sender: name, mailbox, email signature, and that their LinkedIn profile will be used for the LinkedIn steps.",
-    "Confirm written permission to name Mintlify, Firecrawl and T3.chat in outbound (Funding play, Day 1). Remove the line if not approved.",
-    "Have the customer verify every product claim used: open source, built on top of Stripe, real-time handling of usage-based pricing, credits, subscriptions, entitlements and enterprise contracts, and that custom contracts are configuration rather than code.",
-    "Confirm the call to action (20-minute call), who takes the meetings, the booking link, and that a two-minute demo video and a short walkthrough exist before Day 9 and Day 10 offer them.",
-    "Provide the exclusion list: current customers, open deals, investors, partners and anyone the founders already talk to. Remove them before launch.",
-    "Review fit account by account, especially Mireye (Search Engine for the Physical World) and other fallback accounts where per-use billing or Stripe usage is not confirmed. Drop weak fits.",
-    "Re-check signals on launch day: job postings still live (KERNEL, AgentMail, Wafer) and Mireye's Form D (filed 2026-09-30) still inside the agreed 90-day window. Never state a funding amount, round or investors.",
-    "Agree which buyer titles to contact per play: CEO, Co-founder or Head of Growth for AE and revenue hires; CTO, Founding Engineer or Head of Engineering for engineering hires and the fallback play.",
-    "Confirm each account opener replaces the first sentence of its Day 1 email, and check that every email is still under 90 words after the swap.",
-    "Check that LinkedIn connection notes fit the platform character limit and that the sender's LinkedIn seat can send them.",
-    "Confirm sending setup: warmed domain or mailbox, daily volume caps, opt-out handling, and compliance for any EU or UK contacts.",
-    "Confirm that sequences stop automatically on any reply, bounce or out-of-office, and agree who handles replies and how quickly."
+    "Confirm the sending founder's name, title, email signature and LinkedIn profile, since no sign off is included in the drafts.",
+    "Confirm Autumn has permission to name Mintlify, Firecrawl and T3.chat in outbound (used in fallback step 3), or remove the line.",
+    "Confirm every product claim matches what Autumn ships today: open source, built on Stripe, usage pricing, credits, subscriptions, entitlements and enterprise contracts in real time.",
+    "Confirm the ask (a 20 minute call) and provide the booking link or calendar the founder wants to use.",
+    "Agree on the signal windows: job postings within 30 days and Form D filings within 90 days, and that stale signals fall back to the no signal play.",
+    "Confirm the hiring play wording works for all signal roles, and decide whether to exclude broad roles like full stack or finance from triggering it.",
+    "Confirm the funding play never states an amount, investor or round name, since the only fact is that a Form D was filed.",
+    "Review fit for Mireye (search engine for the physical world) and Absurd, which may not bill per use, and decide whether to include them.",
+    "Check each account against existing customers, open deals, partners and any do not contact list before launch.",
+    "Confirm the opener replaces the first line of step 1 for each account and read every merged email end to end for duplicate or conflicting lines.",
+    "Confirm which buyer titles to target per account and that contacts are verified.",
+    "Confirm sending domain, mailbox warmup, daily send limits, unsubscribe handling and LinkedIn connection limits.",
+    "Confirm who handles replies and how positive replies are routed to the founder."
   ],
   "accounts_given": 12,
   "account_slugs": [

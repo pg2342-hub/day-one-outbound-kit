@@ -2221,14 +2221,8 @@
       "posted_30d": 0,
       "matched": []
     },
-    "form_d": [
-      {
-        "filer": "Twenty Technologies, Inc.  (CIK 0002156358)",
-        "filed": "2026-09-25",
-        "form": "D"
-      }
-    ],
-    "live_signal": true
+    "form_d": [],
+    "live_signal": false
   },
   {
     "slug": "versive",

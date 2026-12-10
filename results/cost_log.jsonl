@@ -2,3 +2,4 @@
 {"stage": "score", "runs": 3, "at": "2026-12-10T07:08:02.142380+00:00", "calls": 180, "usd": 5.2519, "by_stage": {"score": 5.2519}}
 {"stage": "outbound", "runs": 3, "at": "2026-12-10T07:32:24.898107+00:00", "calls": 5, "usd": 0.672, "by_stage": {"outbound": 0.672}}
 {"stage": "outbound", "runs": 3, "at": "2026-12-10T07:46:07.572318+00:00", "calls": 5, "usd": 0.7103, "by_stage": {"outbound": 0.7103}}
+{"stage": "outbound", "runs": 3, "at": "2026-12-10T08:10:57.461854+00:00", "calls": 5, "usd": 0.6612, "by_stage": {"outbound": 0.6612}}
