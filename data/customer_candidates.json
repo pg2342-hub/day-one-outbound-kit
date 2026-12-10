@@ -1,0 +1,209 @@
+[
+  {
+    "slug": "autumn",
+    "name": "Autumn",
+    "batch": "Summer 2025",
+    "sub": "B2B",
+    "team": 5,
+    "site": "https://useautumn.com",
+    "one_liner": "Billing infrastructure for AI"
+  },
+  {
+    "slug": "rebulk",
+    "name": "Rebulk",
+    "batch": "Summer 2025",
+    "sub": "B2B -> Supply Chain and Logistics",
+    "team": 3,
+    "site": "https://www.rebulk.com",
+    "one_liner": "AI-native software for managing rail and bulk operations."
+  },
+  {
+    "slug": "semiotic",
+    "name": "Semiotic",
+    "batch": "Fall 2025",
+    "sub": "B2B -> Engineering, Product and Design",
+    "team": 3,
+    "site": "http://semiotic.com",
+    "one_liner": "Studio-Grade Design at Scale"
+  },
+  {
+    "slug": "minro",
+    "name": "Minro",
+    "batch": "Fall 2025",
+    "sub": "B2B -> Engineering, Product and Design",
+    "team": 2,
+    "site": "https://minro.com/",
+    "one_liner": "Identify churn risk and stay close to users at scale"
+  },
+  {
+    "slug": "unsiloed-ai",
+    "name": "Unsiloed AI",
+    "batch": "Fall 2025",
+    "sub": "B2B",
+    "team": 7,
+    "site": "https://www.unsiloed.ai/",
+    "one_liner": "API for parsing multimodal unstructured data"
+  },
+  {
+    "slug": "vector-legal",
+    "name": "Vector Legal",
+    "batch": "Winter 2026",
+    "sub": "B2B -> Legal",
+    "team": 9,
+    "site": "https://vectorlegal.com",
+    "one_liner": "A premier AI-native law firm & legal operating system for Startups."
+  },
+  {
+    "slug": "mousecat",
+    "name": "MouseCat",
+    "batch": "Winter 2026",
+    "sub": "B2B",
+    "team": 6,
+    "site": "https://www.mousecat.ai",
+    "one_liner": "AI to fight financial crime"
+  },
+  {
+    "slug": "perfectly",
+    "name": "Perfectly",
+    "batch": "Winter 2026",
+    "sub": "B2B -> Recruiting and Talent",
+    "team": 4,
+    "site": "https://www.perfectly.so/",
+    "one_liner": "The AI-native Recruiting OS"
+  },
+  {
+    "slug": "robby",
+    "name": "Robby",
+    "batch": "Winter 2026",
+    "sub": "B2B -> Productivity",
+    "team": 3,
+    "site": "https://tryrobby.com",
+    "one_liner": "AI agents that grow revenue for home services businesses"
+  },
+  {
+    "slug": "byteport",
+    "name": "Byteport",
+    "batch": "Winter 2026",
+    "sub": "B2B",
+    "team": 4,
+    "site": "https://byteport.com/",
+    "one_liner": "Global upload acceleration for 1GB-100TB files."
+  },
+  {
+    "slug": "fixture",
+    "name": "Fixture",
+    "batch": "Winter 2026",
+    "sub": "B2B -> Sales",
+    "team": 5,
+    "site": "https://www.fixture.ai",
+    "one_liner": "Agentic GTM suite and AI-native CRM to find, win, and grow accounts"
+  },
+  {
+    "slug": "chert",
+    "name": "Chert",
+    "batch": "Spring 2026",
+    "sub": "B2B",
+    "team": 2,
+    "site": "https://www.trychert.com/",
+    "one_liner": "iMessage infrastructure for business"
+  },
+  {
+    "slug": "the-company-company",
+    "name": "The Company Company",
+    "batch": "Fall 2026",
+    "sub": "B2B -> Engineering, Product and Design",
+    "team": 1,
+    "site": "https://www.thecompany.company",
+    "one_liner": "The operating system for tech startups."
+  },
+  {
+    "slug": "superlog",
+    "name": "Superlog",
+    "batch": "Spring 2026",
+    "sub": "B2B -> Engineering, Product and Design",
+    "team": 2,
+    "site": "https://superlog.sh/",
+    "one_liner": "Make software self-healing"
+  },
+  {
+    "slug": "minicor",
+    "name": "Minicor",
+    "batch": "Spring 2026",
+    "sub": "B2B -> Infrastructure",
+    "team": 7,
+    "site": "https://minicor.com",
+    "one_liner": "Scalable windows desktop automations"
+  },
+  {
+    "slug": "manicule",
+    "name": "Manicule",
+    "batch": "Spring 2026",
+    "sub": "B2B -> Marketing",
+    "team": 8,
+    "site": "https://manicule.com",
+    "one_liner": "AgentRel — Devrel For Agents"
+  },
+  {
+    "slug": "traceforce",
+    "name": "Traceforce",
+    "batch": "Summer 2026",
+    "sub": "B2B -> Security",
+    "team": 2,
+    "site": "https://www.traceforce.ai",
+    "one_liner": "CrowdStrike for AI Agents"
+  },
+  {
+    "slug": "derya",
+    "name": "Derya",
+    "batch": "Summer 2026",
+    "sub": "B2B -> Supply Chain and Logistics",
+    "team": 2,
+    "site": "http://usederya.com",
+    "one_liner": "AI Brokers for Industrial Trade"
+  },
+  {
+    "slug": "plover-labs",
+    "name": "Plover Labs",
+    "batch": "Fall 2026",
+    "sub": "B2B -> Engineering, Product and Design",
+    "team": 2,
+    "site": "https://ploverlabs.ai/",
+    "one_liner": "Enable enterprises to ship agent code without human review"
+  },
+  {
+    "slug": "dualizer",
+    "name": "Dualizer",
+    "batch": "Fall 2026",
+    "sub": "B2B -> Engineering, Product and Design",
+    "team": 3,
+    "site": "https://dualizer.com",
+    "one_liner": "Agentic physics simulation that debottlenecks manufacturing"
+  },
+  {
+    "slug": "index-law",
+    "name": "Index Law",
+    "batch": "Fall 2026",
+    "sub": "B2B",
+    "team": 5,
+    "site": "https://indexlaw.com",
+    "one_liner": "Your company's AI lawyer"
+  },
+  {
+    "slug": "spine",
+    "name": "Spine",
+    "batch": "Fall 2026",
+    "sub": "B2B -> Human Resources",
+    "team": 0,
+    "site": "https://www.joinspine.ai/",
+    "one_liner": "We run benefits, payroll & compliance for startups, for free"
+  },
+  {
+    "slug": "luminary",
+    "name": "Luminary",
+    "batch": "Winter 2027",
+    "sub": "B2B",
+    "team": 2,
+    "site": "https://meetluminary.ai/",
+    "one_liner": "The single OS to run an AI-native startup"
+  }
+]
