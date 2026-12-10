@@ -246,10 +246,12 @@ def stage_signals(now: datetime | None = None) -> None:
         boards = dict(zip(want, ex.map(sources.fetch_jobs, want.values())))
     start = (now - timedelta(days=180)).date().isoformat()
     end = now.date().isoformat()
-    funding = {}
+    funding, diag = {}, {}
     for slug, d in want.items():  # SEC asks for under 10 requests a second
-        funding[slug] = sources.fetch_form_d(d["name"], start, end)
-    write(DATA / "signals_raw.json", {"checked_at": now.isoformat(), "boards": boards, "form_d": funding})
+        diag[slug] = {}
+        funding[slug] = sources.fetch_form_d(d["name"], start, end, diag[slug])
+    write(DATA / "signals_raw.json", {"checked_at": now.isoformat(), "boards": boards, "form_d": funding,
+                                      "form_d_diag": diag})
     for c in customers():
         icp = read(RUNS / c["slug"] / "icp.json")
         rows = []

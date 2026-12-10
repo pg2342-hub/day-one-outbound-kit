@@ -197,19 +197,29 @@ def match_form_d(hits: list[dict], company_name: str) -> list[dict]:
     return out
 
 
-def fetch_form_d(company_name: str, start: str, end: str) -> list[dict]:
+def fetch_form_d(company_name: str, start: str, end: str, diag: dict | None = None) -> list[dict]:
+    """Form D filings in the window whose filer name matches. `diag` collects what came back, for the audit."""
     ua = {"User-Agent": os.environ.get("SEC_USER_AGENT", UA["User-Agent"])}
     url = ("https://efts.sec.gov/LATEST/search-index?q=" + quote(f'"{company_name}"') +
            f"&forms=D&dateRange=custom&startdt={start}&enddt={end}")
-    for attempt in range(3):
+    for attempt in range(4):
         try:
             r = requests.get(url, headers=ua, timeout=20)
+            if diag is not None:
+                diag["status"] = r.status_code
             if r.status_code == 200:
-                return match_form_d(r.json().get("hits", {}).get("hits", []), company_name)
-            if r.status_code == 429:
-                time.sleep(2 + attempt * 3)
+                hits = r.json().get("hits", {}).get("hits", [])
+                if diag is not None:
+                    diag["hits"] = len(hits)
+                    diag["filers"] = sorted({dn for h in hits for dn in h.get("_source", {}).get("display_names", [])})[:5]
+                time.sleep(0.15)
+                return match_form_d(hits, company_name)
+            if r.status_code in (429, 403, 503):
+                time.sleep(3 + attempt * 5)
                 continue
             return []
-        except (requests.RequestException, ValueError):
-            time.sleep(1)
+        except (requests.RequestException, ValueError) as e:
+            if diag is not None:
+                diag["error"] = str(e)[:120]
+            time.sleep(2)
     return []
