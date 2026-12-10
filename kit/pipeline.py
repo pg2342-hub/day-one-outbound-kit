@@ -318,12 +318,14 @@ def check_opener(op: dict, allowed: dict[str, list[str]], others: dict[str, str]
     if op["fact_used"].strip() not in facts:
         problems.append("fact_used is not one of the facts given")
     pool = " ".join(facts).lower()
+    date_parts = {str(int(x)) for d in re.findall(r"\d{4}-(\d{2})-(\d{2})", pool) for x in d}
     for date in re.findall(r"\d{4}-\d{2}-\d{2}", op["line"]):
         if date not in pool:
             problems.append(f"date {date} not in facts")
     for num in re.findall(r"(?<![a-z0-9])\$?\d[\d,.]*\s?(?:%|x\b|k\b|m\b|million|billion)?", op["line"].lower()):
         core = re.sub(r"[^\d.]", "", num)
-        if core and core not in re.sub(r"[,]", "", pool):
+        core = core.rstrip(".")
+        if core and core not in re.sub(r"[,]", "", pool) and core not in date_parts:
             problems.append(f"number {num.strip()} not in facts")
     line = op["line"].lower()
     for slug, name in others.items():

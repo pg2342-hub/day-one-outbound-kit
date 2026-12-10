@@ -84,25 +84,19 @@
       "slug": "kernel",
       "line": "Noticed KERNEL posted a Founding Recruiter role on Nov 18. Building recruiting from scratch is a big lift for an early team.",
       "fact_used": "posted a Founding Recruiter role on 2026-11-18",
-      "problems": [
-        "number 18. not in facts"
-      ]
+      "problems": []
     },
     {
       "slug": "brainbase-labs",
       "line": "Saw Brainbase Labs posted a Senior Member of Technical Staff role on Nov 17. Senior MTS searches are tough to run while you're also building.",
       "fact_used": "posted a Senior Member of Technical Staff role on 2026-11-17",
-      "problems": [
-        "number 17. not in facts"
-      ]
+      "problems": []
     },
     {
       "slug": "hypercubic",
       "line": "Noticed Hypercubic posted a Founding Software Engineer (Backend) intern role on Dec 9. Founding-level hires deserve a real pipeline, even at the intern level.",
       "fact_used": "posted a Founding Software Engineer (Backend) - Intern role on 2026-12-09",
-      "problems": [
-        "number 9. not in facts"
-      ]
+      "problems": []
     },
     {
       "slug": "salient",

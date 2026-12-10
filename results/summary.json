@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:46:07.885150+00:00",
+  "generated_at": "2026-12-10T07:46:45.139709+00:00",
   "customers": [
     {
       "slug": "autumn",
@@ -32,7 +32,7 @@
       "live_signal": 6,
       "kickoff_questions": 9,
       "openers": 12,
-      "openers_flagged": 1
+      "openers_flagged": 0
     },
     {
       "slug": "vector-legal",
@@ -96,7 +96,7 @@
       "live_signal": 17,
       "kickoff_questions": 9,
       "openers": 12,
-      "openers_flagged": 3
+      "openers_flagged": 0
     },
     {
       "slug": "spine",
@@ -128,7 +128,7 @@
       "live_signal": 14,
       "kickoff_questions": 10,
       "openers": 12,
-      "openers_flagged": 1
+      "openers_flagged": 0
     },
     {
       "slug": "minro",
