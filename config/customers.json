@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "autumn",
+    "name": "Autumn",
+    "why": "billing infrastructure for AI startups (developer tool)"
+  },
+  {
+    "slug": "vector-legal",
+    "name": "Vector Legal",
+    "why": "startup legal services with AI (services firm)"
+  },
+  {
+    "slug": "perfectly",
+    "name": "Perfectly",
+    "why": "AI recruiting OS for startups (HR software)"
+  },
+  {
+    "slug": "spine",
+    "name": "Spine",
+    "why": "benefits, payroll and compliance for startups (people ops service)"
+  },
+  {
+    "slug": "minro",
+    "name": "Minro",
+    "why": "user insight and churn outreach on product analytics (product/CS tool)"
+  }
+]
