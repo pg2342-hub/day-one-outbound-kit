@@ -99,6 +99,7 @@ def main():
         page = page.replace("{{" + k + "}}", f"{v:,}" if isinstance(v, int) else str(v))
     for k, v in extra.items():
         page = page.replace("{{audit." + k + "}}", str(v))
+    page = page.replace("{{split_text}}", "One account had no majority" if totals["split"] == 1 else f"{totals['split']} accounts had no majority")
     page = page.replace("{{pct_live}}", f"{100 * totals['live'] / totals['ab']:.1f}")
     page = page.replace("{{pct_unan}}", f"{100 * totals['unanimous'] / totals['scored']:.0f}")
     page = page.replace("{{per_customer}}", f"{totals['usd_final'] / len(data):.2f}")
@@ -198,9 +199,9 @@ details .step .n{color:var(--ink-2)}
   <ul class="finds">
     <li><b>Only {{live}} of {{ab}} fit accounts ({{pct_live}}%) had a live public signal.</b><span>Fit accounts here are A or B tiers that no run was unsure about. Of {{unique_ab}} distinct A or B accounts, {{board_linked}} had a job board confirmed as their own, and {{form_d}} had a Form D filed under their exact name in the last 180 days. {{form_d_loose}} more matched only once words like Labs or Technologies were dropped, which a one-word name like Twenty matches by accident, so they were set aside. Most of week one has to run on fit alone, so every setup gets a fallback play, and the kickoff call should set that expectation up front.</span></li>
     <li><b>{{audit.bad}} of {{audit.total}} job-post openers in the first draft rested on a job board guessed from the company's name.</b><span>Names like Tinfoil or Distro belong to more than one company, and a startup's site can link to its investor's portfolio jobs board. A board now counts only when the company's site links to a board under its own name, or the postings name the company's domain. {{board_guessed_unconfirmed}} boards were set aside.</span></li>
-    <li><b>Three independent tiering runs agreed on {{unanimous}} of {{scored}} accounts ({{pct_unan}}%).</b><span>{{split}} accounts had no majority and {{held_unsure}} more drew an unsure vote. All {{held}} wait for the strategist and stay out of the signal counts above.</span></li>
+    <li><b>Three independent tiering runs agreed on {{unanimous}} of {{scored}} accounts ({{pct_unan}}%).</b><span>{{split_text}} and {{held_unsure}} more drew an unsure vote. All {{held}} wait for the strategist and stay out of the signal counts above.</span></li>
     <li><b>{{shared}} accounts made the week-one list for more than one customer.</b><span>Startups that sell to startups chase the same buyers. If two customers of one platform launch in the same week, the same founder can get both pitches, so a strategist should stagger or split shared accounts.</span></li>
-    <li><b>One customer's website and directory entry described different products.</b><span>Minro's directory profile sells churn insight to startups; its current site talks about memory for robots. It built the ICP from the directory entry, said so, and made "which product are you selling today?" the first kickoff question, because the whole list changes with the answer.</span></li>
+    <li><b>One customer's website and directory entry described different products.</b><span>Minro's directory profile sells churn insight to startups; its current site talks about memory for robots. The kit built the ICP from the directory entry, said so, and made "which product are you selling today?" the first kickoff question, because the whole list changes with the answer.</span></li>
     <li><b>{{questions}} kickoff questions were ready before the first call.</b><span>About nine per customer: deal size, existing customers to exclude, who sends, and claims the copy depends on (for example whether a "free" offer really is free). The website could not answer them, so they go to the customer.</span></li>
   </ul>
 

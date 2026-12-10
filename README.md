@@ -11,20 +11,22 @@ Given a new customer's website, it:
 1. **Drafts the ICP** (Claude) as filters over a public startup directory's own vocabulary, plus the job titles that signal need, the questions the site cannot answer, and the assumptions it made.
 2. **Builds the target list** (code) by applying those filters to 6,414 startups and keeping the 300 best matches.
 3. **Tiers every account** A, B, C or not a fit (Claude), three independent runs through the Batches API with the ICP cached. Majority wins. A split or an "unsure" vote holds the account for the strategist.
-4. **Checks live signals** (code): roles posted in the last 30 days on the account's own job board (Ashby, Greenhouse, Lever), and SEC Form D filings in the last 180 days. A board counts only if the company's own site links to it or its postings name the company's domain.
-5. **Drafts the first outbound** (Claude): plays per signal type plus a fallback play, and one opener per top account. Code checks that each opener rests on one of the facts it was given and quotes no date or number from anywhere else. Nothing is sent.
+4. **Checks live signals** (code): roles posted in the last 30 days on the account's own job board (Ashby, Greenhouse, Lever), and SEC Form D filings in the last 180 days. A board counts only if the company's site links to a board under its own name, or the postings name the company's domain (on a shared board, such as an investor's portfolio jobs, only those postings count). Form D filings count only under the company's exact name, apart from Inc, LLC or Corp.
+5. **Drafts the first outbound** (Claude): plays per signal type plus a fallback play, and one opener per top account. Code checks that each opener rests on one of the facts it was given, uses only that fact's date, adds no number the facts lack, and names no other account on the list. Nothing is sent.
 
 ## Results on five real startups (stand-in customers)
 
 | | |
 |---|---|
 | Accounts tiered | 1,500 (300 per customer), three runs each |
-| Unanimous across runs | 1,181 (79%); 241 held for the strategist |
-| Fit accounts (A or B) with a live public signal | 62 of 1,255 (4.9%) |
-| Distinct fit accounts with a job board their own site links to | 103 of 645 |
-| Job-post openers in the first draft that cited another company's jobs | 5 of 30 (fixed by the board check) |
+| Unanimous across runs | 1,181 (79%); 241 held for the strategist (1 with no majority, 240 with an unsure vote) |
+| Fit accounts (A or B, not held) with a live public signal | 49 of 1,073 (4.6%) |
+| Distinct A or B accounts with a job board confirmed as their own | 103 of 645 (47 boards set aside) |
+| Distinct A or B accounts with a Form D under their exact name, last 180 days | 3 (3 looser name matches set aside) |
+| Job-post openers in the first draft that rested on a board guessed from the company's name | 5 of 30 (now set aside by the board check) |
+| Accounts on more than one customer's week-one list | 9 (Kernel on all five) |
 | Kickoff questions prepared | 45 |
-| Model spend, final run | $6.42 for five customers (claude-opus-5-5) |
+| Model spend | $8.44 for five customers, including replaced outbound drafts (claude-opus-5-5) |
 
 The stand-in customers are Autumn, Vector Legal, Perfectly, Spine and Minro, picked by a rule (recent B2B startups whose own description says they sell to startups) from `data/customer_candidates.json`. None of them asked for this and nothing was sent.
 
