@@ -209,10 +209,12 @@ def fetch_jobs(company: dict) -> dict:
         # A site can link to a board that is not its own, such as an investor's portfolio jobs board.
         if board_slug_matches(slug, company):
             how = "site link"
-        elif host and any(host in j["text"] for j in jobs):
-            how = "domain in posting"
         else:
-            continue
+            # A shared board (an investor's portfolio jobs): keep only the postings that name this company's domain.
+            jobs = [j for j in jobs if host and host in j["text"]]
+            if not jobs:
+                continue
+            how = "domain in posting"
         return {"board": ats, "slug": slug, "url": ATS[ats][0].format(slug), "confirmed_by": how,
                 "jobs": [{k: j[k] for k in ("title", "posted")} for j in jobs]}
     for slug in slug_candidates(company):

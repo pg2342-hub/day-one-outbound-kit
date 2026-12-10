@@ -58,8 +58,9 @@ def customer_block(c):
         "pages": site["pages"], "site_chars": len(site["text"]),
         "funnel": funnel, "counts": counts, "held": sum(x["held"] for x in tiers),
         "unanimous": sum(x["unanimous"] for x in tiers),
-        "ab": len(sig), "board": sum(1 for r in sig if r["board_confirmed_by"]),
-        "live": sum(1 for r in sig if r["live_signal"]),
+        "ab": sum(1 for r in sig if not r["held"]), "board": sum(1 for r in sig if r["board_confirmed_by"]),
+        "live": sum(1 for r in sig if r["live_signal"] and not r["held"]),
+        "split": counts["held"], "held_unsure": sum(1 for x in tiers if x["held"]) - counts["held"],
         "hiring": sum(1 for r in sig if r["hiring"]["matched"]), "funding": sum(1 for r in sig if r["form_d"]),
         "queue": queue, "plays": ob["plays"], "checklist": ob["launch_checklist"],
     })
@@ -81,6 +82,9 @@ def main():
         "unique_ab": len(b), "board_linked": sum(1 for v in b.values() if v["confirmed_by"]),
         "board_guessed_unconfirmed": sum(1 for v in b.values() if v["board"] and not v["confirmed_by"]),
         "form_d": sum(1 for v in raw["form_d"].values() if v),
+        "form_d_loose": sum(1 for v in raw["form_d_diag"].values() if v.get("possible_only")),
+        "split": sum(d["split"] for d in data), "held_unsure": sum(d["held_unsure"] for d in data),
+        "shared": sum(1 for n in __import__("collections").Counter(q["name"] for d in data for q in d["queue"]).values() if n > 1),
         "questions": sum(len(d["questions"]) for d in data),
         "openers": sum(len(d["queue"]) for d in data),
         "flagged": sum(1 for d in data for q in d["queue"] if q["checks"]),
@@ -192,11 +196,12 @@ details .step .n{color:var(--ink-2)}
 
   <h2 id="found">What five onboardings showed</h2>
   <ul class="finds">
-    <li><b>Only {{live}} of {{ab}} fit accounts ({{pct_live}}%) had a live public signal.</b><span>Of {{unique_ab}} distinct A or B accounts, {{board_linked}} had a job board their own website links to, and {{form_d}} had a matching SEC Form D in the last 180 days. Most of week one has to run on fit alone, so every setup gets a fallback play, and the kickoff call should set that expectation up front.</span></li>
-    <li><b>{{audit.bad}} of {{audit.total}} job-post openers in the first draft cited another company's jobs.</b><span>The first pass guessed job boards from company names, and names like Clarion, Tinfoil or Distro belong to more than one company. The kit now counts a board only when the company's own site links to it, or its postings name the company's domain. {{board_guessed_unconfirmed}} guessed boards were set aside.</span></li>
-    <li><b>Three independent tiering runs agreed on {{unanimous}} of {{scored}} accounts ({{pct_unan}}%).</b><span>{{held}} accounts split, or were marked unsure in a run, and are held for the strategist instead of being forced into a tier.</span></li>
-    <li><b>One customer's website and directory entry described different products.</b><span>Minro's directory profile sells churn insight to startups; its current site talks about memory for robots. The kit did not pick one. It built the ICP from the directory entry, said so, and made "which product are you selling today?" the first kickoff question, because the whole list changes with the answer.</span></li>
-    <li><b>{{questions}} kickoff questions were ready before the first call.</b><span>About nine per customer: deal size, existing customers to exclude, who sends, and claims the copy depends on (for example whether a "free" offer really is free). The website could not answer them, so the kit asks instead of guessing.</span></li>
+    <li><b>Only {{live}} of {{ab}} fit accounts ({{pct_live}}%) had a live public signal.</b><span>Fit accounts here are A or B tiers that no run was unsure about. Of {{unique_ab}} distinct A or B accounts, {{board_linked}} had a job board confirmed as their own, and {{form_d}} had a Form D filed under their exact name in the last 180 days. {{form_d_loose}} more matched only once words like Labs or Technologies were dropped, which a one-word name like Twenty matches by accident, so they were set aside. Most of week one has to run on fit alone, so every setup gets a fallback play, and the kickoff call should set that expectation up front.</span></li>
+    <li><b>{{audit.bad}} of {{audit.total}} job-post openers in the first draft rested on a job board guessed from the company's name.</b><span>Names like Tinfoil or Distro belong to more than one company, and a startup's site can link to its investor's portfolio jobs board. A board now counts only when the company's site links to a board under its own name, or the postings name the company's domain. {{board_guessed_unconfirmed}} boards were set aside.</span></li>
+    <li><b>Three independent tiering runs agreed on {{unanimous}} of {{scored}} accounts ({{pct_unan}}%).</b><span>{{split}} accounts had no majority and {{held_unsure}} more drew an unsure vote. All {{held}} wait for the strategist and stay out of the signal counts above.</span></li>
+    <li><b>{{shared}} accounts made the week-one list for more than one customer.</b><span>Startups that sell to startups chase the same buyers. If two customers of one platform launch in the same week, the same founder can get both pitches, so a strategist should stagger or split shared accounts.</span></li>
+    <li><b>One customer's website and directory entry described different products.</b><span>Minro's directory profile sells churn insight to startups; its current site talks about memory for robots. It built the ICP from the directory entry, said so, and made "which product are you selling today?" the first kickoff question, because the whole list changes with the answer.</span></li>
+    <li><b>{{questions}} kickoff questions were ready before the first call.</b><span>About nine per customer: deal size, existing customers to exclude, who sends, and claims the copy depends on (for example whether a "free" offer really is free). The website could not answer them, so they go to the customer.</span></li>
   </ul>
 
   <h2 id="all">All five customers</h2>
@@ -212,22 +217,24 @@ details .step .n{color:var(--ink-2)}
     <li><b>Target list.</b> Code applies the filters to 6,414 startups (no model call) and keeps the 300 best matches.</li>
     <li><b>Tiers.</b> Claude tiers every account A, B, C or not a fit, three separate times through the Batches API with the ICP cached. Majority wins; a split or an unsure vote holds the account.</li>
     <li><b>Signals.</b> Code checks each A or B account's own job board (Ashby, Greenhouse, Lever) for matching roles posted in the last 30 days, and SEC EDGAR for a Form D filed in the last 180 days.</li>
-    <li><b>Outbound.</b> Claude drafts the plays and one opener per top account. Code checks that every opener rests on a fact it was given and quotes no date or number from anywhere else. All of it is held for sign-off.</li>
+    <li><b>Outbound.</b> Claude drafts the plays and one opener per top account. Code checks that every opener rests on a fact it was given, uses only that fact's date, adds no number the facts lack, and names no other account on the list. All of it is held for sign-off.</li>
   </ol>
-  <p class="note">Model: claude-opus-5-5. The final run cost ${{usd_final}} for all five customers (about ${{per_customer}} each); ${{usd_all}} including the first outbound draft that the board check replaced.</p>
+  <p class="note">Model: claude-opus-5-5. Model spend was ${{usd_all}} for all five customers, including the outbound drafts that later checks replaced. The runs shown cost ${{usd_final}} (about ${{per_customer}} per customer).</p>
 </div>
 
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#work-h">The kit</a><a href="#funnel">Funnel</a><a href="#found">What it showed</a><a href="#all">All five</a><a href="#plays">First plays</a><a href="#how">How it works</a></nav>
   <div><h3>Data</h3><p>Public sources only: the YC company directory (yc-oss), each customer's own website, public job boards on Ashby, Greenhouse and Lever, and SEC EDGAR Form D filings, pulled {{checked_at}}. The five customers are real startups used as stand-ins; none of them asked for this, and nothing was sent to anyone. Openers and plays are drafts written by Claude.</p></div>
-  <div><h3>Run it yourself</h3><p>Python 3.12 and an Anthropic API key.</p><pre>pip install -r requirements.txt
+  <div><h3>Run it yourself</h3><p>Python 3.12, an Anthropic API key, and SEC_USER_AGENT set to a name and email for EDGAR.</p><pre>pip install -r requirements.txt
 python -m kit.cli directory
 python -m kit.cli sites
 python -m kit.cli icp
 python -m kit.cli tam
 python -m kit.cli score --runs 3
 python -m kit.cli signals
-python -m kit.cli outbound</pre></div>
+python -m kit.cli outbound
+python -m kit.cli summary
+python scripts/build_demo.py</pre></div>
   <div><a class="pill" href="https://github.com/pg2342-hub/""" + REPO + r"""">Code on GitHub</a></div>
 </aside>
 </div>
@@ -243,7 +250,7 @@ function left(c){
  const q=c.questions.slice(0,4).map(x=>`<li>${esc(x.question)}<span>${esc(x.why_it_matters)}</span></li>`).join('');
  const more=c.questions.slice(4).map(x=>`<li>${esc(x.question)}<span>${esc(x.why_it_matters)}</span></li>`).join('');
  return `<h3>What the kit read</h3><p>${esc(c.product)}</p>
- <p class="src">${c.pages.map(esc).join(' , ')} (${fmt(c.site_chars)} characters)${c.site_chars<1000?' , site text was thin, so the directory entry carried most of the ICP':''}</p>
+ <p class="src">${c.pages.map(esc).join(', ')} (${fmt(c.site_chars)} characters)${c.site_chars<1000?', site text was thin, so the directory entry carried most of the ICP':''}</p>
  <h4>ICP it drafted</h4><p>${esc(c.icp)}</p>
  <h4>Signal roles</h4><div class="chips">${c.signal_roles.map(r=>`<span class="tag">${esc(r)}</span>`).join('')}</div>
  <h4>Ask on the kickoff call</h4><ol class="qs">${q}</ol>${more?`<details><summary>${c.questions.length-4} more questions</summary><ol class="qs" start="5">${more}</ol></details>`:''}`;
