@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python -m kit.cli "${{ inputs.stage }}" --runs "${{ inputs.runs }}"
+      - run: for st in $(echo "${{ inputs.stage }}" | tr "," " "); do python -m kit.cli "$st" --runs "${{ inputs.runs }}" || exit 1; done
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
@@ -35,6 +35,7 @@ jobs:
         run: |
           git config user.name "Pranav Gudise"
           git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          mkdir -p data runs results
           git add -A data runs results
           git diff --cached --quiet || git commit -m "Run stage ${{ inputs.stage }}"
           git pull --rebase origin main
