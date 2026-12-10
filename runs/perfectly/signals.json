@@ -2462,18 +2462,12 @@
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/pear-vc",
     "board_confirmed_by": "domain in posting",
     "hiring": {
-      "open_roles": 110,
-      "posted_30d": 10,
-      "matched": [
-        {
-          "title": "Flight Software Engineer",
-          "posted": "2026-11-17",
-          "age_days": 23
-        }
-      ]
+      "open_roles": 3,
+      "posted_30d": 0,
+      "matched": []
     },
     "form_d": [],
-    "live_signal": true
+    "live_signal": false
   },
   {
     "slug": "superunit",

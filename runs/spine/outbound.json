@@ -1,74 +1,74 @@
 {
   "plays": [
     {
-      "name": "Hiring signal: new people, ops, finance or recruiting role",
-      "trigger": "Account posted a role matching Spine's signal roles (People Operations, HR, Business Operations, Operations Manager, Chief of Staff, Finance, Controller, Recruiter, Talent Acquisition). Reference the role at its actual posted level.",
+      "name": "New role posted (people, ops, finance or recruiting)",
+      "trigger": "Account posts a job matching Spine's signal roles (for example People Operations, HR Manager, Operations Manager, Business Operations, Recruiter, Finance Manager) within the last 30 days. Target founders, finance leads, chiefs of staff or ops leads, not the open seat.",
       "steps": [
         {
           "day": 1,
           "channel": "email",
-          "subject": "the new opening at {{company}}",
-          "body": "Hi {{first_name}}, I saw the new opening at {{company}}. A growing team usually means more states to register in, more people to enroll in benefits and more payroll questions landing on a founder or finance lead. Spine takes that work over for free. Senior HR and benefits specialists plus AI run health benefits, payroll and multistate compliance on top of the HRIS you already use, whether that is Gusto, Rippling, Deel or ADP. Would you be open to 20 minutes next week to see what we would take off your plate?"
+          "subject": "the new hire at {{company}}",
+          "body": "Hi {{first_name}},\n\nI saw {{company}} has a new role open. As a team grows, someone ends up owning benefits enrollment, payroll questions and state registrations, often on top of their real job.\n\nSpine replaces your benefits broker and PEO for free. Senior HR and benefits specialists plus AI run health benefits, payroll, compliance in every state you hire in, and daily people ops, on top of the Gusto, Rippling, Deel or ADP account you already have.\n\nOpen to a 20 minute call to see what we could take off the team's plate?\n\n[Founder name]"
         },
         {
           "day": 4,
           "channel": "linkedin",
-          "subject": "LinkedIn connection note",
-          "body": "Hi {{first_name}}, I'm the founder of Spine. We run benefits, payroll and HR compliance for startups on top of Gusto, Rippling, Deel or ADP, at no cost to the company. Saw {{company}} is hiring and thought it was worth connecting."
+          "subject": "Connection note",
+          "body": "Hi {{first_name}}, I'm the founder of Spine. We run benefits, payroll and HR compliance for startups on top of their existing HRIS, and replace the broker or PEO at no cost. Saw {{company}} is hiring and would like to connect."
         },
         {
           "day": 10,
           "channel": "email",
-          "subject": "Re: the new opening at {{company}}",
-          "body": "Hi {{first_name}}, one more note. If {{company}} is on a PEO like TriNet or Rippling PEO, or has a health plan renewal coming up, that is usually the easiest moment to switch to Spine. We can look at your current setup and show you exactly what would change, at no cost. Should I send over the short list of what we would need to do that review?"
+          "subject": "Re: the new hire at {{company}}",
+          "body": "Hi {{first_name}},\n\nOne more note. When a company hires its first employee in a new state, it needs payroll tax accounts and registrations there before the first paycheck. Our specialists handle that, along with benefits and renewals, without you switching HRIS.\n\nIf it helps, I can send a short checklist of what we would take over at {{company}}. Want me to send it?\n\n[Founder name]"
         }
       ]
     },
     {
-      "name": "Funding signal: recent Form D filing",
-      "trigger": "Account filed a Form D with the SEC recently. Refer only to the filing itself; do not state an amount, round name or investors.",
+      "name": "Recent Form D filing",
+      "trigger": "Account filed a Form D with the SEC within the last 30 days. Reference the filing only; do not state or guess a round size. Target founders, CEO, CFO or Head of Finance.",
       "steps": [
         {
           "day": 1,
           "channel": "email",
-          "subject": "saw the Form D",
-          "body": "Hi {{first_name}}, I saw {{company}} filed a Form D recently. A filing like that often comes before a hiring push, and hiring brings new state registrations, benefits enrollments and payroll changes. Spine replaces your benefits broker and PEO for free. Senior HR and benefits specialists plus AI run health benefits, payroll and multistate compliance on top of Gusto, Rippling, Deel or ADP. Would 20 minutes next week be worth it to set this up before the next hires start?"
+          "subject": "{{company}} after the Form D",
+          "body": "Hi {{first_name}},\n\nI saw {{company}} filed a Form D recently. New capital usually means hiring, and hiring brings benefits questions from candidates and payroll setup in new states.\n\nSpine replaces your benefits broker and PEO for free. Senior HR and benefits specialists plus AI run health benefits, payroll, state compliance and daily people ops on top of the HRIS you already use.\n\nWorth 20 minutes to see if it fits your hiring plan?\n\n[Founder name]"
         },
         {
           "day": 4,
           "channel": "linkedin",
-          "subject": "LinkedIn connection note",
-          "body": "Hi {{first_name}}, I'm the founder of Spine. We help venture backed startups run benefits, payroll and HR compliance without a broker, a PEO or an HR team, at no cost. Would be glad to connect."
+          "subject": "Connection note",
+          "body": "Hi {{first_name}}, I'm the founder of Spine. We help venture backed startups run benefits, payroll and HR compliance without a PEO or a full HR team. Saw the recent filing for {{company}} and would like to connect."
         },
         {
           "day": 10,
           "channel": "email",
-          "subject": "Re: saw the Form D",
-          "body": "Hi {{first_name}}, last note from me. When startups hire in new states, the registrations and payroll tax setup are what usually slip. Spine handles that alongside health benefits and day to day people ops, on the HRIS {{company}} already uses, for free. Is there someone on your finance or ops side I should talk to instead?"
+          "subject": "Re: {{company}} after the Form D",
+          "body": "Hi {{first_name}},\n\nQuick follow up. If {{company}} is on a PEO today, leaving it before the team grows is easier than later. If you have no group health plan yet, we can set one up that helps you compete for candidates.\n\nEither way, Spine costs you nothing and works with Gusto, Rippling, Deel or ADP.\n\nCould we find 20 minutes next week?\n\n[Founder name]"
         }
       ]
     },
     {
-      "name": "Fallback: strong fit account, no live signal",
-      "trigger": "Account matches the ICP (US venture backed startup, under about 200 people, no dedicated HR team) but has no current job posting or funding filing.",
+      "name": "Strong fit, no signal",
+      "trigger": "Account matches the ICP (US venture backed startup, roughly 5 to 200 employees, tech, AI, fintech, health or services) but has no recent job posting or filing. Target founders, CEO, COO or Chief of Staff.",
       "steps": [
         {
           "day": 1,
           "channel": "email",
-          "subject": "benefits and payroll at {{company}}",
-          "body": "Hi {{first_name}}, I'm the founder of Spine. We replace a startup's benefits broker and PEO for free. Senior HR and benefits specialists plus AI run health benefits, payroll, multistate compliance and day to day people ops on top of the HRIS you already use, whether that is Gusto, Rippling, Deel or ADP. For a team without a dedicated HR person, that work stops landing on the founders. Would you be open to a 20 minute call to see if it fits {{company}}?"
+          "subject": "HR at {{company}} without an HR team",
+          "body": "Hi {{first_name}},\n\nAt most startups without an HR team, a founder or finance lead ends up running benefits, payroll and state compliance.\n\nSpine takes that on for free. We replace your benefits broker and PEO with senior HR and benefits specialists plus AI, working on top of the HRIS {{company}} already uses, whether Gusto, Rippling, Deel or ADP.\n\nWould a 20 minute call be useful to see what we would handle?\n\n[Founder name]"
         },
         {
-          "day": 5,
+          "day": 4,
           "channel": "linkedin",
-          "subject": "LinkedIn connection note",
-          "body": "Hi {{first_name}}, I'm the founder of Spine. We run benefits, payroll and HR compliance for startups at no cost, on top of the HRIS they already use. Thought it was worth connecting given what {{company}} is building."
+          "subject": "Connection note",
+          "body": "Hi {{first_name}}, I'm the founder of Spine. We run benefits, payroll and people ops for startups that don't have an HR team yet, at no cost to them. Would like to connect."
         },
         {
           "day": 10,
           "channel": "email",
-          "subject": "Re: benefits and payroll at {{company}}",
-          "body": "Hi {{first_name}}, I'll keep this short. The two moments when switching to Spine is easiest are a health plan renewal and leaving a PEO like TriNet or Rippling PEO. If either is coming up at {{company}}, could you tell me roughly when, so I can reach out at the right time?"
+          "subject": "Re: HR at {{company}} without an HR team",
+          "body": "Hi {{first_name}},\n\nLast note from me. Two moments when teams usually call us: a health plan renewal is coming up, or the PEO bill keeps growing. If either applies to {{company}} in the next few months, we can review your current setup and show what would change.\n\nWould you like that review?\n\n[Founder name]"
         }
       ]
     }
@@ -76,93 +76,91 @@
   "openers": [
     {
       "slug": "aiprise",
-      "line": "AiPrise calls itself an AI powered global compliance platform, so I wanted to ask who handles your own HR and benefits compliance in the US.",
-      "fact_used": "describes itself as: AI-powered Global Compliance Platform",
+      "line": "I saw AiPrise posted an HR Manager role based in Bangalore on November 10.",
+      "fact_used": "posted a HR Manager - Bangalore role on 2026-11-10",
       "problems": []
     },
     {
       "slug": "axle",
-      "line": "Saw Axle posted an Operations Manager role on November 30.",
+      "line": "I saw Axle posted an Operations Manager role on November 30.",
       "fact_used": "posted an Operations Manager role on 2026-11-30",
       "problems": []
     },
     {
       "slug": "henry-2",
-      "line": "Saw Henry posted a Business Operations Lead role on December 2.",
+      "line": "I saw Henry posted a Business Operations Lead role on December 2.",
       "fact_used": "posted a Business Operations Lead role on 2026-12-02",
       "problems": []
     },
     {
       "slug": "kernel",
-      "line": "Saw Kernel posted a Founding Recruiter role on November 18.",
+      "line": "I saw Kernel posted a Founding Recruiter role on November 18.",
       "fact_used": "posted a Founding Recruiter role on 2026-11-18",
       "problems": []
     },
     {
       "slug": "litellm",
-      "line": "Saw LiteLLM posted a Recruiter role on December 7.",
+      "line": "I saw LiteLLM posted a Recruiter role on December 7.",
       "fact_used": "posted a Recruiter role on 2026-12-07",
       "problems": []
     },
     {
       "slug": "metriport",
-      "line": "Saw Metriport posted a Technical Recruiter role on November 24.",
+      "line": "I saw Metriport posted a Technical Recruiter role on November 24.",
       "fact_used": "posted a Technical Recruiter role on 2026-11-24",
       "problems": []
     },
     {
       "slug": "reducto",
-      "line": "Saw Reducto posted a Business Operations Associate role on December 4.",
+      "line": "I saw Reducto posted a Business Operations Associate role on December 4.",
       "fact_used": "posted a Business Operations Associate role on 2026-12-04",
       "problems": []
     },
     {
-      "slug": "spur",
-      "line": "Saw Spur posted a Founding Business Operations Lead role on December 7.",
-      "fact_used": "posted a Founding Business Operations Lead role on 2026-12-07",
-      "problems": []
-    },
-    {
       "slug": "salespatriot",
-      "line": "Saw SalesPatriot filed a Form D with the SEC on November 18.",
+      "line": "I saw SalesPatriot filed a Form D with the SEC on November 18.",
       "fact_used": "filed a Form D with the SEC on 2026-11-18",
       "problems": []
     },
     {
       "slug": "agave",
-      "line": "Agave brings applied AI to construction, and Spine brings AI plus senior specialists to startup benefits and payroll.",
+      "line": "Agave builds applied AI for construction, so I'm writing about the back office work that sits behind your own team.",
       "fact_used": "describes itself as: Applied AI for Construction",
       "problems": []
     },
     {
       "slug": "agency",
-      "line": "Agency replaces traditional security and compliance headcount with AI, and Spine does something similar for the benefits broker and PEO.",
+      "line": "Agency replaces security and compliance headcount with AI, and Spine takes a similar approach to HR and benefits.",
       "fact_used": "describes itself as: Agency replaces traditional security and compliance headcount with AI.",
       "problems": []
     },
     {
       "slug": "agentcollect",
-      "line": "AgentCollect runs B2B debt collection with AI agents, and we run startup benefits and payroll with AI plus senior specialists.",
+      "line": "AgentCollect runs B2B debt collection with AI agents, so I'll keep this short and about your own team's back office.",
       "fact_used": "describes itself as: B2B debt collection powered by AI agents",
+      "problems": []
+    },
+    {
+      "slug": "agentmail",
+      "line": "AgentMail gives AI agents their own email inboxes, and I'm writing to the humans behind them about HR.",
+      "fact_used": "describes itself as: Email Inboxes for AI Agents",
       "problems": []
     }
   ],
   "launch_checklist": [
-    "Confirm exactly how Spine is free (for example, broker commission model) and the approved wording for 'replaces your broker and PEO for free'.",
-    "Confirm the HRIS list (Gusto, Rippling, Deel, ADP) and the PEO exit claim (TriNet, Rippling PEO) are accurate and approved to name.",
-    "Confirm the scope claims: health benefits, payroll, multistate tax and registration, day to day people ops, and any licensing language required for benefits or broker of record statements.",
-    "Confirm the sending founder's name, title, email signature, LinkedIn profile and calendar link, and add the signature block to every email.",
-    "Confirm the 20 minute meeting ask and preferred meeting format.",
-    "Confirm whether the HockeyStack customer and quote may be referenced; it is intentionally not used in this copy.",
-    "AiPrise: its only job signal is an HR Manager role in Bangalore, outside the US ICP, so the opener uses its self description instead. Confirm AiPrise has US employees before including it.",
-    "SalesPatriot: the Form D is referenced only as a filing. Confirm the customer is comfortable with that framing and that no amount or round is mentioned.",
-    "Spur: its self description was truncated in the data, so the opener uses the job posting. Confirm the account fits.",
-    "Verify each job posting is still live and titled as written (Reducto's role is an Associate level role; Kernel's and Spur's are posted as Founding roles) before sending.",
-    "Confirm every account is US based, venture backed and under about 200 employees, and that contacts hold one of the approved buyer titles.",
-    "Check every account against the customer's existing customers, open opportunities and do not contact list.",
-    "Confirm {{first_name}} and {{company}} populate for every contact, with a fallback if a field is blank.",
-    "Confirm sending domain setup, unsubscribe handling and CAN-SPAM compliance, plus daily send and LinkedIn connection limits.",
-    "Confirm which play each account enters: job posting play for Axle, Henry, Kernel, LiteLLM, Metriport, Reducto and Spur; funding play for SalesPatriot; fallback play for AiPrise, Agave, Agency and AgentCollect."
+    "Confirm the product claims as written: Spine is free to the customer, replaces both broker and PEO, uses senior HR and benefits specialists plus AI, and supports Gusto, Rippling, Deel and ADP.",
+    "Confirm the sender: founder name, title, signature, sending mailbox and domain warmup, and access to the founder's LinkedIn account for the connection notes.",
+    "Confirm whether HockeyStack may be named in outreach; no customer names or quotes are used in the current copy.",
+    "Confirm the ask and booking method (20 minute call, calendar link) and who handles replies.",
+    "Review AiPrise: the posted HR Manager role is in Bangalore, which may not reflect a US team; decide whether to keep, move to fallback, or drop.",
+    "Confirm Kernel's role is described correctly as a founding recruiter, and that Reducto's associate level role and other postings are referenced only at their posted level.",
+    "Verify each job posting is still live and the SalesPatriot Form D is real; copy must not state or imply a round size.",
+    "Confirm US presence and ICP fit (headcount, venture backed, US payroll) for the no signal accounts: Agave, Agency, AgentCollect, AgentMail.",
+    "Confirm buyer titles to target per account and exclude anyone in the open role being hired for.",
+    "Check exclusion lists: existing customers, open deals, partners, and any accounts the customer has already contacted.",
+    "Confirm how openers are inserted into step 1 of each play so the line and the email body do not repeat each other.",
+    "Confirm compliance items: unsubscribe text, physical address, and any rules on LinkedIn automation.",
+    "Confirm launch timing around the December holidays and the daily send volume."
   ],
   "accounts_given": 12,
   "account_slugs": [
@@ -173,10 +171,10 @@
     "litellm",
     "metriport",
     "reducto",
-    "spur",
     "salespatriot",
     "agave",
     "agency",
-    "agentcollect"
+    "agentcollect",
+    "agentmail"
   ]
 }

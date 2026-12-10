@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:10:57.689358+00:00",
+  "generated_at": "2026-12-10T08:24:59.306814+00:00",
   "customers": [
     {
       "slug": "autumn",
@@ -99,13 +99,13 @@
       "ab": 276,
       "with_board": 50,
       "board_unconfirmed": 23,
-      "hiring_signal": 14,
+      "hiring_signal": 13,
       "funding_signal": 2,
-      "live_signal": 16,
+      "live_signal": 15,
       "split": 0,
       "held_unsure": 28,
       "ab_unheld": 253,
-      "live_signal_unheld": 15,
+      "live_signal_unheld": 14,
       "kickoff_questions": 9,
       "openers": 12,
       "openers_flagged": 0
@@ -135,13 +135,13 @@
       "ab": 292,
       "with_board": 73,
       "board_unconfirmed": 25,
-      "hiring_signal": 12,
+      "hiring_signal": 11,
       "funding_signal": 1,
-      "live_signal": 13,
+      "live_signal": 12,
       "split": 0,
       "held_unsure": 52,
       "ab_unheld": 243,
-      "live_signal_unheld": 9,
+      "live_signal_unheld": 8,
       "kickoff_questions": 10,
       "openers": 12,
       "openers_flagged": 0
@@ -185,15 +185,14 @@
   ],
   "openers_on_shared_accounts": {
     "kernel": 5,
+    "agentmail": 3,
     "litellm": 3,
-    "agentmail": 2,
     "wafer": 2,
     "a0-dev": 2,
     "activepieces": 2,
     "assistant-ui": 2,
     "axle": 2,
-    "reducto": 2,
-    "spur": 2
+    "reducto": 2
   },
   "distinct": {
     "fit_accounts": 645,
