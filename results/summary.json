@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:32:25.244830+00:00",
+  "generated_at": "2026-12-10T07:46:07.885150+00:00",
   "customers": [
     {
       "slug": "autumn",
@@ -25,13 +25,14 @@
       "scored": 300,
       "errored_chunks": 0,
       "ab": 221,
-      "with_board": 31,
-      "hiring_signal": 11,
+      "with_board": 21,
+      "board_unconfirmed": 12,
+      "hiring_signal": 5,
       "funding_signal": 1,
-      "live_signal": 12,
+      "live_signal": 6,
       "kickoff_questions": 9,
       "openers": 12,
-      "openers_flagged": 8
+      "openers_flagged": 1
     },
     {
       "slug": "vector-legal",
@@ -56,13 +57,14 @@
       "scored": 300,
       "errored_chunks": 0,
       "ab": 279,
-      "with_board": 58,
-      "hiring_signal": 20,
+      "with_board": 49,
+      "board_unconfirmed": 15,
+      "hiring_signal": 21,
       "funding_signal": 1,
-      "live_signal": 20,
+      "live_signal": 21,
       "kickoff_questions": 8,
       "openers": 12,
-      "openers_flagged": 1
+      "openers_flagged": 0
     },
     {
       "slug": "perfectly",
@@ -87,13 +89,14 @@
       "scored": 300,
       "errored_chunks": 0,
       "ab": 276,
-      "with_board": 66,
-      "hiring_signal": 13,
+      "with_board": 50,
+      "board_unconfirmed": 23,
+      "hiring_signal": 14,
       "funding_signal": 3,
-      "live_signal": 16,
+      "live_signal": 17,
       "kickoff_questions": 9,
       "openers": 12,
-      "openers_flagged": 4
+      "openers_flagged": 3
     },
     {
       "slug": "spine",
@@ -118,13 +121,14 @@
       "scored": 300,
       "errored_chunks": 0,
       "ab": 292,
-      "with_board": 88,
-      "hiring_signal": 14,
+      "with_board": 73,
+      "board_unconfirmed": 25,
+      "hiring_signal": 12,
       "funding_signal": 3,
-      "live_signal": 16,
+      "live_signal": 14,
       "kickoff_questions": 10,
       "openers": 12,
-      "openers_flagged": 0
+      "openers_flagged": 1
     },
     {
       "slug": "minro",
@@ -149,13 +153,14 @@
       "scored": 300,
       "errored_chunks": 0,
       "ab": 187,
-      "with_board": 24,
-      "hiring_signal": 4,
+      "with_board": 16,
+      "board_unconfirmed": 10,
+      "hiring_signal": 3,
       "funding_signal": 1,
-      "live_signal": 5,
+      "live_signal": 4,
       "kickoff_questions": 9,
       "openers": 12,
-      "openers_flagged": 8
+      "openers_flagged": 0
     }
   ]
 }

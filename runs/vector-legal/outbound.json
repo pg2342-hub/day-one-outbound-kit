@@ -1,171 +1,183 @@
 {
   "plays": [
     {
-      "name": "Hiring signal: new role that creates legal work",
-      "trigger": "Account posted a role matching a signal role (sales, AE, partnerships, people ops, recruiter, finance, operations, chief of staff, legal/counsel, or any founding role) in the last 30 days, and has no in-house GC on record.",
+      "name": "Hiring signal: new GTM, people, ops or legal role",
+      "trigger": "The account has a recent job posting matching a signal role (sales, account executive, business development, partnerships, recruiter, people ops, operations, finance, chief of staff, founding, legal or counsel). The account's personalized opener replaces the first line of Step 1.",
       "steps": [
         {
           "day": 1,
           "channel": "email",
-          "subject": "{{company}}'s new hires",
-          "body": "Hi {{first_name}},\n\nSaw {{company}} is hiring. New roles usually bring legal work right behind them: offer letters and option grants for the hires, and customer contracts once sales starts closing.\n\nI'm the founder of Vector Legal, an AI-native law firm for startups. Our experienced attorneys use our own software to handle commercial contracts, employment and equity at about half of Big Law rates.\n\nWorth 20 minutes to look at what's coming up for you this quarter?\n\n[Founder name]"
+          "subject": "contracts behind {{company}}'s new hires",
+          "body": "Hi {{first_name}},\n\nNoticed {{company}} is hiring. New sales and ops hires usually mean more customer contracts to redline and more offer letters with equity to get right.\n\nVector Legal is an AI-native law firm for startups. Experienced attorneys plus our own software handle commercial contracts, employment and equity, and fundraising at about half of Big Law rates.\n\nWorth a 20-minute call to see what's on your legal plate this quarter?\n\n[Founder first name]\nFounder, Vector Legal"
         },
         {
           "day": 4,
           "channel": "linkedin",
-          "subject": "Connection request",
-          "body": "Hi {{first_name}}, I'm the founder of Vector Legal, an AI-native law firm for startups. Noticed {{company}} is growing the team and would be glad to connect."
+          "subject": "LinkedIn connection note (no subject)",
+          "body": "Hi {{first_name}}, I'm the founder of Vector Legal, an AI-native law firm for startups. Saw {{company}} is growing the team and would be glad to connect."
         },
         {
           "day": 10,
           "channel": "email",
-          "subject": "Re: {{company}}'s new hires",
-          "body": "Hi {{first_name}},\n\nOne concrete angle. Once new hires start sending your paper to customers, someone has to own the redlines. Without a GC, teams either pay Big Law hourly or let deals sit.\n\nWe can review your contract template and take redlines as they come, billed hourly, or cover it under a monthly fractional general counsel arrangement.\n\nOpen to a quick call next week?\n\n[Founder name]"
+          "subject": "a quick look at {{company}}'s templates",
+          "body": "Hi {{first_name}},\n\nOne concrete idea: if {{company}} is about to send new customer MSAs or a round of equity offers, we can review your current templates and flag the risky terms before they go out. That's billed hourly, or covered by our monthly fractional general counsel option if you'd rather have one attorney on call.\n\nShould I send a short scope and estimate for a template review?\n\n[Founder first name]"
         }
       ]
     },
     {
       "name": "Funding signal: recent Form D filing",
-      "trigger": "Account filed a Form D with the SEC in the last 90 days. Do not mention or guess the amount or the round name.",
+      "trigger": "The account filed a Form D with the SEC recently. Reference the filing only, not an amount, investors or a closed round. The account's personalized opener replaces the first line of Step 1.",
       "steps": [
         {
           "day": 1,
           "channel": "email",
-          "subject": "After the round",
-          "body": "Hi {{first_name}},\n\nSaw {{company}} filed a Form D recently. Congrats.\n\nThe work after a raise is quieter but real: closing cleanup, board consents, cap table updates, and option grants for the people the round pays for.\n\nI'm the founder of Vector Legal, an AI-native law firm for startups. Our attorneys and software handle fundraising, equity and cap tables at about half of Big Law rates.\n\nWould a 20-minute post-close review be useful?\n\n[Founder name]"
+          "subject": "legal follow-through after the round",
+          "body": "Hi {{first_name}},\n\nSaw {{company}}'s recent Form D filing. The months after a raise usually bring a wave of legal work: cap table updates, option grants for new hires, and the larger customer contracts the round is meant to win.\n\nVector Legal is an AI-native law firm for startups. Experienced attorneys plus our own software handle fundraising, equity, cap tables and commercial contracts at about half of Big Law rates.\n\nOpen to a 20-minute call next week?\n\n[Founder first name]\nFounder, Vector Legal"
         },
         {
-          "day": 4,
+          "day": 3,
           "channel": "linkedin",
-          "subject": "Connection request",
-          "body": "Hi {{first_name}}, congrats on the recent raise at {{company}}. I run Vector Legal, an AI-native law firm for startups, and would be glad to connect."
+          "subject": "LinkedIn connection note (no subject)",
+          "body": "Hi {{first_name}}, I'm the founder of Vector Legal, an AI-native law firm for startups. Saw {{company}}'s recent filing and would be glad to connect."
         },
         {
-          "day": 10,
+          "day": 9,
           "channel": "email",
-          "subject": "Re: After the round",
-          "body": "Hi {{first_name}},\n\nAfter a round, legal needs usually step up before a full-time GC makes sense. That gap is what our monthly fractional general counsel option is for: one team covering commercial contracts, hiring paperwork, equity and board matters. If you'd rather keep it simple, hourly works too.\n\nCould we find 20 minutes to see which fits {{company}}?\n\n[Founder name]"
+          "subject": "counsel without a full-time GC",
+          "body": "Hi {{first_name}},\n\nIf {{company}} doesn't have in-house counsel yet, our monthly fractional general counsel option gives you one attorney who knows your cap table, contracts and hiring plans, without a full-time GC salary. One-off matters are billed hourly.\n\nWould it help if I sent a short overview of how the fractional GC arrangement works, so you can compare it with your current setup?\n\n[Founder first name]"
         }
       ]
     },
     {
       "name": "Fallback: strong-fit account, no live signal",
-      "trigger": "Account matches the ICP (venture-backed or venture-track US tech startup, formation through Series B, B2B software / AI / dev tools / fintech, no in-house GC) but has no qualifying job post or Form D in the lookback window.",
+      "trigger": "The account matches the ICP (venture-backed or venture-track tech startup, formation through Series B, no in-house GC, not legal tech or a law firm) but has no qualifying job posting or Form D filing.",
       "steps": [
         {
           "day": 1,
           "channel": "email",
-          "subject": "Who handles legal at {{company}}?",
-          "body": "Hi {{first_name}},\n\nQuick question: who handles {{company}}'s legal work today?\n\nMost startups before Series B are either paying Big Law rates or working from templates and hoping. Vector Legal is a third option: an AI-native law firm where experienced attorneys use our own software to handle contracts, financings, employment and equity at about half of Big Law rates.\n\nIf either situation sounds familiar, open to a 20-minute call?\n\n[Founder name]"
+          "subject": "how {{company}} handles legal today",
+          "body": "Hi {{first_name}},\n\nMost startups at {{company}}'s stage handle legal one of two ways. They pay Big Law rates or make do with templates. Neither holds up well once customer contracts, equity grants and the next round all land at once.\n\nVector Legal is an AI-native law firm for startups. Experienced attorneys plus our own software cover formations through M&A at about half of Big Law rates.\n\nWorth a 20-minute call to compare us with your current setup?\n\n[Founder first name]\nFounder, Vector Legal"
         },
         {
-          "day": 5,
+          "day": 4,
           "channel": "linkedin",
-          "subject": "Connection request",
-          "body": "Hi {{first_name}}, I'm the founder of Vector Legal, an AI-native law firm for startups. Following what {{company}} is building and would be glad to connect."
+          "subject": "LinkedIn connection note (no subject)",
+          "body": "Hi {{first_name}}, I'm the founder of Vector Legal, an AI-native law firm for startups at about half of Big Law rates. I'd be glad to connect with you and follow what {{company}} is building."
         },
         {
           "day": 10,
           "channel": "email",
-          "subject": "Re: Who handles legal at {{company}}?",
-          "body": "Hi {{first_name}},\n\nI'll keep this short. If a customer contract, a financing or a key hire is coming up at {{company}} in the next few months, we'd be glad to quote it before you commit to anyone.\n\nShould I send over a short intro so you have it when the time comes?\n\n[Founder name]"
+          "subject": "timing for {{company}}",
+          "body": "Hi {{first_name}},\n\nI'll keep this short. The moment to have counsel lined up is usually just before a seed or Series A, a first enterprise contract, or the first hires with equity.\n\nIf any of those are on {{company}}'s roadmap in the next few months, would it be useful if I checked back closer to then?\n\n[Founder first name]"
         }
       ]
     }
   ],
   "openers": [
     {
-      "slug": "distro",
-      "line": "Saw Distro posted an Account Executive role in mid-November. Once those reps start closing deals, the contract redlines usually land back on a founder's desk.",
-      "fact_used": "posted a Account Executive role on 2026-11-14",
+      "slug": "flagright",
+      "line": "Saw Flagright is hiring a Senior Account Executive in Santa Clara, which usually means a lot more customer contracts are about to cross someone's desk.",
+      "fact_used": "posted a Senior Account Executive - Santa Clara, US role on 2026-12-10",
       "problems": []
     },
     {
       "slug": "kernel",
-      "line": "Noticed KERNEL is hiring for Business Operations, often the role that ends up owning vendor and customer contracts when there's no GC.",
-      "fact_used": "posted a Business Operations role on 2026-12-09",
+      "line": "Saw KERNEL is hiring a Founding Recruiter, so I'm guessing a wave of offer letters and equity grants isn't far behind.",
+      "fact_used": "posted a Founding Recruiter role on 2026-11-18",
+      "problems": []
+    },
+    {
+      "slug": "alex-com",
+      "line": "Noticed Alex is hiring a Sales Development Lead, so more pipeline, and more contracts to sign, are likely on the way.",
+      "fact_used": "posted a Sales Development Lead role on 2026-11-18",
       "problems": []
     },
     {
       "slug": "firstwork",
-      "line": "Saw FirstWork is hiring a Founding Counsel for Europe. A first legal hire usually still needs outside counsel behind them for overflow and specialist work.",
+      "line": "Saw FirstWork is hiring a Founding Counsel for Europe, which suggests legal work is already piling up before that seat is filled.",
       "fact_used": "posted a Founding Counsel (Europe) role on 2026-11-20",
       "problems": []
     },
     {
       "slug": "litellm",
-      "line": "Saw LiteLLM is hiring a Recruiter, which usually means a wave of offer letters and option grants isn't far behind.",
-      "fact_used": "posted a Recruiter role on 2026-12-07",
+      "line": "Saw LiteLLM is hiring a Head of Sales, which is usually when the enterprise contract stack starts to grow fast.",
+      "fact_used": "posted a Head of Sales role on 2026-12-07",
       "problems": []
     },
     {
       "slug": "tamarind-bio",
-      "line": "Saw Tamarind Bio is hiring a Founding Forward Deployed Engineer. Founding hires come with equity questions worth getting right early.",
+      "line": "Saw Tamarind Bio is hiring a Founding Forward Deployed Engineer, and founding hires like that usually come with equity grants worth getting right.",
       "fact_used": "posted a Founding Forward Deployed Engineer role on 2026-12-07",
       "problems": []
     },
     {
       "slug": "axle",
-      "line": "Congrats on the Form D filed in early October. Post-close is usually when consents, cap table updates and option grants start to pile up.",
+      "line": "Saw Axle filed a Form D with the SEC on October 1, so post-round paperwork may already be on your plate.",
       "fact_used": "filed a Form D with the SEC on 2026-10-01",
-      "problems": [
-        "line does not name the account"
-      ]
+      "problems": []
     },
     {
       "slug": "credal-ai",
-      "line": "Saw Credal.ai posted an Account Executive role in November. More people selling usually means more customer paper to review.",
+      "line": "Saw Credal.ai is hiring an Account Executive, which usually means more customer contracts to negotiate soon.",
       "fact_used": "posted a Account Executive role on 2026-11-09",
       "problems": []
     },
     {
       "slug": "infisical",
-      "line": "Saw Infisical is hiring a Commercial Account Executive for EMEA. Selling into Europe tends to bring DPAs and local contract terms along with it.",
+      "line": "Noticed Infisical is hiring a Commercial Account Executive for EMEA, and deals in a new region tend to bring new contract questions.",
       "fact_used": "posted a Commercial Account Executive (EMEA) role on 2026-12-03",
       "problems": []
     },
     {
       "slug": "nango",
-      "line": "Saw Nango is hiring a founding Account Executive. The first dedicated seller is often when contract redlines outgrow a founder's evenings.",
+      "line": "Saw Nango is hiring a founding Account Executive, which is usually when the standard customer contract needs to be solid.",
       "fact_used": "posted a Account Executive (Founding) role on 2026-11-11",
       "problems": []
     },
     {
+      "slug": "pump-co",
+      "line": "Saw Pump.co is hiring a Business Development Representative, so more deals, and more contracts, are likely heading your way.",
+      "fact_used": "posted a Business Development Representative role on 2026-11-10",
+      "problems": []
+    },
+    {
       "slug": "reducto",
-      "line": "Noticed Reducto is hiring a Business Operations Associate, often the person who ends up chasing signatures on contracts when there's no legal team.",
+      "line": "Saw Reducto is hiring a Business Operations Associate, which is often a sign that contracts and ops paperwork are outgrowing the founders.",
       "fact_used": "posted a Business Operations Associate role on 2026-12-04",
-      "problems": []
-    },
-    {
-      "slug": "spade",
-      "line": "Saw Spade is hiring a GTM Recruiter, so I'm guessing offer letters and option grants for sales hires are on the way.",
-      "fact_used": "posted a GTM Recruiter role on 2026-12-07",
-      "problems": []
-    },
-    {
-      "slug": "tinfoil",
-      "line": "Saw Tinfoil is hiring a Founding Account Executive. The first dedicated seller is usually when customer contracts start needing a real owner.",
-      "fact_used": "posted a Founding Account Executive role on 2026-11-22",
       "problems": []
     }
   ],
   "launch_checklist": [
-    "Attorney advertising rules: have Vector Legal's responsible partner confirm every email and LinkedIn message complies with the professional conduct and advertising rules in each state where they practice and where recipients are located. This includes any required 'Attorney Advertising' labels or disclaimers, sender identification and record-retention requirements.",
-    "Confirm LinkedIn messages are acceptable under the solicitation rules the firm follows and are sent only as written outreach, not real-time person-to-person solicitation.",
-    "Conflicts check: run every account (and their known investors or counterparties) through Vector Legal's conflicts system. Remove any existing client, former client with an active conflict, or party adverse to a client before launch.",
-    "Substantiate the 'about half of Big Law rates' claim. Confirm the customer is comfortable stating it in writing and has a basis for it, since comparative pricing claims must not be misleading.",
-    "Confirm the hourly and monthly fractional general counsel offerings are described accurately, and decide whether to name any price. None is quoted in the drafts.",
-    "Confirm the sending founder's name, title, signature block, email domain and LinkedIn profile, and replace every [Founder name] placeholder.",
-    "Apply the ICP exclusions. Verify none of the accounts is a legal tech company, law firm or partner. Review document-platform accounts such as Reducto for legal-market overlap, and confirm whether a drug-discovery company like Tamarind Bio is in scope, since it sits outside the core verticals.",
-    "Check stage fit. Confirm each account is formation through Series B, US-based or US-incorporated, and has no in-house GC or Head of Legal.",
-    "FirstWork is hiring Founding Counsel (Europe). Confirm Vector Legal can support a company building in-house legal in Europe, or adjust the angle and include them only if that's a real fit.",
-    "Axle's Form D: confirm it is recent enough to reference and that the copy never states or implies a round size, round name or investors.",
-    "Re-verify every job posting is still live before sending, and drop or rewrite openers for roles that have closed.",
-    "Decide how the per-account opener lines will be used, for example replacing the first sentence of step 1 in the matching play. Confirm the merge logic so no account gets both a generic and a specific opening.",
-    "Confirm contact selection: each account's recipient should hold one of the listed buyer titles. Verify {{first_name}} and {{company}} render correctly, including stylized names like KERNEL and Credal.ai.",
-    "Email compliance: confirm a valid physical address, a working unsubscribe or opt-out line, suppression of existing clients and prior opt-outs, and domain warm-up and sending limits.",
-    "Confirm who handles replies and how quickly. Responses may contain confidential legal questions, so the customer should set an intake process and a no-attorney-client-relationship disclaimer for early conversations.",
-    "Get the customer's final sign-off on tone, the one ask per email, and the step timing (days 1, 4 or 5, and 10) before activation."
+    "Sender identity: confirm which founder sends, their name and title for the [Founder first name] placeholder and signature, and which mailbox and LinkedIn profile are used. Replace every bracketed placeholder before launch.",
+    "Attorney advertising compliance: have Vector Legal's responsible attorney approve all copy under applicable state bar rules on solicitation and advertising. This includes whether an 'Attorney Advertising' label or other disclaimers are required, and rules on direct contact by LinkedIn.",
+    "Claims: confirm 'about half of Big Law rates' is approved wording and can be substantiated. Also confirm the descriptions of the proprietary software and practice areas are accurate.",
+    "Offers: confirm Vector will scope and estimate a template review, how the monthly fractional GC option is described and priced, and that hourly billing is the right framing for every play.",
+    "Jurisdiction: confirm whether Vector can serve non-US matters. If not, decide whether to keep or reword outreach to FirstWork (Founding Counsel, Europe) and Infisical (EMEA hire).",
+    "Conflicts and existing relationships: check every account against Vector's current clients, former clients, adverse parties, referral partners and do-not-contact list.",
+    "Exclusions: confirm none of the accounts is a legal tech company, law firm or partner. Review Reducto (agentic document platform) and FirstWork (in-house counsel hire) in particular.",
+    "ICP fit: verify each account's funding stage is formation through Series B and that it has no in-house GC. Confirm Tamarind Bio (drug discovery inference) and Flagright (AML compliance) are in scope.",
+    "FirstWork targeting: decide whether to pitch Vector as interim or overflow counsel while the Founding Counsel role is open, and whether to contact the hiring manager or a founder.",
+    "Signal freshness: confirm each job posting is still live before sending, and set a maximum signal age. Decide whether Axle's Form D filed on 2026-10-01 still counts as recent.",
+    "Form D wording: confirm the funding play refers only to the filing and makes no claims about amount, investors or a closed round.",
+    "Opener placement: confirm the per-account opener replaces the generic first line of Step 1, so the signal is not mentioned twice.",
+    "Contacts: confirm the buyer titles to target at each account (founder, CEO, COO, finance or ops lead) and the number of contacts per account.",
+    "Calls to action: confirm call length, the booking link or calendar, and who takes the meetings.",
+    "Email compliance: confirm unsubscribe handling, a physical address in the footer, and suppression lists. Also confirm sending-domain warmup and daily volume limits.",
+    "Confidentiality: confirm no step invites prospects to share confidential details or implies an attorney-client relationship before an engagement letter."
   ],
-  "accounts_given": 12
+  "accounts_given": 12,
+  "account_slugs": [
+    "flagright",
+    "kernel",
+    "alex-com",
+    "firstwork",
+    "litellm",
+    "tamarind-bio",
+    "axle",
+    "credal-ai",
+    "infisical",
+    "nango",
+    "pump-co",
+    "reducto"
+  ]
 }

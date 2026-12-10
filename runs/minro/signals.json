@@ -13,6 +13,7 @@
     "one_liner": "The AI notepad & personal command center for Mac",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -35,6 +36,7 @@
     "one_liner": "Cloud infrastructure for MCP servers and Claude / ChatGPT plugins.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -57,6 +59,7 @@
     "one_liner": "Secure multiplayer workspace for teams building with agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -79,6 +82,7 @@
     "one_liner": "Build AI Agent teammates and automations in code or no-code",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/inkeep",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 3,
       "posted_30d": 0,
@@ -101,6 +105,7 @@
     "one_liner": "AI browser copilot for teams",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -123,6 +128,7 @@
     "one_liner": "Call every LLM API like it's OpenAI [100+ LLMs]",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/litellm",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 20,
       "posted_30d": 11,
@@ -151,6 +157,7 @@
     "one_liner": "Open Source AI Agent to automate browser workflows via an API",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -173,6 +180,7 @@
     "one_liner": "Build and deploy fully‑managed AI agents and workflows",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/triggerdev",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 5,
       "posted_30d": 2,
@@ -195,6 +203,7 @@
     "one_liner": "Make all team work visible — people and AI agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -217,6 +226,7 @@
     "one_liner": "Two-way sync for your CRM, spreadsheets, database, and website",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -239,6 +249,7 @@
     "one_liner": "Organizing company knowledge",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -261,6 +272,7 @@
     "one_liner": "Bring AI to life with the world's best interactive avatars",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -283,6 +295,7 @@
     "one_liner": "Multiplayer for your coding agents.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -305,6 +318,7 @@
     "one_liner": "The workspace for agents and teams",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -327,6 +341,7 @@
     "one_liner": "Open Source React.js Library for AI Chat",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -349,6 +364,7 @@
     "one_liner": "AWS for AI Agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -371,6 +387,7 @@
     "one_liner": "Lovable for mobile apps",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -393,6 +410,7 @@
     "one_liner": "Cursor for Email",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -415,6 +433,7 @@
     "one_liner": "Helping humans and AI agents understand massive codebases",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -437,6 +456,7 @@
     "one_liner": "The complete, collaborative workspace for humans and agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -459,6 +479,7 @@
     "one_liner": "An all-in-one platform for building internal agents & workflows",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -481,6 +502,7 @@
     "one_liner": "Understand why your AI agent breaks. Iterate fast to fix it.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -503,6 +525,7 @@
     "one_liner": "The Agent Analytics Platform",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -525,6 +548,7 @@
     "one_liner": "The open-source document editor for humans and AI agents.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -547,6 +571,7 @@
     "one_liner": "Open-source, AI-first and no-code business automation tool",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -569,6 +594,7 @@
     "one_liner": "The work and agent management platform",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -591,6 +617,7 @@
     "one_liner": "Code-first scrapers and RPAs — built and maintained by AI",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -613,6 +640,7 @@
     "one_liner": "Every AI agent gets trusted answers from your databases.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -635,6 +663,7 @@
     "one_liner": "The System of Record for Conversation Data",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -657,6 +686,7 @@
     "one_liner": "Customer service AI that resolves requests end-to-end.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -679,6 +709,7 @@
     "one_liner": "AI-powered content creation infrastructure for apps",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -701,6 +732,7 @@
     "one_liner": "SDK for adding an agent and human governance layer to your product",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -723,6 +755,7 @@
     "one_liner": "Open-source platform to turn scripts into internal apps & workflows",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -745,6 +778,7 @@
     "one_liner": "Business intelligence as code",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -767,6 +801,7 @@
     "one_liner": "AI SDET for mobile apps",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -789,6 +824,7 @@
     "one_liner": "Open source alternative to DataDog ",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/signoz",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 15,
       "posted_30d": 3,
@@ -822,6 +858,7 @@
     "one_liner": "Subscription infrastructure & paywall experimentation for mobile apps",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -844,6 +881,7 @@
     "one_liner": "Slack for your team's agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -866,6 +904,7 @@
     "one_liner": "AI engineer that debugs and fixes production incidents in realtime",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -888,6 +927,7 @@
     "one_liner": "Real-time steering for production AI agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -910,6 +950,7 @@
     "one_liner": "OpenRouter wallet for paid goods and services",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -932,6 +973,7 @@
     "one_liner": "Run an army of coding agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -954,6 +996,7 @@
     "one_liner": "Guardrails to validate your agent's actions before they execute",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -976,6 +1019,7 @@
     "one_liner": "AI code & security review for teams that ship fast",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -998,6 +1042,7 @@
     "one_liner": "Marketing websites agents can run",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1020,6 +1065,7 @@
     "one_liner": "Your AI Chief of Staff",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1042,6 +1088,7 @@
     "one_liner": "Agents that use the browser.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1064,6 +1111,7 @@
     "one_liner": "Turn scattered data into one platform for decision-making",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1086,6 +1134,7 @@
     "one_liner": "Production Monitoring & Evals for AI Agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1108,6 +1157,7 @@
     "one_liner": "OpenRouter for Integrations",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1130,6 +1180,7 @@
     "one_liner": "The boring stuff, handled. Everything else, supercharged.",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/doe",
+    "board_confirmed_by": "domain in posting",
     "hiring": {
       "open_roles": 3,
       "posted_30d": 0,
@@ -1152,6 +1203,7 @@
     "one_liner": "Simulate your customers with AI agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1174,6 +1226,7 @@
     "one_liner": "The fastest & most scalable graph-vector database on the market",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1196,6 +1249,7 @@
     "one_liner": "The E2E testing layer for AI-driven development",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1218,6 +1272,7 @@
     "one_liner": "Open-source MCP gateway for AI enablement: MCP servers and Skills for…",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1240,6 +1295,7 @@
     "one_liner": "Open Source Analytics Agent",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1262,6 +1318,7 @@
     "one_liner": "Shared context across ChatGPT, Claude, Codex, Cursor and more",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1284,6 +1341,7 @@
     "one_liner": "Browser infra for AI agents: sessions, auth, proxies, payments",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1306,6 +1364,7 @@
     "one_liner": "Context-aware orchestration between humans and AI.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1328,6 +1387,7 @@
     "one_liner": "The open-source platform that continuously improves your ai agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1350,6 +1410,7 @@
     "one_liner": "Open source applied AI lab building next-gen devtools",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1372,6 +1433,7 @@
     "one_liner": "Simulation & Evaluation that scales voice and chat AI agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1394,6 +1456,7 @@
     "one_liner": "Model Agnostic Managed Agent Platform",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1416,6 +1479,7 @@
     "one_liner": "Gauge helps you get recommended and implemented by AI.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1438,6 +1502,7 @@
     "one_liner": "AI Creative Strategist",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1460,6 +1525,7 @@
     "one_liner": "The UI framework for AI agents and developers to build beautiful apps.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1482,6 +1548,7 @@
     "one_liner": "A Reliable AI Frontend Engineer",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1502,8 +1569,9 @@
     "batch": "Summer 2024",
     "website": "https://mem0.ai",
     "one_liner": "The Memory layer for AI Agents",
-    "board": null,
-    "board_url": null,
+    "board": "ashby",
+    "board_url": "https://api.ashbyhq.com/posting-api/job-board/mem0",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1526,6 +1594,7 @@
     "one_liner": "Open source agentic BI for founders",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1548,6 +1617,7 @@
     "one_liner": "Your email assistant because you deserve a better morning",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1570,6 +1640,7 @@
     "one_liner": "Organizational productivity suite for companies",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1592,6 +1663,7 @@
     "one_liner": "AI Property Manager for Airbnb & Short-Term Rental Hosts",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1614,6 +1686,7 @@
     "one_liner": "AI powered debugging notebooks for incident response",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1636,6 +1709,7 @@
     "one_liner": "The intelligent inbox that works for you",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1658,6 +1732,7 @@
     "one_liner": "Open-Source Reinforcement Learning (RL) & Fine-tuning for LLMs.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1680,6 +1755,7 @@
     "one_liner": "The best DOCX MCP for agents to edit microsoft word documents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1702,19 +1778,14 @@
     "one_liner": "Making everyone a software engineer",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/vibe",
+    "board_confirmed_by": null,
     "hiring": {
-      "open_roles": 24,
-      "posted_30d": 13,
-      "matched": [
-        {
-          "title": "Paid Acquisition Growth Marketer",
-          "posted": "2026-12-02",
-          "age_days": 7
-        }
-      ]
+      "open_roles": 0,
+      "posted_30d": 0,
+      "matched": []
     },
     "form_d": [],
-    "live_signal": true
+    "live_signal": false
   },
   {
     "slug": "void",
@@ -1730,6 +1801,7 @@
     "one_liner": "The open source Cursor alternative",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1752,6 +1824,7 @@
     "one_liner": "The unified context layer for enterprise data",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1774,6 +1847,7 @@
     "one_liner": "The programming language for AI",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1796,6 +1870,7 @@
     "one_liner": "Turn your ideas into full-stack apps",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1818,9 +1893,10 @@
     "one_liner": "AI coding copilot engineered for performance",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/double",
+    "board_confirmed_by": null,
     "hiring": {
-      "open_roles": 11,
-      "posted_30d": 6,
+      "open_roles": 0,
+      "posted_30d": 0,
       "matched": []
     },
     "form_d": [],
@@ -1840,6 +1916,7 @@
     "one_liner": "Webflow for the Backend",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1862,6 +1939,7 @@
     "one_liner": "The freshest data APIs for AI sales, recruiting, & growth products",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1884,6 +1962,7 @@
     "one_liner": "Hire the best AI Sales employees | AI SDR | AI RevOps | AI EA",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1906,6 +1985,7 @@
     "one_liner": "The world's first unified interface for agent harnesses.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1928,6 +2008,7 @@
     "one_liner": "Design and explain complex software architecture.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1950,6 +2031,7 @@
     "one_liner": "Build chat-with-data agents for customer-facing applications",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -1971,9 +2053,10 @@
     "website": "https://morphllm.com",
     "one_liner": "Fast Models Optimized for Coding Agents",
     "board": "greenhouse",
-    "board_url": "https://boards-api.greenhouse.io/v1/boards/morph/jobs",
+    "board_url": "https://boards-api.greenhouse.io/v1/boards/morph/jobs?content=true",
+    "board_confirmed_by": null,
     "hiring": {
-      "open_roles": 4,
+      "open_roles": 0,
       "posted_30d": 0,
       "matched": []
     },
@@ -1994,6 +2077,7 @@
     "one_liner": "A single API for all your integrations",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/nango",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 3,
       "posted_30d": 2,
@@ -2016,6 +2100,7 @@
     "one_liner": "The open source Postman alternative.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2038,6 +2123,7 @@
     "one_liner": "Your self-generating, self-maintaining code knowledge base.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2060,6 +2146,7 @@
     "one_liner": "Radar: the missing Kubernetes interface for humans and agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2082,6 +2169,7 @@
     "one_liner": "Manage a swarm of AI agents to get real work done",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2103,10 +2191,11 @@
     "website": "https://www.tempo.new",
     "one_liner": "The only canvas that works directly with production code",
     "board": "greenhouse",
-    "board_url": "https://boards-api.greenhouse.io/v1/boards/tempo/jobs",
+    "board_url": "https://boards-api.greenhouse.io/v1/boards/tempo/jobs?content=true",
+    "board_confirmed_by": null,
     "hiring": {
-      "open_roles": 6,
-      "posted_30d": 3,
+      "open_roles": 0,
+      "posted_30d": 0,
       "matched": []
     },
     "form_d": [],
@@ -2126,9 +2215,10 @@
     "one_liner": "Open Source CRM",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/twenty",
+    "board_confirmed_by": null,
     "hiring": {
-      "open_roles": 36,
-      "posted_30d": 6,
+      "open_roles": 0,
+      "posted_30d": 0,
       "matched": []
     },
     "form_d": [
@@ -2154,6 +2244,7 @@
     "one_liner": "AI-first user research platform",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2176,9 +2267,10 @@
     "one_liner": "Turns your sales calls into CRM data, automatically.",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/paragon",
+    "board_confirmed_by": null,
     "hiring": {
-      "open_roles": 1,
-      "posted_30d": 1,
+      "open_roles": 0,
+      "posted_30d": 0,
       "matched": []
     },
     "form_d": [],
@@ -2198,6 +2290,7 @@
     "one_liner": "AI tool that finds you leads on Reddit and sends them hyper…",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2220,6 +2313,7 @@
     "one_liner": "No-Code LLM Application / Workflow Builder",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2242,6 +2336,7 @@
     "one_liner": "We make Orca, MIT open source terminal-based agent orchestrator",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2264,6 +2359,7 @@
     "one_liner": "Automate finance operations with AI",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2286,6 +2382,7 @@
     "one_liner": "Authorization Infrastructure securing AI at OpenAI, Zoom, & more",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/authzed",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 5,
       "posted_30d": 0,
@@ -2308,6 +2405,7 @@
     "one_liner": "No-code workflow tool",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2330,6 +2428,7 @@
     "one_liner": "Open Source Infrastructure for the Financial Internet",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/formance",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 4,
       "posted_30d": 4,
@@ -2352,6 +2451,7 @@
     "one_liner": "Your AI Data Analyst",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2374,6 +2474,7 @@
     "one_liner": "Enterprise ready webhooks service, open-source and in the cloud",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/svix",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 3,
       "posted_30d": 0,
@@ -2396,6 +2497,7 @@
     "one_liner": "AI Business Analysts to gather requirements and optimize processes",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2418,6 +2520,7 @@
     "one_liner": "Accelerate software development with WarpBuild's 10x faster CI infra.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2440,6 +2543,7 @@
     "one_liner": "Track & Boost Your Brand’s Visibility in AI Search",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2462,6 +2566,7 @@
     "one_liner": "We find where AI agents fail, then train better models to run them",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2484,6 +2589,7 @@
     "one_liner": "Ashr is the Coding Agent for Machine Learning",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2506,6 +2612,7 @@
     "one_liner": "Team development environments for coding with AI",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2528,6 +2635,7 @@
     "one_liner": "Agent Infra for File Search",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2550,6 +2658,7 @@
     "one_liner": "Cost optimization for AI products and coding agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2572,6 +2681,7 @@
     "one_liner": "Infrastructure for efficient AI ",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2594,6 +2704,7 @@
     "one_liner": "Intelligent decisions for critical AI operations",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2616,8 +2727,9 @@
     "one_liner": "Web data API for agents",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/context",
+    "board_confirmed_by": null,
     "hiring": {
-      "open_roles": 3,
+      "open_roles": 0,
       "posted_30d": 0,
       "matched": []
     },
@@ -2638,6 +2750,7 @@
     "one_liner": "Own your AI context. Ink, our first app, makes drafts sound like you",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2660,6 +2773,7 @@
     "one_liner": "Every app you need to run a business. 100% open source.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2682,6 +2796,7 @@
     "one_liner": "One shared drive for your team and all your AI agents.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2704,6 +2819,7 @@
     "one_liner": "A personal or team assistant that works while you sleep",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2726,6 +2842,7 @@
     "one_liner": "The Git forge for the next hundred billion commits",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2748,6 +2865,7 @@
     "one_liner": "Institutional Learning Layer for Every Agent in Your Company",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2770,6 +2888,7 @@
     "one_liner": "Test runners 10x faster than GitHub, built for agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2792,6 +2911,7 @@
     "one_liner": "Model Agnostic AI coworker in Slack",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2814,6 +2934,7 @@
     "one_liner": "Continuously improve the quality of your AI agents.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2836,6 +2957,7 @@
     "one_liner": "The people data company for the agent era",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2858,6 +2980,7 @@
     "one_liner": "Use Claude Code at 47% less cost in one line of installation.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2880,6 +3003,7 @@
     "one_liner": "Inference research at the frontier. Faster, cheaper frontier models…",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2902,6 +3026,7 @@
     "one_liner": "Test agents and code changes in high-fidelity simulated environments",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2924,6 +3049,7 @@
     "one_liner": "Turn your company's computer work into AI agents.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2946,6 +3072,7 @@
     "one_liner": "Make software self-healing",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2966,8 +3093,9 @@
     "batch": "Fall 2026",
     "website": "https://superserve.ai",
     "one_liner": "Virtual machines for long-horizon agents",
-    "board": null,
-    "board_url": null,
+    "board": "greenhouse",
+    "board_url": "https://boards-api.greenhouse.io/v1/boards/superserve/jobs?content=true",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -2990,6 +3118,7 @@
     "one_liner": "Open Source Infrastructure for Multiplayer AI",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3012,6 +3141,7 @@
     "one_liner": "We help video teams deliver better edits, faster.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3034,6 +3164,7 @@
     "one_liner": "We make mobile apps using AI.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3056,6 +3187,7 @@
     "one_liner": "Voice AI that hears what other models miss.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3078,6 +3210,7 @@
     "one_liner": "Evaluate, fine-tune, and serve AI models on your workloads.",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/ambral",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 3,
       "posted_30d": 0,
@@ -3100,6 +3233,7 @@
     "one_liner": "Let your agents message teammates and other agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3122,6 +3256,7 @@
     "one_liner": "AI agents for E2E testing across mobile & web",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3144,6 +3279,7 @@
     "one_liner": "Automation Foundation Models For Tiny Devices",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3166,6 +3302,7 @@
     "one_liner": "Your Personal AI for everyday work. Lives in your texts.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3188,6 +3325,7 @@
     "one_liner": "AI agents for web testing",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3210,6 +3348,7 @@
     "one_liner": "The app platform inside Claude and ChatGPT.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3232,6 +3371,7 @@
     "one_liner": "Your Company Brain",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3254,6 +3394,7 @@
     "one_liner": "The AI-Native CRM that works for you",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3275,14 +3416,26 @@
     "website": "https://www.kernel.sh",
     "one_liner": "Crazy fast, open source infra for AI agents to use the Internet",
     "board": "ashby",
-    "board_url": "https://api.ashbyhq.com/posting-api/job-board/kernel",
+    "board_url": "https://api.ashbyhq.com/posting-api/job-board/usekernel",
+    "board_confirmed_by": "site link",
     "hiring": {
-      "open_roles": 11,
-      "posted_30d": 3,
-      "matched": []
+      "open_roles": 17,
+      "posted_30d": 12,
+      "matched": [
+        {
+          "title": "Growth Marketer",
+          "posted": "2026-11-14",
+          "age_days": 26
+        },
+        {
+          "title": "Growth Engineer",
+          "posted": "2026-11-18",
+          "age_days": 22
+        }
+      ]
     },
     "form_d": [],
-    "live_signal": false
+    "live_signal": true
   },
   {
     "slug": "mastra",
@@ -3298,6 +3451,7 @@
     "one_liner": "The Javascript framework for building AI agents, from the Gatsby devs",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/mastra",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 2,
       "posted_30d": 1,
@@ -3320,19 +3474,14 @@
     "one_liner": "Real-time semantic search for Conversational AI",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/moss",
+    "board_confirmed_by": null,
     "hiring": {
-      "open_roles": 31,
-      "posted_30d": 8,
-      "matched": [
-        {
-          "title": "Customer Onboarding Manager",
-          "posted": "2026-11-26",
-          "age_days": 13
-        }
-      ]
+      "open_roles": 0,
+      "posted_30d": 0,
+      "matched": []
     },
     "form_d": [],
-    "live_signal": true
+    "live_signal": false
   },
   {
     "slug": "omnara",
@@ -3348,6 +3497,7 @@
     "one_liner": "The Open-Source Alternative to Claude Managed Agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3370,6 +3520,7 @@
     "one_liner": "The Developer tool for Designers",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3392,6 +3543,7 @@
     "one_liner": "The agentic AI Word editor",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3414,6 +3566,7 @@
     "one_liner": "The super-app for work",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3436,6 +3589,7 @@
     "one_liner": "Test, monitor, and improve your voice agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3458,6 +3612,7 @@
     "one_liner": "API for unlimited, durable, real-time streams",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3480,6 +3635,7 @@
     "one_liner": "The cloud platform built for coding agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3502,6 +3658,7 @@
     "one_liner": "The makers of Klex Bots, your own team of digital coworkers.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3524,6 +3681,7 @@
     "one_liner": "Self-improving CI",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3546,6 +3704,7 @@
     "one_liner": "API for parsing multimodal unstructured data",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3568,6 +3727,7 @@
     "one_liner": "Production Monitoring for AI agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3590,6 +3750,7 @@
     "one_liner": "Outbound Sequencing Infrastructure for Startups",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3612,6 +3773,7 @@
     "one_liner": "The Agent-Native Computer",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3633,10 +3795,11 @@
     "website": "https://weaveos.com",
     "one_liner": "Weave builds models to observe and route token spend for engineering.",
     "board": "ashby",
-    "board_url": "https://api.ashbyhq.com/posting-api/job-board/weave",
+    "board_url": "https://api.ashbyhq.com/posting-api/job-board/weave-os",
+    "board_confirmed_by": "site link",
     "hiring": {
-      "open_roles": 24,
-      "posted_30d": 13,
+      "open_roles": 16,
+      "posted_30d": 1,
       "matched": []
     },
     "form_d": [],
@@ -3656,6 +3819,7 @@
     "one_liner": "Voice AI and Chat AI agents: Testing and Observability",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3678,6 +3842,7 @@
     "one_liner": "Helps teams work effectively with AI coding agents.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3700,6 +3865,7 @@
     "one_liner": "The video context layer for AI.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3722,6 +3888,7 @@
     "one_liner": "One living model of your software architecture",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3744,8 +3911,9 @@
     "one_liner": "Build agentic systems that run your business",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/dataleap",
+    "board_confirmed_by": null,
     "hiring": {
-      "open_roles": 7,
+      "open_roles": 0,
       "posted_30d": 0,
       "matched": []
     },
@@ -3766,6 +3934,7 @@
     "one_liner": "Give Your Employee An Employee",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3788,6 +3957,7 @@
     "one_liner": "The free coding agent",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3810,6 +3980,7 @@
     "one_liner": "The orchestration platform for teams who ship.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3832,6 +4003,7 @@
     "one_liner": "ideate.xyz is an AI-powered 3D art suite on the web",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3854,6 +4026,7 @@
     "one_liner": "Give your voice agents a face",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3876,6 +4049,7 @@
     "one_liner": "The Localization Engineering Platform",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3898,6 +4072,7 @@
     "one_liner": "AI Employees who love overtime",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3920,6 +4095,7 @@
     "one_liner": "AI formulas and document support for Microsoft Excel",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3942,6 +4118,7 @@
     "one_liner": "Mo, the AI QA engineer that bug-bashes your app before every release",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/momentic",
+    "board_confirmed_by": "site link",
     "hiring": {
       "open_roles": 4,
       "posted_30d": 0,
@@ -3964,6 +4141,7 @@
     "one_liner": "AI Agent for DevOps Workflow Automation",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -3986,6 +4164,7 @@
     "one_liner": "API & SDK for RCS (the next-generation of texting)",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -4008,6 +4187,7 @@
     "one_liner": "Open-source, extensible AI gateway with observability and evals",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -4030,6 +4210,7 @@
     "one_liner": "Verification infrastructure for cloud agents",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -4052,6 +4233,7 @@
     "one_liner": "Agents for quantitative research and financial data science.",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -4074,6 +4256,7 @@
     "one_liner": "Struct keeps prod running",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -4096,6 +4279,7 @@
     "one_liner": "Stripe for telephony",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,
@@ -4118,8 +4302,9 @@
     "one_liner": "The GPU cloud for agents",
     "board": "ashby",
     "board_url": "https://api.ashbyhq.com/posting-api/job-board/thundercompute",
+    "board_confirmed_by": null,
     "hiring": {
-      "open_roles": 1,
+      "open_roles": 0,
       "posted_30d": 0,
       "matched": []
     },
@@ -4140,6 +4325,7 @@
     "one_liner": "Creative intelligence",
     "board": null,
     "board_url": null,
+    "board_confirmed_by": null,
     "hiring": {
       "open_roles": 0,
       "posted_30d": 0,

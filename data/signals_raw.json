@@ -1,10 +1,11 @@
 {
-  "checked_at": "2026-12-10T07:21:24.002796+00:00",
+  "checked_at": "2026-12-10T07:34:11.317262+00:00",
   "boards": {
     "litellm": {
       "board": "ashby",
       "slug": "litellm",
       "url": "https://api.ashbyhq.com/posting-api/job-board/litellm",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "AI Engineer",
@@ -92,72 +93,84 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "char": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "manufact": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "captain": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "dexto": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "quantstruct": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "traceroot": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "unsloth-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "skyvern": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "unlayer": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "pomerado": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "trylatent": {
       "board": "ashby",
       "slug": "latent",
       "url": "https://api.ashbyhq.com/posting-api/job-board/latent",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Product Operations & Support Associate ",
@@ -261,6 +274,7 @@
       "board": "ashby",
       "slug": "ambral",
       "url": "https://api.ashbyhq.com/posting-api/job-board/ambral",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Member of Technical Staff (New Grad)",
@@ -280,78 +294,91 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "cyberdesk": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "expected-parrot": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "helixdb": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "metorial": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "notte": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "cloudglue": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "laminar": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "mem0": {
-      "board": null,
-      "slug": null,
-      "url": null,
+      "board": "ashby",
+      "slug": "mem0",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/mem0",
+      "confirmed_by": "site link",
       "jobs": []
     },
     "proxis": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "fiber-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "harnessrouter": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "morph": {
       "board": "greenhouse",
       "slug": "morph",
-      "url": "https://boards-api.greenhouse.io/v1/boards/morph/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/morph/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Design Intern (Industrial / Mechanical)",
@@ -375,84 +402,98 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sigmamind-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "spinach-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "windmill": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "agentweb": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "agnost-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "ashr": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "caveman": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "didit": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "duet-machines": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "flashdrive": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "keyframe-labs": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "mirrors": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "orchestra": {
       "board": "greenhouse",
       "slug": "orchestra",
-      "url": "https://boards-api.greenhouse.io/v1/boards/orchestra/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/orchestra/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Account Coordinator, DigiTech",
@@ -660,24 +701,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "salus": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "superserve": {
-      "board": null,
-      "slug": null,
-      "url": null,
+      "board": "greenhouse",
+      "slug": "superserve",
+      "url": "https://boards-api.greenhouse.io/v1/boards/superserve/jobs?content=true",
+      "confirmed_by": "site link",
       "jobs": []
     },
     "bolna-ai": {
       "board": "ashby",
       "slug": "bolna",
       "url": "https://api.ashbyhq.com/posting-api/job-board/bolna",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "AI Solutions Engineer",
@@ -725,12 +770,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "doe": {
       "board": "ashby",
       "slug": "doe",
       "url": "https://api.ashbyhq.com/posting-api/job-board/doe",
+      "confirmed_by": "domain in posting",
       "jobs": [
         {
           "title": "Machine Learning Researcher",
@@ -750,12 +797,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "mastra": {
       "board": "ashby",
       "slug": "mastra",
       "url": "https://api.ashbyhq.com/posting-api/job-board/mastra",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Product Engineer",
@@ -771,72 +820,84 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "parsewise": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "s2-dev": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "slashy": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sourcebot": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "unsiloed-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "ellipsis": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "integuru": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "keystroke": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "lingodotdev": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "magic-hour": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "thunder-compute": {
       "board": "ashby",
       "slug": "thundercompute",
       "url": "https://api.ashbyhq.com/posting-api/job-board/thundercompute",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Software Engineer (C++ Systems)",
@@ -848,24 +909,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "voker": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "zep-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "cosine": {
       "board": "ashby",
       "slug": "cosine",
       "url": "https://api.ashbyhq.com/posting-api/job-board/cosine",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Expression of Interest",
@@ -881,12 +946,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "nango": {
       "board": "ashby",
       "slug": "nango",
       "url": "https://api.ashbyhq.com/posting-api/job-board/nango",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Developer Relations (Founding)",
@@ -906,6 +973,7 @@
       "board": "ashby",
       "slug": "triggerdev",
       "url": "https://api.ashbyhq.com/posting-api/job-board/triggerdev",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior Backend Engineer (Europe) ",
@@ -933,48 +1001,56 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "numind": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "promptloop": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "agent-relay": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "almanac": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "amorphic-labs": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "boat": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "contextdev": {
       "board": "ashby",
       "slug": "context",
       "url": "https://api.ashbyhq.com/posting-api/job-board/context",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Forward Deployed Engineer",
@@ -994,72 +1070,84 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "hue": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "hyperprobe": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "martini": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "mireye": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "o11": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "onetriangle": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "rightnow": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "routerplus": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sensordev": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "wakeshift": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "agentmail": {
       "board": "ashby",
       "slug": "agentmail",
       "url": "https://api.ashbyhq.com/posting-api/job-board/agentmail",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Chief of Staff",
@@ -1103,30 +1191,35 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "assistant-ui": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "autosana": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "corsair": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "dedalus-labs": {
       "board": "ashby",
       "slug": "dedalus-labs",
       "url": "https://api.ashbyhq.com/posting-api/job-board/dedalus-labs",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Systems Engineer Intern / Co-op",
@@ -1150,56 +1243,82 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "kernel": {
       "board": "ashby",
-      "slug": "kernel",
-      "url": "https://api.ashbyhq.com/posting-api/job-board/kernel",
+      "slug": "usekernel",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/usekernel",
+      "confirmed_by": "site link",
       "jobs": [
         {
-          "title": "Mid-Market Account Executive",
-          "posted": "2026-11-17T11:48:59.950+00:00"
+          "title": "Browser Engineer",
+          "posted": "2026-11-25T02:24:58.526+00:00"
         },
         {
-          "title": "Engineering Lead",
-          "posted": "2026-10-27T10:23:35.296+00:00"
+          "title": "Developer Relations",
+          "posted": "2026-06-06T00:25:30.654+00:00"
         },
         {
-          "title": "Revenue Operations Lead",
-          "posted": "2026-10-21T20:06:46.031+00:00"
+          "title": "Customer Engineer",
+          "posted": "2026-11-26T00:13:24.103+00:00"
         },
         {
-          "title": "Senior Solutions Engineer",
-          "posted": "2026-09-25T20:04:46.469+00:00"
+          "title": "Infrastructure Engineer",
+          "posted": "2025-12-04T14:54:42.952+00:00"
         },
         {
-          "title": "Client Delivery Lead",
-          "posted": "2026-09-25T20:04:44.036+00:00"
+          "title": "Product Engineer",
+          "posted": "2026-02-27T16:24:59.347+00:00"
         },
         {
-          "title": "Implementation Lead",
-          "posted": "2026-09-25T20:04:48.353+00:00"
+          "title": "Solutions Engineer",
+          "posted": "2026-09-08T17:50:56.105+00:00"
         },
         {
-          "title": "Product Marketing Lead",
-          "posted": "2026-09-30T08:34:01.865+00:00"
+          "title": "Account Executive",
+          "posted": "2026-11-24T15:39:39.053+00:00"
         },
         {
-          "title": "Enterprise Account Executive",
-          "posted": "2026-10-14T21:19:03.118+00:00"
+          "title": "Security Software Engineer",
+          "posted": "2026-11-19T17:25:27.889+00:00"
         },
         {
-          "title": "Engineering Manager",
-          "posted": "2026-10-21T19:31:44.729+00:00"
+          "title": "Founding Recruiter",
+          "posted": "2026-11-18T21:40:59.665+00:00"
         },
         {
-          "title": "Sales Manager",
-          "posted": "2026-11-30T16:21:37.658+00:00"
+          "title": "Product Manager",
+          "posted": "2026-11-05T22:18:42.704+00:00"
         },
         {
-          "title": "Business Operations",
-          "posted": "2026-12-09T10:17:50.409+00:00"
+          "title": "Technical Content Engineer",
+          "posted": "2026-11-17T22:58:19.775+00:00"
+        },
+        {
+          "title": "Partnerships",
+          "posted": "2026-11-14T00:26:52.512+00:00"
+        },
+        {
+          "title": "Field Marketer",
+          "posted": "2026-11-23T23:13:19.832+00:00"
+        },
+        {
+          "title": "Growth Marketer",
+          "posted": "2026-11-14T00:27:50.416+00:00"
+        },
+        {
+          "title": "Brand Marketer",
+          "posted": "2026-11-16T19:31:00.443+00:00"
+        },
+        {
+          "title": "Design Engineer",
+          "posted": "2026-11-20T22:36:56.765+00:00"
+        },
+        {
+          "title": "Growth Engineer",
+          "posted": "2026-11-18T05:19:53.731+00:00"
         }
       ]
     },
@@ -1207,12 +1326,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "moss": {
       "board": "ashby",
       "slug": "moss",
       "url": "https://api.ashbyhq.com/posting-api/job-board/moss",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Business Development Representative - Netherlands (f/m/d)",
@@ -1344,30 +1465,35 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "nessie": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "okibi": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "onlook": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "osmosis": {
       "board": "greenhouse",
       "slug": "osmosis",
-      "url": "https://boards-api.greenhouse.io/v1/boards/osmosis/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/osmosis/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Clinical Content Reviewer (PRN Role) Internal Medicine, Family Medicine, Emergency Medicine, Pediatrics, OB/GYN",
@@ -1395,30 +1521,35 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "promptless": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "the-context-company": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "uselemma": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "usenarrative": {
       "board": "ashby",
       "slug": "narrative",
       "url": "https://api.ashbyhq.com/posting-api/job-board/narrative",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Forward Deployed Engineer",
@@ -1430,12 +1561,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "wafer": {
       "board": "ashby",
       "slug": "wafer",
       "url": "https://api.ashbyhq.com/posting-api/job-board/wafer",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Member of Technical Staff",
@@ -1487,6 +1620,7 @@
       "board": "ashby",
       "slug": "archil",
       "url": "https://api.ashbyhq.com/posting-api/job-board/archil",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Distributed Systems Engineer",
@@ -1502,6 +1636,7 @@
       "board": "ashby",
       "slug": "capy",
       "url": "https://api.ashbyhq.com/posting-api/job-board/capy",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Member of Technical Staff",
@@ -1517,114 +1652,133 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "coval": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "endstack": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "hatchet-run": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "ideate-xyz": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "lemonslice": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "magicode": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "melder": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "minusx": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "open": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "relvy-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "respan": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "surge": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "vespper": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "automorphic": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "baserun": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "co-dev": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "coldreach": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "double-coding-copilot": {
       "board": "ashby",
       "slug": "double",
       "url": "https://api.ashbyhq.com/posting-api/job-board/double",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Customer Success Manager",
@@ -1676,24 +1830,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "frigade": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "inconvo": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "inkeep": {
       "board": "ashby",
       "slug": "inkeep",
       "url": "https://api.ashbyhq.com/posting-api/job-board/inkeep",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Content Engineer (Product Videos and Motion Graphics)",
@@ -1713,6 +1871,7 @@
       "board": "ashby",
       "slug": "outset",
       "url": "https://api.ashbyhq.com/posting-api/job-board/outset",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Enterprise Account Executive ",
@@ -1868,18 +2027,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "repaint": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "rivet": {
       "board": "ashby",
       "slug": "rivet",
       "url": "https://api.ashbyhq.com/posting-api/job-board/rivet",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Corporate Development Lead",
@@ -2031,6 +2193,7 @@
       "board": "ashby",
       "slug": "sola",
       "url": "https://api.ashbyhq.com/posting-api/job-board/sola",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Staff Product Manager",
@@ -2070,36 +2233,42 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "terracotta-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "wild-moose": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "activepieces": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "artemis-search": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "beam": {
       "board": "greenhouse",
       "slug": "beam",
-      "url": "https://boards-api.greenhouse.io/v1/boards/beam/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/beam/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Academic Director, BEAM Discovery",
@@ -2203,18 +2372,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "intuned": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "lancedb": {
       "board": "ashby",
       "slug": "lancedb",
       "url": "https://api.ashbyhq.com/posting-api/job-board/lancedb",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior Product Manager",
@@ -2262,254 +2434,99 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "theneo": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "typewise": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "velt": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "vimmerse": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "akon-labs": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "ample-computer": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "carrot-labs": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "decawork": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "egoist-machines": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "gbrain": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "graypass": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "hopper": {
       "board": "ashby",
-      "slug": "hopper",
-      "url": "https://api.ashbyhq.com/posting-api/job-board/hopper",
+      "slug": "hopper-inference",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/hopper-inference",
+      "confirmed_by": "site link",
       "jobs": [
         {
-          "title": "Senior Data Scientist- Travel Tech ",
-          "posted": "2026-11-04T17:54:51.815+00:00"
+          "title": "Member of Technical Staff, Inference",
+          "posted": "2026-11-09T23:31:04.464+00:00"
         },
         {
-          "title": "Senior Data Scientist- Travel Tech",
-          "posted": "2026-11-04T17:55:20.524+00:00"
-        },
-        {
-          "title": "Scientifique de données principal(e)// Senior Data Scientist- Travel Tech",
-          "posted": "2026-11-04T17:55:10.550+00:00"
-        },
-        {
-          "title": "Principal Product Manager, HTS API Marketplace",
-          "posted": "2026-04-28T19:01:33.578+00:00"
-        },
-        {
-          "title": "Principal Product Manager, HTS API Marketplace",
-          "posted": "2026-04-28T19:01:52.457+00:00"
-        },
-        {
-          "title": "Principal Product Manager, HTS API Marketplace",
-          "posted": "2026-04-28T19:01:46.167+00:00"
-        },
-        {
-          "title": "Gestionnaire de produit principal, Place de marché API HTS",
-          "posted": "2026-04-28T19:01:43.827+00:00"
-        },
-        {
-          "title": "Principal Product Manager, HTS API Marketplace",
-          "posted": "2026-04-28T19:01:41.321+00:00"
-        },
-        {
-          "title": "Principal Product Manager, HTS API Marketplace",
-          "posted": "2026-04-28T19:01:48.772+00:00"
-        },
-        {
-          "title": "Forward Deployed AI Engineer, Travel Intelligence ",
-          "posted": "2026-11-19T21:27:40.041+00:00"
-        },
-        {
-          "title": "Ingénieur(e) IA en déploiement avancé, Travel Intelligence// Forward Deployed AI Engineer, Travel Intelligence",
-          "posted": "2026-11-19T21:27:43.233+00:00"
-        },
-        {
-          "title": "Senior Technical Account Manager - Travel Supply",
-          "posted": "2026-12-03T19:35:15.408+00:00"
-        },
-        {
-          "title": "Senior Technical Account Manager - Travel Supply",
-          "posted": "2026-12-03T19:35:17.259+00:00"
-        },
-        {
-          "title": "Finance & Strategy Manager",
-          "posted": "2026-10-21T16:14:10.381+00:00"
-        },
-        {
-          "title": "Finance & Strategy Manager",
-          "posted": "2026-10-21T16:14:12.557+00:00"
-        },
-        {
-          "title": "Finance & Strategy Manager",
-          "posted": "2026-10-21T16:14:14.371+00:00"
-        },
-        {
-          "title": "Gestionnaire, Finance et stratégie// Finance & Strategy Manager",
-          "posted": "2026-10-21T16:14:18.228+00:00"
-        },
-        {
-          "title": "Finance & Strategy Manager",
-          "posted": "2026-10-21T16:14:16.422+00:00"
-        },
-        {
-          "title": "Engineering Manager, Subledger",
-          "posted": "2026-11-11T20:11:36.705+00:00"
-        },
-        {
-          "title": "Engineering Manager, Subledger",
-          "posted": "2026-11-11T20:11:40.377+00:00"
-        },
-        {
-          "title": "Gestionnaire de l'ingénierie, Grand livre auxiliaire// Engineering Manager, Subledger",
-          "posted": "2026-11-11T20:11:38.696+00:00"
-        },
-        {
-          "title": "Senior Technical Account Manager - Travel Supply",
-          "posted": "2026-12-03T19:35:23.362+00:00"
-        },
-        {
-          "title": "Senior Technical Account Manager - Travel Supply",
-          "posted": "2026-12-03T19:35:21.872+00:00"
-        },
-        {
-          "title": "Senior Technical Account Manager - Travel Supply",
-          "posted": "2026-12-03T19:35:20.634+00:00"
-        },
-        {
-          "title": "Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply",
-          "posted": "2026-12-03T19:35:19.015+00:00"
-        },
-        {
-          "title": "Forward Deployed AI Engineer, Travel Intelligence",
-          "posted": "2026-11-19T21:27:41.686+00:00"
-        },
-        {
-          "title": "Senior Product Manager, Offers & Loyalty Partnerships",
-          "posted": "2026-11-28T00:04:14.673+00:00"
-        },
-        {
-          "title": "Senior Product Manager, Offers & Loyalty Partnerships",
-          "posted": "2026-11-28T00:04:16.505+00:00"
-        },
-        {
-          "title": "Forward Deployed Engineer, Applied ML and Data",
-          "posted": "2026-11-19T22:00:17.530+00:00"
-        },
-        {
-          "title": "Forward Deployed Engineer, Applied ML and Data ",
-          "posted": "2026-11-19T22:00:19.323+00:00"
-        },
-        {
-          "title": "L'ingénieur(e) en déploiement avancé// Forward Deployed Enginee Applied ML and Data",
-          "posted": "2026-11-19T22:00:21.226+00:00"
-        },
-        {
-          "title": "Forward Deployed Engineer, AI Trust and Reliability",
-          "posted": "2026-11-19T22:16:02.116+00:00"
-        },
-        {
-          "title": "Forward Deployed Engineer, AI Trust and Reliability",
-          "posted": "2026-11-19T22:16:05.195+00:00"
-        },
-        {
-          "title": "Ingénieur(e) IA en déploiement avancé// Forward Deployed Engineer, AI Trust and Reliability",
-          "posted": "2026-11-19T22:16:05.582+00:00"
-        },
-        {
-          "title": "Growth Product Manager, HTS Media",
-          "posted": "2026-11-26T20:17:18.397+00:00"
-        },
-        {
-          "title": "Growth Product Manager, HTS Media",
-          "posted": "2026-11-26T20:17:20.215+00:00"
-        },
-        {
-          "title": "Account Executive, HTS",
-          "posted": "2026-12-10T00:26:50.123+00:00"
-        },
-        {
-          "title": "Account Executive, HTS",
-          "posted": "2026-12-10T00:26:42.179+00:00"
-        },
-        {
-          "title": "Account Executive, HTS",
-          "posted": "2026-12-10T00:26:51.829+00:00"
-        },
-        {
-          "title": "Account Executive, HTS",
-          "posted": "2026-12-10T00:26:11.137+00:00"
-        },
-        {
-          "title": "Account Executive, HTS",
-          "posted": "2026-12-10T00:26:09.342+00:00"
-        },
-        {
-          "title": "Account Executive, HTS",
-          "posted": "2026-12-10T00:26:45.752+00:00"
-        },
-        {
-          "title": "Account Executive, HTS",
-          "posted": "2026-12-10T00:26:44.111+00:00"
-        },
-        {
-          "title": "Account Executive, HTS",
-          "posted": "2026-12-10T00:26:48.012+00:00"
+          "title": "Member of Business Staff, GTM (ex-VC)",
+          "posted": "2026-11-11T13:56:11.862+00:00"
         }
       ]
     },
@@ -2517,90 +2534,105 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "inkbox": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "instabox": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "inth": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "letter-dev": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "limnion": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "linzumi": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "maritime": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "minicor": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "opencrawl": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "openlake-technologies": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "palette-2": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "papaya": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "paradev": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "proto": {
       "board": "greenhouse",
       "slug": "proto",
-      "url": "https://boards-api.greenhouse.io/v1/boards/proto/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/proto/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "General Applications",
@@ -2612,282 +2644,329 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "roma": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "screenpipe": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sherpa": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "simantic": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "simulithic": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "spacesheep": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "speko": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "stacktrace": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "superlog": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "tasklet-2": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "userlens": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "useterse": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "vyra": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "wideframe": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "a0-dev": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "absurd": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "altur": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "amika": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "artil": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "bluejay": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "cactus-compute": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "caddy": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "calltree": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "certus-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "compyle": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "docket": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "fastshot": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "floot": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "item": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "kestrel-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "koyal": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "lark": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "leadbay": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "logical": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "modelence": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "pally": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "parse-bot": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "pixley-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "playgent": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "roark": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sixtyfour": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "specific": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "stagewise": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "starsling": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "redouble-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "ctgt": {
       "board": "ashby",
       "slug": "ctgt",
       "url": "https://api.ashbyhq.com/posting-api/job-board/ctgt",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Machine Learning Engineer: LLM Interpretability & Systems",
@@ -2907,36 +2986,42 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "dailybot": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "collar": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "marker": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "rex-inc": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "brainbase-labs": {
       "board": "ashby",
       "slug": "brainbaselabs",
       "url": "https://api.ashbyhq.com/posting-api/job-board/brainbaselabs",
+      "confirmed_by": "domain in posting",
       "jobs": [
         {
           "title": "Senior Member of Technical Staff",
@@ -2960,18 +3045,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "backdrop": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "concourse": {
       "board": "ashby",
       "slug": "concourse",
       "url": "https://api.ashbyhq.com/posting-api/job-board/concourse",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Forward Deployed Engineer",
@@ -3007,6 +3095,7 @@
       "board": "ashby",
       "slug": "conduit",
       "url": "https://api.ashbyhq.com/posting-api/job-board/conduit",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "General Application",
@@ -3018,6 +3107,7 @@
       "board": "ashby",
       "slug": "terminal",
       "url": "https://api.ashbyhq.com/posting-api/job-board/terminal",
+      "confirmed_by": "domain in posting",
       "jobs": [
         {
           "title": "Founding Partnership Lead - Ecosystem / Product Partnerships",
@@ -3049,212 +3139,38 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "axle": {
-      "board": "greenhouse",
-      "slug": "axle",
-      "url": "https://boards-api.greenhouse.io/v1/boards/axle/jobs",
+      "board": "ashby",
+      "slug": "axleinsure",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/axleinsure",
+      "confirmed_by": "site link",
       "jobs": [
         {
-          "title": "AI/ML Scientist/Developer",
-          "posted": "2025-08-26T12:39:41-04:00"
+          "title": "Enterprise Sales Director, Automotive",
+          "posted": "2026-08-10T16:46:53.825+00:00"
         },
         {
-          "title": "Associate Director of Data and Modeling",
-          "posted": "2026-08-25T12:36:44-04:00"
+          "title": "Product Engineer",
+          "posted": "2026-06-22T18:23:32.088+00:00"
         },
         {
-          "title": "Automation Cell Culture Biologist ",
-          "posted": "2026-10-30T14:47:26-04:00"
+          "title": "Senior Product Engineer",
+          "posted": "2026-08-10T20:38:08.125+00:00"
         },
         {
-          "title": "Bioinformatician",
-          "posted": "2026-11-24T08:59:46-05:00"
+          "title": "Staff Engineer, Platform",
+          "posted": "2026-08-11T12:28:11.310+00:00"
         },
         {
-          "title": "Bioinformatician Scientist",
-          "posted": "2026-11-30T15:40:11-05:00"
+          "title": "Enterprise Sales Director, Mortgage",
+          "posted": "2026-10-05T12:53:57.334+00:00"
         },
         {
-          "title": "Bioinformatics / Data Scientist",
-          "posted": "2026-10-23T20:38:11-04:00"
-        },
-        {
-          "title": "Bioinformatics/Data Scientist",
-          "posted": "2025-08-26T15:44:52-04:00"
-        },
-        {
-          "title": "Bioinformatics Scientist",
-          "posted": "2026-11-13T12:31:40-05:00"
-        },
-        {
-          "title": "Bioinformatics Scientist – HIV-SOMAL",
-          "posted": "2026-10-23T20:43:05-04:00"
-        },
-        {
-          "title": "Biological Scientist",
-          "posted": "2026-11-17T15:44:14-05:00"
-        },
-        {
-          "title": "Biologist (Mass Spectrometry)",
-          "posted": "2026-09-15T15:10:34-04:00"
-        },
-        {
-          "title": "Client Partner - Pharma & Life Sciences",
-          "posted": "2026-10-23T10:52:07-04:00"
-        },
-        {
-          "title": "Clinical Protocol Coordinator ",
-          "posted": "2026-10-27T16:21:31-04:00"
-        },
-        {
-          "title": "Clinical Research Coordinator/ Patient Coordinator ",
-          "posted": "2026-10-07T13:25:24-04:00"
-        },
-        {
-          "title": "Communications Specialist/Editor",
-          "posted": "2026-10-16T13:20:47-04:00"
-        },
-        {
-          "title": "Computer Scientist ",
-          "posted": "2026-08-20T15:29:06-04:00"
-        },
-        {
-          "title": "Contracts Administrator",
-          "posted": "2026-07-17T16:36:33-04:00"
-        },
-        {
-          "title": "Contracts Operations Manager",
-          "posted": "2026-09-21T08:54:36-04:00"
-        },
-        {
-          "title": "Cybersecurity Research Assistant",
-          "posted": "2026-08-28T16:20:34-04:00"
-        },
-        {
-          "title": "Data Science Fellow — Organoid Biochemistry",
-          "posted": "2026-10-23T21:04:24-04:00"
-        },
-        {
-          "title": "Data Scientist Fellow — AI/ML",
-          "posted": "2026-10-23T21:13:02-04:00"
-        },
-        {
-          "title": "Data Scientist Fellow, Bioinformatics and Image Analysis",
-          "posted": "2026-10-23T20:54:50-04:00"
-        },
-        {
-          "title": "Data Scientist Fellow — Multi-Omics Analysis",
-          "posted": "2026-10-23T21:07:52-04:00"
-        },
-        {
-          "title": "Data Scientist, Medical Imaging",
-          "posted": "2026-11-05T12:41:00-05:00"
-        },
-        {
-          "title": "EHR Healthcare Administrator",
-          "posted": "2026-07-26T22:25:36-04:00"
-        },
-        {
-          "title": "Entomologist",
-          "posted": "2026-03-24T14:51:53-04:00"
-        },
-        {
-          "title": "Finance and Accounting Associate",
-          "posted": "2026-06-22T11:16:31-04:00"
-        },
-        {
-          "title": "Finance Operations Manager",
-          "posted": "2026-09-04T10:43:32-04:00"
-        },
-        {
-          "title": "Grants Management Specialist",
-          "posted": "2026-08-08T16:35:40-04:00"
-        },
-        {
-          "title": "Laboratory Automation Engineer (Robotics and Digital Twins)",
-          "posted": "2026-10-23T21:17:34-04:00"
-        },
-        {
-          "title": "Manager of Business Development & Sales - Healthcare Technology (Provider Solutions)",
-          "posted": "2026-07-26T22:26:16-04:00"
-        },
-        {
-          "title": "MRI Technician ",
-          "posted": "2026-11-04T12:52:26-05:00"
-        },
-        {
-          "title": "Operations Coordinator",
-          "posted": "2026-11-04T11:06:48-05:00"
-        },
-        {
-          "title": "Program Associate",
-          "posted": "2026-10-14T14:50:14-04:00"
-        },
-        {
-          "title": "Program Director",
-          "posted": "2026-07-14T12:26:03-04:00"
-        },
-        {
-          "title": "Program Manager",
-          "posted": "2026-11-04T20:37:04-05:00"
-        },
-        {
-          "title": "Radiochemist",
-          "posted": "2026-12-03T19:10:01-05:00"
-        },
-        {
-          "title": "Research Data Manager",
-          "posted": "2026-10-23T20:31:30-04:00"
-        },
-        {
-          "title": "Research Nurse",
-          "posted": "2026-12-02T11:01:41-05:00"
-        },
-        {
-          "title": "Research Nurse",
-          "posted": "2026-11-18T14:45:33-05:00"
-        },
-        {
-          "title": "SBC Biological Scientist",
-          "posted": "2026-11-25T09:48:40-05:00"
-        },
-        {
-          "title": "Scientific Program Manager",
-          "posted": "2026-11-25T13:23:40-05:00"
-        },
-        {
-          "title": "Scientific Technical Writer",
-          "posted": "2026-11-24T16:28:45-05:00"
-        },
-        {
-          "title": "Scientist",
-          "posted": "2026-10-28T15:47:22-04:00"
-        },
-        {
-          "title": "Scientist -  Recombinant Protein Expression and Purification",
-          "posted": "2026-09-29T15:23:21-04:00"
-        },
-        {
-          "title": "Senior Clinical Advisor - (Family Nurse Practitioner)",
-          "posted": "2026-08-26T15:50:22-04:00"
-        },
-        {
-          "title": "Senior Contracts Administrator",
-          "posted": "2026-07-28T19:28:04-04:00"
-        },
-        {
-          "title": "Senior Human Resources Operations Manager",
-          "posted": "2026-11-23T18:06:49-05:00"
-        },
-        {
-          "title": "Site Reliability Engineer",
-          "posted": "2026-04-07T16:23:32-04:00"
-        },
-        {
-          "title": "Talent Acquisition Specialist",
-          "posted": "2026-11-18T16:50:03-05:00"
+          "title": "Operations Manager",
+          "posted": "2026-11-30T19:31:27.747+00:00"
         }
       ]
     },
@@ -3262,24 +3178,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "karate-labs": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "strac": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "confido": {
       "board": "ashby",
       "slug": "confido",
       "url": "https://api.ashbyhq.com/posting-api/job-board/confido",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior Software Engineer",
@@ -3423,90 +3343,105 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "alkera-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "corvera": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "databuddy": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "luca-iq": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "plover-labs": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "poth-labs": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "zerosettle": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "zomma": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "adentris": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "clidey": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "embedder": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "ergo": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "mindfort": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "tinfoil": {
       "board": "greenhouse",
       "slug": "tinfoil",
-      "url": "https://boards-api.greenhouse.io/v1/boards/tinfoil/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/tinfoil/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Applied AI Security Engineer",
@@ -3526,6 +3461,7 @@
       "board": "ashby",
       "slug": "uplane",
       "url": "https://api.ashbyhq.com/posting-api/job-board/uplane",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "AI Marketing Strategist Intern",
@@ -3598,15 +3534,38 @@
       ]
     },
     "alex-com": {
-      "board": null,
-      "slug": null,
-      "url": null,
-      "jobs": []
+      "board": "ashby",
+      "slug": "alexai",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/alexai",
+      "confirmed_by": "site link",
+      "jobs": [
+        {
+          "title": "Account Manager",
+          "posted": "2026-10-30T18:11:43.740+00:00"
+        },
+        {
+          "title": "Founding Product Marketing Manager",
+          "posted": "2026-11-14T01:36:26.209+00:00"
+        },
+        {
+          "title": "Sales Development Lead",
+          "posted": "2026-11-18T23:35:53.112+00:00"
+        },
+        {
+          "title": "Hiring Science Lead",
+          "posted": "2026-11-24T20:06:49.840+00:00"
+        },
+        {
+          "title": "Growth",
+          "posted": "2026-12-01T22:56:44.029+00:00"
+        }
+      ]
     },
     "centralize": {
       "board": "ashby",
       "slug": "centralize",
       "url": "https://api.ashbyhq.com/posting-api/job-board/centralize",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Founding Machine Learning Engineer",
@@ -3618,6 +3577,7 @@
       "board": "ashby",
       "slug": "dataleap",
       "url": "https://api.ashbyhq.com/posting-api/job-board/dataleap",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Ex-Founder with Track Record",
@@ -3653,36 +3613,42 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "galini": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "merlin-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "oway": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "risotto": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "tamarind-bio": {
       "board": "ashby",
       "slug": "tamarindbio",
       "url": "https://api.ashbyhq.com/posting-api/job-board/tamarindbio",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Founding GTM, BD ",
@@ -3718,36 +3684,42 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "chima": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "contour": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "corgea": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "fastgen": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "infisical": {
       "board": "ashby",
       "slug": "infisical",
       "url": "https://api.ashbyhq.com/posting-api/job-board/infisical",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Enterprise Account Executive ",
@@ -3799,6 +3771,7 @@
       "board": "ashby",
       "slug": "nowadays",
       "url": "https://api.ashbyhq.com/posting-api/job-board/nowadays",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Member of Technical Staff",
@@ -3826,18 +3799,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "pier": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "refine": {
       "board": "ashby",
       "slug": "refine",
       "url": "https://api.ashbyhq.com/posting-api/job-board/refine",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Growth Marketer",
@@ -3861,18 +3837,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "trainy": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "vector": {
       "board": "ashby",
       "slug": "vector",
       "url": "https://api.ashbyhq.com/posting-api/job-board/vector",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Software Solutions Engineer",
@@ -3887,7 +3866,8 @@
     "agency": {
       "board": "greenhouse",
       "slug": "agency",
-      "url": "https://boards-api.greenhouse.io/v1/boards/agency/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/agency/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "3D Modeling & Python Specialist - Freelance AI Trainer Project",
@@ -7175,6 +7155,7 @@
       "board": "ashby",
       "slug": "aiprise",
       "url": "https://api.ashbyhq.com/posting-api/job-board/aiprise",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Account Executive  - US",
@@ -7246,18 +7227,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "growthbook": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "metriport": {
       "board": "ashby",
       "slug": "metriport",
       "url": "https://api.ashbyhq.com/posting-api/job-board/metriport",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Product Design",
@@ -7321,60 +7305,70 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "snaptrade": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sunlight": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "workflow86": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "expent-inc": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "floweq": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "openlayer": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "resquared": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "rootly": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "slope": {
       "board": "ashby",
       "slug": "slope",
       "url": "https://api.ashbyhq.com/posting-api/job-board/slope",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Fraud Analyst",
@@ -7386,6 +7380,7 @@
       "board": "ashby",
       "slug": "svix",
       "url": "https://api.ashbyhq.com/posting-api/job-board/svix",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Rust Backend Engineer",
@@ -7405,18 +7400,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "corecare": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "datafold": {
       "board": "ashby",
       "slug": "datafold",
       "url": "https://api.ashbyhq.com/posting-api/job-board/datafold",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Data Scientist - Migration Intelligence ",
@@ -7432,6 +7430,7 @@
       "board": "ashby",
       "slug": "herondata",
       "url": "https://api.ashbyhq.com/posting-api/job-board/herondata",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Sales Development Representatives (SDRs)",
@@ -7447,12 +7446,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "luminai": {
       "board": "ashby",
       "slug": "luminai",
       "url": "https://api.ashbyhq.com/posting-api/job-board/luminai",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior Software Engineer, Product",
@@ -7520,228 +7521,266 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "skypher": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "zuddl": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "10x-science": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "aucert": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "click": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "conifer": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "corelayer": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "dualizer": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "elimentary": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "korso": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "nebusec": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "opentag": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "reific": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "rystic": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "tokenless": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "traceforce": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "workers-io": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "alter": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "blindpay": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "capacitive": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "clerked": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "clodo": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "contrario": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "g-lnk": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "golf": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "kashikoi": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "lapis": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "lumari": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "paraquery": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "rebolt": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "riviera": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "rowflow": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "trelium": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "capitol-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "centauri-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "clarum": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "commodityai": {
       "board": "ashby",
       "slug": "commodityai",
       "url": "https://api.ashbyhq.com/posting-api/job-board/commodityai",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior Software Engineer",
@@ -7765,6 +7804,7 @@
       "board": "lever",
       "slug": "distro",
       "url": "https://api.lever.co/v0/postings/distro?mode=json",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "📦 Account Manager – Packaging and Logistics Solutions📦",
@@ -8756,6 +8796,7 @@
       "board": "ashby",
       "slug": "fazeshift",
       "url": "https://api.ashbyhq.com/posting-api/job-board/fazeshift",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Sales Development Representative",
@@ -8767,6 +8808,7 @@
       "board": "ashby",
       "slug": "firstwork",
       "url": "https://api.ashbyhq.com/posting-api/job-board/firstwork",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Account Executive, Staffing (US)",
@@ -8842,12 +8884,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "momentic": {
       "board": "ashby",
       "slug": "momentic",
       "url": "https://api.ashbyhq.com/posting-api/job-board/momentic",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Solutions Engineer",
@@ -8871,24 +8915,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "prohostai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "prosights": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "reducto": {
       "board": "ashby",
       "slug": "reducto",
       "url": "https://api.ashbyhq.com/posting-api/job-board/reducto",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Forward Deployed Engineer, Infrastructure Specialist",
@@ -9056,42 +9104,49 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "revyl": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "struct-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "superunit": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "titanio": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "tradeflow": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "trellis-ai": {
       "board": "ashby",
       "slug": "runtrellis",
       "url": "https://api.ashbyhq.com/posting-api/job-board/runtrellis",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Account Executive, Specialty Pharmacy & Infusion",
@@ -9171,24 +9226,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "zeropath": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "aisdr": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "artie": {
       "board": "ashby",
       "slug": "artie",
       "url": "https://api.ashbyhq.com/posting-api/job-board/artie",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Enterprise Account Executive",
@@ -9216,12 +9275,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "bretton-ai": {
       "board": "ashby",
       "slug": "brettonai",
       "url": "https://api.ashbyhq.com/posting-api/job-board/brettonai",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Enterprise Account Executive",
@@ -9245,12 +9306,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "casca": {
       "board": "ashby",
       "slug": "casca",
       "url": "https://api.ashbyhq.com/posting-api/job-board/casca",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior Software Engineer",
@@ -9282,24 +9345,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "clearest-health": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "converge": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "credal-ai": {
       "board": "ashby",
       "slug": "credal",
       "url": "https://api.ashbyhq.com/posting-api/job-board/credal",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Founding GTM Deployment Strategist",
@@ -9331,36 +9398,42 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "hindsight": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "hockeystack": {
-      "board": null,
-      "slug": null,
-      "url": null,
+      "board": "ashby",
+      "slug": "hockeystack",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/hockeystack",
+      "confirmed_by": "site link",
       "jobs": []
     },
     "icepanel": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "lightski": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "metal": {
       "board": "ashby",
       "slug": "metal",
       "url": "https://api.ashbyhq.com/posting-api/job-board/metal",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Forward Deployed Engineer - Strategic Account",
@@ -9372,136 +9445,76 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "propexo": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "punchcard": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "pylon-2": {
       "board": "ashby",
-      "slug": "pylon",
-      "url": "https://api.ashbyhq.com/posting-api/job-board/pylon",
+      "slug": "pylon-labs",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/pylon-labs",
+      "confirmed_by": "site link",
       "jobs": [
         {
-          "title": "Technical Oversight - Processing",
-          "posted": "2026-02-26T18:56:16.310+00:00"
+          "title": "Account Executive",
+          "posted": "2025-05-07T23:05:44.312+00:00"
         },
         {
-          "title": "Technical Oversight - Post Closing",
-          "posted": "2026-02-26T20:13:16.050+00:00"
+          "title": "Product Manager ",
+          "posted": "2026-04-15T18:57:58.102+00:00"
         },
         {
-          "title": "Technical Oversight - Underwriting",
-          "posted": "2026-02-26T20:28:10.268+00:00"
+          "title": "Product Designer",
+          "posted": "2026-09-11T23:35:20.694+00:00"
         },
         {
-          "title": "Technical Oversight - Closing and Funding",
-          "posted": "2026-02-26T20:31:37.935+00:00"
+          "title": "Head of People & Operations",
+          "posted": "2026-05-28T17:46:40.556+00:00"
         },
         {
-          "title": "Technical Account Manager",
-          "posted": "2026-12-01T17:53:44.366+00:00"
+          "title": "Software Engineer, Product",
+          "posted": "2026-07-09T16:51:01.732+00:00"
         },
         {
-          "title": "Member of Technical Staff, Integrations",
-          "posted": "2026-04-13T22:28:24.172+00:00"
+          "title": "Software Engineer, Infrastructure ",
+          "posted": "2026-07-09T16:55:49.232+00:00"
         },
         {
-          "title": "Member of Technical Staff, Underwriting ",
-          "posted": "2026-04-13T22:30:18.840+00:00"
+          "title": "Software Engineer, Security",
+          "posted": "2026-07-09T17:00:10.205+00:00"
         },
         {
-          "title": "Member of Technical Staff, API",
-          "posted": "2026-04-13T22:32:55.882+00:00"
+          "title": "Software Engineer, New Grad",
+          "posted": "2026-07-09T17:05:00.199+00:00"
         },
         {
-          "title": "Member of Technical Staff, Customer Success",
-          "posted": "2026-04-13T22:34:55.949+00:00"
+          "title": "Software Engineer, AI",
+          "posted": "2026-07-09T17:08:46.292+00:00"
         },
         {
-          "title": "Infrastructure Engineer, Foundation",
-          "posted": "2026-04-13T22:39:38.934+00:00"
+          "title": "Software Engineer, Intern",
+          "posted": "2026-07-10T22:49:44.530+00:00"
         },
         {
-          "title": "Founding Content & Social Marketer",
-          "posted": "2026-06-30T19:18:14.315+00:00"
+          "title": "Account Executive, EMEA",
+          "posted": "2026-10-15T17:18:56.647+00:00"
         },
         {
-          "title": "Head of Talent",
-          "posted": "2026-07-09T22:05:01.388+00:00"
-        },
-        {
-          "title": "Generalist Software Engineer(s)",
-          "posted": "2026-11-09T21:09:24.656+00:00"
-        },
-        {
-          "title": "Head of Processing",
-          "posted": "2026-09-15T10:58:42.921+00:00"
-        },
-        {
-          "title": "Head of Closing & Funding",
-          "posted": "2026-09-15T10:59:36.876+00:00"
-        },
-        {
-          "title": "Head of Post-Closing",
-          "posted": "2026-09-15T11:00:38.334+00:00"
-        },
-        {
-          "title": "Head of Account Management",
-          "posted": "2026-09-15T11:01:54.375+00:00"
-        },
-        {
-          "title": "Head of Underwriting",
-          "posted": "2026-09-15T11:02:50.831+00:00"
-        },
-        {
-          "title": "Controller",
-          "posted": "2026-09-21T18:45:24.823+00:00"
-        },
-        {
-          "title": "Lead Forward Deployed Product Manager",
-          "posted": "2026-10-29T00:00:05.117+00:00"
-        },
-        {
-          "title": "Lead Product Manager, Customer Experience",
-          "posted": "2026-10-29T00:02:22.914+00:00"
-        },
-        {
-          "title": "Lead Product Manager, Capital Markets & Pricing",
-          "posted": "2026-10-29T00:03:05.982+00:00"
-        },
-        {
-          "title": "Lead Product Manager, API Platform",
-          "posted": "2026-10-29T00:01:42.716+00:00"
-        },
-        {
-          "title": "Senior Design Engineer",
-          "posted": "2026-10-29T00:03:48.274+00:00"
-        },
-        {
-          "title": "Lead Product Manager, Agent Platform",
-          "posted": "2026-10-29T00:00:58.722+00:00"
-        },
-        {
-          "title": "Mortgage Underwriter",
-          "posted": "2026-11-03T15:59:12.906+00:00"
-        },
-        {
-          "title": "Senior Mortgage Underwriter",
-          "posted": "2026-11-03T15:59:15.723+00:00"
-        },
-        {
-          "title": "Account Manager",
-          "posted": "2026-12-02T22:32:52.247+00:00"
+          "title": "Sales Development Representative",
+          "posted": "2026-11-10T21:02:56.074+00:00"
         }
       ]
     },
@@ -9509,12 +9522,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "salient": {
       "board": "ashby",
       "slug": "salient",
       "url": "https://api.ashbyhq.com/posting-api/job-board/salient",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Sr Software Engineer, Product",
@@ -9574,24 +9589,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "syncly": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "versive": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "warp": {
       "board": "ashby",
       "slug": "warp",
       "url": "https://api.ashbyhq.com/posting-api/job-board/warp",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Sales Development Representative",
@@ -9683,6 +9702,7 @@
       "board": "ashby",
       "slug": "agave",
       "url": "https://api.ashbyhq.com/posting-api/job-board/agave",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Software Engineer",
@@ -9718,24 +9738,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "banabo": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "blitz": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "chariot-2": {
       "board": "ashby",
       "slug": "chariot",
       "url": "https://api.ashbyhq.com/posting-api/job-board/chariot",
+      "confirmed_by": "domain in posting",
       "jobs": [
         {
           "title": "Mid-Market Account Executive",
@@ -9827,6 +9851,7 @@
       "board": "ashby",
       "slug": "cinder",
       "url": "https://api.ashbyhq.com/posting-api/job-board/cinder",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior Software Engineer - Full Stack",
@@ -9866,42 +9891,82 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "flagright": {
-      "board": null,
-      "slug": null,
-      "url": null,
-      "jobs": []
+      "board": "ashby",
+      "slug": "flagright.com",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/flagright.com",
+      "confirmed_by": "site link",
+      "jobs": [
+        {
+          "title": "Senior Mid-Market Account Executive - EMEA",
+          "posted": "2026-10-26T11:24:53.085+00:00"
+        },
+        {
+          "title": "Head of Finance",
+          "posted": "2026-07-13T09:33:18.156+00:00"
+        },
+        {
+          "title": "Senior Enterprise Account Executive - EMEA",
+          "posted": "2026-04-10T07:44:45.181+00:00"
+        },
+        {
+          "title": "Senior Mid-Market Account Executive - APAC",
+          "posted": "2026-06-22T07:38:10.485+00:00"
+        },
+        {
+          "title": "Recruiter",
+          "posted": "2026-11-27T08:51:05.612+00:00"
+        },
+        {
+          "title": "Senior Account Executive - Salt Lake City, US",
+          "posted": "2026-10-27T12:07:58.647+00:00"
+        },
+        {
+          "title": "Senior Business Development Representative - APAC",
+          "posted": "2026-11-10T10:35:59.185+00:00"
+        },
+        {
+          "title": "Senior Account Executive - Santa Clara, US",
+          "posted": "2026-12-10T02:29:10.795+00:00"
+        }
+      ]
     },
     "flair-labs": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "layerup": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "nullstone": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "nyckel": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "provision": {
       "board": "ashby",
       "slug": "provision",
       "url": "https://api.ashbyhq.com/posting-api/job-board/provision",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Head of Research ",
@@ -9922,39 +9987,122 @@
       ]
     },
     "pump-co": {
-      "board": null,
-      "slug": null,
-      "url": null,
-      "jobs": []
+      "board": "greenhouse",
+      "slug": "pumpcareers",
+      "url": "https://boards-api.greenhouse.io/v1/boards/pumpcareers/jobs?content=true",
+      "confirmed_by": "site link",
+      "jobs": [
+        {
+          "title": "Backend Engineer ",
+          "posted": "2026-10-19T20:01:15-04:00"
+        },
+        {
+          "title": "Brand Designer",
+          "posted": "2026-10-19T20:23:52-04:00"
+        },
+        {
+          "title": "Business Development Representative",
+          "posted": "2026-11-10T20:49:04-05:00"
+        },
+        {
+          "title": "Business Development Representative ",
+          "posted": "2026-10-20T17:12:02-04:00"
+        },
+        {
+          "title": "Content Creator",
+          "posted": "2026-10-20T17:21:47-04:00"
+        },
+        {
+          "title": "Customer Success Manager",
+          "posted": "2026-10-19T19:57:05-04:00"
+        },
+        {
+          "title": "Demand Generation Lead (Paid Ads)",
+          "posted": "2026-10-19T17:42:55-04:00"
+        },
+        {
+          "title": "DevOps Engineer",
+          "posted": "2025-06-02T14:52:11-04:00"
+        },
+        {
+          "title": "Engineering Manager",
+          "posted": "2026-10-19T20:06:12-04:00"
+        },
+        {
+          "title": "GTM Engineer",
+          "posted": "2026-10-19T16:23:24-04:00"
+        },
+        {
+          "title": "Head of Marketing",
+          "posted": "2026-10-19T17:42:06-04:00"
+        },
+        {
+          "title": "Head Product Designer",
+          "posted": "2026-10-19T20:29:06-04:00"
+        },
+        {
+          "title": "In-House Counsel",
+          "posted": "2026-10-19T20:18:01-04:00"
+        },
+        {
+          "title": "Mid-Market Account Executive",
+          "posted": "2026-10-19T20:32:46-04:00"
+        },
+        {
+          "title": "Partnerships Lead",
+          "posted": "2026-10-19T20:35:13-04:00"
+        },
+        {
+          "title": "Product Marketing Manager",
+          "posted": "2026-10-19T18:26:17-04:00"
+        },
+        {
+          "title": "SEO/AEO Manager",
+          "posted": "2026-10-19T18:07:39-04:00"
+        },
+        {
+          "title": "Technical Product Manager",
+          "posted": "2026-10-19T20:39:40-04:00"
+        },
+        {
+          "title": "VP of Revenue",
+          "posted": "2026-10-19T17:17:22-04:00"
+        }
+      ]
     },
     "reality-defender": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "relate": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sero": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sota2": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "spade": {
       "board": "ashby",
       "slug": "spade",
       "url": "https://api.ashbyhq.com/posting-api/job-board/spade",
+      "confirmed_by": "domain in posting",
       "jobs": [
         {
           "title": "Backend Engineer (Mid-Level)",
@@ -10002,6 +10150,7 @@
       "board": "ashby",
       "slug": "sphere",
       "url": "https://api.ashbyhq.com/posting-api/job-board/sphere",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Tax Support Specialist",
@@ -10077,12 +10226,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "thera": {
       "board": "ashby",
       "slug": "thera",
       "url": "https://api.ashbyhq.com/posting-api/job-board/thera",
+      "confirmed_by": "domain in posting",
       "jobs": [
         {
           "title": "Founding Engineer",
@@ -10114,18 +10265,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "anakin": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "authzed": {
       "board": "ashby",
       "slug": "authzed",
       "url": "https://api.ashbyhq.com/posting-api/job-board/authzed",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior Site Reliability Engineer, Security",
@@ -10152,7 +10306,8 @@
     "coast": {
       "board": "greenhouse",
       "slug": "coast",
-      "url": "https://boards-api.greenhouse.io/v1/boards/coast/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/coast/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Account Executive (Mid-Market) NYC",
@@ -10248,18 +10403,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "curvenote": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "epsilon3-inc": {
       "board": "lever",
       "slug": "epsilon3",
       "url": "https://api.lever.co/v0/postings/epsilon3?mode=json",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "General Job Application",
@@ -10283,24 +10441,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "axiomat": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "skyhook": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "firecrawl": {
       "board": "ashby",
       "slug": "firecrawl",
       "url": "https://api.ashbyhq.com/posting-api/job-board/firecrawl",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Forward Deployed Engineer",
@@ -10360,6 +10522,7 @@
       "board": "ashby",
       "slug": "sieve",
       "url": "https://api.ashbyhq.com/posting-api/job-board/sieve",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Member of Technical Staff",
@@ -10451,18 +10614,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "hardware-intelligence": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "joinmarble": {
       "board": "ashby",
       "slug": "marble",
       "url": "https://api.ashbyhq.com/posting-api/job-board/marble",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Associate, AI & Robotics",
@@ -10482,24 +10648,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "quivly-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sona8": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "tenor": {
       "board": "ashby",
       "slug": "tenor",
       "url": "https://api.ashbyhq.com/posting-api/job-board/tenor",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Sales Development Rep (AI Startup)",
@@ -10511,48 +10681,56 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "nitrode": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "ondeck-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "pangolin": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "arva-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "browseros": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "mica-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "pointone": {
       "board": "ashby",
       "slug": "pointone",
       "url": "https://api.ashbyhq.com/posting-api/job-board/pointone",
+      "confirmed_by": "domain in posting",
       "jobs": [
         {
           "title": "Software Engineer",
@@ -10624,24 +10802,454 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "spur": {
       "board": "ashby",
-      "slug": "spur",
-      "url": "https://api.ashbyhq.com/posting-api/job-board/spur",
+      "slug": "pear-vc",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/pear-vc",
+      "confirmed_by": "site link",
       "jobs": [
         {
-          "title": "Applied AI Product Engineer",
-          "posted": "2026-06-07T17:53:05.037+00:00"
+          "title": "Executive Assistant - Pear VC",
+          "posted": "2026-05-14T21:11:38.599+00:00"
         },
         {
-          "title": "Founding Marketer",
-          "posted": "2026-08-19T22:46:34.941+00:00"
+          "title": "Founding Enterprise AE - Spur ",
+          "posted": "2026-01-18T19:00:38.127+00:00"
         },
         {
-          "title": "Founding Infrastructure ",
-          "posted": "2026-09-12T22:40:32.978+00:00"
+          "title": "Founding Engineer - Frontend - Oodle (Bangalore, India)",
+          "posted": "2024-09-08T17:17:25.646+00:00"
+        },
+        {
+          "title": "Founding Product Engineer - Listen Labs",
+          "posted": "2024-04-04T18:07:17.350+00:00"
+        },
+        {
+          "title": "Care Manager - NeuroNav",
+          "posted": "2025-07-01T18:31:58.014+00:00"
+        },
+        {
+          "title": "Founding Engineer (Distributed Systems) - Oodle - Bangalore, India",
+          "posted": "2024-09-08T17:05:25.375+00:00"
+        },
+        {
+          "title": "Senior Full Stack Software Engineer - Brico",
+          "posted": "2025-07-24T15:22:30.777+00:00"
+        },
+        {
+          "title": "General Application",
+          "posted": "2026-03-27T16:11:47.570+00:00"
+        },
+        {
+          "title": "Chief of Staff/Business Operations - Matter Intelligence",
+          "posted": "2024-10-28T14:54:35.833+00:00"
+        },
+        {
+          "title": "Subject Matter Expert (SME) - Matter Intelligence",
+          "posted": "2024-10-30T07:03:39.951+00:00"
+        },
+        {
+          "title": "Senior Backend Engineer - Endless Commerce",
+          "posted": "2024-11-20T13:01:12.533+00:00"
+        },
+        {
+          "title": "Senior Account Executive - Gryps",
+          "posted": "2024-11-21T15:24:53.987+00:00"
+        },
+        {
+          "title": "Senior Frontend Engineer - Endless Commerce",
+          "posted": "2024-12-02T20:42:37.333+00:00"
+        },
+        {
+          "title": "General Application - NomadicML",
+          "posted": "2024-12-16T23:51:56.773+00:00"
+        },
+        {
+          "title": "Customer Success Manager (K-12) — NYC preferred, remote OK",
+          "posted": "2026-11-30T03:25:49.640+00:00"
+        },
+        {
+          "title": "Part-Time Implementation & PD Specialist (West Coast)",
+          "posted": "2026-11-30T03:26:10.339+00:00"
+        },
+        {
+          "title": "Part-Time Implementation & PD Specialist (Mid America)",
+          "posted": "2026-11-30T03:26:20.947+00:00"
+        },
+        {
+          "title": "Part-Time Implementation & PD Specialist (East Coast)",
+          "posted": "2026-11-30T03:26:39.951+00:00"
+        },
+        {
+          "title": "Part-Time Implementation & PD Specialist (Texas)",
+          "posted": "2026-11-30T03:26:51.366+00:00"
+        },
+        {
+          "title": "Founding Engineer – Baton AI",
+          "posted": "2025-02-19T21:26:53.904+00:00"
+        },
+        {
+          "title": "Customer Success Manager - Piston",
+          "posted": "2025-04-16T16:22:21.869+00:00"
+        },
+        {
+          "title": "Founding Engineer - Scend",
+          "posted": "2025-03-12T18:06:23.789+00:00"
+        },
+        {
+          "title": "Staff Engineer — Tanagram",
+          "posted": "2025-07-12T21:12:48.651+00:00"
+        },
+        {
+          "title": "Founding Software Engineer - Vimes",
+          "posted": "2025-04-16T17:18:29.136+00:00"
+        },
+        {
+          "title": "Account Executive (Fuel) - Piston",
+          "posted": "2025-04-16T16:20:39.888+00:00"
+        },
+        {
+          "title": "Account Executive (Fleets) - Piston",
+          "posted": "2025-04-16T16:20:02.180+00:00"
+        },
+        {
+          "title": "Sales Development Rep (Fleet) - Piston",
+          "posted": "2025-04-16T16:22:58.867+00:00"
+        },
+        {
+          "title": "Founding Team – Ops & GTM",
+          "posted": "2025-04-20T20:36:17.187+00:00"
+        },
+        {
+          "title": "Fullstack Engineer - Fortify",
+          "posted": "2025-04-30T22:59:43.026+00:00"
+        },
+        {
+          "title": "Founding Engineer - Abacus",
+          "posted": "2025-12-01T21:39:16.801+00:00"
+        },
+        {
+          "title": "Founding Fullstack Software Engineer (FE Focus)",
+          "posted": "2025-07-14T22:40:00.956+00:00"
+        },
+        {
+          "title": "Founding Backend Engineer (AI Focus) - Atrix",
+          "posted": "2025-07-14T22:53:13.998+00:00"
+        },
+        {
+          "title": "Founding Backend Engineer - Phaselaw",
+          "posted": "2025-10-09T02:11:56.440+00:00"
+        },
+        {
+          "title": "Founding Applied AI Product Engineer",
+          "posted": "2026-01-21T02:19:13.632+00:00"
+        },
+        {
+          "title": "Product Engineer (Backend) - Resiquant AI",
+          "posted": "2025-09-07T22:38:48.690+00:00"
+        },
+        {
+          "title": "Founding Engineer Infra/Backend",
+          "posted": "2026-01-21T02:20:50.746+00:00"
+        },
+        {
+          "title": "Founding Marketing Lead",
+          "posted": "2026-09-22T02:04:07.533+00:00"
+        },
+        {
+          "title": "Account Executive (UK) — Phaselaw",
+          "posted": "2026-11-24T16:01:32.584+00:00"
+        },
+        {
+          "title": "Founding Engineer - FlowGen Labs",
+          "posted": "2025-11-03T18:26:01.606+00:00"
+        },
+        {
+          "title": "AI Engineer - Wexler",
+          "posted": "2025-10-15T12:37:00.698+00:00"
+        },
+        {
+          "title": "Fullstack Engineer - Known",
+          "posted": "2025-10-07T23:06:59.933+00:00"
+        },
+        {
+          "title": "Software Engineer - Wexler",
+          "posted": "2025-10-15T12:40:42.765+00:00"
+        },
+        {
+          "title": "Infra / Platform Engineer - Known",
+          "posted": "2025-10-09T18:57:14.926+00:00"
+        },
+        {
+          "title": "AI / ML Engineer - Known",
+          "posted": "2025-10-09T18:57:32.117+00:00"
+        },
+        {
+          "title": "SAP Technical Lead - FlowGen Labs",
+          "posted": "2025-10-22T03:51:14.523+00:00"
+        },
+        {
+          "title": "Founding Enterprise Account Executive - Atrix",
+          "posted": "2025-10-22T14:22:47.463+00:00"
+        },
+        {
+          "title": "Software Engineering Lead - FlowGen Labs",
+          "posted": "2025-10-22T16:57:36.278+00:00"
+        },
+        {
+          "title": "Member of Technical Staff, Machine Learning - NomadicML",
+          "posted": "2025-10-28T21:09:50.926+00:00"
+        },
+        {
+          "title": "Member of Technical Staff, Backend - NomadicML",
+          "posted": "2025-10-28T22:02:14.609+00:00"
+        },
+        {
+          "title": "Chief of Staff - NomadicML",
+          "posted": "2026-02-09T23:31:07.530+00:00"
+        },
+        {
+          "title": "Software Engineer, AI Applications - TrueMeter",
+          "posted": "2025-11-04T01:23:49.424+00:00"
+        },
+        {
+          "title": "AI-Native Data Engineer - TrueMeter",
+          "posted": "2025-11-04T01:23:53.318+00:00"
+        },
+        {
+          "title": "Backend Engineer - Known",
+          "posted": "2025-10-29T01:05:02.639+00:00"
+        },
+        {
+          "title": "Operations Associate - Founding Team Member",
+          "posted": "2025-10-29T01:06:30.061+00:00"
+        },
+        {
+          "title": "Part-Time Social Media Manager - Known",
+          "posted": "2025-10-29T01:07:22.402+00:00"
+        },
+        {
+          "title": "Founding Social Creative Lead - Known",
+          "posted": "2025-10-29T01:08:52.291+00:00"
+        },
+        {
+          "title": "Senior DevOps Engineer - Pay-i ",
+          "posted": "2025-10-29T18:44:10.356+00:00"
+        },
+        {
+          "title": "Staff Full Stack Engineer - Pay-i",
+          "posted": "2025-10-29T18:49:20.884+00:00"
+        },
+        {
+          "title": "Business Operations Lead",
+          "posted": "2026-04-22T19:34:44.577+00:00"
+        },
+        {
+          "title": "Legal Engineer",
+          "posted": "2025-12-10T13:43:44.201+00:00"
+        },
+        {
+          "title": "Founding Engineer, AI — Shiplight AI",
+          "posted": "2025-11-12T22:08:09.124+00:00"
+        },
+        {
+          "title": "Founding Growth Development Rep - Spur",
+          "posted": "2025-11-17T19:00:47.729+00:00"
+        },
+        {
+          "title": "Forward Deployed Engineer (AI Solutions) - Atrix",
+          "posted": "2025-11-29T17:13:53.761+00:00"
+        },
+        {
+          "title": "Founding Security Engineer",
+          "posted": "2025-12-09T11:07:37.980+00:00"
+        },
+        {
+          "title": "Account Executive (Mid-Market)",
+          "posted": "2026-10-29T16:43:52.101+00:00"
+        },
+        {
+          "title": "Senior Product Engineer",
+          "posted": "2026-01-07T01:09:36.722+00:00"
+        },
+        {
+          "title": "UI/UX Designer",
+          "posted": "2026-01-11T00:14:44.742+00:00"
+        },
+        {
+          "title": "Product Engineering Lead - Andera",
+          "posted": "2026-01-20T10:57:43.982+00:00"
+        },
+        {
+          "title": "Founding SDR  - SF Bay Area (Onsite only)",
+          "posted": "2026-01-21T23:18:10.480+00:00"
+        },
+        {
+          "title": "Member of Technical Staff, Frontend",
+          "posted": "2026-01-25T00:16:57.657+00:00"
+        },
+        {
+          "title": "Founding Full-Stack Engineer - Takt",
+          "posted": "2026-02-02T20:46:13.061+00:00"
+        },
+        {
+          "title": "Founding Product Manager - freeflow",
+          "posted": "2026-04-08T20:34:46.111+00:00"
+        },
+        {
+          "title": "Founding Engineer",
+          "posted": "2026-06-04T22:11:31.600+00:00"
+        },
+        {
+          "title": "Founding CSM - Endless Commerce",
+          "posted": "2026-03-09T20:47:07.353+00:00"
+        },
+        {
+          "title": "Founding Engineer - Elo",
+          "posted": "2026-05-18T21:22:45.762+00:00"
+        },
+        {
+          "title": "Founding Software Engineer - TruTec",
+          "posted": "2026-03-26T17:29:10.121+00:00"
+        },
+        {
+          "title": "Technical Customer Success Engineer - Spur",
+          "posted": "2026-03-28T21:12:57.496+00:00"
+        },
+        {
+          "title": "Enterprise Account Executive",
+          "posted": "2026-05-14T13:04:13.683+00:00"
+        },
+        {
+          "title": "Full Stack Engineer",
+          "posted": "2026-05-08T12:41:29.123+00:00"
+        },
+        {
+          "title": "Software Engineering Intern",
+          "posted": "2026-04-15T16:44:02.484+00:00"
+        },
+        {
+          "title": "Investor - Pear",
+          "posted": "2026-04-20T15:26:08.907+00:00"
+        },
+        {
+          "title": "Senior Product Manager",
+          "posted": "2026-08-15T00:38:05.637+00:00"
+        },
+        {
+          "title": "Field & Demand Generation Manager",
+          "posted": "2026-10-29T17:24:47.204+00:00"
+        },
+        {
+          "title": "Founding AI Engineer - Manhattan Labs",
+          "posted": "2026-05-20T23:00:51.278+00:00"
+        },
+        {
+          "title": "Founding Sales Development Representative",
+          "posted": "2026-05-28T14:40:46.242+00:00"
+        },
+        {
+          "title": "Lead Account Strategy Partner (Forward-Deployed, Healthcare Data)",
+          "posted": "2026-06-01T21:15:41.310+00:00"
+        },
+        {
+          "title": "Part-Time Video & Social Producer",
+          "posted": "2026-06-25T18:27:53.954+00:00"
+        },
+        {
+          "title": "Founding GTM Operator",
+          "posted": "2026-06-19T23:39:47.532+00:00"
+        },
+        {
+          "title": "Founding Sales Lead",
+          "posted": "2026-07-16T01:33:31.941+00:00"
+        },
+        {
+          "title": "Head of Content",
+          "posted": "2026-10-29T17:28:13.805+00:00"
+        },
+        {
+          "title": "Founding Pharmacist-in-Charge & Head of Compounding - Turnkey Robotics",
+          "posted": "2026-07-30T21:19:26.751+00:00"
+        },
+        {
+          "title": "Founding Growth & Strategy Lead - Optexity (USA)",
+          "posted": "2026-08-11T20:57:54.189+00:00"
+        },
+        {
+          "title": "Member of Technical Staff, AI Agents",
+          "posted": "2026-08-12T18:41:29.379+00:00"
+        },
+        {
+          "title": "Forward Deployed Engineer",
+          "posted": "2026-08-19T05:07:24.899+00:00"
+        },
+        {
+          "title": "Chief of Staff - Blueberry",
+          "posted": "2026-08-19T18:13:45.812+00:00"
+        },
+        {
+          "title": "Account Executive (SMB)",
+          "posted": "2026-10-29T16:01:01.502+00:00"
+        },
+        {
+          "title": "Founding GTM - Blueberry",
+          "posted": "2026-08-19T19:13:19.249+00:00"
+        },
+        {
+          "title": "Clinical Physician (Full-time or Part time)",
+          "posted": "2026-08-21T04:47:03.190+00:00"
+        },
+        {
+          "title": "Founding GTM",
+          "posted": "2026-09-01T05:21:46.527+00:00"
+        },
+        {
+          "title": "AI Implementation Analyst (Construction Management) - Gryps",
+          "posted": "2026-09-17T18:06:09.288+00:00"
+        },
+        {
+          "title": "Customer Support Engineer (UK) — Phaselaw",
+          "posted": "2026-10-15T18:52:56.445+00:00"
+        },
+        {
+          "title": "Head of AI Deployment",
+          "posted": "2026-09-23T04:43:47.187+00:00"
+        },
+        {
+          "title": "Founding Deployment Strategist - Polynomic",
+          "posted": "2026-10-29T18:20:41.096+00:00"
+        },
+        {
+          "title": "Founding Product Implementation Lead",
+          "posted": "2026-10-27T04:48:22.445+00:00"
+        },
+        {
+          "title": "Founding Engineer",
+          "posted": "2026-11-02T21:12:39.783+00:00"
+        },
+        {
+          "title": "Founding Forward Deployed Engineer (USA)",
+          "posted": "2026-11-03T07:16:20.738+00:00"
+        },
+        {
+          "title": "Flight Software Engineer",
+          "posted": "2026-11-17T03:16:28.832+00:00"
+        },
+        {
+          "title": "Founding Customer Success Manager - Blueberry",
+          "posted": "2026-11-19T02:06:43.320+00:00"
+        },
+        {
+          "title": "Talent Network Associate - Pear VC",
+          "posted": "2026-12-03T00:41:03.575+00:00"
+        },
+        {
+          "title": "Founding Business Operations Lead",
+          "posted": "2026-12-07T15:43:09.946+00:00"
         }
       ]
     },
@@ -10649,30 +11257,56 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "strada": {
-      "board": null,
-      "slug": null,
-      "url": null,
-      "jobs": []
+      "board": "ashby",
+      "slug": "stradahq",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/stradahq",
+      "confirmed_by": "site link",
+      "jobs": [
+        {
+          "title": "Enterprise Account Executive",
+          "posted": "2026-12-01T16:36:22.412+00:00"
+        },
+        {
+          "title": "Software Engineer (SF)",
+          "posted": "2026-02-03T23:37:11.869+00:00"
+        },
+        {
+          "title": "Software Engineer (New Grad)",
+          "posted": "2026-02-04T21:43:02.954+00:00"
+        },
+        {
+          "title": "Senior Business Development Representative (BDR)",
+          "posted": "2026-06-17T04:48:30.791+00:00"
+        },
+        {
+          "title": "Software Engineer (Toronto)",
+          "posted": "2026-09-10T04:03:29.210+00:00"
+        }
+      ]
     },
     "massdriver": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "query-vary": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "rallyuxr": {
       "board": "ashby",
       "slug": "rallyuxr",
       "url": "https://api.ashbyhq.com/posting-api/job-board/rallyuxr",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior Platform Engineer",
@@ -10692,18 +11326,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "stably-ai-orca": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "assemble": {
       "board": "ashby",
       "slug": "assemble",
       "url": "https://api.ashbyhq.com/posting-api/job-board/assemble",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Founding Marketer",
@@ -10715,60 +11352,70 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "epsilab-com": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "fleety": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "glen": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "gradon": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "hickory-and-company": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "pirislabs": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "riften": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "verdun": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "auctor": {
       "board": "ashby",
       "slug": "auctor",
       "url": "https://api.ashbyhq.com/posting-api/job-board/auctor",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Software Engineer",
@@ -10820,30 +11467,35 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "candor-security": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "cotool": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "delineate": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "hud": {
       "board": "ashby",
       "slug": "hud",
       "url": "https://api.ashbyhq.com/posting-api/job-board/hud",
+      "confirmed_by": "domain in posting",
       "jobs": [
         {
           "title": "Research Engineer, Simulation",
@@ -11015,6 +11667,7 @@
       "board": "ashby",
       "slug": "hypercubic",
       "url": "https://api.ashbyhq.com/posting-api/job-board/hypercubic",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Founding Enterprise Sales",
@@ -11030,42 +11683,49 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "lilac": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "movedot": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "naive": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "paloma": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "patent-watch": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "salespatriot": {
       "board": "ashby",
       "slug": "salespatriot",
       "url": "https://api.ashbyhq.com/posting-api/job-board/salespatriot",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior Software Engineer (Warsaw)",
@@ -11097,30 +11757,35 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "stormy": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "trainloop": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "veria-labs": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "artisan": {
       "board": "ashby",
       "slug": "artisan",
       "url": "https://api.ashbyhq.com/posting-api/job-board/artisan",
+      "confirmed_by": "domain in posting",
       "jobs": [
         {
           "title": "Forward Deployed GTM Architect",
@@ -11144,12 +11809,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "codes-health": {
       "board": "ashby",
       "slug": "codes-health",
       "url": "https://api.ashbyhq.com/posting-api/job-board/codes-health",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Strategy & Operations",
@@ -11237,42 +11904,49 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "duckie": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "elevate-2": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "entangl": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "freebuff": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "freestyle": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "greenboard": {
       "board": "ashby",
       "slug": "greenboard",
       "url": "https://api.ashbyhq.com/posting-api/job-board/greenboard",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior DevSecOps Engineer",
@@ -11297,33 +11971,59 @@
       ]
     },
     "laminar-com": {
-      "board": null,
-      "slug": null,
-      "url": null,
-      "jobs": []
+      "board": "ashby",
+      "slug": "laminar-jobs",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/laminar-jobs",
+      "confirmed_by": "site link",
+      "jobs": [
+        {
+          "title": "Member of Technical Staff",
+          "posted": "2026-07-10T22:39:31.089+00:00"
+        },
+        {
+          "title": "Laminar | Technical Intern",
+          "posted": "2026-08-31T00:42:46.232+00:00"
+        },
+        {
+          "title": "Laminar | Intern",
+          "posted": "2026-08-31T01:31:57.273+00:00"
+        },
+        {
+          "title": "Forward Deployed Engineer",
+          "posted": "2026-10-13T20:28:09.220+00:00"
+        },
+        {
+          "title": "Founding Talent Partner",
+          "posted": "2026-10-13T20:31:34.379+00:00"
+        }
+      ]
     },
     "monumint": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "ncompass-technologies": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "ocular-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "offdeal": {
       "board": "ashby",
       "slug": "offdeal",
       "url": "https://api.ashbyhq.com/posting-api/job-board/offdeal",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Member of Technical Staff",
@@ -11351,18 +12051,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "pipeshift": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "raindrop": {
       "board": "ashby",
       "slug": "raindrop",
       "url": "https://api.ashbyhq.com/posting-api/job-board/raindrop",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Backend Engineer",
@@ -11403,21 +12106,69 @@
       ]
     },
     "sauna": {
-      "board": null,
-      "slug": null,
-      "url": null,
-      "jobs": []
+      "board": "ashby",
+      "slug": "sauna.ai",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sauna.ai",
+      "confirmed_by": "site link",
+      "jobs": [
+        {
+          "title": "Ex-YC Founder",
+          "posted": "2024-11-20T22:53:44.030+00:00"
+        },
+        {
+          "title": "Past Founder with Track Record and Experience",
+          "posted": "2024-11-20T22:56:14.313+00:00"
+        },
+        {
+          "title": "Senior Applied AI Engineer",
+          "posted": "2026-07-27T17:55:50.085+00:00"
+        },
+        {
+          "title": "Senior Full Stack Engineer (Back-End)",
+          "posted": "2026-03-09T22:45:41.119+00:00"
+        },
+        {
+          "title": "Staff Engineer",
+          "posted": "2026-03-20T21:53:03.330+00:00"
+        },
+        {
+          "title": "Head of Growth",
+          "posted": "2026-05-20T14:40:34.490+00:00"
+        },
+        {
+          "title": "Founding Growth Marketer",
+          "posted": "2026-08-26T05:10:47.897+00:00"
+        },
+        {
+          "title": "Content Producer",
+          "posted": "2026-09-03T22:38:52.455+00:00"
+        },
+        {
+          "title": "Growth Engineer",
+          "posted": "2026-09-10T22:12:56.709+00:00"
+        },
+        {
+          "title": "Senior Product Engineer",
+          "posted": "2026-09-17T00:52:21.573+00:00"
+        },
+        {
+          "title": "Senior Platform Engineer",
+          "posted": "2026-10-07T18:51:45.099+00:00"
+        }
+      ]
     },
     "sharpe": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "symphony": {
       "board": "greenhouse",
       "slug": "symphony",
-      "url": "https://boards-api.greenhouse.io/v1/boards/symphony/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/symphony/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Account Manager",
@@ -11477,36 +12228,42 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "veles": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "wavelength": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "yarn-2": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "cedana": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "extend": {
       "board": "ashby",
       "slug": "extend",
       "url": "https://api.ashbyhq.com/posting-api/job-board/extend",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Staff Software Engineer",
@@ -11534,30 +12291,35 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "opentools": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "paradedb": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sameday": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sweep": {
       "board": "ashby",
       "slug": "sweep",
       "url": "https://api.ashbyhq.com/posting-api/job-board/sweep",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Sales Development Representative",
@@ -11592,7 +12354,8 @@
     "tempo-2": {
       "board": "greenhouse",
       "slug": "tempo",
-      "url": "https://boards-api.greenhouse.io/v1/boards/tempo/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/tempo/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Engineering Technician- Mechanical ",
@@ -11624,6 +12387,7 @@
       "board": "ashby",
       "slug": "variance",
       "url": "https://api.ashbyhq.com/posting-api/job-board/variance",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Enterprise Account Executive",
@@ -11666,7 +12430,8 @@
     "yuma-ai": {
       "board": "greenhouse",
       "slug": "yuma",
-      "url": "https://boards-api.greenhouse.io/v1/boards/yuma/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/yuma/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "General Interest ",
@@ -11678,36 +12443,42 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "avina": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "ciro": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "cogram": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sei-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "stream": {
       "board": "ashby",
       "slug": "stream",
       "url": "https://api.ashbyhq.com/posting-api/job-board/stream",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "IT Engineer",
@@ -11747,24 +12518,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "pelica": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "andy-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "clarion": {
       "board": "ashby",
       "slug": "clarion",
       "url": "https://api.ashbyhq.com/posting-api/job-board/clarion",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Account Executive",
@@ -11804,42 +12579,49 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "scispot-io": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "staffbar": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "sully": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "clicks-health": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "careforce": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "understood-care": {
       "board": "greenhouse",
       "slug": "understoodcare",
-      "url": "https://boards-api.greenhouse.io/v1/boards/understoodcare/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/understoodcare/jobs?content=true",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Patient Advocate Full Time",
@@ -11859,12 +12641,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "fours": {
       "board": "ashby",
       "slug": "fours",
       "url": "https://api.ashbyhq.com/posting-api/job-board/fours",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "GTM Specialist",
@@ -11892,60 +12676,92 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "miracle": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "novelcare": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "prosper": {
       "board": "ashby",
-      "slug": "prosper",
-      "url": "https://api.ashbyhq.com/posting-api/job-board/prosper",
+      "slug": "prosper-ai",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/prosper-ai",
+      "confirmed_by": "site link",
       "jobs": [
         {
-          "title": "Senior Manager, Loan Operations",
-          "posted": "2026-12-08T17:26:25.056+00:00"
+          "title": "Business Development Representative ",
+          "posted": "2026-01-14T21:10:07.212+00:00"
         },
         {
-          "title": "Sr. Lifecycle Marketing Specialist",
-          "posted": "2026-10-27T18:43:12.713+00:00"
+          "title": "AI Product Manager",
+          "posted": "2026-04-13T05:49:33.464+00:00"
         },
         {
-          "title": "Sr. Product Manager, Core Experience",
-          "posted": "2026-11-20T20:14:17.220+00:00"
+          "title": "Senior AI Engineer",
+          "posted": "2026-06-03T16:20:56.928+00:00"
         },
         {
-          "title": "Director, Credit Risk Analytics",
-          "posted": "2026-10-30T17:38:45.611+00:00"
+          "title": "Mid Forward Deployed Engineer",
+          "posted": "2026-11-26T14:10:57.985+00:00"
         },
         {
-          "title": "Data Scientist, Credit Risk Analytics (Sr. level open)",
-          "posted": "2026-11-30T15:47:21.228+00:00"
+          "title": "Senior Product Engineer",
+          "posted": "2026-05-18T09:00:26.421+00:00"
         },
         {
-          "title": "Sr. Application Security Engineer",
-          "posted": "2026-11-20T21:21:48.273+00:00"
+          "title": "AI Product Manager",
+          "posted": "2026-06-19T19:13:38.808+00:00"
         },
         {
-          "title": "People Operations Manager",
-          "posted": "2026-10-26T17:19:07.292+00:00"
+          "title": "Founding GTM Recruiter",
+          "posted": "2026-10-28T14:44:52.952+00:00"
         },
         {
-          "title": "Manager, Engineering",
-          "posted": "2026-11-19T16:52:19.385+00:00"
+          "title": "AI Product Manager",
+          "posted": "2026-08-12T14:25:02.784+00:00"
         },
         {
-          "title": "Sr. Manager, Application Security",
-          "posted": "2026-09-08T23:18:33.253+00:00"
+          "title": "Enterprise Account Executive",
+          "posted": "2026-09-02T20:12:18.851+00:00"
+        },
+        {
+          "title": "Strategic GTM, Principal",
+          "posted": "2026-09-02T20:14:27.526+00:00"
+        },
+        {
+          "title": "Strategic GTM, Manager",
+          "posted": "2026-10-12T15:59:26.587+00:00"
+        },
+        {
+          "title": "Director of Finance",
+          "posted": "2026-10-29T14:40:34.125+00:00"
+        },
+        {
+          "title": "Excellence Fellowship (AI Product Management)",
+          "posted": "2026-11-19T14:56:17.783+00:00"
+        },
+        {
+          "title": "AI Engineer",
+          "posted": "2026-11-23T16:51:49.867+00:00"
+        },
+        {
+          "title": "Product Engineer",
+          "posted": "2026-11-23T16:53:38.792+00:00"
+        },
+        {
+          "title": "Workplace & Culture Manager, Barcelona",
+          "posted": "2026-11-20T08:55:25.232+00:00"
         }
       ]
     },
@@ -11953,26 +12769,57 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "twine": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "knowtex": {
       "board": "ashby",
-      "slug": "knowtex",
-      "url": "https://api.ashbyhq.com/posting-api/job-board/knowtex",
+      "slug": "ashby-embed-demo-org",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ashby-embed-demo-org",
+      "confirmed_by": "site link",
       "jobs": [
         {
-          "title": "Join Our Talent Community",
-          "posted": "2025-12-19T23:49:13.456+00:00"
+          "title": "Frontend Engineer",
+          "posted": "2022-10-27T15:56:45.115+00:00"
         },
         {
-          "title": "ML Engineer, LLM's",
-          "posted": "2026-10-06T22:01:55.974+00:00"
+          "title": "Backend Engineer",
+          "posted": "2022-10-27T15:56:45.225+00:00"
+        },
+        {
+          "title": "Infrastructure Engineer",
+          "posted": "2022-10-27T15:56:45.523+00:00"
+        },
+        {
+          "title": "Product Manager",
+          "posted": "2022-10-27T15:56:45.572+00:00"
+        },
+        {
+          "title": "Engineering Manager",
+          "posted": "2022-10-27T15:56:45.637+00:00"
+        },
+        {
+          "title": "Director of Platform Engineering",
+          "posted": "2022-10-27T15:56:45.725+00:00"
+        },
+        {
+          "title": "Group Product Manager",
+          "posted": "2022-10-27T15:56:45.803+00:00"
+        },
+        {
+          "title": "Head of Recruiting",
+          "posted": "2022-10-27T15:56:45.870+00:00"
+        },
+        {
+          "title": "Recruiter",
+          "posted": "2022-10-27T15:56:45.951+00:00"
         }
       ]
     },
@@ -11980,18 +12827,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "datrics": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "mach9": {
       "board": "ashby",
       "slug": "mach9",
       "url": "https://api.ashbyhq.com/posting-api/job-board/mach9",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Solutions Engineer",
@@ -12079,6 +12929,7 @@
       "board": "ashby",
       "slug": "tavus",
       "url": "https://api.ashbyhq.com/posting-api/job-board/tavus",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Customer Engineer",
@@ -12162,18 +13013,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "asteroid": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "infinite": {
       "board": "ashby",
       "slug": "infinite",
       "url": "https://api.ashbyhq.com/posting-api/job-board/infinite",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Founding Member of Technical Staff",
@@ -12193,18 +13047,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "toothy-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "veritus": {
       "board": "ashby",
       "slug": "veritus",
       "url": "https://api.ashbyhq.com/posting-api/job-board/veritus",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Office Manager, Associate Manager of Operations",
@@ -12224,6 +13081,7 @@
       "board": "ashby",
       "slug": "anthrogen",
       "url": "https://api.ashbyhq.com/posting-api/job-board/anthrogen",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Research Associate (RL Environments)",
@@ -12263,54 +13121,63 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "cloudcruise": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "elayne": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "getcrux": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "justai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "party": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "raycaster": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "syntra": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "bluedot": {
       "board": "ashby",
       "slug": "bluedot",
       "url": "https://api.ashbyhq.com/posting-api/job-board/bluedot",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Exceptional talent",
@@ -12338,6 +13205,7 @@
       "board": "ashby",
       "slug": "campfire",
       "url": "https://api.ashbyhq.com/posting-api/job-board/campfire",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Account Executive - Non Tech Vertical",
@@ -12517,24 +13385,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "dili": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "numen": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "rollstack-2": {
       "board": "ashby",
       "slug": "rollstack",
       "url": "https://api.ashbyhq.com/posting-api/job-board/rollstack",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Business Development Representative",
@@ -12550,24 +13422,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "speccheck": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "blaze": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "broccoli-ai": {
       "board": "ashby",
       "slug": "broccoli",
       "url": "https://api.ashbyhq.com/posting-api/job-board/broccoli",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Account Executive, Mid-Market",
@@ -12651,24 +13527,28 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "redbrick-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "silkchart": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "tank-payments": {
       "board": "ashby",
       "slug": "tank-payments",
       "url": "https://api.ashbyhq.com/posting-api/job-board/tank-payments",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Software Engineer",
@@ -12680,18 +13560,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "cyble": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "dots-2": {
       "board": "greenhouse",
       "slug": "dots",
-      "url": "https://boards-api.greenhouse.io/v1/boards/dots/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/dots/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "General Inquiries ",
@@ -12703,42 +13586,49 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "jestor": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "levro": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "medme-health": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "mobileboost": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "navattic": {
-      "board": null,
-      "slug": null,
-      "url": null,
+      "board": "ashby",
+      "slug": "navattic",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/navattic",
+      "confirmed_by": "site link",
       "jobs": []
     },
     "oneschema": {
       "board": "ashby",
       "slug": "oneschema",
       "url": "https://api.ashbyhq.com/posting-api/job-board/oneschema",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Senior Software Engineer",
@@ -12754,6 +13644,7 @@
       "board": "ashby",
       "slug": "popl",
       "url": "https://api.ashbyhq.com/posting-api/job-board/popl",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Customer Solutions Engineer",
@@ -12785,54 +13676,63 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "venu-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "version-story-compare": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "warpbuild": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "avoca-systems": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "callab-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "gatherhq": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "native": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "nex": {
       "board": "greenhouse",
       "slug": "nex",
-      "url": "https://boards-api.greenhouse.io/v1/boards/nex/jobs",
+      "url": "https://boards-api.greenhouse.io/v1/boards/nex/jobs?content=true",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "3D Game Environment Artist",
@@ -13032,18 +13932,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "overshoot": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "claim-health": {
       "board": "ashby",
       "slug": "claim-health",
       "url": "https://api.ashbyhq.com/posting-api/job-board/claim-health",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Full Stack Engineer",
@@ -13091,6 +13994,7 @@
       "board": "ashby",
       "slug": "diligencesquared",
       "url": "https://api.ashbyhq.com/posting-api/job-board/diligencesquared",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Engineer - Fullstack",
@@ -13130,6 +14034,7 @@
       "board": "ashby",
       "slug": "eloquentai",
       "url": "https://api.ashbyhq.com/posting-api/job-board/eloquentai",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "AI Engineer, London",
@@ -13186,15 +14091,50 @@
       ]
     },
     "f2": {
-      "board": null,
-      "slug": null,
-      "url": null,
-      "jobs": []
+      "board": "ashby",
+      "slug": "f2-ai",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/f2-ai",
+      "confirmed_by": "site link",
+      "jobs": [
+        {
+          "title": "AI Deployment Strategist",
+          "posted": "2025-09-16T04:11:54.842+00:00"
+        },
+        {
+          "title": "GTM Recruiter ",
+          "posted": "2026-10-06T18:32:19.041+00:00"
+        },
+        {
+          "title": "Business Development Representative, Private Equity/Private Credit",
+          "posted": "2026-02-11T21:24:06.065+00:00"
+        },
+        {
+          "title": "Enterprise Account Executive",
+          "posted": "2026-05-05T15:11:31.448+00:00"
+        },
+        {
+          "title": "Staff Software Engineer",
+          "posted": "2026-07-20T22:01:33.791+00:00"
+        },
+        {
+          "title": "Senior Software Engineer",
+          "posted": "2026-09-10T21:08:37.810+00:00"
+        },
+        {
+          "title": "Founding Technical Recruiter ",
+          "posted": "2026-10-07T20:44:22.786+00:00"
+        },
+        {
+          "title": "Head of Partnerships",
+          "posted": "2026-10-06T20:45:51.028+00:00"
+        }
+      ]
     },
     "lapel": {
       "board": "ashby",
       "slug": "lapel",
       "url": "https://api.ashbyhq.com/posting-api/job-board/lapel",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Backend Engineer, Primitives",
@@ -13234,138 +14174,113 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "liquid-compute": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "nomi": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "perspectives-health": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "photonium": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "procindex": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "weave-3": {
       "board": "ashby",
-      "slug": "weave",
-      "url": "https://api.ashbyhq.com/posting-api/job-board/weave",
+      "slug": "weave-os",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/weave-os",
+      "confirmed_by": "site link",
       "jobs": [
         {
-          "title": "Sales Development Representative",
-          "posted": "2026-11-20T20:46:06.669+00:00"
+          "title": "Founding ML Engineer",
+          "posted": "2026-02-10T02:44:06.671+00:00"
         },
         {
-          "title": "Outbound Upsells Account Executive",
-          "posted": "2026-11-13T18:51:24.987+00:00"
+          "title": "Founding Product Engineer",
+          "posted": "2026-02-10T02:25:56.376+00:00"
         },
         {
-          "title": "Chief Marketing Officer",
-          "posted": "2026-04-02T21:52:42.894+00:00"
+          "title": "Founding AI Engineer",
+          "posted": "2026-02-10T02:42:49.325+00:00"
         },
         {
-          "title": "Senior ML - GenAI Engineer, Voice & Speech",
-          "posted": "2026-04-02T21:52:01.349+00:00"
+          "title": "Founding Design Engineer",
+          "posted": "2026-02-10T02:35:45.816+00:00"
         },
         {
-          "title": "Sr. Platform Engineer - Data Infrastructure",
-          "posted": "2026-11-23T16:33:18.530+00:00"
+          "title": "Forward Deployed Engineer",
+          "posted": "2026-02-11T03:34:30.941+00:00"
         },
         {
-          "title": "Principal Engineer - Applications",
-          "posted": "2026-08-11T10:09:59.742+00:00"
+          "title": "Founding GTM Engineer",
+          "posted": "2026-02-10T02:46:53.982+00:00"
         },
         {
-          "title": "Implementation Specialist, Single",
-          "posted": "2026-12-10T05:25:52.680+00:00"
+          "title": "Founding Account Executive",
+          "posted": "2026-02-25T22:57:55.131+00:00"
         },
         {
-          "title": "Technical Support",
-          "posted": "2026-10-06T19:20:27.777+00:00"
+          "title": "Founding Marketer",
+          "posted": "2026-05-01T02:56:59.011+00:00"
         },
         {
-          "title": "Product Operations Manager",
-          "posted": "2026-11-17T23:11:21.747+00:00"
+          "title": "Growth Engineer",
+          "posted": "2026-09-17T06:38:57.149+00:00"
         },
         {
-          "title": "Product Manager, Payments & RCM",
-          "posted": "2026-09-22T08:19:52.169+00:00"
+          "title": "Field CTO",
+          "posted": "2026-07-22T01:22:40.766+00:00"
         },
         {
-          "title": "Staff SIP Engineer",
-          "posted": "2026-10-14T15:27:27.244+00:00"
+          "title": "Founding Developer Relations",
+          "posted": "2026-09-03T16:01:43.874+00:00"
         },
         {
-          "title": "Product Design Manager",
-          "posted": "2026-10-14T19:32:16.568+00:00"
+          "title": "Founding Business Development Representative",
+          "posted": "2026-09-03T21:10:30.885+00:00"
         },
         {
-          "title": "Senior Software Mobile Engineer",
-          "posted": "2026-11-26T05:10:52.504+00:00"
+          "title": "Technical Customer Success Manager",
+          "posted": "2026-10-25T21:55:29.146+00:00"
         },
         {
-          "title": "Lead Development Representative",
-          "posted": "2026-12-01T22:32:38.844+00:00"
+          "title": "Creative Marketing Lead",
+          "posted": "2026-10-28T15:42:50.692+00:00"
         },
         {
-          "title": "Chargeback Specialist",
-          "posted": "2026-10-28T20:54:27.986+00:00"
+          "title": "Founding Filmmaker",
+          "posted": "2026-11-03T08:21:42.557+00:00"
         },
         {
-          "title": "Lead Compensation Analyst",
-          "posted": "2026-10-29T16:22:04.796+00:00"
-        },
-        {
-          "title": "Product Marketing Manager",
-          "posted": "2026-11-04T07:04:25.958+00:00"
-        },
-        {
-          "title": "Payments Success Specialist – Account Management",
-          "posted": "2026-11-06T16:20:11.448+00:00"
-        },
-        {
-          "title": "Director of Outbound Sales",
-          "posted": "2026-11-10T23:57:19.815+00:00"
-        },
-        {
-          "title": "Mid-Market Sales Ops Coordinator",
-          "posted": "2026-11-12T17:42:58.546+00:00"
-        },
-        {
-          "title": "Sr Account Executive, Mid Market & Enterprise",
-          "posted": "2026-11-23T21:22:04.689+00:00"
-        },
-        {
-          "title": "People Operations Generalist",
-          "posted": "2026-11-20T18:52:52.480+00:00"
-        },
-        {
-          "title": "Senior Product Designer, Messaging",
-          "posted": "2026-12-09T04:33:28.175+00:00"
-        },
-        {
-          "title": "Senior Business Development Manager",
-          "posted": "2026-12-08T15:37:39.906+00:00"
+          "title": "Software Factory Engineer",
+          "posted": "2026-12-01T08:32:41.326+00:00"
         }
       ]
     },
@@ -13373,6 +14288,7 @@
       "board": "ashby",
       "slug": "arini",
       "url": "https://api.ashbyhq.com/posting-api/job-board/arini",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Forward Deployed Engineer",
@@ -13392,30 +14308,35 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "cheers": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "clearly-ai": {
-      "board": null,
-      "slug": null,
-      "url": null,
+      "board": "ashby",
+      "slug": "clearly-ai",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/clearly-ai",
+      "confirmed_by": "site link",
       "jobs": []
     },
     "dench-com": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "dodo": {
       "board": "ashby",
       "slug": "dodo",
       "url": "https://api.ashbyhq.com/posting-api/job-board/dodo",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Forward Deployed Engineer",
@@ -13444,27 +14365,56 @@
       ]
     },
     "henry-2": {
-      "board": null,
-      "slug": null,
-      "url": null,
-      "jobs": []
+      "board": "ashby",
+      "slug": "henry.ai",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/henry.ai",
+      "confirmed_by": "site link",
+      "jobs": [
+        {
+          "title": "Applied AI Engineer, Product Agents",
+          "posted": "2026-10-27T18:04:08.178+00:00"
+        },
+        {
+          "title": "Director, Strategic Accounts",
+          "posted": "2026-10-27T13:19:13.139+00:00"
+        },
+        {
+          "title": "Enterprise Account Executive",
+          "posted": "2026-11-02T22:52:20.917+00:00"
+        },
+        {
+          "title": "Director, Key Accounts",
+          "posted": "2026-11-19T18:22:21.509+00:00"
+        },
+        {
+          "title": "Business Operations Lead",
+          "posted": "2026-12-02T17:57:55.404+00:00"
+        },
+        {
+          "title": "Head of Growth",
+          "posted": "2026-12-02T14:18:03.962+00:00"
+        }
+      ]
     },
     "lighthouz-ai": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "luthor": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "reform": {
       "board": "ashby",
       "slug": "reform",
       "url": "https://api.ashbyhq.com/posting-api/job-board/reform",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Software Engineer",
@@ -13480,12 +14430,14 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "simple-ai": {
       "board": "ashby",
       "slug": "simple-ai",
       "url": "https://api.ashbyhq.com/posting-api/job-board/simple-ai",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Software Engineer",
@@ -13537,30 +14489,35 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "zaymo": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "linkgrep": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "whalesync": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "signoz": {
       "board": "ashby",
       "slug": "signoz",
       "url": "https://api.ashbyhq.com/posting-api/job-board/signoz",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "ex-Founders",
@@ -13628,54 +14585,63 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "nao-labs": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "trace-so": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "cmux": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "heroui": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "odo": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "orgorg": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "scape": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "vibe": {
       "board": "ashby",
       "slug": "vibe",
       "url": "https://api.ashbyhq.com/posting-api/job-board/vibe",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Paid Acquisition Growth Marketer",
@@ -13779,18 +14745,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "recipeui": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "twenty": {
       "board": "ashby",
       "slug": "twenty",
       "url": "https://api.ashbyhq.com/posting-api/job-board/twenty",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Applied AI Engineer",
@@ -13942,6 +14911,7 @@
       "board": "ashby",
       "slug": "paragon",
       "url": "https://api.ashbyhq.com/posting-api/job-board/paragon",
+      "confirmed_by": null,
       "jobs": [
         {
           "title": "Account Executive ",
@@ -13953,18 +14923,21 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "abstra": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "formance": {
       "board": "ashby",
       "slug": "formance",
       "url": "https://api.ashbyhq.com/posting-api/job-board/formance",
+      "confirmed_by": "site link",
       "jobs": [
         {
           "title": "Solutions Engineer, Ledger",
@@ -13988,96 +14961,112 @@
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "writesonic": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "boxesdev": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "everyapp": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "gitcafe": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "graphide": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "praxim": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "radiusbrowser": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "verbiflow": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "vesence": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "codeviz": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "diana": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "marblism": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "onegrep": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "pinnacle": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     },
     "variant": {
       "board": null,
       "slug": null,
       "url": null,
+      "confirmed_by": null,
       "jobs": []
     }
   },
@@ -15787,6 +16776,7 @@
       "filers": []
     },
     "superlog": {
+      "error": "HTTPSConnectionPool(host='efts.sec.gov', port=443): Read timed out. (read timeout=20)",
       "status": 200,
       "hits": 0,
       "filers": []
@@ -17695,11 +18685,7 @@
       "filers": []
     },
     "sully": {
-      "status": 200,
-      "hits": 1,
-      "filers": [
-        "Lilac Solutions, Inc.  (CIK 0001746097)"
-      ]
+      "status": 500
     },
     "clicks-health": {
       "status": 200,
