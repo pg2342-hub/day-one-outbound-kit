@@ -1,0 +1,155 @@
+{
+  "product_in_one_line": "Vector Legal is an AI-native law firm for startups: experienced attorneys plus proprietary software handle formations, fundraising, commercial contracts, employment and equity, cap tables and M&A at about half of Big Law rates. Most work is billed hourly, and a monthly fractional general counsel option is also available.",
+  "icp_plain": "Venture-backed or venture-track tech startups, mostly US-based, from formation through Series B. They have legal work coming now: raising a seed or Series A, signing their first enterprise or commercial customer contracts, hiring their first employees with equity, or restructuring (international flips, co-founder separations, acquisitions). They have no in-house general counsel and are either using Big Law at high cost or making do with templates. B2B software, AI, developer tools and fintech companies are the core because they sign the most customer contracts. Legal tech companies and law firms are excluded because they are competitors or partners, not buyers.",
+  "buyer_titles": [
+    "Founder",
+    "Co-Founder",
+    "CEO",
+    "COO",
+    "CFO",
+    "Head of Finance",
+    "Head of Operations",
+    "Chief of Staff",
+    "General Counsel",
+    "Head of Legal",
+    "VP Finance"
+  ],
+  "subindustries": [
+    "B2B",
+    "B2B -> Analytics",
+    "B2B -> Engineering, Product and Design",
+    "B2B -> Finance and Accounting",
+    "B2B -> Human Resources",
+    "B2B -> Infrastructure",
+    "B2B -> Marketing",
+    "B2B -> Operations",
+    "B2B -> Productivity",
+    "B2B -> Recruiting and Talent",
+    "B2B -> Sales",
+    "B2B -> Security",
+    "B2B -> Supply Chain and Logistics",
+    "Fintech",
+    "Fintech -> Payments",
+    "Healthcare -> Healthcare IT"
+  ],
+  "tags": [
+    "AI",
+    "B2B",
+    "SaaS",
+    "Generative AI",
+    "Developer Tools",
+    "Enterprise Software",
+    "Enterprise",
+    "API",
+    "Infrastructure",
+    "Machine Learning",
+    "Workflow Automation",
+    "Fintech",
+    "Analytics",
+    "Security",
+    "AI Assistant",
+    "Data Engineering"
+  ],
+  "keywords": [
+    "enterprise customers",
+    "for enterprises",
+    "Fortune 500",
+    "for teams",
+    "B2B",
+    "SaaS",
+    "API",
+    "platform",
+    "backed by",
+    "seed round",
+    "Series A",
+    "recently raised",
+    "design partners",
+    "pilot customers",
+    "we help companies"
+  ],
+  "exclude_keywords": [
+    "law firm",
+    "legal services",
+    "attorneys",
+    "lawyers",
+    "legal AI",
+    "legal tech",
+    "contract review",
+    "cap table management",
+    "incorporation service"
+  ],
+  "team_size_min": 1,
+  "team_size_max": 150,
+  "min_batch_year": 2020,
+  "regions": [
+    "United States of America",
+    "America / Canada"
+  ],
+  "signal_roles": [
+    "founding",
+    "account executive",
+    "head of sales",
+    "sales",
+    "business development",
+    "partnerships",
+    "people operations",
+    "head of people",
+    "recruiter",
+    "finance",
+    "controller",
+    "chief of staff",
+    "operations",
+    "legal",
+    "counsel"
+  ],
+  "why_signal_roles": "These roles map to the triggers behind Vector's services. 'Founding' and early 'recruiter' or 'people operations' hires mean offer letters, option grants and employment paperwork (employment and equity). 'Account executive', 'head of sales', 'business development' and 'partnerships' hires mean customer, reseller and commercial contracts are about to multiply. 'Finance', 'controller' and 'chief of staff' hires often follow a fundraise and bring cap table, governance and board work. A posting for 'legal' or 'counsel' shows active legal demand. A startup hiring its first in-house lawyer is a fit for the fractional general counsel offer, or for overflow work once that lawyer starts.",
+  "kickoff_questions": [
+    {
+      "question": "What is a typical first engagement worth, and what is the lifetime value of a fractional GC retainer versus hourly project work?",
+      "why_it_matters": "This sets whether we target very early companies (formation, seed docs, lower value) or Series A–B companies (commercial contracts, retainers), and it drives the team size and stage filters."
+    },
+    {
+      "question": "Which current clients and active matters should be suppressed, and are there conflict-of-interest rules (for example competitors or counterparties of existing clients) we must screen against?",
+      "why_it_matters": "A law firm cannot take on conflicting clients. Outreach to a client's direct competitor or counterparty could create conflict problems, so we need a suppression and conflict-check list before launch."
+    },
+    {
+      "question": "Which jurisdictions can you serve? Is it only California-based companies, any US (Delaware) company, or non-US founders as well, given international flips?",
+      "why_it_matters": "The firm is a licensed California P.C. The answer decides whether regions stay US-only or expand to India, Europe, Latin America and other markets where founders flip into Delaware entities."
+    },
+    {
+      "question": "Do the 'growth companies', 'public companies' and 'funds' segments on your site belong in this campaign, or should we focus on startups only?",
+      "why_it_matters": "Funds could be a referral channel to many portfolio companies, and growth or public companies need different team size filters, buyer titles (GC, CFO) and messaging."
+    },
+    {
+      "question": "Are there industries you avoid or especially want: biotech, hardware, healthcare, fintech or crypto?",
+      "why_it_matters": "Regulated sectors need specialized counsel. Adding or removing them changes the subindustry and tag filters substantially."
+    },
+    {
+      "question": "Who usually signs the engagement: the CEO/founder, the CFO/COO, or an in-house GC?",
+      "why_it_matters": "This decides which contact we prioritize at each account and how the messaging is framed (speed and cost for founders, capacity and oversight for GCs)."
+    },
+    {
+      "question": "Are there attorney advertising or solicitation rules your outbound must follow, such as required labels, disclaimers or banned claims like '60% lower fees'?",
+      "why_it_matters": "Lawyer marketing is regulated under state professional conduct rules. Sequences and claims may need compliance review before any email goes out."
+    },
+    {
+      "question": "Which outcomes or client testimonials can we cite, and which trigger events (recent raise, new YC batch, first enterprise deal) have converted best for you so far?",
+      "why_it_matters": "We have not read the testimonials page and will not invent proof points. Known winning triggers would also tighten the signals and keywords."
+    }
+  ],
+  "assumptions": [
+    "Inferred that B2B software, AI and fintech startups are the strongest fit because they generate the most commercial contract work. The website says 'tech companies' without naming a sector.",
+    "Assumed regions are US-only because the firm is a licensed California law firm headquartered in San Francisco. The international flips service suggests some non-US demand that is not yet confirmed.",
+    "Team size range of 1–150 is an estimate for 'formation through Series B'. No headcount range is stated.",
+    "Min batch year 2020 is an assumption to capture companies currently between formation and Series B.",
+    "Excluded the 'B2B -> Legal' subindustry and legal-tech keywords on the assumption that legal tech companies and law firms are competitors or partners, not buyers.",
+    "Consumer startups were left out of the subindustries to keep focus. They may still be valid buyers for formation and fundraising work.",
+    "Buyer titles are inferred from typical startup legal purchasing. The site does not say who signs engagements.",
+    "Did not read the testimonials, team, pricing or service-area pages. No client names, deal sizes or results are assumed."
+  ],
+  "_dropped_off_vocab": {
+    "subindustries": [],
+    "tags": [],
+    "regions": []
+  }
+}

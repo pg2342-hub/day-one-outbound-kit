@@ -1,0 +1,179 @@
+{
+  "product_in_one_line": "Spine replaces a startup's benefits broker and PEO for free, using dedicated senior HR and benefits specialists plus AI to run health benefits, payroll, multi-state compliance and day-to-day people ops on top of the HRIS the company already uses (Rippling, Deel, Gusto, ADP).",
+  "icp_plain": "US-based, venture-backed startups from roughly their first few hires through about 200 employees, mainly in tech/SaaS, AI, fintech, healthcare/biotech and professional services. These companies offer, or need to offer, group health benefits and run payroll on an HRIS like Gusto, Rippling, Deel or ADP. They have no dedicated HR team, or only a thin one, so founders, finance or a chief of staff carry the work. Strongest fit: companies hiring across several states (multi-state tax and registration pain), approaching a health plan renewal, or currently on a PEO such as TriNet or Rippling PEO that they want to leave. The site names founders, finance/CFO, HR/People and chiefs of staff as the audiences, and the one named customer quote comes from a General Manager at HockeyStack.",
+  "buyer_titles": [
+    "Founder",
+    "Co-Founder",
+    "CEO",
+    "COO",
+    "CFO",
+    "Head of Finance",
+    "VP Finance",
+    "Finance Manager",
+    "Head of People",
+    "VP People",
+    "People Operations Manager",
+    "HR Manager",
+    "Chief of Staff",
+    "General Manager",
+    "Head of Operations"
+  ],
+  "subindustries": [
+    "B2B",
+    "B2B -> Engineering, Product and Design",
+    "B2B -> Infrastructure",
+    "B2B -> Analytics",
+    "B2B -> Productivity",
+    "B2B -> Sales",
+    "B2B -> Marketing",
+    "B2B -> Security",
+    "B2B -> Finance and Accounting",
+    "B2B -> Legal",
+    "B2B -> Operations",
+    "Fintech",
+    "Fintech -> Payments",
+    "Fintech -> Banking and Exchange",
+    "Fintech -> Credit and Lending",
+    "Healthcare",
+    "Healthcare -> Healthcare IT",
+    "Healthcare -> Drug Discovery and Delivery",
+    "Healthcare -> Diagnostics",
+    "Healthcare -> Therapeutics"
+  ],
+  "tags": [
+    "AI",
+    "Generative AI",
+    "SaaS",
+    "B2B",
+    "Developer Tools",
+    "Enterprise Software",
+    "Machine Learning",
+    "AI Assistant",
+    "Infrastructure",
+    "Analytics",
+    "Security",
+    "Workflow Automation",
+    "Productivity",
+    "Fintech",
+    "Payments",
+    "Healthcare",
+    "Health Tech",
+    "Biotech",
+    "Healthcare IT",
+    "Sales",
+    "Marketing"
+  ],
+  "keywords": [
+    "AI agents",
+    "AI-native",
+    "B2B SaaS",
+    "platform for",
+    "API",
+    "copilot",
+    "for enterprises",
+    "for teams",
+    "infrastructure",
+    "workflow automation",
+    "fintech",
+    "biotech",
+    "healthcare",
+    "developer platform",
+    "remote-first",
+    "San Francisco",
+    "New York"
+  ],
+  "exclude_keywords": [
+    "PEO",
+    "employer of record",
+    "benefits broker",
+    "insurance broker",
+    "benefits administration",
+    "payroll software",
+    "HRIS",
+    "fractional CFO",
+    "staffing agency"
+  ],
+  "team_size_min": 5,
+  "team_size_max": 200,
+  "min_batch_year": 2021,
+  "regions": [
+    "United States of America",
+    "America / Canada"
+  ],
+  "signal_roles": [
+    "People Operations",
+    "Head of People",
+    "HR Generalist",
+    "HR Manager",
+    "HR Business Partner",
+    "Benefits",
+    "Office Manager",
+    "Operations Manager",
+    "Business Operations",
+    "Chief of Staff",
+    "Finance Manager",
+    "Controller",
+    "Accountant",
+    "Recruiter",
+    "Talent Acquisition"
+  ],
+  "why_signal_roles": "A posting for a first People Ops, HR generalist, office manager, business operations or chief of staff role means the company has hit the point where benefits, onboarding, payroll and compliance work is too much for the founders. That is the work Spine offers to take over for free, either instead of the hire or alongside it. Finance roles such as Controller and Finance Manager mean someone now owns spend, and healthcare is usually the largest people cost Spine claims to cut. Recruiter and talent acquisition roles signal fast headcount growth, which brings more enrollments, onboarding and offboarding, and often first hires in new states that need registration and multi-state tax setup.",
+  "kickoff_questions": [
+    {
+      "question": "Who are the 30+ current customers, and which 5-10 are the best fit (size, industry, HRIS, state footprint, plan type)?",
+      "why_it_matters": "Only HockeyStack is named publicly. A real customer list lets us build lookalike filters, exclude existing accounts and use approved references in outreach."
+    },
+    {
+      "question": "How does Spine make money if it is free (for example, carrier commissions), and is there a minimum number of enrolled US employees for a company to be worth serving?",
+      "why_it_matters": "This sets the realistic team_size_min and the value per account. A 3-person team may not qualify for group plans or produce enough revenue."
+    },
+    {
+      "question": "Is Spine US-only? How do you handle companies with a US entity but mostly international or Canadian employees, or companies on Deel as an employer of record?",
+      "why_it_matters": "This decides whether to keep the region filter to the US and whether remote-first or non-US-headquartered startups with US staff should be included."
+    },
+    {
+      "question": "Which segments should we avoid or deprioritize: companies locked into a PEO contract, companies with an incumbent broker mid-term, very large or self-funded employers, specific states or industries?",
+      "why_it_matters": "These become exclusion filters and prevent wasted outreach to accounts that cannot switch soon."
+    },
+    {
+      "question": "How important is renewal timing, and can we target by health plan renewal month or open enrollment season?",
+      "why_it_matters": "Broker switches usually happen around renewal. Timing outreach to renewal windows may matter more than any firmographic filter."
+    },
+    {
+      "question": "Who typically signs the broker-of-record letter: founder/CEO, CFO, or the head of People? Does that change with company size?",
+      "why_it_matters": "This sets buyer-title priority and messaging (cost savings for finance, zero admin for founders, fewer benefits questions for HR)."
+    },
+    {
+      "question": "Is the focus now startups (first hire to Series A), or should we also pursue the 30-200 mid-market and 200+ enterprise segments the site lists?",
+      "why_it_matters": "This changes team size bounds, minimum batch year and whether we target companies currently on TriNet or Rippling PEO for PEO-exit campaigns."
+    },
+    {
+      "question": "Should outbound go direct to startups, or also to the partner channel (VCs, PE firms, accountants, fractional CFOs, The People Layer community)?",
+      "why_it_matters": "Partner targeting needs a separate ICP and separate titles, and some VC-backed portfolios may already be covered through partners."
+    },
+    {
+      "question": "Which claims are approved for outreach (around 15% average healthcare savings, HockeyStack's ~20%, same-day go-live, 200+ carriers, $0 fees)? Are customer names cleared for use?",
+      "why_it_matters": "Messaging must use only verified, approved proof points."
+    },
+    {
+      "question": "Must target companies already be on a supported HRIS (Rippling, Deel, Gusto, ADP), or do you also onboard companies without one?",
+      "why_it_matters": "If an HRIS is required, we may want tech-stack signals and should deprioritize pre-payroll companies."
+    }
+  ],
+  "assumptions": [
+    "The US-only focus is inferred from ACA/ERISA/COBRA/5500, '50 states' filings and US carriers. The site does not say Spine serves non-US companies.",
+    "Team size of 5-200 is inferred from 'first hire to Series A' and 'Mid-Market 30–200'. The lower bound of 5 is a guess at where group benefits become relevant. Enterprise (200+) is left out for the first campaign.",
+    "A minimum batch year of 2021 is a guess meant to capture younger startups still forming their benefits setup. Older companies may still be good PEO-exit targets.",
+    "Target industries come from the site's 'By industry' list (Tech & SaaS, AI, Fintech, Healthcare & biotech, Professional services). Consumer and hardware startups are not stated exclusions, just not prioritized.",
+    "Including 'America / Canada' assumes the directory uses it as a label for US-based companies. Canadian-only companies are likely a poor fit.",
+    "Excluding PEOs, EORs, brokers, payroll/HRIS vendors and fractional CFO firms assumes these are competitors or partners, not buyers.",
+    "That Spine earns revenue from carrier commissions is an inference from 'free'. The site does not say so.",
+    "Signal roles assume that hiring an HR, ops or finance generalist indicates back-office pain Spine can absorb. It is not confirmed that Spine wins deals where a People hire is already planned.",
+    "HockeyStack is treated as a current customer based on the public customer story. No other customers are known."
+  ],
+  "_dropped_off_vocab": {
+    "subindustries": [],
+    "tags": [],
+    "regions": []
+  }
+}

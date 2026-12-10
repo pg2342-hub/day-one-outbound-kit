@@ -1,0 +1,140 @@
+{
+  "product_in_one_line": "Perfectly is a done-for-you, AI-native recruiting service for high-growth startups: its agent \"Paul\" plus a forward deployed recruiter handle sourcing, personalized outreach (LinkedIn, email, text), screening and coordination, and deliver interview-ready candidates into Slack.",
+  "icp_plain": "Venture-backed, high-growth tech startups, mostly at seed to Series A, that are hiring hard-to-fill technical roles such as founding engineers. These companies likely have no full in-house recruiting team, so founders or early team members do the hiring themselves or lean on agencies and sourcing tools (the site names Paraform and Juicebox). The public customer names (Giga, Corgi, LlamaIndex, Porter) and the \"founding engineers\" case study point toward AI, developer-tool and B2B software companies, most likely in the US with a Bay Area tilt.",
+  "buyer_titles": [
+    "Founder",
+    "Co-Founder",
+    "CEO",
+    "CTO",
+    "Head of Engineering",
+    "VP of Engineering",
+    "Head of Talent",
+    "Head of People",
+    "Chief of Staff",
+    "Founding Team"
+  ],
+  "subindustries": [
+    "B2B",
+    "B2B -> Engineering, Product and Design",
+    "B2B -> Infrastructure",
+    "B2B -> Analytics",
+    "B2B -> Productivity",
+    "B2B -> Sales",
+    "B2B -> Security",
+    "B2B -> Operations",
+    "Fintech",
+    "Fintech -> Insurance"
+  ],
+  "tags": [
+    "AI",
+    "Generative AI",
+    "Developer Tools",
+    "Machine Learning",
+    "Infrastructure",
+    "SaaS",
+    "B2B",
+    "AI Assistant",
+    "Data Engineering",
+    "APIs",
+    "Open Source",
+    "Enterprise Software"
+  ],
+  "keywords": [
+    "AI agents",
+    "AI-native",
+    "LLM",
+    "developer platform",
+    "API",
+    "infrastructure",
+    "open source",
+    "foundation models",
+    "for engineering teams",
+    "enterprise AI",
+    "agentic",
+    "platform for developers"
+  ],
+  "exclude_keywords": [
+    "recruiting",
+    "recruiter",
+    "hiring platform",
+    "staffing",
+    "talent marketplace",
+    "applicant tracking",
+    "sourcing candidates",
+    "job board"
+  ],
+  "team_size_min": 3,
+  "team_size_max": 75,
+  "min_batch_year": 2022,
+  "regions": [
+    "United States of America",
+    "America / Canada"
+  ],
+  "signal_roles": [
+    "founding engineer",
+    "software engineer",
+    "machine learning engineer",
+    "AI engineer",
+    "full stack engineer",
+    "backend engineer",
+    "member of technical staff",
+    "recruiter",
+    "technical recruiter",
+    "head of talent"
+  ],
+  "why_signal_roles": "The site's flagship use case is a startup \"urgently hiring founding engineers\" that was getting too few qualified candidates from agencies. Open founding, ML/AI, full stack, backend and member-of-technical-staff postings mean the account has active, hard-to-fill technical roles right now. A posting for a first recruiter, technical recruiter or head of talent means hiring volume has outgrown the founders. That is when a done-for-you AI recruiting team can stand in for, or add to, an in-house hire.",
+  "kickoff_questions": [
+    {
+      "question": "What is the pricing model (placement fee, monthly retainer, per-role subscription) and the typical first-year contract value?",
+      "why_it_matters": "It sets the minimum company size and funding stage worth targeting. A per-hire fee favors smaller teams with only a few open roles; a retainer needs companies with sustained hiring volume."
+    },
+    {
+      "question": "Which role types do you fill well today: only engineering and ML, or also GTM, design and ops?",
+      "why_it_matters": "It decides whether signal roles and keywords stay technical or expand to sales, marketing and operations postings. That expansion changes the account list a lot."
+    },
+    {
+      "question": "Which accounts are current customers, active pilots or open deals, including Giga, Corgi, LlamaIndex, Porter and the 'dozens more'?",
+      "why_it_matters": "These accounts must be suppressed from outbound. Their profiles also let us build lookalike filters from real customers instead of inference."
+    },
+    {
+      "question": "What company stage and headcount convert best, and at what size do companies usually already have an in-house recruiting team that blocks you?",
+      "why_it_matters": "It sets team_size_min and team_size_max, and tells us whether a 'recruiter' posting is a buying signal or a sign that the account will build in-house."
+    },
+    {
+      "question": "Do you only source candidates for US / Bay Area roles, or can you serve remote, Canadian, European or Indian hiring?",
+      "why_it_matters": "It sets the regions filter. Targeting companies hiring in markets where Paul lacks candidate coverage wastes pipeline."
+    },
+    {
+      "question": "Who typically signs: the founder/CEO, the CTO, or a head of talent? Who uses the product day to day in Slack?",
+      "why_it_matters": "It determines the buyer_titles sequence and the messaging angle: founder time saved versus engineering hiring velocity versus recruiter productivity."
+    },
+    {
+      "question": "Should we target users of competing tools and agencies (e.g. Paraform, Juicebox, contingency agencies) with displacement messaging?",
+      "why_it_matters": "Your testimonial cites switching from Paraform and Juicebox. If displacement is a priority, we would add competitor-usage signals and a dedicated message track."
+    },
+    {
+      "question": "Are there segments to avoid, such as hardware or biotech, non-YC or non-VC-backed companies, very early pre-seed teams, or other recruiting startups?",
+      "why_it_matters": "It shapes the subindustry and exclusion filters. Right now we assume a software and AI focus and exclude recruiting-tech companies."
+    },
+    {
+      "question": "How many new customers per month can your forward deployed recruiters onboard?",
+      "why_it_matters": "Onboarding capacity caps outbound volume. Since each customer gets a human recruiter at setup, over-generating meetings could hurt delivery."
+    }
+  ],
+  "assumptions": [
+    "Targets are venture-backed startups, inferred from 'high-growth startups', 'startups from top VCs' and YC positioning. Funding stage beyond the one 'Series A stealth startup' testimonial is not stated.",
+    "Engineering and AI roles are the core use case, inferred from the founding-engineer case study and the named customers. The site does not say whether non-technical roles are served.",
+    "AI, developer-tool and B2B software subindustries and tags are inferred from the named customers. Perfectly may serve startups in any vertical.",
+    "Including Fintech -> Insurance is an inference from Corgi being a named customer, assuming Corgi is the insurance startup of that name. This is not confirmed.",
+    "Team size of 3–75 is inferred from the focus on early hires and the replacement of agencies, implying no full internal recruiting team. No headcount range is published.",
+    "US / North America focus is inferred from the mention of 'the best agencies in the Bay' and the YC context. No territory is stated.",
+    "min_batch_year 2022 assumes recent-cohort startups are most likely to be in active early hiring. It is not based on stated customer data.",
+    "Recruiting, staffing and HR-tech companies are excluded on the assumption they are competitors or poor fits.",
+    "The performance figures (4× faster, 10× volume, 2× pass rate, 20 hours to 1 hour) come from the customer's own marketing. They are not independently verified and should not be reused as claims without approval."
+  ],
+  "_dropped_off_vocab": {
+    "subindustries": [],
+    "tags": [],
+    "regions": []
+  }
+}

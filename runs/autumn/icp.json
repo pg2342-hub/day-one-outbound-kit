@@ -1,0 +1,177 @@
+{
+  "product_in_one_line": "Autumn is open-source billing infrastructure on top of Stripe for AI startups. It handles usage-based pricing, credits, subscriptions, entitlements and enterprise contracts in real time, so engineers don't have to build and maintain billing logic themselves.",
+  "icp_plain": "Recently founded AI-native software companies that charge per use. Typical examples are AI apps, APIs, agents and developer tools that sell credits, metered usage, seats-plus-usage or a mix of self-serve plans and custom enterprise deals. The best fit is a company that bills (or plans to bill) through Stripe, changes its pricing often, and either has engineers maintaining billing code or is moving from PLG self-serve into sales-led enterprise contracts. Named reference customers on the website (Mintlify, Firecrawl, T3.chat) span developer tools, API products and consumer-facing AI chat apps.",
+  "buyer_titles": [
+    "Co-founder",
+    "CEO",
+    "CTO",
+    "Founding Engineer",
+    "Head of Engineering",
+    "VP Engineering",
+    "Head of Growth",
+    "Head of Product",
+    "Product Manager, Monetization",
+    "Head of Finance",
+    "Revenue Operations Lead"
+  ],
+  "subindustries": [
+    "B2B",
+    "B2B -> Engineering, Product and Design",
+    "B2B -> Infrastructure",
+    "B2B -> Productivity",
+    "B2B -> Analytics",
+    "B2B -> Sales",
+    "B2B -> Marketing",
+    "Consumer -> Content"
+  ],
+  "tags": [
+    "AI",
+    "Generative AI",
+    "Developer Tools",
+    "API",
+    "APIs",
+    "SaaS",
+    "AI Assistant",
+    "Conversational AI",
+    "Machine Learning",
+    "Infrastructure",
+    "Open Source",
+    "Productivity",
+    "Workflow Automation",
+    "Automation",
+    "Data Engineering",
+    "NLP",
+    "Search",
+    "Video",
+    "Chatbot",
+    "Design Tools"
+  ],
+  "keywords": [
+    "API",
+    "AI agents",
+    "AI agent",
+    "LLM",
+    "LLMs",
+    "AI-powered",
+    "developer platform",
+    "for developers",
+    "SDK",
+    "inference",
+    "AI app",
+    "AI platform",
+    "coding agent",
+    "web scraping",
+    "text-to-speech",
+    "voice AI",
+    "image generation",
+    "AI video",
+    "usage-based",
+    "credits",
+    "open-source",
+    "self-serve",
+    "model context protocol",
+    "MCP"
+  ],
+  "exclude_keywords": [
+    "billing platform",
+    "usage-based billing",
+    "pricing infrastructure",
+    "monetization platform",
+    "subscription management",
+    "hardware",
+    "robotics",
+    "drug discovery",
+    "therapeutics",
+    "clinical",
+    "biotech",
+    "medical device",
+    "satellite",
+    "manufacturing",
+    "construction",
+    "agency",
+    "consulting",
+    "dev shop"
+  ],
+  "team_size_min": 2,
+  "team_size_max": 150,
+  "min_batch_year": 2022,
+  "regions": [
+    "United States of America",
+    "America / Canada",
+    "Canada",
+    "United Kingdom",
+    "Europe",
+    "Remote",
+    "Fully Remote",
+    "Partly Remote"
+  ],
+  "signal_roles": [
+    "billing",
+    "pricing",
+    "monetization",
+    "growth engineer",
+    "payments",
+    "founding account executive",
+    "account executive",
+    "revenue operations",
+    "deal desk",
+    "finance",
+    "platform engineer",
+    "full stack engineer"
+  ],
+  "why_signal_roles": "Job titles containing billing, pricing, monetization or payments mean the company is about to put engineers on billing. The website says Mintlify had 2-4 engineers on billing before switching. Growth engineer roles point to frequent pricing experiments, which Autumn's versioning and migrations are built for. A first account executive, a deal desk role or a revenue operations hire means the company is moving from self-serve to sales-led contracts, with custom rates, ramps and per-customer entitlements; the site pitches this explicitly. Finance hires point to invoice and reconciliation work that the Slack billing agent automates. Platform and full stack engineer roles at very early AI startups are weaker signals that the team is still building core infrastructure, billing included.",
+  "kickoff_questions": [
+    {
+      "question": "What is your typical deal size and pricing model? Is most revenue free/open-source self-serve, paid self-serve tiers, or enterprise contracts?",
+      "why_it_matters": "This decides whether we target tiny pre-revenue AI startups at volume or later-stage teams with real billing complexity. It changes the team-size band, the buyer titles and how much weight sales-led signals get."
+    },
+    {
+      "question": "Which customers do you already have, beyond the Mintlify, Firecrawl and T3.chat stories on the site, and which accounts are in active deals or trials?",
+      "why_it_matters": "We need a suppression list so we don't prospect existing users or open opportunities. Listing current customers also lets us build lookalikes from the ones that grew the most."
+    },
+    {
+      "question": "Is there a segment where you win most often: developer APIs, AI coding tools, consumer AI chat apps, mobile apps (via RevenueCat), or vertical B2B AI?",
+      "why_it_matters": "The keyword and tag filters currently cover every AI software category. Narrowing to the segment with the highest win rate improves precision and lets us tailor messaging."
+    },
+    {
+      "question": "Are there segments to avoid, for example companies not on Stripe, invoice-only enterprise vendors, marketplaces, or regulated fintech/healthcare?",
+      "why_it_matters": "Autumn sits on top of Stripe. Companies on another processor, or with no metered usage, are probably poor fits and should go into the exclude filters."
+    },
+    {
+      "question": "Which territories can you sell to and support? Are there data residency or currency limits?",
+      "why_it_matters": "I assumed North America, the UK/Europe and remote teams. If you support global Stripe accounts we can widen to Asia, LatAm and others; if not, we should narrow."
+    },
+    {
+      "question": "Who usually signs and who champions: the founder/CTO, an engineer, or finance/RevOps? Does that change with company size?",
+      "why_it_matters": "This sets the buyer titles, the persona order in sequences, and whether the messaging should be technical (SDK, no webhooks, MCP) or commercial (faster deal provisioning, invoice accuracy)."
+    },
+    {
+      "question": "Should we focus on YC and similar accelerator companies, or any AI startup that matches?",
+      "why_it_matters": "The directory description says YC companies use Autumn. If the peer network drives conversion, filtering to recent batches changes list size and the social-proof angle."
+    },
+    {
+      "question": "Which competitors or in-house approaches do you displace most (hand-rolled Stripe webhooks, other billing vendors), and should we target companies known to use them?",
+      "why_it_matters": "This shapes displacement messaging. We would also stop excluding vendor names as keywords if competitor users turn out to be a target."
+    },
+    {
+      "question": "Which public metrics and customer stories are approved for outbound use?",
+      "why_it_matters": "The site shows figures such as events per month, uptime, volume processed and per-customer results. Before quoting any of them in messaging, we need to confirm they are current and approved."
+    }
+  ],
+  "assumptions": [
+    "The core target is AI-native startups with usage-based, credit or hybrid pricing. This comes from the one-liner and the site positioning; I have no actual customer distribution data.",
+    "Stripe usage is assumed to be required or strongly preferred, because the product is described as infrastructure over Stripe.",
+    "Consumer-facing AI apps are in scope, inferred from T3.chat being a featured story and RevenueCat being listed as an integration.",
+    "Team size of 2-150 is inferred. Early-stage startups fit the self-serve, open-source entry, and Mintlify/Firecrawl-style scaleups fit the sales-led story; very large companies were left out without evidence either way.",
+    "min_batch_year 2022 is inferred from the focus on generative AI startups and is not stated on the site.",
+    "Regions are inferred from the English-language, YC-centric positioning; the site names no territory.",
+    "Other billing and monetization vendors are assumed to be competitors and were excluded by keyword.",
+    "The signal roles are inferred from features the site describes (pricing experiments, sales-led contracts, invoice work in Slack), not from data on what precedes a purchase.",
+    "Buyer titles are inferred from the developer-first product (SDK, MCP, docs) plus the Slack approval workflows aimed at sales and finance users; the site does not say who buys."
+  ],
+  "_dropped_off_vocab": {
+    "subindustries": [],
+    "tags": [],
+    "regions": []
+  }
+}

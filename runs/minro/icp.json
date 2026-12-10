@@ -1,0 +1,156 @@
+{
+  "product_in_one_line": "Minro connects to a startup's product analytics (e.g. PostHog), enriches each user with identity and company context, predicts which users are likely to churn, and drafts founder-style outreach to retain them.",
+  "icp_plain": "Early-stage, product-led B2B software startups (SaaS, developer tools, AI products) with self-serve signups and enough active users that founders can no longer personally know each one. These companies already send product events to an analytics tool like PostHog but have no dedicated customer success or retention function yet, so founders or a first growth/CS hire own retention. This ICP is built from the directory description; the current website describes a different product (memory for robots), which must be resolved before launch.",
+  "buyer_titles": [
+    "Founder",
+    "Co-founder",
+    "CEO",
+    "CTO",
+    "Head of Growth",
+    "Head of Product",
+    "Product Manager",
+    "Head of Customer Success",
+    "Growth Lead"
+  ],
+  "subindustries": [
+    "B2B",
+    "B2B -> Engineering, Product and Design",
+    "B2B -> Productivity",
+    "B2B -> Analytics",
+    "B2B -> Marketing",
+    "B2B -> Sales",
+    "B2B -> Infrastructure"
+  ],
+  "tags": [
+    "SaaS",
+    "Developer Tools",
+    "B2B",
+    "AI",
+    "Generative AI",
+    "Productivity",
+    "API",
+    "APIs",
+    "Open Source",
+    "AI Assistant",
+    "Workflow Automation",
+    "Collaboration",
+    "Team Collaboration",
+    "No-code",
+    "Design Tools",
+    "Data Engineering",
+    "Analytics",
+    "Automation"
+  ],
+  "keywords": [
+    "self-serve",
+    "free trial",
+    "sign up free",
+    "freemium",
+    "product-led",
+    "for developers",
+    "for teams",
+    "open source",
+    "workspace",
+    "SDK",
+    "AI agent",
+    "copilot",
+    "no-code",
+    "get started free",
+    "platform for developers"
+  ],
+  "exclude_keywords": [
+    "hardware",
+    "robotics",
+    "biotech",
+    "drug discovery",
+    "clinical",
+    "medical device",
+    "manufacturing",
+    "defense",
+    "construction",
+    "satellite",
+    "churn prediction",
+    "customer success platform",
+    "retention analytics"
+  ],
+  "team_size_min": 2,
+  "team_size_max": 40,
+  "min_batch_year": 2021,
+  "regions": [
+    "United States of America",
+    "America / Canada",
+    "Canada",
+    "Remote",
+    "Fully Remote",
+    "Partly Remote",
+    "United Kingdom",
+    "Europe"
+  ],
+  "signal_roles": [
+    "Customer Success",
+    "Growth",
+    "Lifecycle",
+    "Retention",
+    "Product Analyst",
+    "User Research",
+    "Customer Experience",
+    "Onboarding",
+    "Developer Advocate",
+    "Community Manager",
+    "Account Manager"
+  ],
+  "why_signal_roles": "A startup posting its first customer success, growth, lifecycle, retention or onboarding role is signaling that keeping users engaged has outgrown the founders' personal attention, which is exactly the gap Minro describes. Product analyst and user research hires indicate the company has event data but lacks understanding of who its users are. Developer advocate and community roles suggest a large self-serve user base where staying close to users at scale is hard. Account manager hires suggest expanding accounts where churn has become a revenue concern.",
+  "kickoff_questions": [
+    {
+      "question": "The website describes 'building memory for physical intelligence' for robots, while the directory profile describes churn prediction and customer intelligence for startups. Which product are you selling today, and has the company pivoted?",
+      "why_it_matters": "This determines the entire ICP. If the company pivoted to robot memory, targets become robotics and physical-AI companies, with different subindustries, keywords, buyers and signal roles, and this draft would be discarded."
+    },
+    {
+      "question": "Is PostHog required, or do you also integrate with Amplitude, Mixpanel, Segment or a data warehouse?",
+      "why_it_matters": "If only PostHog is supported, we should prioritize accounts known to use it, which likely skews toward developer-tool and open-source startups. Broader integrations widen the addressable list."
+    },
+    {
+      "question": "Which customers or design partners do you have today, and which of them retained or converted?",
+      "why_it_matters": "We use real customers to build lookalike filters and as references in outreach. We will not cite any customers until you confirm them."
+    },
+    {
+      "question": "What is the minimum number of active users or product events a company needs before Minro is useful?",
+      "why_it_matters": "This sets the floor on company maturity and team size. Very early teams may have too few users to make churn prediction meaningful."
+    },
+    {
+      "question": "Do you sell to B2C apps, or only B2B products where users map to companies?",
+      "why_it_matters": "Company and role enrichment suggests a B2B focus. Including consumer apps would add Consumer subindustries and change keywords and buyers."
+    },
+    {
+      "question": "What is your pricing model and typical deal size?",
+      "why_it_matters": "Deal size determines whether we target only founders at very small startups or also growth/CS leaders at larger Series A–B companies. That changes team size bounds and outreach volume."
+    },
+    {
+      "question": "Who typically signs: the founder/CEO, the head of product, or a growth/CS leader?",
+      "why_it_matters": "This changes buyer titles and who receives the first touch versus who is cc'd."
+    },
+    {
+      "question": "Are there territories you cannot serve, for example the EU because of GDPR concerns about enriching users with LinkedIn, GitHub or Twitter data?",
+      "why_it_matters": "Enrichment of personal profiles may create compliance friction in some regions. This affects whether Europe and the UK stay in the region filter."
+    },
+    {
+      "question": "Are there segments or companies to avoid, such as direct competitors, existing customers' competitors, or regulated sectors like healthcare and fintech?",
+      "why_it_matters": "These populate exclude filters and prevent outreach that harms relationships or runs into data-handling restrictions."
+    }
+  ],
+  "assumptions": [
+    "The ICP is based on the directory description, not the website text, because the website describes an unrelated robotics memory product; this may be wrong if the company has pivoted.",
+    "Targets are product-led B2B software startups with self-serve users, inferred from the mention of PostHog, founders reaching out to users, and enrichment with company and role.",
+    "Team size of 2–40 is inferred from the emphasis on founders personally doing outreach; it is not stated.",
+    "Batch year 2021+ is inferred from the focus on early-stage startups using modern analytics stacks.",
+    "Regions favor the US, Canada, the UK, Europe and remote teams by assumption; no territory is stated.",
+    "Developer tools and AI startups are weighted heavily on the assumption that they are the most likely PostHog users.",
+    "The ~80% identity-matching accuracy is the company's own claim and has not been verified.",
+    "Excluding companies whose descriptions mention churn prediction or customer success platforms assumes they are competitors rather than prospects."
+  ],
+  "_dropped_off_vocab": {
+    "subindustries": [],
+    "tags": [],
+    "regions": []
+  }
+}
