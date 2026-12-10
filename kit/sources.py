@@ -173,7 +173,7 @@ def hiring_signal(jobs: list[dict], role_keywords: list[str], now: datetime, day
 
 # ---------------------------------------------------------------- SEC Form D
 
-SUFFIX = re.compile(r"\b(inc|incorporated|llc|l\.l\.c|corp|corporation|co|ltd|labs?|technologies|technology|ai|hq)\b\.?")
+SUFFIX = re.compile(r"\b(inc|incorporated|llc|l\.l\.c|corp|corporation|co|ltd|labs?|technologies|technology|software|systems|ai|hq)\b\.?")
 
 
 def norm_name(s: str) -> str:
