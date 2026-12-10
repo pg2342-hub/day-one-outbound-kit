@@ -1,0 +1,176 @@
+{
+  "plays": [
+    {
+      "name": "Technical job posting",
+      "trigger": "Account recently posted a role matching a signal role (founding/software/ML/AI/full stack/backend engineer, member of technical staff, recruiter, head of talent). Contact: founder, CTO or engineering/talent lead.",
+      "steps": [
+        {
+          "day": 1,
+          "channel": "email",
+          "subject": "the engineering hire at {{company}}",
+          "body": "Hi {{first_name}},\n\nNoticed {{company}} has engineering roles open. At early-stage teams, that search usually lands on a founder's calendar.\n\nI run Perfectly. Our AI agent, Paul, and a forward deployed recruiter handle sourcing, personalized outreach across LinkedIn, email and text, screening and scheduling. Interview-ready candidates show up in your Slack, and your time goes to the interviews.\n\nWorth a 20-minute call to walk through the role you're hiring for?\n\n[Founder name]"
+        },
+        {
+          "day": 4,
+          "channel": "linkedin",
+          "subject": "LinkedIn connection note",
+          "body": "Hi {{first_name}}, I'm the founder of Perfectly. We run done-for-you technical recruiting for startups like {{company}}: our agent Paul plus a dedicated recruiter source, reach out, screen and drop interview-ready candidates into Slack. Open to connecting?"
+        },
+        {
+          "day": 10,
+          "channel": "email",
+          "subject": "re: the engineering hire at {{company}}",
+          "body": "Hi {{first_name}},\n\nOne more thought. If you already use a sourcing tool or an agency, the gap is usually everything after the list: outreach, follow-ups, screens, scheduling. Perfectly takes all of that on, and candidates reach your Slack ready to interview.\n\nIf the role is still open, can I send a short note on how we'd run the search? A one-word yes is enough.\n\n[Founder name]"
+        }
+      ]
+    },
+    {
+      "name": "Recent funding filing",
+      "trigger": "Account filed a Form D with the SEC recently (treat as a likely raise; do not state amount or round). Contact: founder, CEO or CTO.",
+      "steps": [
+        {
+          "day": 1,
+          "channel": "email",
+          "subject": "hiring after the raise",
+          "body": "Hi {{first_name}},\n\nSaw {{company}}'s recent Form D filing. For most startups, new capital turns into an engineering hiring plan, and the first searches land on the founders.\n\nI run Perfectly. Our agent Paul and a forward deployed recruiter run the whole loop: sourcing, personalized outreach on LinkedIn, email and text, screening and scheduling. Interview-ready candidates arrive in Slack.\n\nOpen to a 20-minute call on what you plan to hire next?\n\n[Founder name]"
+        },
+        {
+          "day": 4,
+          "channel": "linkedin",
+          "subject": "LinkedIn connection note",
+          "body": "Hi {{first_name}}, I'm the founder of Perfectly. If {{company}} is planning technical hires soon, we run the search end to end, from sourcing to screening, and deliver interview-ready candidates into Slack. Happy to connect."
+        },
+        {
+          "day": 10,
+          "channel": "email",
+          "subject": "re: hiring after the raise",
+          "body": "Hi {{first_name}},\n\nQuick follow-up. Which role on {{company}}'s plan worries you most to fill?\n\nIf you reply with just the title, I'll send back how Perfectly would approach it: where Paul would source, how our recruiter would screen, and what you'd see in Slack. No call needed unless it looks useful.\n\n[Founder name]"
+        }
+      ]
+    },
+    {
+      "name": "Strong fit, no signal",
+      "trigger": "Account matches ICP (venture-backed seed to Series A tech startup, AI/dev-tool/B2B software) but shows no current posting or filing. Contact: founder or CTO.",
+      "steps": [
+        {
+          "day": 1,
+          "channel": "email",
+          "subject": "technical hiring at {{company}}",
+          "body": "Hi {{first_name}},\n\nWhen {{company}} opens its next engineering role, who runs the search? At most early-stage teams, it's a founder.\n\nPerfectly is a done-for-you recruiting service: our agent Paul plus a forward deployed recruiter handle sourcing, personalized outreach, screening and scheduling, and deliver interview-ready candidates into Slack.\n\nIs a technical hire on your roadmap this quarter? If so, I'd like 20 minutes to show how we'd run it.\n\n[Founder name]"
+        },
+        {
+          "day": 4,
+          "channel": "linkedin",
+          "subject": "LinkedIn connection note",
+          "body": "Hi {{first_name}}, founder of Perfectly here. We help early-stage teams like {{company}} hire engineers without founders running the search themselves. Would be glad to connect."
+        },
+        {
+          "day": 10,
+          "channel": "email",
+          "subject": "re: technical hiring at {{company}}",
+          "body": "Hi {{first_name}},\n\nI'll keep this short. If hiring isn't on your plate right now, is there someone else at {{company}} who owns technical recruiting I should talk to instead?\n\nA name is all I need, and I'll stay out of your inbox.\n\n[Founder name]"
+        }
+      ]
+    }
+  ],
+  "openers": [
+    {
+      "slug": "rivet",
+      "line": "Saw Rivet is hiring a Senior Software Engineer, Linux Kernel / Android, which is a narrow candidate pool to source by hand.",
+      "fact_used": "posted a Senior Software Engineer, Linux Kernel / Android role on 2026-11-17",
+      "problems": []
+    },
+    {
+      "slug": "litellm",
+      "line": "Noticed LiteLLM posted a Recruiter role, usually a sign hiring is about to become someone's full-time job.",
+      "fact_used": "posted a Recruiter role on 2026-12-07",
+      "problems": []
+    },
+    {
+      "slug": "brainbase-labs",
+      "line": "Saw Brainbase Labs is hiring a Senior Member of Technical Staff, the kind of senior hire that tends to eat founder time to fill.",
+      "fact_used": "posted a Senior Member of Technical Staff role on 2026-11-17",
+      "problems": []
+    },
+    {
+      "slug": "hypercubic",
+      "line": "Saw Hypercubic posted a Founding Software Engineer (Backend) intern role; founding-level searches usually start in the founders' own inboxes.",
+      "fact_used": "posted a Founding Software Engineer (Backend) - Intern role on 2026-12-09",
+      "problems": []
+    },
+    {
+      "slug": "salient",
+      "line": "Saw Salient is hiring a Member of Technical Staff, Applied AI – Speech, a specialized profile that takes real sourcing work to find.",
+      "fact_used": "posted a Member of Technical Staff, Applied AI – Speech role on 2026-11-11",
+      "problems": []
+    },
+    {
+      "slug": "sphere",
+      "line": "Noticed Sphere is hiring a Senior Full Stack Engineer.",
+      "fact_used": "posted a Senior Full Stack Engineer role on 2026-11-30",
+      "problems": []
+    },
+    {
+      "slug": "wafer",
+      "line": "Saw Wafer is hiring a Member of Technical Staff, Platform.",
+      "fact_used": "posted a Member of Technical Staff, Platform role on 2026-11-10",
+      "problems": []
+    },
+    {
+      "slug": "ubicloud",
+      "line": "Saw Ubicloud filed a Form D with the SEC in November, which often comes ahead of a hiring push.",
+      "fact_used": "filed a Form D with the SEC on 2026-11-09",
+      "problems": []
+    },
+    {
+      "slug": "agentmail",
+      "line": "Building email inboxes for AI agents takes engineers who understand both email infrastructure and agents, and that's a small pool.",
+      "fact_used": "describes itself as: Email Inboxes for AI Agents",
+      "problems": [
+        "line does not name the account"
+      ]
+    },
+    {
+      "slug": "ambral",
+      "line": "Evaluating, fine-tuning and serving models on customer workloads calls for a rare mix of ML and infrastructure engineers.",
+      "fact_used": "describes itself as: Evaluate, fine-tune, and serve AI models on your workloads.",
+      "problems": [
+        "line does not name the account"
+      ]
+    },
+    {
+      "slug": "archil",
+      "line": "A high-performance file system connecting AI to data is the kind of product that needs hard-to-find systems engineers.",
+      "fact_used": "describes itself as: The high-performance file system that connects AI to data",
+      "problems": [
+        "line does not name the account"
+      ]
+    },
+    {
+      "slug": "artie",
+      "line": "Streaming data from databases to warehouses in real time is the kind of product that needs hard-to-find data infrastructure engineers.",
+      "fact_used": "describes itself as: Software that streams data from databases to warehouses in real-time",
+      "problems": [
+        "line does not name the account"
+      ]
+    }
+  ],
+  "launch_checklist": [
+    "Confirm the founder's name, title and signature, and that the founder approves sending in their voice from their mailbox and LinkedIn account.",
+    "Confirm sending domain/mailbox is warmed up, with SPF/DKIM/DMARC set, and agree daily send limits.",
+    "Verify every product claim in the copy: agent named Paul, forward deployed recruiter, outreach via LinkedIn, email and text, screening and scheduling, candidates delivered into Slack. Remove anything the customer doesn't stand behind.",
+    "Confirm whether any customer names (Giga, Corgi, LlamaIndex, Porter) or case studies may be cited; the drafts deliberately name none and include no metrics.",
+    "Agree the call-to-action (20-minute call), the booking link or reply handling, and who answers replies and how fast.",
+    "Get the exclusion list: current customers, open deals, past churned accounts, investors, partners and anyone the founder knows personally; check all 12 accounts against it.",
+    "Re-check each job posting is still live and each signal date is recent relative to the actual send date before launch; drop stale ones.",
+    "Confirm the Form D play wording is acceptable: it does not state a raise amount or round, and the customer is comfortable referencing a public SEC filing.",
+    "Confirm ICP edge cases: whether intern roles (Hypercubic) and embedded/firmware or Linux kernel roles (Rivet) are searches Perfectly wants to take on, and whether Recruiter postings (LiteLLM) should be pitched as complement or replacement.",
+    "Confirm buyer titles to target per account and the priority order (founder vs. CTO vs. talent lead).",
+    "Confirm positioning versus sourcing tools and agencies (site mentions Paraform and Juicebox); copy only references them generically, check the customer is fine with that.",
+    "Confirm how openers are inserted (first line above the step 1 email) and set fallbacks for empty {{first_name}} or {{company}} merge fields.",
+    "Check LinkedIn connection notes fit the character limit and that the connecting account matches the email sender.",
+    "Confirm compliance basics: unsubscribe/opt-out line, physical address in email footer, and target geographies (US focus; extra care for any EU/UK contacts).",
+    "Approve the step timing (days 1, 4, 10) and stop rules on reply, bounce or meeting booked."
+  ],
+  "accounts_given": 12
+}

@@ -3521,8 +3521,14 @@
       "posted_30d": 3,
       "matched": []
     },
-    "form_d": [],
-    "live_signal": false
+    "form_d": [
+      {
+        "filer": "Campfire Software, Inc.  (CIK 0002081415)",
+        "filed": "2026-12-08",
+        "form": "D"
+      }
+    ],
+    "live_signal": true
   },
   {
     "slug": "casca",

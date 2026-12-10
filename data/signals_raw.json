@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T07:14:25.647797+00:00",
+  "checked_at": "2026-12-10T07:21:24.002796+00:00",
   "boards": {
     "litellm": {
       "board": "ashby",
@@ -14655,7 +14655,13 @@
     "raycaster": [],
     "syntra": [],
     "bluedot": [],
-    "campfire-2": [],
+    "campfire-2": [
+      {
+        "filer": "Campfire Software, Inc.  (CIK 0002081415)",
+        "filed": "2026-12-08",
+        "form": "D"
+      }
+    ],
     "combinehealth": [],
     "dili": [],
     "numen": [],

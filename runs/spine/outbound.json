@@ -1,0 +1,171 @@
+{
+  "plays": [
+    {
+      "name": "People/Ops Hire Signal",
+      "trigger": "Account posted a role matching Spine's signal roles (People Ops, HR, Chief of Staff, Business Ops, Finance, Recruiter/Talent) in the last 30 days",
+      "steps": [
+        {
+          "day": 1,
+          "channel": "email",
+          "subject": "{{company}}'s new people/ops hire",
+          "body": "Hi {{first_name}},\n\nNoticed {{company}} is hiring on the people and ops side. That hire usually inherits benefits renewals, payroll questions and state registrations on day one.\n\nI'm the founder of Spine. We replace your benefits broker and PEO for free. Dedicated senior HR and benefits specialists plus AI run health benefits, payroll, compliance and day-to-day people ops on the HRIS you already use (Rippling, Gusto, Deel, ADP).\n\nWorth 20 minutes before your new hire starts?\n\n[Founder first name]"
+        },
+        {
+          "day": 4,
+          "channel": "linkedin",
+          "subject": "LinkedIn connection note",
+          "body": "Hi {{first_name}}, saw {{company}} is building out people/ops. I'm the founder of Spine. We give startups a senior HR and benefits team on top of their existing HRIS, replacing the broker and PEO at no cost. Happy to connect."
+        },
+        {
+          "day": 10,
+          "channel": "email",
+          "subject": "Re: {{company}}'s new people/ops hire",
+          "body": "Hi {{first_name}},\n\nOne more angle. As {{company}} hires, multi-state work starts to stack up: registering in each new state, setting up payroll tax accounts and keeping compliant. Most startups end up handing that to whoever is closest, usually a founder or finance.\n\nSpine's specialists handle it alongside benefits and payroll, inside the HRIS you already run.\n\nIf it's useful, reply with your current setup (broker, PEO, HRIS) and I'll tell you honestly whether we'd help.\n\n[Founder first name]"
+        }
+      ]
+    },
+    {
+      "name": "Funding Filing Signal",
+      "trigger": "Account filed a Form D with the SEC in the last 60 days",
+      "steps": [
+        {
+          "day": 1,
+          "channel": "email",
+          "subject": "After the Form D",
+          "body": "Hi {{first_name}},\n\nSaw {{company}}'s recent Form D filing. New capital usually means faster hiring, often across several states, and benefits that need to compete for talent.\n\nI'm the founder of Spine. We replace your benefits broker and PEO for free. Senior HR and benefits specialists plus AI run health benefits, payroll, multi-state compliance and people ops on top of Rippling, Gusto, Deel or ADP.\n\nOpen to a 20-minute call to see if we fit your hiring plan?\n\n[Founder first name]"
+        },
+        {
+          "day": 4,
+          "channel": "linkedin",
+          "subject": "LinkedIn connection note",
+          "body": "Hi {{first_name}}, noticed {{company}}'s recent filing. As teams scale after a raise, I help founders take benefits, payroll and HR compliance off their plate without a PEO. Would be glad to connect."
+        },
+        {
+          "day": 10,
+          "channel": "email",
+          "subject": "Re: After the Form D",
+          "body": "Hi {{first_name}},\n\nA quick question that usually decides whether Spine is useful: is {{company}} on a PEO today, or working with a broker on your health plan?\n\nIf it's a PEO, we help companies move off it and keep their HRIS. If it's a broker, we take over that role at no cost and add HR and payroll support on top.\n\nA one-line reply is plenty. I'll tell you whether it's worth a call.\n\n[Founder first name]"
+        }
+      ]
+    },
+    {
+      "name": "Strong-Fit, No Signal",
+      "trigger": "Account matches ICP (US-based, venture-backed, under ~200 employees, target industry) with no live hiring or funding signal",
+      "steps": [
+        {
+          "day": 1,
+          "channel": "email",
+          "subject": "Who runs HR at {{company}}?",
+          "body": "Hi {{first_name}},\n\nAt most startups {{company}}'s size, benefits, payroll and HR compliance land on a founder, finance or a chief of staff, with a broker or PEO in the background.\n\nI'm the founder of Spine. We replace the broker and PEO for free. Dedicated senior HR and benefits specialists plus AI run it all on the HRIS you already use (Rippling, Gusto, Deel, ADP).\n\nIs this on your plate today? If so, worth 20 minutes?\n\n[Founder first name]"
+        },
+        {
+          "day": 5,
+          "channel": "linkedin",
+          "subject": "LinkedIn connection note",
+          "body": "Hi {{first_name}}, I'm the founder of Spine. We help startups like {{company}} run health benefits, payroll and HR compliance with a senior specialist team on their existing HRIS, no PEO required. Would love to connect."
+        },
+        {
+          "day": 11,
+          "channel": "email",
+          "subject": "Re: Who runs HR at {{company}}?",
+          "body": "Hi {{first_name}},\n\nTiming matters most here. When is {{company}}'s next health plan renewal?\n\nThe weeks before a renewal are the easiest time to switch brokers or leave a PEO, and Spine can take over from there at no cost.\n\nIf renewal is coming up, I'd be glad to walk through options. If it's far off, I'll check back closer to the date.\n\n[Founder first name]"
+        }
+      ]
+    }
+  ],
+  "openers": [
+    {
+      "slug": "axle",
+      "line": "Saw Axle posted a Senior Human Resources Operations Manager role. Whoever takes that seat will inherit a lot of benefits and compliance work from day one.",
+      "fact_used": "posted a Senior Human Resources Operations Manager role on 2026-11-23",
+      "problems": []
+    },
+    {
+      "slug": "weave-3",
+      "line": "Noticed Weave is hiring a People Operations Generalist, which usually means people ops has outgrown the founders' spare hours.",
+      "fact_used": "posted a People Operations Generalist role on 2026-11-20",
+      "problems": []
+    },
+    {
+      "slug": "aiprise",
+      "line": "Saw AiPrise is hiring an HR Manager in Bangalore, so I'm curious who covers benefits and people ops for the team stateside.",
+      "fact_used": "posted a HR Manager - Bangalore role on 2026-11-10",
+      "problems": []
+    },
+    {
+      "slug": "clarion",
+      "line": "Noticed Clarion is hiring a Chief of Staff. At most startups that role ends up owning benefits and HR by default.",
+      "fact_used": "posted a Chief of Staff role on 2026-11-17",
+      "problems": []
+    },
+    {
+      "slug": "kernel",
+      "line": "Saw KERNEL posted a Business Operations role. That's often the seat that quietly inherits payroll and benefits.",
+      "fact_used": "posted a Business Operations role on 2026-12-09",
+      "problems": []
+    },
+    {
+      "slug": "litellm",
+      "line": "Noticed LiteLLM is hiring a Recruiter, and every new hire it brings in will need benefits and payroll set up right.",
+      "fact_used": "posted a Recruiter role on 2026-12-07",
+      "problems": []
+    },
+    {
+      "slug": "metriport",
+      "line": "Saw Metriport is hiring a Technical Recruiter. More engineers usually means more states to register in and more benefits questions.",
+      "fact_used": "posted a Technical Recruiter role on 2026-11-24",
+      "problems": []
+    },
+    {
+      "slug": "reducto",
+      "line": "Noticed Reducto posted a Business Operations Associate role, which is usually where HR and benefits admin end up landing.",
+      "fact_used": "posted a Business Operations Associate role on 2026-12-04",
+      "problems": []
+    },
+    {
+      "slug": "campfire-2",
+      "line": "Saw the Form D Campfire filed with the SEC on December 8.",
+      "fact_used": "filed a Form D with the SEC on 2026-12-08",
+      "problems": []
+    },
+    {
+      "slug": "salespatriot",
+      "line": "Noticed SalesPatriot filed a Form D with the SEC in November.",
+      "fact_used": "filed a Form D with the SEC on 2026-11-18",
+      "problems": []
+    },
+    {
+      "slug": "agave",
+      "line": "Agave brings applied AI to construction. We're doing something similar for startup HR and benefits.",
+      "fact_used": "describes itself as: Applied AI for Construction",
+      "problems": []
+    },
+    {
+      "slug": "agency",
+      "line": "Agency replaces traditional security and compliance headcount with AI. Spine does the same for HR, benefits and payroll, with senior specialists behind the AI.",
+      "fact_used": "describes itself as: Agency replaces traditional security and compliance headcount with AI.",
+      "problems": []
+    }
+  ],
+  "launch_checklist": [
+    "Confirm the sending founder's name, title, signature and email address, and that the founder approves being the voice of all three plays.",
+    "Confirm the exact wording of the 'for free / at no cost' claim. Check how Spine is paid (e.g. carrier commissions) and whether any services or company sizes carry fees, so the claim is accurate and defensible.",
+    "Confirm the supported HRIS list (Rippling, Gusto, Deel, ADP) is current and complete, and whether non-listed HRIS prospects should be excluded.",
+    "Confirm the scope of 'multi-state compliance' and payroll support (which states and which tasks, e.g. registrations and payroll tax accounts) before promising it in copy.",
+    "Confirm Spine can help companies leave a PEO (e.g. TriNet, Rippling PEO) and the realistic timing around health plan renewals, since steps reference both.",
+    "Confirm whether the HockeyStack customer quote and name may be used in outbound. It is deliberately left out of the current copy.",
+    "Approve the call ask (20 minutes), and provide the booking link or confirm reply-to-schedule.",
+    "Review the AiPrise fit: the only signal is an HR Manager role in Bangalore. Verify a US entity and US employees before including it, or drop it.",
+    "Verify Agave and Agency meet the ICP (US-based, venture-backed, under ~200 employees) since they have no signal; confirm the fallback play suits them.",
+    "Confirm 'Weave' (slug weave-3) is the correct company and domain, given the name is shared by other companies.",
+    "Axle has both hiring and Form D signals. Pick one play so the account is not double-sequenced (hiring play recommended, given the HR Ops Manager role).",
+    "For Form D accounts (Campfire, SalesPatriot, Axle), confirm the copy does not state round size or investors. Only the filing itself is referenced.",
+    "Re-check that each job posting is still live right before sending, and drop or switch to the fallback play if it has closed.",
+    "Confirm contact selection per account maps to the approved buyer titles, and decide whether to contact the person hired into the signal role once they join.",
+    "Suppress existing customers, open opportunities, past churned accounts, partners and any do-not-contact domains supplied by the customer.",
+    "Confirm sending infrastructure: domain authentication (SPF/DKIM/DMARC), warmed inboxes, daily send limits, and the LinkedIn account that will send the connection notes.",
+    "Confirm CAN-SPAM requirements: physical mailing address, opt-out handling and who monitors replies and unsubscribes.",
+    "Confirm openers are inserted as the first line of step 1 in place of the generic trigger sentence, and that merge fields ({{first_name}}, {{company}}) render correctly in a test send."
+  ],
+  "accounts_given": 12
+}
