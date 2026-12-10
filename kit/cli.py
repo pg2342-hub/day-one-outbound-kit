@@ -59,9 +59,23 @@ def summary() -> None:
             "hiring_signal": sum(1 for s in ab if s["hiring"]["matched"]),
             "funding_signal": sum(1 for s in ab if s["form_d"]),
             "live_signal": sum(1 for s in ab if s["live_signal"]),
+            "split": tc.get("held", 0), "held_unsure": sum(t["held"] for t in tiers) - tc.get("held", 0),
+            "ab_unheld": sum(1 for s in ab if not s["held"]),
+            "live_signal_unheld": sum(1 for s in ab if s["live_signal"] and not s["held"]),
             "kickoff_questions": len(p.read(base / "icp.json")["kickoff_questions"]),
             "openers": len(ob["openers"]), "openers_flagged": sum(1 for o in ob["openers"] if o["problems"]),
         })
+    raw = p.read(p.DATA / "signals_raw.json")
+    tops = Counter(s for c in p.customers() for s in p.read(p.RUNS / c["slug"] / "outbound.json")["account_slugs"])
+    out["openers_on_shared_accounts"] = {s: n for s, n in tops.most_common() if n > 1}
+    out["distinct"] = {
+        "fit_accounts": len(raw["boards"]),
+        "board_site_link": sum(1 for b in raw["boards"].values() if b["confirmed_by"] == "site link"),
+        "board_domain_in_posting": sum(1 for b in raw["boards"].values() if b["confirmed_by"] == "domain in posting"),
+        "board_set_aside": sum(1 for b in raw["boards"].values() if b["board"] and not b["confirmed_by"]),
+        "form_d": sum(1 for f in raw["form_d"].values() if f),
+        "form_d_possible_only": sum(1 for d in raw["form_d_diag"].values() if d.get("possible_only")),
+    }
     p.write(p.ROOT / "results" / "summary.json", out)
     print(json.dumps(out, indent=1))
 

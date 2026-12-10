@@ -183,19 +183,38 @@ def _get_board(ats: str, slug: str) -> list[dict] | None:
         return None
 
 
+def board_slug_matches(slug: str, company: dict) -> bool:
+    """True when a board's slug is plainly the company's own: it contains the brand name or the domain's first
+    label, or the other way round. A portfolio board like `pear-vc` linked from a startup's site fails."""
+    s = re.sub(r"[^a-z0-9]", "", slug.lower())
+    keys = {norm_name(company.get("name", ""))}
+    label = host_of(company.get("website")).split(".")[0]
+    keys.add(re.sub(r"[^a-z0-9]", "", label))
+    keys.discard("")
+    return any(k in s or (len(s) >= 4 and s in k) for k in keys)
+
+
 def fetch_jobs(company: dict) -> dict:
     """The company's public job board, and how we know it is theirs.
 
-    confirmed_by = "site link" when the company's own website links to the board, or "domain in posting" when a
-    guessed board's postings mention the company's web domain. A guessed board with neither stays unconfirmed and
+    confirmed_by = "site link" when the company's own website links to a board whose slug is the company's own, or
+    "domain in posting" when a linked or guessed board's postings mention the company's web domain. A guessed board with neither stays unconfirmed and
     never counts as a signal (common names like Weave or Tempo belong to several companies).
     """
     host = host_of(company.get("website"))
     for ats, slug in site_board_links(company.get("website")):
         jobs = _get_board(ats, slug)
-        if jobs is not None:
-            return {"board": ats, "slug": slug, "url": ATS[ats][0].format(slug), "confirmed_by": "site link",
-                    "jobs": [{k: j[k] for k in ("title", "posted")} for j in jobs]}
+        if jobs is None:
+            continue
+        # A site can link to a board that is not its own, such as an investor's portfolio jobs board.
+        if board_slug_matches(slug, company):
+            how = "site link"
+        elif host and any(host in j["text"] for j in jobs):
+            how = "domain in posting"
+        else:
+            continue
+        return {"board": ats, "slug": slug, "url": ATS[ats][0].format(slug), "confirmed_by": how,
+                "jobs": [{k: j[k] for k in ("title", "posted")} for j in jobs]}
     for slug in slug_candidates(company):
         for ats in ATS:
             jobs = _get_board(ats, slug)
@@ -239,14 +258,29 @@ def norm_name(s: str) -> str:
     return re.sub(r"[^a-z0-9]", "", s)
 
 
-def match_form_d(hits: list[dict], company_name: str) -> list[dict]:
-    """Keep only filings whose filer name equals the brand name once suffixes are stripped."""
-    want = norm_name(company_name)
+LEGAL = re.compile(r"\b(inc|incorporated|llc|l\.l\.c|corp|corporation|co|ltd)\b\.?")
+
+
+def legal_name(s: str) -> str:
+    """Name with only legal-form suffixes removed, so "Axle Labs, Inc." stays "axlelabs"."""
+    s = s.lower()
+    s = re.sub(r"\(cik[^)]*\)", " ", s)
+    s = s.replace("&", " and ")
+    s = LEGAL.sub(" ", s)
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def match_form_d(hits: list[dict], company_name: str, strict: bool = True) -> list[dict]:
+    """Filings whose filer is the company. strict=True needs the names to match once only legal suffixes (Inc,
+    LLC, Corp) are removed. strict=False also strips words like Labs or Technologies: those matches are kept as
+    possible only, because a one-word brand ("Twenty") then matches any same-word filer."""
+    want = legal_name(company_name) if strict else norm_name(company_name)
+    key = legal_name if strict else norm_name
     out = []
     for h in hits:
         src = h.get("_source", {})
         for dn in src.get("display_names", []):
-            if want and norm_name(dn) == want:
+            if want and key(dn) == want:
                 out.append({"filer": dn, "filed": src.get("file_date"), "form": src.get("form") or src.get("root_form")})
                 break
     return out
@@ -267,6 +301,9 @@ def fetch_form_d(company_name: str, start: str, end: str, diag: dict | None = No
                 if diag is not None:
                     diag["hits"] = len(hits)
                     diag["filers"] = sorted({dn for h in hits for dn in h.get("_source", {}).get("display_names", [])})[:5]
+                    loose = match_form_d(hits, company_name, strict=False)
+                    strict = match_form_d(hits, company_name)
+                    diag["possible_only"] = [x for x in loose if x not in strict]
                 time.sleep(0.15)
                 return match_form_d(hits, company_name)
             if r.status_code in (429, 403, 503):

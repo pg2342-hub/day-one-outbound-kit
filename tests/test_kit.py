@@ -92,3 +92,32 @@ def test_opener_checks():
 def test_board_links_from_site_html():
     h = '<a href="https://jobs.ashbyhq.com/WeaveOS">Jobs</a> <a href="https://boards.greenhouse.io/acme/jobs/1">x</a>'
     assert s.board_links(h) == [("ashby", "weaveos"), ("greenhouse", "acme")]
+
+
+def test_portfolio_board_is_not_the_company():
+    spur = {"name": "Spur", "website": "https://www.spurtest.com"}
+    assert not s.board_slug_matches("pear-vc", spur)
+    assert s.board_slug_matches("spur", spur)
+    assert s.board_slug_matches("spurtest", spur)
+
+
+def test_form_d_strict_ignores_soft_suffixes():
+    hits = [{"_source": {"display_names": ["Twenty Technologies, Inc. (CIK 2156358)"], "file_date": "2026-11-02"}},
+            {"_source": {"display_names": ["Acme AI, Inc. (CIK 1)"], "file_date": "2026-10-01"}}]
+    assert s.match_form_d(hits, "Twenty") == []
+    assert len(s.match_form_d(hits, "Twenty", strict=False)) == 1
+    assert [x["filed"] for x in s.match_form_d(hits, "Acme AI")] == ["2026-10-01"]
+
+
+def test_opener_month_name_must_match_fact_date():
+    allowed = {"x": ["posted an Account Executive role on 2026-11-18"]}
+    ok = {"slug": "x", "line": "Saw the Account Executive role you posted Nov 18.", "fact_used": allowed["x"][0]}
+    bad = dict(ok, line="Saw the Account Executive role you posted Dec 11.")
+    assert p.check_opener(ok, allowed, {}) == []
+    assert p.check_opener(bad, allowed, {})
+
+
+def test_facts_use_an_and_no_dashes():
+    row = {"hiring": {"matched": [{"title": "Applied AI – Speech", "posted": "2026-12-01"}]}, "form_d": []}
+    assert p.facts_for(row) == ["posted an Applied AI, Speech role on 2026-12-01"]
+    assert p.display_name("KERNEL") == "Kernel" and p.display_name("SRE.ai") == "SRE.ai"

@@ -288,20 +288,34 @@ OUT_SYSTEM = """You set up the first outbound for a newly onboarded customer of 
 
 Write two or three plays, one per live signal type you are given (a relevant new job posting, a recent funding filing), plus a fallback play for strong-fit accounts with no signal. Each play is three short steps (email or LinkedIn) over about ten days, written as the customer's founder, using {{first_name}} and {{company}} merge fields. Keep each email under 90 words, specific to the customer's product, with one clear ask.
 
-Then write one opening line for each account listed. The line must rest on exactly one fact from that account's FACTS list; copy that fact verbatim into fact_used. Do not use any fact that is not in the list. Do not invent metrics or customer names.
+Then write one opening line for each account listed. The line must rest on exactly one fact from that account's FACTS list; copy that fact verbatim into fact_used. Do not use any fact that is not in the list. Do not invent metrics or customer names. Describe a job posting at its real level: an intern or junior role is not a founding or senior hire. Write plainly, the way a founder would, with no guesses about how the account feels ("I imagine", "must be busy") and no dashes.
 
 Finish with a launch checklist: what the strategist must confirm with the customer before anything goes out."""
+
+
+def display_name(name: str) -> str:
+    """Directory names like KERNEL read as shouting in an email; use title case for all-caps words."""
+    return name.title() if name.isupper() and len(name) > 3 else name
+
+
+def _role(title: str) -> str:
+    return re.sub(r"\s*[\u2013\u2014]\s*", ", ", title.strip())
 
 
 def facts_for(row: dict) -> list[str]:
     f = []
     for m in row["hiring"]["matched"][:3]:
-        f.append(f"posted a {m['title']} role on {m['posted']}")
+        t = _role(m["title"])
+        art = "an" if t[:1].lower() in "aeiou" else "a"
+        f.append(f"posted {art} {t} role on {m['posted']}")
     for d in row["form_d"][:1]:
         f.append(f"filed a Form D with the SEC on {d['filed']}")
     if row.get("one_liner"):
         f.append(f"describes itself as: {row['one_liner'].strip()}")
     return f
+
+
+MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
 
 
 def check_opener(op: dict, allowed: dict[str, list[str]], others: dict[str, str]) -> list[str]:
@@ -311,6 +325,12 @@ def check_opener(op: dict, allowed: dict[str, list[str]], others: dict[str, str]
     facts. `others` maps the other accounts' slugs to names, so a line that names a different account is caught.
     """
     problems = []
+    used = op["fact_used"].strip()
+    used_dates = set(re.findall(r"\d{4}-\d{2}-\d{2}", used))
+    used_md = {(int(m), int(d)) for _, m, d in (x.split("-") for x in used_dates)}
+    for mon, day in re.findall(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\b", op["line"].lower()):
+        if (MONTHS.index(mon) + 1, int(day)) not in used_md:
+            problems.append(f"date {mon} {day} is not the date in fact_used")
     facts = allowed.get(op["slug"])
     if facts is None:
         return ["account was not in the list given"]
@@ -320,8 +340,8 @@ def check_opener(op: dict, allowed: dict[str, list[str]], others: dict[str, str]
     pool = " ".join(facts).lower()
     date_parts = {str(int(x)) for d in re.findall(r"\d{4}-(\d{2})-(\d{2})", pool) for x in d}
     for date in re.findall(r"\d{4}-\d{2}-\d{2}", op["line"]):
-        if date not in pool:
-            problems.append(f"date {date} not in facts")
+        if date not in used_dates:
+            problems.append(f"date {date} is not the date in fact_used")
     for num in re.findall(r"(?<![a-z0-9])\$?\d[\d,.]*\s?(?:%|x\b|k\b|m\b|million|billion)?", op["line"].lower()):
         core = re.sub(r"[^\d.]", "", num)
         core = core.rstrip(".")
@@ -354,12 +374,12 @@ def stage_outbound(tally: llm.Tally) -> None:
         top.sort(key=lambda r: (not r["live_signal"], -len(r["hiring"]["matched"]), r["slug"]))
         top = top[:12]
         allowed = {r["slug"]: facts_for(r) for r in top}
-        names = {r["slug"]: r["name"] for r in top}
+        names = {r["slug"]: display_name(r["name"]) for r in top}
         system = [{"type": "text", "text": OUT_SYSTEM}]
         user = ("CUSTOMER\n" + json.dumps({"name": c["name"], "product": icp["product_in_one_line"],
                                            "icp": icp["icp_plain"], "buyer_titles": icp["buyer_titles"],
                                            "signal_roles": icp["signal_roles"]}) +
-                "\n\nACCOUNTS\n" + json.dumps([{"slug": r["slug"], "name": r["name"], "FACTS": allowed[r["slug"]]}
+                "\n\nACCOUNTS\n" + json.dumps([{"slug": r["slug"], "name": display_name(r["name"]), "FACTS": allowed[r["slug"]]}
                                                 for r in top]))
         out = llm.call_json(system, user, OUT_SCHEMA, tally, "outbound", effort="high")
         for op in out["openers"]:
