@@ -1,0 +1,32 @@
+{
+  "commit": "7f4d5cc",
+  "total": 30,
+  "bad": 5,
+  "cases": [
+    {
+      "customer": "autumn",
+      "account": "beam",
+      "fact_used": "posted a Manager, Finance and Administration (Remote) role on 2026-12-02"
+    },
+    {
+      "customer": "vector-legal",
+      "account": "distro",
+      "fact_used": "posted a Account Executive role on 2026-11-14"
+    },
+    {
+      "customer": "vector-legal",
+      "account": "tinfoil",
+      "fact_used": "posted a Founding Account Executive role on 2026-11-22"
+    },
+    {
+      "customer": "perfectly",
+      "account": "rivet",
+      "fact_used": "posted a Senior Software Engineer, Linux Kernel / Android role on 2026-11-17"
+    },
+    {
+      "customer": "spine",
+      "account": "clarion",
+      "fact_used": "posted a Chief of Staff role on 2026-11-17"
+    }
+  ]
+}
