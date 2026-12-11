@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import json
+import sys
 import re
 from pathlib import Path
 
@@ -48,7 +49,7 @@ def customer_block(c):
     queue = []
     for op in ob["openers"]:
         r = rows[op["slug"]]
-        queue.append({"name": r["name"], "site": r.get("website"), "votes": r["votes"], "one": r.get("one_liner"),
+        queue.append({"name": (r["name"].title() if r["name"].isupper() and len(r["name"]) > 3 else r["name"]), "site": r.get("website"), "votes": r["votes"], "one": r.get("one_liner"),
                       "signals": signal_text(r), "line": op["line"], "fact": op["fact_used"],
                       "checks": op["problems"]})
     return clean({
@@ -107,7 +108,9 @@ def main():
     page = page.replace("__DATA__", json.dumps({"customers": data, "totals": totals, "audit": extra}).replace("</", "<\\/"))
     out = ROOT / "docs" / "index.html"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(page)
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from demo_chrome import chrome
+    out.write_text(chrome(page, REPO))
     (ROOT / "docs" / ".nojekyll").write_text("")
     print("wrote", out, len(page))
 
